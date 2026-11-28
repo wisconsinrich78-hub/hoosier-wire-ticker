@@ -1,6 +1,28 @@
 {
- "updated": "2026-11-28T21:34:47+00:00",
+ "updated": "2026-11-28T22:34:52+00:00",
  "items": [
+  {
+   "key": "VAN_JEWELL_CHRISTINA_2026-11-28",
+   "name": "Christina Michelle Jewell",
+   "age": "52",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Leaving the Scene of a Crash- Property Damage",
+   "more": 2,
+   "ts": 1795905254,
+   "photo": "photos/VAN_JEWELL_CHRISTINA_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_OCAMPO_ALEXANDER_2026-11-28",
+   "name": "Alexander Ocampo",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 0,
+   "ts": 1795905245,
+   "photo": "photos/ALL_OCAMPO_ALEXANDER_2026-11-28.jpg"
+  },
   {
    "key": "VAN_HOBGOOD_AUSTIN_2026-11-28",
    "name": "Austin Cole Hobgood",
@@ -398,17 +420,6 @@
    "photo": "photos/VAN_DUNCAN_BRENDAN_2026-11-27.jpg"
   },
   {
-   "key": "VAN_PARRISH_JAMES_2026-11-27",
-   "name": "James Robert Parrish",
-   "age": "64",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 0,
-   "ts": 1795823242,
-   "photo": null
-  },
-  {
    "key": "ALL_GARR_TONJA_2026-11-27",
    "name": "Tonja Garr",
    "age": "",
@@ -429,17 +440,6 @@
    "more": 0,
    "ts": 1795823234,
    "photo": "photos/ALL_SCHOCH_LUKAS_2026-11-27.jpg"
-  },
-  {
-   "key": "ALL_HARRIS_TREY_2026-11-27",
-   "name": "Trey Harris",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possess Marijuana/Hashish - Prior Drug Offense Conviction",
-   "more": 1,
-   "ts": 1795816048,
-   "photo": "photos/ALL_HARRIS_TREY_2026-11-27.jpg"
   },
   {
    "key": "MAD_THOMPSON_COREY_2026-11-27",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_JEWELL_CHRISTINA_2026-11-28",
+   "name": "Christina Michelle Jewell",
+   "age": "52",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Leaving the Scene of a Crash- Property Damage",
+   "more": 2,
+   "ts": 1795905254,
+   "photo": "photos/VAN_JEWELL_CHRISTINA_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_OCAMPO_ALEXANDER_2026-11-28",
+   "name": "Alexander Ocampo",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 0,
+   "ts": 1795905245,
+   "photo": "photos/ALL_OCAMPO_ALEXANDER_2026-11-28.jpg"
+  },
   {
    "key": "VAN_HOBGOOD_AUSTIN_2026-11-28",
    "name": "Austin Cole Hobgood",
@@ -1883,17 +1905,6 @@
    "more": 1,
    "ts": 1795646830,
    "photo": "photos/ALL_RAMANATHAN_JACOB_2026-11-25.jpg"
-  },
-  {
-   "key": "MAD_BROWN_ISADORE_2026-11-25",
-   "name": "Isadore Lonniel Brown",
-   "age": "36",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation of COS",
-   "more": 0,
-   "ts": 1795643248,
-   "photo": "photos/MAD_BROWN_ISADORE_2026-11-25.jpg"
   },
   {
    "key": "POR_FORTNER_BERNARD_2026-11-24",
