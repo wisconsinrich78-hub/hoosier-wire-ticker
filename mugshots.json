@@ -1,6 +1,17 @@
 {
- "updated": "2026-11-28T17:47:40+00:00",
+ "updated": "2026-11-28T18:48:18+00:00",
  "items": [
+  {
+   "key": "MAD_DUNCAN_JOSEPH_2026-11-28",
+   "name": "Joseph Duncan",
+   "age": "78",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Failure to Register as Sex Offender (F6)",
+   "more": 0,
+   "ts": 1795891658,
+   "photo": null
+  },
   {
    "key": "ALL_MARTINEZ_JOSEPH_2026-11-28",
    "name": "Joseph Martinez",
@@ -517,20 +528,20 @@
    "more": 0,
    "ts": 1795762121,
    "photo": "photos/MAD_TOWNSEND_RODNEY_2026-11-27.jpg"
-  },
-  {
-   "key": "MAD_DIAZRAMOS_SAUL_2026-11-27",
-   "name": "Saul Alexis Diaz Ramos",
-   "age": "31",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1795762100,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_DUNCAN_JOSEPH_2026-11-28",
+   "name": "Joseph Duncan",
+   "age": "78",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Failure to Register as Sex Offender (F6)",
+   "more": 0,
+   "ts": 1795891658,
+   "photo": null
+  },
   {
    "key": "ALL_MARTINEZ_JOSEPH_2026-11-28",
    "name": "Joseph Martinez",
@@ -1993,28 +2004,6 @@
    "more": 0,
    "ts": 1795636062,
    "photo": null
-  },
-  {
-   "key": "MAD_SAYLOR_ROGER_2026-11-25",
-   "name": "Roger Dale Third Saylor",
-   "age": "35",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Confinement",
-   "more": 1,
-   "ts": 1795632448,
-   "photo": "photos/MAD_SAYLOR_ROGER_2026-11-25.jpg"
-  },
-  {
-   "key": "POR_NORMAN_VINCENT_2026-11-24",
-   "name": "Vincent Edward Norman",
-   "age": "47",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1795632440,
-   "photo": "photos/POR_NORMAN_VINCENT_2026-11-24.jpg"
   },
   {
    "key": "VAN_JACKSON_ROBERT_2026-11-25",
