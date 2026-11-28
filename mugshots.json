@@ -1,6 +1,138 @@
 {
- "updated": "2026-11-28T09:47:22+00:00",
+ "updated": "2026-11-28T17:47:40+00:00",
  "items": [
+  {
+   "key": "ALL_MARTINEZ_JOSEPH_2026-11-28",
+   "name": "Joseph Martinez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Residential Entry",
+   "more": 2,
+   "ts": 1795888028,
+   "photo": "photos/ALL_MARTINEZ_JOSEPH_2026-11-28.jpg"
+  },
+  {
+   "key": "MAD_HINDENLANG_ALAN_2026-11-28",
+   "name": "Alan Jerome Hindenlang",
+   "age": "40",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Possession cocaine or narcotic drug",
+   "more": 2,
+   "ts": 1795884468,
+   "photo": "photos/MAD_HINDENLANG_ALAN_2026-11-28.jpg"
+  },
+  {
+   "key": "POR_FRANKLIN_AVANTE_2026-11-27",
+   "name": "Avante Trezell Franklin",
+   "age": "18",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Hold for C01",
+   "more": 0,
+   "ts": 1795884460,
+   "photo": "photos/POR_FRANKLIN_AVANTE_2026-11-27.jpg"
+  },
+  {
+   "key": "POR_HERNANDEZ_PAUL_2026-11-27",
+   "name": "Paul Francisco Hernandez",
+   "age": "49",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Commitment Prior Charge",
+   "more": 0,
+   "ts": 1795884456,
+   "photo": "photos/POR_HERNANDEZ_PAUL_2026-11-27.jpg"
+  },
+  {
+   "key": "VAN_FULLER_DANIEL_2026-11-28",
+   "name": "Daniel Joseph Fuller",
+   "age": "53",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 2,
+   "ts": 1795884446,
+   "photo": "photos/VAN_FULLER_DANIEL_2026-11-28.jpg"
+  },
+  {
+   "key": "VAN_OLIVER_KENNETH_2026-11-28",
+   "name": "Kenneth Denique Oliver",
+   "age": "56",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Criminal Trespass",
+   "more": 3,
+   "ts": 1795884446,
+   "photo": "photos/VAN_OLIVER_KENNETH_2026-11-28.jpg"
+  },
+  {
+   "key": "VAN_POST_JAE_2026-11-28",
+   "name": "Jae Walker Post",
+   "age": "49",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 2,
+   "ts": 1795884446,
+   "photo": "photos/VAN_POST_JAE_2026-11-28.jpg"
+  },
+  {
+   "key": "VAN_MARTIN_ANDREW_2026-11-28",
+   "name": "Andrew Michael Martin",
+   "age": "21",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Operating A Vehicle With An Ace Of .15 Or More",
+   "more": 1,
+   "ts": 1795884446,
+   "photo": "photos/VAN_MARTIN_ANDREW_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_SAUCEDAGONZALES_MIGUEL_2026-11-28",
+   "name": "Miguel Saucedagonzales",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1795884431,
+   "photo": "photos/ALL_SAUCEDAGONZALES_MIGUEL_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_LAIRD_REBECCA_2026-11-28",
+   "name": "Rebecca Laird",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1795884430,
+   "photo": "photos/ALL_LAIRD_REBECCA_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_HAYES_MICHAEL_2026-11-28",
+   "name": "Michael Hayes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1795884430,
+   "photo": "photos/ALL_HAYES_MICHAEL_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_UEJIMA_SETH_2026-11-28",
+   "name": "Seth Uejima",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery - Adult Against Family or Member Less Than 14 Years\u2026",
+   "more": 2,
+   "ts": 1795884429,
+   "photo": "photos/ALL_UEJIMA_SETH_2026-11-28.jpg"
+  },
   {
    "key": "MAD_EADS_WILLIAM_2026-11-28",
    "name": "William Broderick Eads",
@@ -288,17 +420,6 @@
    "photo": "photos/VAN_STALLING_STEVEN_2026-11-27.jpg"
   },
   {
-   "key": "VAN_BONDS_AMY_2026-11-27",
-   "name": "Amy Lynn Bonds",
-   "age": "59",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1795816055,
-   "photo": "photos/VAN_BONDS_AMY_2026-11-27.jpg"
-  },
-  {
    "key": "ALL_HARRIS_TREY_2026-11-27",
    "name": "Trey Harris",
    "age": "",
@@ -310,17 +431,6 @@
    "photo": "photos/ALL_HARRIS_TREY_2026-11-27.jpg"
   },
   {
-   "key": "ALL_OWENS_ANDRE_2026-11-27",
-   "name": "Andre Owens",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Paraphernalia",
-   "more": 0,
-   "ts": 1795816046,
-   "photo": "photos/ALL_OWENS_ANDRE_2026-11-27.jpg"
-  },
-  {
    "key": "MAD_THOMPSON_COREY_2026-11-27",
    "name": "Corey Dejuan Thompson",
    "age": "38",
@@ -330,28 +440,6 @@
    "more": 0,
    "ts": 1795812448,
    "photo": null
-  },
-  {
-   "key": "ALL_FOSS_GABRIEL_2026-11-27",
-   "name": "Gabriel Foss",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Intimidation by Threats",
-   "more": 2,
-   "ts": 1795808838,
-   "photo": "photos/ALL_FOSS_GABRIEL_2026-11-27.jpg"
-  },
-  {
-   "key": "ALL_SMITH_CHANEL_2026-11-27",
-   "name": "Chanel Smith",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1795808837,
-   "photo": "photos/ALL_SMITH_CHANEL_2026-11-27.jpg"
   },
   {
    "key": "MAD_CLARK_SHAWN_2026-11-27",
@@ -398,28 +486,6 @@
    "photo": "photos/POR_GASKIN_DAVID_2026-11-26.jpg"
   },
   {
-   "key": "VAN_MACKEY_BLAZE_2026-11-27",
-   "name": "Blaze Jordin Mackey",
-   "age": "24",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Dealing Marijuana/Hashish/Salvia- Felo",
-   "more": 0,
-   "ts": 1795798040,
-   "photo": "photos/VAN_MACKEY_BLAZE_2026-11-27.jpg"
-  },
-  {
-   "key": "VAN_HENRY_VICTOR_2026-11-27",
-   "name": "Victor Allen Henry",
-   "age": "64",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 4,
-   "ts": 1795798039,
-   "photo": "photos/VAN_HENRY_VICTOR_2026-11-27.jpg"
-  },
-  {
    "key": "POR_HOMNER_MICHAEL_2026-11-26",
    "name": "Michael Stephen Homner",
    "age": "41",
@@ -429,28 +495,6 @@
    "more": 0,
    "ts": 1795772951,
    "photo": "photos/POR_HOMNER_MICHAEL_2026-11-26.jpg"
-  },
-  {
-   "key": "VAN_MCCOY_STEVE_2026-11-27",
-   "name": "Steve Mccoy",
-   "age": "35",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Traffic-Reckless Driving at Unreasonable High/Low Speed",
-   "more": 2,
-   "ts": 1795772936,
-   "photo": "photos/VAN_MCCOY_STEVE_2026-11-27.jpg"
-  },
-  {
-   "key": "ALL_ANDERSON_KAVONTAE_2026-11-27",
-   "name": "Kavontae Anderson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 3,
-   "ts": 1795772925,
-   "photo": "photos/ALL_ANDERSON_KAVONTAE_2026-11-27.jpg"
   },
   {
    "key": "POR_DOLES_MIA_2026-11-26",
@@ -484,53 +528,141 @@
    "more": 0,
    "ts": 1795762100,
    "photo": null
-  },
-  {
-   "key": "ALL_CASTILLEJO_DAVID_2026-11-26",
-   "name": "David Castillejo",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery - Prior Unrelated Conviction for Battery Against\u2026",
-   "more": 1,
-   "ts": 1795758445,
-   "photo": "photos/ALL_CASTILLEJO_DAVID_2026-11-26.jpg"
-  },
-  {
-   "key": "MAD_SHANAHAN_JASMINE_2026-11-26",
-   "name": "Jasmine C Shanahan",
-   "age": "27",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Interfere in the reporting of a crime",
-   "more": 1,
-   "ts": 1795754878,
-   "photo": "photos/MAD_SHANAHAN_JASMINE_2026-11-26.jpg"
-  },
-  {
-   "key": "POR_LOPEZ_ANGELO_2026-11-26",
-   "name": "Angelo Xavier Lopez",
-   "age": "28",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
-   "more": 2,
-   "ts": 1795754871,
-   "photo": "photos/POR_LOPEZ_ANGELO_2026-11-26.jpg"
-  },
-  {
-   "key": "MAD_BLAYLOCK_JALEN_2026-11-26",
-   "name": "Jalen Dierre Blaylock",
-   "age": "28",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Domestic battery (A/M) Simple",
-   "more": 0,
-   "ts": 1795754869,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_MARTINEZ_JOSEPH_2026-11-28",
+   "name": "Joseph Martinez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Residential Entry",
+   "more": 2,
+   "ts": 1795888028,
+   "photo": "photos/ALL_MARTINEZ_JOSEPH_2026-11-28.jpg"
+  },
+  {
+   "key": "MAD_HINDENLANG_ALAN_2026-11-28",
+   "name": "Alan Jerome Hindenlang",
+   "age": "40",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Possession cocaine or narcotic drug",
+   "more": 2,
+   "ts": 1795884468,
+   "photo": "photos/MAD_HINDENLANG_ALAN_2026-11-28.jpg"
+  },
+  {
+   "key": "POR_FRANKLIN_AVANTE_2026-11-27",
+   "name": "Avante Trezell Franklin",
+   "age": "18",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Hold for C01",
+   "more": 0,
+   "ts": 1795884460,
+   "photo": "photos/POR_FRANKLIN_AVANTE_2026-11-27.jpg"
+  },
+  {
+   "key": "POR_HERNANDEZ_PAUL_2026-11-27",
+   "name": "Paul Francisco Hernandez",
+   "age": "49",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Commitment Prior Charge",
+   "more": 0,
+   "ts": 1795884456,
+   "photo": "photos/POR_HERNANDEZ_PAUL_2026-11-27.jpg"
+  },
+  {
+   "key": "VAN_FULLER_DANIEL_2026-11-28",
+   "name": "Daniel Joseph Fuller",
+   "age": "53",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 2,
+   "ts": 1795884446,
+   "photo": "photos/VAN_FULLER_DANIEL_2026-11-28.jpg"
+  },
+  {
+   "key": "VAN_OLIVER_KENNETH_2026-11-28",
+   "name": "Kenneth Denique Oliver",
+   "age": "56",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Criminal Trespass",
+   "more": 3,
+   "ts": 1795884446,
+   "photo": "photos/VAN_OLIVER_KENNETH_2026-11-28.jpg"
+  },
+  {
+   "key": "VAN_POST_JAE_2026-11-28",
+   "name": "Jae Walker Post",
+   "age": "49",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 2,
+   "ts": 1795884446,
+   "photo": "photos/VAN_POST_JAE_2026-11-28.jpg"
+  },
+  {
+   "key": "VAN_MARTIN_ANDREW_2026-11-28",
+   "name": "Andrew Michael Martin",
+   "age": "21",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Operating A Vehicle With An Ace Of .15 Or More",
+   "more": 1,
+   "ts": 1795884446,
+   "photo": "photos/VAN_MARTIN_ANDREW_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_SAUCEDAGONZALES_MIGUEL_2026-11-28",
+   "name": "Miguel Saucedagonzales",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1795884431,
+   "photo": "photos/ALL_SAUCEDAGONZALES_MIGUEL_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_LAIRD_REBECCA_2026-11-28",
+   "name": "Rebecca Laird",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1795884430,
+   "photo": "photos/ALL_LAIRD_REBECCA_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_HAYES_MICHAEL_2026-11-28",
+   "name": "Michael Hayes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1795884430,
+   "photo": "photos/ALL_HAYES_MICHAEL_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_UEJIMA_SETH_2026-11-28",
+   "name": "Seth Uejima",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery - Adult Against Family or Member Less Than 14 Years\u2026",
+   "more": 2,
+   "ts": 1795884429,
+   "photo": "photos/ALL_UEJIMA_SETH_2026-11-28.jpg"
+  },
   {
    "key": "MAD_EADS_WILLIAM_2026-11-28",
    "name": "William Broderick Eads",
@@ -1916,39 +2048,6 @@
    "more": 0,
    "ts": 1795632431,
    "photo": "photos/ALL_JEMISON_JYQUEL_2026-11-25.jpg"
-  },
-  {
-   "key": "MAD_TURNER_JACOB_2026-11-25",
-   "name": "Jacob A Turner",
-   "age": "33",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1795625254,
-   "photo": "photos/MAD_TURNER_JACOB_2026-11-25.jpg"
-  },
-  {
-   "key": "MAD_SHAW_CALEB_2026-11-25",
-   "name": "Caleb Daniel Shaw",
-   "age": "23",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Failure To Appear - Jail Booking",
-   "more": 0,
-   "ts": 1795625252,
-   "photo": "photos/MAD_SHAW_CALEB_2026-11-25.jpg"
-  },
-  {
-   "key": "MAD_GARDNER_EMANI_2026-11-25",
-   "name": "Emani Monet Gardner",
-   "age": "26",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Failure To Appear - Jail Booking",
-   "more": 0,
-   "ts": 1795625249,
-   "photo": "photos/MAD_GARDNER_EMANI_2026-11-25.jpg"
   },
   {
    "key": "POR_HODGES_TREVOR_2026-11-24",
