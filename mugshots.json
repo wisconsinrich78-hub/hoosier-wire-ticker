@@ -1,6 +1,28 @@
 {
- "updated": "2026-11-29T19:50:48+00:00",
+ "updated": "2026-11-29T20:34:27+00:00",
  "items": [
+  {
+   "key": "POR_SROUFEK_BRIAN_2026-11-28",
+   "name": "Brian Sroufek",
+   "age": "58",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1795984455,
+   "photo": "photos/POR_SROUFEK_BRIAN_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_COFFMAN_NOVELYN_2026-11-29",
+   "name": "Novelyn Coffman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 4,
+   "ts": 1795984451,
+   "photo": null
+  },
   {
    "key": "POR_SMITH_NABBO_2026-11-28",
    "name": "Nabbo Lafunno Smith",
@@ -354,17 +376,6 @@
    "photo": "photos/VAN_ELLIS_LESLIE_2026-11-28.jpg"
   },
   {
-   "key": "ALL_PETTIE_TWYMON_2026-11-28",
-   "name": "Twymon Pettie",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Battery",
-   "more": 0,
-   "ts": 1795930452,
-   "photo": "photos/ALL_PETTIE_TWYMON_2026-11-28.jpg"
-  },
-  {
    "key": "POR_CROSBY_BRANDON_2026-11-28",
    "name": "Brandon Lee Crosby",
    "age": "31",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1795826848,
    "photo": "photos/POR_OBERSHAN_OMAR_2026-11-27.jpg"
-  },
-  {
-   "key": "MAD_WILBORN_ANGELA_2026-11-27",
-   "name": "Angela Dianne Wilborn",
-   "age": "64",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1795823273,
-   "photo": "photos/MAD_WILBORN_ANGELA_2026-11-27.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_SROUFEK_BRIAN_2026-11-28",
+   "name": "Brian Sroufek",
+   "age": "58",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1795984455,
+   "photo": "photos/POR_SROUFEK_BRIAN_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_COFFMAN_NOVELYN_2026-11-29",
+   "name": "Novelyn Coffman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 4,
+   "ts": 1795984451,
+   "photo": null
+  },
   {
    "key": "POR_SMITH_NABBO_2026-11-28",
    "name": "Nabbo Lafunno Smith",
