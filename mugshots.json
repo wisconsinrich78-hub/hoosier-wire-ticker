@@ -1,6 +1,72 @@
 {
- "updated": "2026-11-29T06:34:35+00:00",
+ "updated": "2026-11-29T08:35:05+00:00",
  "items": [
+  {
+   "key": "VAN_DEVOY_SETH_2026-11-29",
+   "name": "Seth Michael Devoy",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Auto Theft - Where Intent Is to Deprive Owner of Value or",
+   "more": 0,
+   "ts": 1795941273,
+   "photo": "photos/VAN_DEVOY_SETH_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_HILL_JALYNN_2026-11-29",
+   "name": "Jalynn Hill",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Invasion of Privacy",
+   "more": 0,
+   "ts": 1795941254,
+   "photo": "photos/ALL_HILL_JALYNN_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_CRUZ_GUSTAVO_2026-11-29",
+   "name": "Gustavo Cruz",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 3,
+   "ts": 1795941253,
+   "photo": "photos/ALL_CRUZ_GUSTAVO_2026-11-29.jpg"
+  },
+  {
+   "key": "VAN_BOLING_LAUREN_2026-11-29",
+   "name": "Lauren Mckenna Boling",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
+   "more": 2,
+   "ts": 1795937659,
+   "photo": null
+  },
+  {
+   "key": "VAN_MCGILLICUDDY_DAVID_2026-11-29",
+   "name": "David Allen Mcgillicuddy",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1795937659,
+   "photo": "photos/VAN_MCGILLICUDDY_DAVID_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_KELLEY_ALEXANDER_2026-11-29",
+   "name": "Alexander Kelley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1795937648,
+   "photo": "photos/ALL_KELLEY_ALEXANDER_2026-11-29.jpg"
+  },
   {
    "key": "MAD_MARTINEZLOPEZ_HELDER_2026-11-29",
    "name": "Helder N Martinez-Lopez",
@@ -365,28 +431,6 @@
    "photo": "photos/VAN_OLIVER_KENNETH_2026-11-28.jpg"
   },
   {
-   "key": "VAN_POST_JAE_2026-11-28",
-   "name": "Jae Walker Post",
-   "age": "49",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
-   "more": 2,
-   "ts": 1795884446,
-   "photo": "photos/VAN_POST_JAE_2026-11-28.jpg"
-  },
-  {
-   "key": "VAN_MARTIN_ANDREW_2026-11-28",
-   "name": "Andrew Michael Martin",
-   "age": "21",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Operating A Vehicle With An Ace Of .15 Or More",
-   "more": 1,
-   "ts": 1795884446,
-   "photo": "photos/VAN_MARTIN_ANDREW_2026-11-28.jpg"
-  },
-  {
    "key": "ALL_SAUCEDAGONZALES_MIGUEL_2026-11-28",
    "name": "Miguel Saucedagonzales",
    "age": "",
@@ -398,39 +442,6 @@
    "photo": "photos/ALL_SAUCEDAGONZALES_MIGUEL_2026-11-28.jpg"
   },
   {
-   "key": "ALL_LAIRD_REBECCA_2026-11-28",
-   "name": "Rebecca Laird",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Home Detention Placement Violation",
-   "more": 0,
-   "ts": 1795884430,
-   "photo": "photos/ALL_LAIRD_REBECCA_2026-11-28.jpg"
-  },
-  {
-   "key": "ALL_HAYES_MICHAEL_2026-11-28",
-   "name": "Michael Hayes",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1795884430,
-   "photo": "photos/ALL_HAYES_MICHAEL_2026-11-28.jpg"
-  },
-  {
-   "key": "ALL_UEJIMA_SETH_2026-11-28",
-   "name": "Seth Uejima",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery - Adult Against Family or Member Less Than 14 Years\u2026",
-   "more": 2,
-   "ts": 1795884429,
-   "photo": "photos/ALL_UEJIMA_SETH_2026-11-28.jpg"
-  },
-  {
    "key": "MAD_EADS_WILLIAM_2026-11-28",
    "name": "William Broderick Eads",
    "age": "28",
@@ -440,17 +451,6 @@
    "more": 0,
    "ts": 1795859232,
    "photo": null
-  },
-  {
-   "key": "VAN_LIBOKMETO_ALINTON_2026-11-28",
-   "name": "Alinton Dj Libokmeto",
-   "age": "29",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Burglary",
-   "more": 4,
-   "ts": 1795859226,
-   "photo": "photos/VAN_LIBOKMETO_ALINTON_2026-11-28.jpg"
   },
   {
    "key": "MAD_LASLEY_ANDREW_2026-11-28",
@@ -531,6 +531,72 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_DEVOY_SETH_2026-11-29",
+   "name": "Seth Michael Devoy",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Auto Theft - Where Intent Is to Deprive Owner of Value or",
+   "more": 0,
+   "ts": 1795941273,
+   "photo": "photos/VAN_DEVOY_SETH_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_HILL_JALYNN_2026-11-29",
+   "name": "Jalynn Hill",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Invasion of Privacy",
+   "more": 0,
+   "ts": 1795941254,
+   "photo": "photos/ALL_HILL_JALYNN_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_CRUZ_GUSTAVO_2026-11-29",
+   "name": "Gustavo Cruz",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 3,
+   "ts": 1795941253,
+   "photo": "photos/ALL_CRUZ_GUSTAVO_2026-11-29.jpg"
+  },
+  {
+   "key": "VAN_BOLING_LAUREN_2026-11-29",
+   "name": "Lauren Mckenna Boling",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
+   "more": 2,
+   "ts": 1795937659,
+   "photo": null
+  },
+  {
+   "key": "VAN_MCGILLICUDDY_DAVID_2026-11-29",
+   "name": "David Allen Mcgillicuddy",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1795937659,
+   "photo": "photos/VAN_MCGILLICUDDY_DAVID_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_KELLEY_ALEXANDER_2026-11-29",
+   "name": "Alexander Kelley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1795937648,
+   "photo": "photos/ALL_KELLEY_ALEXANDER_2026-11-29.jpg"
+  },
   {
    "key": "MAD_MARTINEZLOPEZ_HELDER_2026-11-29",
    "name": "Helder N Martinez-Lopez",
@@ -1863,17 +1929,6 @@
    "photo": "photos/VAN_BODI_ANGELA_2026-11-26.jpg"
   },
   {
-   "key": "MAD_HILL_JAVION_2026-11-26",
-   "name": "Javion James Hill",
-   "age": "19",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1795679262,
-   "photo": null
-  },
-  {
    "key": "VAN_BROOKMAN_CHRISTOPHER_2026-11-25",
    "name": "Christopher Stephen Brookman",
    "age": "40",
@@ -1916,39 +1971,6 @@
    "more": 2,
    "ts": 1795679237,
    "photo": "photos/ALL_HATHAWAY_MARQUIS_2026-11-26.jpg"
-  },
-  {
-   "key": "ALL_WIN_RAMESH_2026-11-26",
-   "name": "Ramesh Win",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1795679232,
-   "photo": "photos/ALL_WIN_RAMESH_2026-11-26.jpg"
-  },
-  {
-   "key": "VAN_BELILES_JOSHUA_2026-11-25",
-   "name": "Joshua Damen Beliles",
-   "age": "36",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Communication- Intimidation",
-   "more": 1,
-   "ts": 1795675641,
-   "photo": "photos/VAN_BELILES_JOSHUA_2026-11-25.jpg"
-  },
-  {
-   "key": "ALL_SWIFT_TIMOTHY_2026-11-26",
-   "name": "Timothy Swift",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1795675636,
-   "photo": "photos/ALL_SWIFT_TIMOTHY_2026-11-26.jpg"
   },
   {
    "key": "ALL_BRADSHAW_SHERI_2026-11-25",
