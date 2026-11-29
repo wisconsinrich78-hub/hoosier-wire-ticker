@@ -1,6 +1,61 @@
 {
- "updated": "2026-11-29T04:34:27+00:00",
+ "updated": "2026-11-29T05:34:58+00:00",
  "items": [
+  {
+   "key": "MAD_WILLEMSEN_JESSE_2026-11-28",
+   "name": "Jesse Willemsen",
+   "age": "23",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1795930491,
+   "photo": null
+  },
+  {
+   "key": "VAN_MARTS_MARSHA_2026-11-28",
+   "name": "Marsha Gene Marts",
+   "age": "34",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-W/Prior Unrelated Conviction (S)",
+   "more": 0,
+   "ts": 1795930471,
+   "photo": "photos/VAN_MARTS_MARSHA_2026-11-28.jpg"
+  },
+  {
+   "key": "VAN_ELLIS_LESLIE_2026-11-28",
+   "name": "Leslie Franklin Ellis",
+   "age": "48",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Battery- Bodily Injury - Misdemeanor",
+   "more": 2,
+   "ts": 1795930471,
+   "photo": "photos/VAN_ELLIS_LESLIE_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_PETTIE_TWYMON_2026-11-28",
+   "name": "Twymon Pettie",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Battery",
+   "more": 0,
+   "ts": 1795930452,
+   "photo": "photos/ALL_PETTIE_TWYMON_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_TOTTEN_ISAIAH_2026-11-28",
+   "name": "Isaiah Totten",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possess Marijuana/Hashish",
+   "more": 2,
+   "ts": 1795930451,
+   "photo": "photos/ALL_TOTTEN_ISAIAH_2026-11-28.jpg"
+  },
   {
    "key": "POR_CROSBY_BRANDON_2026-11-28",
    "name": "Brandon Lee Crosby",
@@ -387,17 +442,6 @@
    "photo": "photos/VAN_JOHNSON_TRAVIS_2026-11-27.jpg"
   },
   {
-   "key": "ALL_HOPPUS_MARK_2026-11-28",
-   "name": "Mark Hoppus",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 1,
-   "ts": 1795844835,
-   "photo": "photos/ALL_HOPPUS_MARK_2026-11-28.jpg"
-  },
-  {
    "key": "VAN_TRIPLETT_MICHAEL_2026-11-27",
    "name": "Michael Wayne Triplett",
    "age": "55",
@@ -407,39 +451,6 @@
    "more": 1,
    "ts": 1795841245,
    "photo": "photos/VAN_TRIPLETT_MICHAEL_2026-11-27.jpg"
-  },
-  {
-   "key": "ALL_MOORE_BRENT_2026-11-27",
-   "name": "Brent Moore",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Unlawful Carrying of a Handgun",
-   "more": 4,
-   "ts": 1795841239,
-   "photo": "photos/ALL_MOORE_BRENT_2026-11-27.jpg"
-  },
-  {
-   "key": "VAN_BILIMON_IVANJHAY_2026-11-27",
-   "name": "Ivanjhay Tarson Bilimon",
-   "age": "25",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 4,
-   "ts": 1795834058,
-   "photo": "photos/VAN_BILIMON_IVANJHAY_2026-11-27.jpg"
-  },
-  {
-   "key": "VAN_DRAPER_JOSHUA_2026-11-27",
-   "name": "Joshua Edward Draper",
-   "age": "50",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft- Value of Property at Least $750 and Less That $50,000",
-   "more": 12,
-   "ts": 1795830456,
-   "photo": "photos/VAN_DRAPER_JOSHUA_2026-11-27.jpg"
   },
   {
    "key": "POR_OBERSHAN_OMAR_2026-11-27",
@@ -517,20 +528,64 @@
    "more": 1,
    "ts": 1795798042,
    "photo": "photos/POR_GASKIN_DAVID_2026-11-26.jpg"
-  },
-  {
-   "key": "POR_HOMNER_MICHAEL_2026-11-26",
-   "name": "Michael Stephen Homner",
-   "age": "41",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1795772951,
-   "photo": "photos/POR_HOMNER_MICHAEL_2026-11-26.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_WILLEMSEN_JESSE_2026-11-28",
+   "name": "Jesse Willemsen",
+   "age": "23",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1795930491,
+   "photo": null
+  },
+  {
+   "key": "VAN_MARTS_MARSHA_2026-11-28",
+   "name": "Marsha Gene Marts",
+   "age": "34",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-W/Prior Unrelated Conviction (S)",
+   "more": 0,
+   "ts": 1795930471,
+   "photo": "photos/VAN_MARTS_MARSHA_2026-11-28.jpg"
+  },
+  {
+   "key": "VAN_ELLIS_LESLIE_2026-11-28",
+   "name": "Leslie Franklin Ellis",
+   "age": "48",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Battery- Bodily Injury - Misdemeanor",
+   "more": 2,
+   "ts": 1795930471,
+   "photo": "photos/VAN_ELLIS_LESLIE_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_PETTIE_TWYMON_2026-11-28",
+   "name": "Twymon Pettie",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Battery",
+   "more": 0,
+   "ts": 1795930452,
+   "photo": "photos/ALL_PETTIE_TWYMON_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_TOTTEN_ISAIAH_2026-11-28",
+   "name": "Isaiah Totten",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possess Marijuana/Hashish",
+   "more": 2,
+   "ts": 1795930451,
+   "photo": "photos/ALL_TOTTEN_ISAIAH_2026-11-28.jpg"
+  },
   {
    "key": "POR_CROSBY_BRANDON_2026-11-28",
    "name": "Brandon Lee Crosby",
