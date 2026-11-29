@@ -1,6 +1,28 @@
 {
- "updated": "2026-11-29T22:12:46+00:00",
+ "updated": "2026-11-29T22:34:29+00:00",
  "items": [
+  {
+   "key": "VAN_GREGORY_LASHONDA_2026-11-29",
+   "name": "Lashonda Renea Gregory",
+   "age": "44",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 1,
+   "ts": 1795991650,
+   "photo": "photos/VAN_GREGORY_LASHONDA_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_HALL_INDIA_2026-11-29",
+   "name": "India Hall",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1795991647,
+   "photo": null
+  },
   {
    "key": "MAD_PLOUGHMAN_CURTIS_2026-11-29",
    "name": "Curtis Thomas Ploughman",
@@ -299,17 +321,6 @@
    "photo": "photos/VAN_MCGILLICUDDY_DAVID_2026-11-29.jpg"
   },
   {
-   "key": "ALL_KELLEY_ALEXANDER_2026-11-29",
-   "name": "Alexander Kelley",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 1,
-   "ts": 1795937648,
-   "photo": "photos/ALL_KELLEY_ALEXANDER_2026-11-29.jpg"
-  },
-  {
    "key": "MAD_MARTINEZLOPEZ_HELDER_2026-11-29",
    "name": "Helder N Martinez-Lopez",
    "age": "40",
@@ -453,17 +464,6 @@
    "photo": "photos/POR_RIGGINS_GARRY_2026-11-27.jpg"
   },
   {
-   "key": "VAN_JEWELL_CHRISTINA_2026-11-28",
-   "name": "Christina Michelle Jewell",
-   "age": "52",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Leaving the Scene of a Crash- Property Damage",
-   "more": 2,
-   "ts": 1795905254,
-   "photo": "photos/VAN_JEWELL_CHRISTINA_2026-11-28.jpg"
-  },
-  {
    "key": "MAD_DUNCAN_JOSEPH_2026-11-28",
    "name": "Joseph Duncan",
    "age": "78",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_GREGORY_LASHONDA_2026-11-29",
+   "name": "Lashonda Renea Gregory",
+   "age": "44",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 1,
+   "ts": 1795991650,
+   "photo": "photos/VAN_GREGORY_LASHONDA_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_HALL_INDIA_2026-11-29",
+   "name": "India Hall",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1795991647,
+   "photo": null
+  },
   {
    "key": "MAD_PLOUGHMAN_CURTIS_2026-11-29",
    "name": "Curtis Thomas Ploughman",
