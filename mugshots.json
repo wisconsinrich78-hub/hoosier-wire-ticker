@@ -1,6 +1,61 @@
 {
- "updated": "2026-11-29T05:34:58+00:00",
+ "updated": "2026-11-29T06:34:35+00:00",
  "items": [
+  {
+   "key": "MAD_MARTINEZLOPEZ_HELDER_2026-11-29",
+   "name": "Helder N Martinez-Lopez",
+   "age": "40",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1795934069,
+   "photo": null
+  },
+  {
+   "key": "VAN_MALCOLM_BRANDON_2026-11-28",
+   "name": "Brandon Lee Malcolm",
+   "age": "47",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Strangulation",
+   "more": 1,
+   "ts": 1795934055,
+   "photo": "photos/VAN_MALCOLM_BRANDON_2026-11-28.jpg"
+  },
+  {
+   "key": "VAN_MANGOLD_JERRY_2026-11-28",
+   "name": "Jerry Lee Mangold",
+   "age": "46",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1795934055,
+   "photo": "photos/VAN_MANGOLD_JERRY_2026-11-28.jpg"
+  },
+  {
+   "key": "VAN_SMITH_ALEXANDRIA_2026-11-28",
+   "name": "Alexandria Lavonne Smith",
+   "age": "31",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1795934055,
+   "photo": "photos/VAN_SMITH_ALEXANDRIA_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_MURPHY_SHANNON_2026-11-29",
+   "name": "Shannon Murphy",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 2,
+   "ts": 1795934048,
+   "photo": "photos/ALL_MURPHY_SHANNON_2026-11-29.jpg"
+  },
   {
    "key": "MAD_WILLEMSEN_JESSE_2026-11-28",
    "name": "Jesse Willemsen",
@@ -409,50 +464,6 @@
    "photo": "photos/MAD_LASLEY_ANDREW_2026-11-28.jpg"
   },
   {
-   "key": "VAN_RALPH_MIKIEL_2026-11-28",
-   "name": "Mikiel Cortez Ralph",
-   "age": "26",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/",
-   "more": 0,
-   "ts": 1795852030,
-   "photo": "photos/VAN_RALPH_MIKIEL_2026-11-28.jpg"
-  },
-  {
-   "key": "ALL_GRAY_LATASHA_2026-11-28",
-   "name": "Latasha Gray",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 1,
-   "ts": 1795852028,
-   "photo": "photos/ALL_GRAY_LATASHA_2026-11-28.jpg"
-  },
-  {
-   "key": "VAN_JOHNSON_TRAVIS_2026-11-27",
-   "name": "Travis Devin Johnson",
-   "age": "38",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1795848434,
-   "photo": "photos/VAN_JOHNSON_TRAVIS_2026-11-27.jpg"
-  },
-  {
-   "key": "VAN_TRIPLETT_MICHAEL_2026-11-27",
-   "name": "Michael Wayne Triplett",
-   "age": "55",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Intimidation with a Deadly Weapon",
-   "more": 1,
-   "ts": 1795841245,
-   "photo": "photos/VAN_TRIPLETT_MICHAEL_2026-11-27.jpg"
-  },
-  {
    "key": "POR_OBERSHAN_OMAR_2026-11-27",
    "name": "Omar Travis Obershan",
    "age": "25",
@@ -517,20 +528,64 @@
    "more": 0,
    "ts": 1795798047,
    "photo": "photos/POR_SCULLY_JOSHUA_2026-11-26.jpg"
-  },
-  {
-   "key": "POR_GASKIN_DAVID_2026-11-26",
-   "name": "David William Gaskin",
-   "age": "58",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Controlled Substance- Possess Methamphetamine",
-   "more": 1,
-   "ts": 1795798042,
-   "photo": "photos/POR_GASKIN_DAVID_2026-11-26.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_MARTINEZLOPEZ_HELDER_2026-11-29",
+   "name": "Helder N Martinez-Lopez",
+   "age": "40",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1795934069,
+   "photo": null
+  },
+  {
+   "key": "VAN_MALCOLM_BRANDON_2026-11-28",
+   "name": "Brandon Lee Malcolm",
+   "age": "47",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Strangulation",
+   "more": 1,
+   "ts": 1795934055,
+   "photo": "photos/VAN_MALCOLM_BRANDON_2026-11-28.jpg"
+  },
+  {
+   "key": "VAN_MANGOLD_JERRY_2026-11-28",
+   "name": "Jerry Lee Mangold",
+   "age": "46",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1795934055,
+   "photo": "photos/VAN_MANGOLD_JERRY_2026-11-28.jpg"
+  },
+  {
+   "key": "VAN_SMITH_ALEXANDRIA_2026-11-28",
+   "name": "Alexandria Lavonne Smith",
+   "age": "31",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1795934055,
+   "photo": "photos/VAN_SMITH_ALEXANDRIA_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_MURPHY_SHANNON_2026-11-29",
+   "name": "Shannon Murphy",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 2,
+   "ts": 1795934048,
+   "photo": "photos/ALL_MURPHY_SHANNON_2026-11-29.jpg"
+  },
   {
    "key": "MAD_WILLEMSEN_JESSE_2026-11-28",
    "name": "Jesse Willemsen",
