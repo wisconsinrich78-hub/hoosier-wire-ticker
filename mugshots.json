@@ -1,6 +1,28 @@
 {
- "updated": "2026-11-29T20:34:27+00:00",
+ "updated": "2026-11-29T21:34:21+00:00",
  "items": [
+  {
+   "key": "MAD_PLOUGHMAN_CURTIS_2026-11-29",
+   "name": "Curtis Thomas Ploughman",
+   "age": "49",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Violation of Probation - Jail Booking",
+   "more": 0,
+   "ts": 1795988057,
+   "photo": "photos/MAD_PLOUGHMAN_CURTIS_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_SIN_YA_2026-11-29",
+   "name": "Ya Sin",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possess Marijuana/Hashish",
+   "more": 0,
+   "ts": 1795988049,
+   "photo": null
+  },
   {
    "key": "POR_SROUFEK_BRIAN_2026-11-28",
    "name": "Brian Sroufek",
@@ -332,17 +354,6 @@
    "photo": "photos/VAN_SMITH_ALEXANDRIA_2026-11-28.jpg"
   },
   {
-   "key": "ALL_MURPHY_SHANNON_2026-11-29",
-   "name": "Shannon Murphy",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 2,
-   "ts": 1795934048,
-   "photo": "photos/ALL_MURPHY_SHANNON_2026-11-29.jpg"
-  },
-  {
    "key": "MAD_WILLEMSEN_JESSE_2026-11-28",
    "name": "Jesse Willemsen",
    "age": "23",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1795852039,
    "photo": "photos/MAD_LASLEY_ANDREW_2026-11-28.jpg"
-  },
-  {
-   "key": "POR_OBERSHAN_OMAR_2026-11-27",
-   "name": "Omar Travis Obershan",
-   "age": "25",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Sex Crime- Child Solicitation",
-   "more": 0,
-   "ts": 1795826848,
-   "photo": "photos/POR_OBERSHAN_OMAR_2026-11-27.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_PLOUGHMAN_CURTIS_2026-11-29",
+   "name": "Curtis Thomas Ploughman",
+   "age": "49",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Violation of Probation - Jail Booking",
+   "more": 0,
+   "ts": 1795988057,
+   "photo": "photos/MAD_PLOUGHMAN_CURTIS_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_SIN_YA_2026-11-29",
+   "name": "Ya Sin",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possess Marijuana/Hashish",
+   "more": 0,
+   "ts": 1795988049,
+   "photo": null
+  },
   {
    "key": "POR_SROUFEK_BRIAN_2026-11-28",
    "name": "Brian Sroufek",
@@ -1926,17 +1948,6 @@
    "charge": "",
    "more": 0,
    "ts": 1795729631,
-   "photo": null
-  },
-  {
-   "key": "VAN_JOHNSON_LYDELL_2026-11-26",
-   "name": "Lydell Roy Johnson",
-   "age": "47",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Communication- Intimidation",
-   "more": 1,
-   "ts": 1795726029,
    "photo": null
   },
   {
