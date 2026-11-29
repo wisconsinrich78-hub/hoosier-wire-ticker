@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:34:29+00:00",
+ "updated": "2026-11-29T19:50:48+00:00",
  "items": [
   {
    "key": "POR_SMITH_NABBO_2026-11-28",
@@ -1915,17 +1915,6 @@
    "charge": "Communication- Intimidation",
    "more": 1,
    "ts": 1795726029,
-   "photo": null
-  },
-  {
-   "key": "VAN_BOUGH_BRIAN_2026-11-26",
-   "name": "Brian Joseph Bough",
-   "age": "35",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Animal Cruelty",
-   "more": 0,
-   "ts": 1795722437,
    "photo": null
   },
   {
