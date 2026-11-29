@@ -1,6 +1,50 @@
 {
- "updated": "2026-11-28T22:34:52+00:00",
+ "updated": "2026-11-29T00:34:51+00:00",
  "items": [
+  {
+   "key": "VAN_ALDRIDGE_MORGAN_2026-11-28",
+   "name": "Morgan Brittany Aldridge",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1795912463,
+   "photo": "photos/VAN_ALDRIDGE_MORGAN_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_WILLIAMS_BENJAMIN_2026-11-28",
+   "name": "Benjamin Williams",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Parole Revocation",
+   "more": 0,
+   "ts": 1795912451,
+   "photo": "photos/ALL_WILLIAMS_BENJAMIN_2026-11-28.jpg"
+  },
+  {
+   "key": "POR_RIGGINS_GARRY_2026-11-27",
+   "name": "Garry Lamont Riggins",
+   "age": "37",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Controlled Substance- Possess Cocaine or Narcotic Drug",
+   "more": 1,
+   "ts": 1795908863,
+   "photo": "photos/POR_RIGGINS_GARRY_2026-11-27.jpg"
+  },
+  {
+   "key": "ALL_TIM_SHWE_2026-11-28",
+   "name": "Shwe Tim",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1795908849,
+   "photo": null
+  },
   {
    "key": "VAN_JEWELL_CHRISTINA_2026-11-28",
    "name": "Christina Michelle Jewell",
@@ -409,39 +453,6 @@
    "photo": null
   },
   {
-   "key": "VAN_DUNCAN_BRENDAN_2026-11-27",
-   "name": "Brendan Adam Duncan",
-   "age": "28",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1795823242,
-   "photo": "photos/VAN_DUNCAN_BRENDAN_2026-11-27.jpg"
-  },
-  {
-   "key": "ALL_GARR_TONJA_2026-11-27",
-   "name": "Tonja Garr",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Paraphernalia",
-   "more": 1,
-   "ts": 1795823235,
-   "photo": "photos/ALL_GARR_TONJA_2026-11-27.jpg"
-  },
-  {
-   "key": "ALL_SCHOCH_LUKAS_2026-11-27",
-   "name": "Lukas Schoch",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1795823234,
-   "photo": "photos/ALL_SCHOCH_LUKAS_2026-11-27.jpg"
-  },
-  {
    "key": "MAD_THOMPSON_COREY_2026-11-27",
    "name": "Corey Dejuan Thompson",
    "age": "38",
@@ -517,20 +528,53 @@
    "more": 2,
    "ts": 1795765710,
    "photo": "photos/POR_DOLES_MIA_2026-11-26.jpg"
-  },
-  {
-   "key": "MAD_TOWNSEND_RODNEY_2026-11-27",
-   "name": "Rodney Curtis Townsend",
-   "age": "63",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle while intoxicated- endangerment",
-   "more": 0,
-   "ts": 1795762121,
-   "photo": "photos/MAD_TOWNSEND_RODNEY_2026-11-27.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_ALDRIDGE_MORGAN_2026-11-28",
+   "name": "Morgan Brittany Aldridge",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1795912463,
+   "photo": "photos/VAN_ALDRIDGE_MORGAN_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_WILLIAMS_BENJAMIN_2026-11-28",
+   "name": "Benjamin Williams",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Parole Revocation",
+   "more": 0,
+   "ts": 1795912451,
+   "photo": "photos/ALL_WILLIAMS_BENJAMIN_2026-11-28.jpg"
+  },
+  {
+   "key": "POR_RIGGINS_GARRY_2026-11-27",
+   "name": "Garry Lamont Riggins",
+   "age": "37",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Controlled Substance- Possess Cocaine or Narcotic Drug",
+   "more": 1,
+   "ts": 1795908863,
+   "photo": "photos/POR_RIGGINS_GARRY_2026-11-27.jpg"
+  },
+  {
+   "key": "ALL_TIM_SHWE_2026-11-28",
+   "name": "Shwe Tim",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1795908849,
+   "photo": null
+  },
   {
    "key": "VAN_JEWELL_CHRISTINA_2026-11-28",
    "name": "Christina Michelle Jewell",
@@ -1698,83 +1742,6 @@
    "photo": "photos/ALL_SWIFT_TIMOTHY_2026-11-26.jpg"
   },
   {
-   "key": "VAN_VASSAUR_JASON_2026-11-25",
-   "name": "Jason David Vassaur",
-   "age": "21",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1795672041,
-   "photo": "photos/VAN_VASSAUR_JASON_2026-11-25.jpg"
-  },
-  {
-   "key": "ALL_NEWMON_JAQUILLA_2026-11-25",
-   "name": "Jaquilla Newmon",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Driving While Suspended - Prior",
-   "more": 2,
-   "ts": 1795672034,
-   "photo": "photos/ALL_NEWMON_JAQUILLA_2026-11-25.jpg"
-  },
-  {
-   "key": "MAD_MORGAN_JALA_2026-11-25",
-   "name": "Jala Ilene Morgan",
-   "age": "25",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession marijuana/hash oil/hashish/salvia",
-   "more": 2,
-   "ts": 1795668498,
-   "photo": "photos/MAD_MORGAN_JALA_2026-11-25.jpg"
-  },
-  {
-   "key": "ALL_TATE_NICOLE_2026-11-25",
-   "name": "Nicole Tate",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
-   "more": 3,
-   "ts": 1795668456,
-   "photo": "photos/ALL_TATE_NICOLE_2026-11-25.jpg"
-  },
-  {
-   "key": "VAN_EDWARDS_DEVONIER_2026-11-25",
-   "name": "Devonier Antonio Edwards",
-   "age": "33",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1795664847,
-   "photo": null
-  },
-  {
-   "key": "VAN_LITT_OBERA_2026-11-25",
-   "name": "Obera Laneal Litt",
-   "age": "52",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/",
-   "more": 1,
-   "ts": 1795664846,
-   "photo": "photos/VAN_LITT_OBERA_2026-11-25.jpg"
-  },
-  {
-   "key": "ALL_GODING_JENNIFER_2026-11-25",
-   "name": "Jennifer Goding",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Theft Shoplifting",
-   "more": 2,
-   "ts": 1795661245,
-   "photo": null
-  },
-  {
    "key": "ALL_BRADSHAW_SHERI_2026-11-25",
    "name": "Sheri Bradshaw",
    "age": "",
@@ -1819,39 +1786,6 @@
    "photo": "photos/VAN_HERTEL_JANECE_2026-11-25.jpg"
   },
   {
-   "key": "ALL_OSMUN_TONY_2026-11-25",
-   "name": "Tony Osmun",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1795657641,
-   "photo": "photos/ALL_OSMUN_TONY_2026-11-25.jpg"
-  },
-  {
-   "key": "ALL_EDMONDSON_JERMAINE_2026-11-25",
-   "name": "Jermaine Edmondson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1795654037,
-   "photo": "photos/ALL_EDMONDSON_JERMAINE_2026-11-25.jpg"
-  },
-  {
-   "key": "ALL_PUTT_TIFFANY_2026-11-25",
-   "name": "Tiffany Putt",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1795654031,
-   "photo": "photos/ALL_PUTT_TIFFANY_2026-11-25.jpg"
-  },
-  {
    "key": "VAN_GARRISON_CAMREN_2026-11-25",
    "name": "Camren Joseph Garrison",
    "age": "21",
@@ -1883,17 +1817,6 @@
    "more": 0,
    "ts": 1795650437,
    "photo": "photos/ALL_POTTER_JESSICA_2026-11-25.jpg"
-  },
-  {
-   "key": "MAD_JORDAN_JONATHAN_2026-11-25",
-   "name": "Jonathan Demetrius Jordan",
-   "age": "56",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation Continuum Sanctions",
-   "more": 0,
-   "ts": 1795646841,
-   "photo": "photos/MAD_JORDAN_JONATHAN_2026-11-25.jpg"
   },
   {
    "key": "ALL_RAMANATHAN_JACOB_2026-11-25",
