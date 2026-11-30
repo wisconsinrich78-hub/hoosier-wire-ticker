@@ -1,6 +1,50 @@
 {
- "updated": "2026-11-30T16:34:32+00:00",
+ "updated": "2026-11-30T17:34:38+00:00",
  "items": [
+  {
+   "key": "POR_MAUPIN_MICHAEL_2026-11-29",
+   "name": "Michael Joseph Maupin",
+   "age": "27",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Possession of Paraphernalia",
+   "more": 0,
+   "ts": 1796060064,
+   "photo": "photos/POR_MAUPIN_MICHAEL_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_TOLFREE_HYKEEM_2026-11-30",
+   "name": "Hykeem Tolfree",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation with a Deadly Weapon",
+   "more": 0,
+   "ts": 1796060060,
+   "photo": "photos/ALL_TOLFREE_HYKEEM_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_GUINES_GIA_2026-11-30",
+   "name": "Gia Guines",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796060058,
+   "photo": "photos/ALL_GUINES_GIA_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_GARLAND_VANESSA_2026-11-30",
+   "name": "Vanessa Garland",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1796060056,
+   "photo": "photos/ALL_GARLAND_VANESSA_2026-11-30.jpg"
+  },
   {
    "key": "MAD_STEPHENSON_JERRY_2026-11-30",
    "name": "Jerry Duane Stephenson",
@@ -288,28 +332,6 @@
    "photo": null
   },
   {
-   "key": "ALL_WEAVER_LOGAN_2026-11-29",
-   "name": "Logan Weaver",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 1,
-   "ts": 1796013251,
-   "photo": "photos/ALL_WEAVER_LOGAN_2026-11-29.jpg"
-  },
-  {
-   "key": "ALL_ARGUELLOVELANDIA_KEVINN_2026-11-29",
-   "name": "Kevinn Arguellovelandia",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1796013250,
-   "photo": null
-  },
-  {
    "key": "POR_MILLER_SARA_2026-11-29",
    "name": "Sara Ann Miller",
    "age": "31",
@@ -363,17 +385,6 @@
    "more": 0,
    "ts": 1796006047,
    "photo": "photos/VAN_BANKS_JASON_2026-11-29.jpg"
-  },
-  {
-   "key": "ALL_SHUFORD_JENIFER_2026-11-29",
-   "name": "Jenifer Shuford",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Methamphetamine",
-   "more": 2,
-   "ts": 1796002451,
-   "photo": null
   },
   {
    "key": "POR_GARZA_LUCIANO_2026-11-28",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1795941273,
    "photo": "photos/VAN_DEVOY_SETH_2026-11-29.jpg"
-  },
-  {
-   "key": "VAN_BOLING_LAUREN_2026-11-29",
-   "name": "Lauren Mckenna Boling",
-   "age": "33",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
-   "more": 2,
-   "ts": 1795937659,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "POR_MAUPIN_MICHAEL_2026-11-29",
+   "name": "Michael Joseph Maupin",
+   "age": "27",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Possession of Paraphernalia",
+   "more": 0,
+   "ts": 1796060064,
+   "photo": "photos/POR_MAUPIN_MICHAEL_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_TOLFREE_HYKEEM_2026-11-30",
+   "name": "Hykeem Tolfree",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation with a Deadly Weapon",
+   "more": 0,
+   "ts": 1796060060,
+   "photo": "photos/ALL_TOLFREE_HYKEEM_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_GUINES_GIA_2026-11-30",
+   "name": "Gia Guines",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796060058,
+   "photo": "photos/ALL_GUINES_GIA_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_GARLAND_VANESSA_2026-11-30",
+   "name": "Vanessa Garland",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1796060056,
+   "photo": "photos/ALL_GARLAND_VANESSA_2026-11-30.jpg"
+  },
   {
    "key": "MAD_STEPHENSON_JERRY_2026-11-30",
    "name": "Jerry Duane Stephenson",
@@ -2103,28 +2147,6 @@
    "more": 1,
    "ts": 1795798042,
    "photo": "photos/POR_GASKIN_DAVID_2026-11-26.jpg"
-  },
-  {
-   "key": "VAN_MACKEY_BLAZE_2026-11-27",
-   "name": "Blaze Jordin Mackey",
-   "age": "24",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Dealing Marijuana/Hashish/Salvia- Felo",
-   "more": 0,
-   "ts": 1795798040,
-   "photo": "photos/VAN_MACKEY_BLAZE_2026-11-27.jpg"
-  },
-  {
-   "key": "VAN_HENRY_VICTOR_2026-11-27",
-   "name": "Victor Allen Henry",
-   "age": "64",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 4,
-   "ts": 1795798039,
-   "photo": "photos/VAN_HENRY_VICTOR_2026-11-27.jpg"
   },
   {
    "key": "VAN_MCCOY_STEVE_2026-11-27",
