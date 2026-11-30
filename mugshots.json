@@ -1,6 +1,39 @@
 {
- "updated": "2026-11-30T04:34:29+00:00",
+ "updated": "2026-11-30T05:34:29+00:00",
  "items": [
+  {
+   "key": "ALL_EGGERSON_LORENZO_2026-11-29",
+   "name": "Lorenzo Eggerson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 1,
+   "ts": 1796016853,
+   "photo": "photos/ALL_EGGERSON_LORENZO_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_SCOTT_JAMES_2026-11-29",
+   "name": "James Scott",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Unlawful Possession of Syringe",
+   "more": 4,
+   "ts": 1796016852,
+   "photo": "photos/ALL_SCOTT_JAMES_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_WILLIAMS_CARL_2026-11-30",
+   "name": "Carl Williams",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 1,
+   "ts": 1796016851,
+   "photo": "photos/ALL_WILLIAMS_CARL_2026-11-30.jpg"
+  },
   {
    "key": "POR_MARTINO_DAVID_2026-11-29",
    "name": "David Alan Martino",
@@ -354,39 +387,6 @@
    "photo": "photos/ALL_REINA_DONALD_2026-11-29.jpg"
   },
   {
-   "key": "ALL_GLADDEN_TRENYAH_2026-11-29",
-   "name": "Trenyah Gladden",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1795970049,
-   "photo": "photos/ALL_GLADDEN_TRENYAH_2026-11-29.jpg"
-  },
-  {
-   "key": "ALL_FREELAND_TYLER_2026-11-29",
-   "name": "Tyler Freeland",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Refusal Submit Chemical Test",
-   "more": 2,
-   "ts": 1795970049,
-   "photo": null
-  },
-  {
-   "key": "ALL_GILHERNANDEZ_ETHAN_2026-11-29",
-   "name": "Ethan Gil-Hernandez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Strangulation Aggravated Injury",
-   "more": 2,
-   "ts": 1795970048,
-   "photo": null
-  },
-  {
    "key": "VAN_PAISLEY_KYLE_2026-11-29",
    "name": "Kyle Mason Paisley",
    "age": "38",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_EGGERSON_LORENZO_2026-11-29",
+   "name": "Lorenzo Eggerson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 1,
+   "ts": 1796016853,
+   "photo": "photos/ALL_EGGERSON_LORENZO_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_SCOTT_JAMES_2026-11-29",
+   "name": "James Scott",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Unlawful Possession of Syringe",
+   "more": 4,
+   "ts": 1796016852,
+   "photo": "photos/ALL_SCOTT_JAMES_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_WILLIAMS_CARL_2026-11-30",
+   "name": "Carl Williams",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 1,
+   "ts": 1796016851,
+   "photo": "photos/ALL_WILLIAMS_CARL_2026-11-30.jpg"
+  },
   {
    "key": "POR_MARTINO_DAVID_2026-11-29",
    "name": "David Alan Martino",
