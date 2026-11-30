@@ -1,6 +1,61 @@
 {
- "updated": "2026-11-30T05:34:29+00:00",
+ "updated": "2026-11-30T06:34:29+00:00",
  "items": [
+  {
+   "key": "VAN_ROGERS_DAVID_2026-11-29",
+   "name": "David Denson Rogers",
+   "age": "52",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Sex Crime- Sexual Misconduct with Minor",
+   "more": 1,
+   "ts": 1796020454,
+   "photo": "photos/VAN_ROGERS_DAVID_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_CALHOUN_WILLIE_2026-11-30",
+   "name": "Willie Calhoun",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery - Adult Knowing Presence of Child Less Than 16\u2026",
+   "more": 1,
+   "ts": 1796020452,
+   "photo": "photos/ALL_CALHOUN_WILLIE_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_DERRICK_JAMESHIA_2026-11-30",
+   "name": "Jameshia Derrick",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 0,
+   "ts": 1796020451,
+   "photo": "photos/ALL_DERRICK_JAMESHIA_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_DORKINS_ANTHONY_2026-11-30",
+   "name": "Anthony Dorkins",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 0,
+   "ts": 1796020451,
+   "photo": "photos/ALL_DORKINS_ANTHONY_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_RUDD_JETT_2026-11-30",
+   "name": "Jett Rudd",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Conversion",
+   "more": 1,
+   "ts": 1796020450,
+   "photo": "photos/ALL_RUDD_JETT_2026-11-30.jpg"
+  },
   {
    "key": "ALL_EGGERSON_LORENZO_2026-11-29",
    "name": "Lorenzo Eggerson",
@@ -343,50 +398,6 @@
    "photo": "photos/VAN_FLAX_DAVID_2026-11-29.jpg"
   },
   {
-   "key": "ALL_NELSON_WESLEY_2026-11-29",
-   "name": "Wesley Nelson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery Enhanced with Previous Unrelated Conviction (S)",
-   "more": 1,
-   "ts": 1795970052,
-   "photo": "photos/ALL_NELSON_WESLEY_2026-11-29.jpg"
-  },
-  {
-   "key": "ALL_TARVIN_DYLAN_2026-11-29",
-   "name": "Dylan Tarvin",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1795970051,
-   "photo": "photos/ALL_TARVIN_DYLAN_2026-11-29.jpg"
-  },
-  {
-   "key": "ALL_BOLLHEIMER_DANNASIA_2026-11-29",
-   "name": "Dannasia Bollheimer",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated > or = to .15%",
-   "more": 2,
-   "ts": 1795970050,
-   "photo": "photos/ALL_BOLLHEIMER_DANNASIA_2026-11-29.jpg"
-  },
-  {
-   "key": "ALL_REINA_DONALD_2026-11-29",
-   "name": "Donald Reina",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery - Adult Knowing Presence of Child Less Than 16\u2026",
-   "more": 2,
-   "ts": 1795970050,
-   "photo": "photos/ALL_REINA_DONALD_2026-11-29.jpg"
-  },
-  {
    "key": "VAN_PAISLEY_KYLE_2026-11-29",
    "name": "Kyle Mason Paisley",
    "age": "38",
@@ -486,17 +497,6 @@
    "photo": null
   },
   {
-   "key": "VAN_MARTS_MARSHA_2026-11-28",
-   "name": "Marsha Gene Marts",
-   "age": "34",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-W/Prior Unrelated Conviction (S)",
-   "more": 0,
-   "ts": 1795930471,
-   "photo": "photos/VAN_MARTS_MARSHA_2026-11-28.jpg"
-  },
-  {
    "key": "POR_CROSBY_BRANDON_2026-11-28",
    "name": "Brandon Lee Crosby",
    "age": "31",
@@ -531,6 +531,61 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_ROGERS_DAVID_2026-11-29",
+   "name": "David Denson Rogers",
+   "age": "52",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Sex Crime- Sexual Misconduct with Minor",
+   "more": 1,
+   "ts": 1796020454,
+   "photo": "photos/VAN_ROGERS_DAVID_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_CALHOUN_WILLIE_2026-11-30",
+   "name": "Willie Calhoun",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery - Adult Knowing Presence of Child Less Than 16\u2026",
+   "more": 1,
+   "ts": 1796020452,
+   "photo": "photos/ALL_CALHOUN_WILLIE_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_DERRICK_JAMESHIA_2026-11-30",
+   "name": "Jameshia Derrick",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 0,
+   "ts": 1796020451,
+   "photo": "photos/ALL_DERRICK_JAMESHIA_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_DORKINS_ANTHONY_2026-11-30",
+   "name": "Anthony Dorkins",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 0,
+   "ts": 1796020451,
+   "photo": "photos/ALL_DORKINS_ANTHONY_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_RUDD_JETT_2026-11-30",
+   "name": "Jett Rudd",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Conversion",
+   "more": 1,
+   "ts": 1796020450,
+   "photo": "photos/ALL_RUDD_JETT_2026-11-30.jpg"
+  },
   {
    "key": "ALL_EGGERSON_LORENZO_2026-11-29",
    "name": "Lorenzo Eggerson",
