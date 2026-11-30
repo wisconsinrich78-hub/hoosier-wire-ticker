@@ -1,6 +1,28 @@
 {
- "updated": "2026-11-30T00:34:31+00:00",
+ "updated": "2026-11-30T01:34:28+00:00",
  "items": [
+  {
+   "key": "ALL_SHUFORD_JENIFER_2026-11-29",
+   "name": "Jenifer Shuford",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Methamphetamine",
+   "more": 2,
+   "ts": 1796002451,
+   "photo": null
+  },
+  {
+   "key": "ALL_HARTMAN_CHRISTOPHER_2026-11-29",
+   "name": "Christopher Hartman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Methamphetamine",
+   "more": 2,
+   "ts": 1796002450,
+   "photo": null
+  },
   {
    "key": "POR_GARZA_LUCIANO_2026-11-28",
    "name": "Luciano Edge Garza",
@@ -288,17 +310,6 @@
    "photo": "photos/VAN_PAISLEY_KYLE_2026-11-29.jpg"
   },
   {
-   "key": "ALL_SHOEMAKER_WINDY_2026-11-29",
-   "name": "Windy Shoemaker",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 2,
-   "ts": 1795944850,
-   "photo": "photos/ALL_SHOEMAKER_WINDY_2026-11-29.jpg"
-  },
-  {
    "key": "VAN_DEVOY_SETH_2026-11-29",
    "name": "Seth Michael Devoy",
    "age": "26",
@@ -308,17 +319,6 @@
    "more": 0,
    "ts": 1795941273,
    "photo": "photos/VAN_DEVOY_SETH_2026-11-29.jpg"
-  },
-  {
-   "key": "ALL_HILL_JALYNN_2026-11-29",
-   "name": "Jalynn Hill",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 0,
-   "ts": 1795941254,
-   "photo": "photos/ALL_HILL_JALYNN_2026-11-29.jpg"
   },
   {
    "key": "VAN_BOLING_LAUREN_2026-11-29",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_SHUFORD_JENIFER_2026-11-29",
+   "name": "Jenifer Shuford",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Methamphetamine",
+   "more": 2,
+   "ts": 1796002451,
+   "photo": null
+  },
+  {
+   "key": "ALL_HARTMAN_CHRISTOPHER_2026-11-29",
+   "name": "Christopher Hartman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Methamphetamine",
+   "more": 2,
+   "ts": 1796002450,
+   "photo": null
+  },
   {
    "key": "POR_GARZA_LUCIANO_2026-11-28",
    "name": "Luciano Edge Garza",
