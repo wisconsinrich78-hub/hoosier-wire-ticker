@@ -1,6 +1,28 @@
 {
- "updated": "2026-11-29T23:34:24+00:00",
+ "updated": "2026-11-30T00:34:31+00:00",
  "items": [
+  {
+   "key": "POR_GARZA_LUCIANO_2026-11-28",
+   "name": "Luciano Edge Garza",
+   "age": "19",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Driving While Suspended- Prior Suspension Within 10\u2026",
+   "more": 1,
+   "ts": 1795998856,
+   "photo": "photos/POR_GARZA_LUCIANO_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_FERNANDEZ_JOHN_2026-11-29",
+   "name": "John Fernandez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1795998852,
+   "photo": "photos/ALL_FERNANDEZ_JOHN_2026-11-29.jpg"
+  },
   {
    "key": "MAD_MARTIN_JACOB_2026-11-29",
    "name": "Jacob Jay Martin",
@@ -299,17 +321,6 @@
    "photo": "photos/ALL_HILL_JALYNN_2026-11-29.jpg"
   },
   {
-   "key": "ALL_CRUZ_GUSTAVO_2026-11-29",
-   "name": "Gustavo Cruz",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 3,
-   "ts": 1795941253,
-   "photo": "photos/ALL_CRUZ_GUSTAVO_2026-11-29.jpg"
-  },
-  {
    "key": "VAN_BOLING_LAUREN_2026-11-29",
    "name": "Lauren Mckenna Boling",
    "age": "33",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1795884456,
    "photo": "photos/POR_HERNANDEZ_PAUL_2026-11-27.jpg"
-  },
-  {
-   "key": "MAD_EADS_WILLIAM_2026-11-28",
-   "name": "William Broderick Eads",
-   "age": "28",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle while intoxicated- endangerment",
-   "more": 0,
-   "ts": 1795859232,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "POR_GARZA_LUCIANO_2026-11-28",
+   "name": "Luciano Edge Garza",
+   "age": "19",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Driving While Suspended- Prior Suspension Within 10\u2026",
+   "more": 1,
+   "ts": 1795998856,
+   "photo": "photos/POR_GARZA_LUCIANO_2026-11-28.jpg"
+  },
+  {
+   "key": "ALL_FERNANDEZ_JOHN_2026-11-29",
+   "name": "John Fernandez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1795998852,
+   "photo": "photos/ALL_FERNANDEZ_JOHN_2026-11-29.jpg"
+  },
   {
    "key": "MAD_MARTIN_JACOB_2026-11-29",
    "name": "Jacob Jay Martin",
@@ -1852,17 +1874,6 @@
    "photo": "photos/VAN_PASCUALZARATE_INOCENTE_2026-11-26.jpg"
   },
   {
-   "key": "MAD_SHANAHAN_JASMINE_2026-11-26",
-   "name": "Jasmine C Shanahan",
-   "age": "27",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Interfere in the reporting of a crime",
-   "more": 1,
-   "ts": 1795754878,
-   "photo": "photos/MAD_SHANAHAN_JASMINE_2026-11-26.jpg"
-  },
-  {
    "key": "POR_LOPEZ_ANGELO_2026-11-26",
    "name": "Angelo Xavier Lopez",
    "age": "28",
@@ -1872,17 +1883,6 @@
    "more": 2,
    "ts": 1795754871,
    "photo": "photos/POR_LOPEZ_ANGELO_2026-11-26.jpg"
-  },
-  {
-   "key": "MAD_BLAYLOCK_JALEN_2026-11-26",
-   "name": "Jalen Dierre Blaylock",
-   "age": "28",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Domestic battery (A/M) Simple",
-   "more": 0,
-   "ts": 1795754869,
-   "photo": null
   },
   {
    "key": "ALL_HOUR_ALEXANDER_2026-11-26",
@@ -1949,17 +1949,6 @@
    "more": 2,
    "ts": 1795747645,
    "photo": "photos/VAN_PULLOM_NATHANAEL_2026-11-26.jpg"
-  },
-  {
-   "key": "MAD_MALONE_JONI_2026-11-26",
-   "name": "Joni Leann Malone",
-   "age": "52",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1795740452,
-   "photo": "photos/MAD_MALONE_JONI_2026-11-26.jpg"
   },
   {
    "key": "POR_BRYANT_TIMOTHY_2026-11-25",
