@@ -1,6 +1,39 @@
 {
- "updated": "2026-11-30T07:34:23+00:00",
+ "updated": "2026-11-30T08:34:17+00:00",
  "items": [
+  {
+   "key": "ALL_SOE_WIN_2026-11-30",
+   "name": "Win Soe",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
+   "more": 1,
+   "ts": 1796027649,
+   "photo": "photos/ALL_SOE_WIN_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_CHILLOUS_QUINESHA_2026-11-30",
+   "name": "Quinesha Chillous",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1796027649,
+   "photo": "photos/ALL_CHILLOUS_QUINESHA_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_VARGAS_RAIBER_2026-11-30",
+   "name": "Raiber Vargas",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Unlicense Driver",
+   "more": 0,
+   "ts": 1796027648,
+   "photo": "photos/ALL_VARGAS_RAIBER_2026-11-30.jpg"
+  },
   {
    "key": "VAN_GREENWELL_MARK_2026-11-30",
    "name": "Mark Joseph Greenwell",
@@ -299,17 +332,6 @@
    "photo": "photos/VAN_GREGORY_LASHONDA_2026-11-29.jpg"
   },
   {
-   "key": "ALL_HALL_INDIA_2026-11-29",
-   "name": "India Hall",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1795991647,
-   "photo": null
-  },
-  {
    "key": "MAD_PLOUGHMAN_CURTIS_2026-11-29",
    "name": "Curtis Thomas Ploughman",
    "age": "49",
@@ -321,17 +343,6 @@
    "photo": "photos/MAD_PLOUGHMAN_CURTIS_2026-11-29.jpg"
   },
   {
-   "key": "ALL_SIN_YA_2026-11-29",
-   "name": "Ya Sin",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possess Marijuana/Hashish",
-   "more": 0,
-   "ts": 1795988049,
-   "photo": null
-  },
-  {
    "key": "POR_SROUFEK_BRIAN_2026-11-28",
    "name": "Brian Sroufek",
    "age": "58",
@@ -341,17 +352,6 @@
    "more": 0,
    "ts": 1795984455,
    "photo": "photos/POR_SROUFEK_BRIAN_2026-11-28.jpg"
-  },
-  {
-   "key": "ALL_COFFMAN_NOVELYN_2026-11-29",
-   "name": "Novelyn Coffman",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 4,
-   "ts": 1795984451,
-   "photo": null
   },
   {
    "key": "POR_SMITH_NABBO_2026-11-28",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_SOE_WIN_2026-11-30",
+   "name": "Win Soe",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
+   "more": 1,
+   "ts": 1796027649,
+   "photo": "photos/ALL_SOE_WIN_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_CHILLOUS_QUINESHA_2026-11-30",
+   "name": "Quinesha Chillous",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Disorderly Conduct",
+   "more": 1,
+   "ts": 1796027649,
+   "photo": "photos/ALL_CHILLOUS_QUINESHA_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_VARGAS_RAIBER_2026-11-30",
+   "name": "Raiber Vargas",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Unlicense Driver",
+   "more": 0,
+   "ts": 1796027648,
+   "photo": "photos/ALL_VARGAS_RAIBER_2026-11-30.jpg"
+  },
   {
    "key": "VAN_GREENWELL_MARK_2026-11-30",
    "name": "Mark Joseph Greenwell",
@@ -2048,17 +2081,6 @@
    "more": 2,
    "ts": 1795765710,
    "photo": "photos/POR_DOLES_MIA_2026-11-26.jpg"
-  },
-  {
-   "key": "VAN_JONES_MYKEL_2026-11-27",
-   "name": "Mykel Raekwon Jones",
-   "age": "27",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1795765684,
-   "photo": "photos/VAN_JONES_MYKEL_2026-11-27.jpg"
   },
   {
    "key": "VAN_WASHINGTON_JOVOCSE_2026-11-26",
