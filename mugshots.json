@@ -1,6 +1,39 @@
 {
- "updated": "2026-11-30T23:30:20+00:00",
+ "updated": "2026-11-30T23:34:20+00:00",
  "items": [
+  {
+   "key": "VAN_KASMER_LUKUS_2026-11-30",
+   "name": "Lukus Andrew Kasmer",
+   "age": "19",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 1,
+   "ts": 1796081652,
+   "photo": "photos/VAN_KASMER_LUKUS_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_HARBER_CHASE_2026-11-30",
+   "name": "Chase Harber",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft of a Firearm",
+   "more": 1,
+   "ts": 1796081650,
+   "photo": "photos/ALL_HARBER_CHASE_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_MORGANJACKSON_ROBERT_2026-11-30",
+   "name": "Robert Morgan-Jackson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1796081650,
+   "photo": null
+  },
   {
    "key": "VAN_KRATZER_RANDALL_2026-11-30",
    "name": "Randall Ray Kratzer",
@@ -398,17 +431,6 @@
    "photo": "photos/ALL_CHILLOUS_QUINESHA_2026-11-30.jpg"
   },
   {
-   "key": "ALL_VARGAS_RAIBER_2026-11-30",
-   "name": "Raiber Vargas",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Unlicense Driver",
-   "more": 0,
-   "ts": 1796027648,
-   "photo": "photos/ALL_VARGAS_RAIBER_2026-11-30.jpg"
-  },
-  {
    "key": "VAN_GREENWELL_MARK_2026-11-30",
    "name": "Mark Joseph Greenwell",
    "age": "51",
@@ -429,17 +451,6 @@
    "more": 2,
    "ts": 1796024052,
    "photo": "photos/VAN_ALLARD_JOHN_2026-11-29.jpg"
-  },
-  {
-   "key": "ALL_MOORE_ANIYAH_2026-11-30",
-   "name": "Aniyah Moore",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Public Intoxication",
-   "more": 0,
-   "ts": 1796024051,
-   "photo": "photos/ALL_MOORE_ANIYAH_2026-11-30.jpg"
   },
   {
    "key": "VAN_ROGERS_DAVID_2026-11-29",
@@ -508,17 +519,6 @@
    "photo": "photos/VAN_MARTIN_ROBERT_2026-11-29.jpg"
   },
   {
-   "key": "VAN_DEVOY_NICOLE_2026-11-29",
-   "name": "Nicole Michelle Devoy",
-   "age": "47",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
-   "more": 2,
-   "ts": 1796009650,
-   "photo": null
-  },
-  {
    "key": "POR_GARZA_LUCIANO_2026-11-28",
    "name": "Luciano Edge Garza",
    "age": "19",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_KASMER_LUKUS_2026-11-30",
+   "name": "Lukus Andrew Kasmer",
+   "age": "19",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 1,
+   "ts": 1796081652,
+   "photo": "photos/VAN_KASMER_LUKUS_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_HARBER_CHASE_2026-11-30",
+   "name": "Chase Harber",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft of a Firearm",
+   "more": 1,
+   "ts": 1796081650,
+   "photo": "photos/ALL_HARBER_CHASE_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_MORGANJACKSON_ROBERT_2026-11-30",
+   "name": "Robert Morgan-Jackson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1796081650,
+   "photo": null
+  },
   {
    "key": "VAN_KRATZER_RANDALL_2026-11-30",
    "name": "Randall Ray Kratzer",
