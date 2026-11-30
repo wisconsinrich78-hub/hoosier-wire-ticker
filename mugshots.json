@@ -1,6 +1,83 @@
 {
- "updated": "2026-11-30T16:26:30+00:00",
+ "updated": "2026-11-30T16:34:32+00:00",
  "items": [
+  {
+   "key": "MAD_STEPHENSON_JERRY_2026-11-30",
+   "name": "Jerry Duane Stephenson",
+   "age": "36",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Computer trespass",
+   "more": 1,
+   "ts": 1796056465,
+   "photo": "photos/MAD_STEPHENSON_JERRY_2026-11-30.jpg"
+  },
+  {
+   "key": "MAD_LONG_MICHAEL_2026-11-30",
+   "name": "Michael T Long",
+   "age": "61",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Court Commitment",
+   "more": 0,
+   "ts": 1796056463,
+   "photo": "photos/MAD_LONG_MICHAEL_2026-11-30.jpg"
+  },
+  {
+   "key": "MAD_LAWLER_BRITTANY_2026-11-30",
+   "name": "Brittany Reshae Lawler",
+   "age": "35",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for Other Jurisdiction - Jail Booking",
+   "more": 1,
+   "ts": 1796056462,
+   "photo": "photos/MAD_LAWLER_BRITTANY_2026-11-30.jpg"
+  },
+  {
+   "key": "MAD_CARTER_JEREMIAH_2026-11-30",
+   "name": "Jeremiah Rashod Carter",
+   "age": "27",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Failure To Appear - Jail Booking",
+   "more": 0,
+   "ts": 1796056460,
+   "photo": "photos/MAD_CARTER_JEREMIAH_2026-11-30.jpg"
+  },
+  {
+   "key": "POR_LOZANO_CRYSTAL_2026-11-29",
+   "name": "Crystal Lozano",
+   "age": "42",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Operating While Intoxicated Endangers a Misd",
+   "more": 3,
+   "ts": 1796056457,
+   "photo": "photos/POR_LOZANO_CRYSTAL_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_PAYTON_BRANDON_2026-11-30",
+   "name": "Brandon Payton",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Prior Conviction",
+   "more": 0,
+   "ts": 1796056453,
+   "photo": "photos/ALL_PAYTON_BRANDON_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_BENITEZ_EMMANUEL_2026-11-30",
+   "name": "Emmanuel Benitez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1796056451,
+   "photo": "photos/ALL_BENITEZ_EMMANUEL_2026-11-30.jpg"
+  },
   {
    "key": "VAN_JOHNSON_DEDRICK_2026-11-30",
    "name": "Dedrick Lamont Johnson",
@@ -299,17 +376,6 @@
    "photo": null
   },
   {
-   "key": "ALL_HARTMAN_CHRISTOPHER_2026-11-29",
-   "name": "Christopher Hartman",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Methamphetamine",
-   "more": 2,
-   "ts": 1796002450,
-   "photo": null
-  },
-  {
    "key": "POR_GARZA_LUCIANO_2026-11-28",
    "name": "Luciano Edge Garza",
    "age": "19",
@@ -319,17 +385,6 @@
    "more": 1,
    "ts": 1795998856,
    "photo": "photos/POR_GARZA_LUCIANO_2026-11-28.jpg"
-  },
-  {
-   "key": "ALL_FERNANDEZ_JOHN_2026-11-29",
-   "name": "John Fernandez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1795998852,
-   "photo": "photos/ALL_FERNANDEZ_JOHN_2026-11-29.jpg"
   },
   {
    "key": "MAD_MARTIN_JACOB_2026-11-29",
@@ -473,64 +528,86 @@
    "more": 2,
    "ts": 1795937659,
    "photo": null
-  },
-  {
-   "key": "MAD_MARTINEZLOPEZ_HELDER_2026-11-29",
-   "name": "Helder N Martinez-Lopez",
-   "age": "40",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1795934069,
-   "photo": null
-  },
-  {
-   "key": "MAD_WILLEMSEN_JESSE_2026-11-28",
-   "name": "Jesse Willemsen",
-   "age": "23",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1795930491,
-   "photo": null
-  },
-  {
-   "key": "POR_CROSBY_BRANDON_2026-11-28",
-   "name": "Brandon Lee Crosby",
-   "age": "31",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1795926855,
-   "photo": "photos/POR_CROSBY_BRANDON_2026-11-28.jpg"
-  },
-  {
-   "key": "POR_RIGGINS_GARRY_2026-11-27",
-   "name": "Garry Lamont Riggins",
-   "age": "37",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Controlled Substance- Possess Cocaine or Narcotic Drug",
-   "more": 1,
-   "ts": 1795908863,
-   "photo": "photos/POR_RIGGINS_GARRY_2026-11-27.jpg"
-  },
-  {
-   "key": "MAD_DUNCAN_JOSEPH_2026-11-28",
-   "name": "Joseph Duncan",
-   "age": "78",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Failure to Register as Sex Offender (F6)",
-   "more": 0,
-   "ts": 1795891658,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_STEPHENSON_JERRY_2026-11-30",
+   "name": "Jerry Duane Stephenson",
+   "age": "36",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Computer trespass",
+   "more": 1,
+   "ts": 1796056465,
+   "photo": "photos/MAD_STEPHENSON_JERRY_2026-11-30.jpg"
+  },
+  {
+   "key": "MAD_LONG_MICHAEL_2026-11-30",
+   "name": "Michael T Long",
+   "age": "61",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Court Commitment",
+   "more": 0,
+   "ts": 1796056463,
+   "photo": "photos/MAD_LONG_MICHAEL_2026-11-30.jpg"
+  },
+  {
+   "key": "MAD_LAWLER_BRITTANY_2026-11-30",
+   "name": "Brittany Reshae Lawler",
+   "age": "35",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for Other Jurisdiction - Jail Booking",
+   "more": 1,
+   "ts": 1796056462,
+   "photo": "photos/MAD_LAWLER_BRITTANY_2026-11-30.jpg"
+  },
+  {
+   "key": "MAD_CARTER_JEREMIAH_2026-11-30",
+   "name": "Jeremiah Rashod Carter",
+   "age": "27",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Failure To Appear - Jail Booking",
+   "more": 0,
+   "ts": 1796056460,
+   "photo": "photos/MAD_CARTER_JEREMIAH_2026-11-30.jpg"
+  },
+  {
+   "key": "POR_LOZANO_CRYSTAL_2026-11-29",
+   "name": "Crystal Lozano",
+   "age": "42",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Operating While Intoxicated Endangers a Misd",
+   "more": 3,
+   "ts": 1796056457,
+   "photo": "photos/POR_LOZANO_CRYSTAL_2026-11-29.jpg"
+  },
+  {
+   "key": "ALL_PAYTON_BRANDON_2026-11-30",
+   "name": "Brandon Payton",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Prior Conviction",
+   "more": 0,
+   "ts": 1796056453,
+   "photo": "photos/ALL_PAYTON_BRANDON_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_BENITEZ_EMMANUEL_2026-11-30",
+   "name": "Emmanuel Benitez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1796056451,
+   "photo": "photos/ALL_BENITEZ_EMMANUEL_2026-11-30.jpg"
+  },
   {
    "key": "VAN_JOHNSON_DEDRICK_2026-11-30",
    "name": "Dedrick Lamont Johnson",
