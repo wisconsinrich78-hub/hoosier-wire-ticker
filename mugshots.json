@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:34:20+00:00",
+ "updated": "2026-12-01T00:28:13+00:00",
  "items": [
   {
    "key": "VAN_KASMER_LUKUS_2026-11-30",
@@ -2083,17 +2083,6 @@
    "photo": "photos/VAN_JOHNSON_TRAVIS_2026-11-27.jpg"
   },
   {
-   "key": "ALL_HOPPUS_MARK_2026-11-28",
-   "name": "Mark Hoppus",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 1,
-   "ts": 1795844835,
-   "photo": "photos/ALL_HOPPUS_MARK_2026-11-28.jpg"
-  },
-  {
    "key": "VAN_TRIPLETT_MICHAEL_2026-11-27",
    "name": "Michael Wayne Triplett",
    "age": "55",
@@ -2114,17 +2103,6 @@
    "more": 4,
    "ts": 1795841239,
    "photo": "photos/ALL_MOORE_BRENT_2026-11-27.jpg"
-  },
-  {
-   "key": "ALL_GREEN_CHRISTINA_2026-11-27",
-   "name": "Christina Green",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1795841238,
-   "photo": "photos/ALL_GREEN_CHRISTINA_2026-11-27.jpg"
   },
   {
    "key": "VAN_BILIMON_IVANJHAY_2026-11-27",
@@ -2171,17 +2149,6 @@
    "photo": "photos/ALL_COLLINS_JENICA_2026-11-27.jpg"
   },
   {
-   "key": "ALL_MILES_TASHA_2026-11-27",
-   "name": "Tasha Miles",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1795830438,
-   "photo": null
-  },
-  {
    "key": "POR_OBERSHAN_OMAR_2026-11-27",
    "name": "Omar Travis Obershan",
    "age": "25",
@@ -2191,105 +2158,6 @@
    "more": 0,
    "ts": 1795826848,
    "photo": "photos/POR_OBERSHAN_OMAR_2026-11-27.jpg"
-  },
-  {
-   "key": "VAN_JACKSON_ZYMIRR_2026-11-27",
-   "name": "Zymirr Omariyae Jackson",
-   "age": "22",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 0,
-   "ts": 1795826838,
-   "photo": null
-  },
-  {
-   "key": "ALL_YOUNG_NATHAN_2026-11-27",
-   "name": "Nathan Young",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Unlawful Possession of Syringe",
-   "more": 2,
-   "ts": 1795826838,
-   "photo": "photos/ALL_YOUNG_NATHAN_2026-11-27.jpg"
-  },
-  {
-   "key": "MAD_WILBORN_ANGELA_2026-11-27",
-   "name": "Angela Dianne Wilborn",
-   "age": "64",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1795823273,
-   "photo": "photos/MAD_WILBORN_ANGELA_2026-11-27.jpg"
-  },
-  {
-   "key": "VAN_GRAY_KANDIS_2026-11-27",
-   "name": "Kandis Jean Gray",
-   "age": "41",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1795823243,
-   "photo": "photos/VAN_GRAY_KANDIS_2026-11-27.jpg"
-  },
-  {
-   "key": "VAN_STONE_DOUGLAS_2026-11-27",
-   "name": "Douglas Dewayne Stone",
-   "age": "21",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1795823242,
-   "photo": null
-  },
-  {
-   "key": "VAN_DUNCAN_BRENDAN_2026-11-27",
-   "name": "Brendan Adam Duncan",
-   "age": "28",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1795823242,
-   "photo": "photos/VAN_DUNCAN_BRENDAN_2026-11-27.jpg"
-  },
-  {
-   "key": "VAN_PARRISH_JAMES_2026-11-27",
-   "name": "James Robert Parrish",
-   "age": "64",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 0,
-   "ts": 1795823242,
-   "photo": null
-  },
-  {
-   "key": "ALL_GARR_TONJA_2026-11-27",
-   "name": "Tonja Garr",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Paraphernalia",
-   "more": 1,
-   "ts": 1795823235,
-   "photo": "photos/ALL_GARR_TONJA_2026-11-27.jpg"
-  },
-  {
-   "key": "ALL_SCHOCH_LUKAS_2026-11-27",
-   "name": "Lukas Schoch",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1795823234,
-   "photo": "photos/ALL_SCHOCH_LUKAS_2026-11-27.jpg"
   },
   {
    "key": "POR_QUESNELL_JEANNIE_2026-11-26",
