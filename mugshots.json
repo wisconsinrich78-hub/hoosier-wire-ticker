@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-01T08:34:25+00:00",
+ "updated": "2026-12-01T09:34:31+00:00",
  "items": [
+  {
+   "key": "MAD_KRIDER_ELIJAH_2026-12-01",
+   "name": "Elijah Abraham Krider",
+   "age": "35",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operator Never Licensed",
+   "more": 1,
+   "ts": 1796117660,
+   "photo": "photos/MAD_KRIDER_ELIJAH_2026-12-01.jpg"
+  },
+  {
+   "key": "VAN_GILBERT_ZACKARY_2026-12-01",
+   "name": "Zackary Michael Gilbert",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1796117650,
+   "photo": null
+  },
+  {
+   "key": "VAN_EVANS_DERECK_2026-12-01",
+   "name": "Dereck Allan Evans",
+   "age": "40",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Traffic-Driving W/Lic Susp Prior Inf [Am]",
+   "more": 1,
+   "ts": 1796117650,
+   "photo": "photos/VAN_EVANS_DERECK_2026-12-01.jpg"
+  },
   {
    "key": "VAN_BROWN_JOHNNIECE_2026-11-30",
    "name": "John-Niece Nashawn Renee Brown",
@@ -420,17 +453,6 @@
    "photo": "photos/POR_FEENEY_MICHAEL_2026-11-29.jpg"
   },
   {
-   "key": "VAN_WILLIAMS_FRANK_2026-11-30",
-   "name": "Frank Devon Williams",
-   "age": "44",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Rape - Intercourse",
-   "more": 2,
-   "ts": 1796070851,
-   "photo": null
-  },
-  {
    "key": "MAD_BURRIS_BROCK_2026-11-30",
    "name": "Brock Burris",
    "age": "25",
@@ -440,17 +462,6 @@
    "more": 2,
    "ts": 1796067256,
    "photo": null
-  },
-  {
-   "key": "VAN_WOODARD_MARCUS_2026-11-30",
-   "name": "Marcus De`Shaun Woodard",
-   "age": "30",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796067252,
-   "photo": "photos/VAN_WOODARD_MARCUS_2026-11-30.jpg"
   },
   {
    "key": "MAD_BRISKER_DONOVAN_2026-11-30",
@@ -517,20 +528,42 @@
    "more": 1,
    "ts": 1796056462,
    "photo": "photos/MAD_LAWLER_BRITTANY_2026-11-30.jpg"
-  },
-  {
-   "key": "MAD_CARTER_JEREMIAH_2026-11-30",
-   "name": "Jeremiah Rashod Carter",
-   "age": "27",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Failure To Appear - Jail Booking",
-   "more": 0,
-   "ts": 1796056460,
-   "photo": "photos/MAD_CARTER_JEREMIAH_2026-11-30.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_KRIDER_ELIJAH_2026-12-01",
+   "name": "Elijah Abraham Krider",
+   "age": "35",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operator Never Licensed",
+   "more": 1,
+   "ts": 1796117660,
+   "photo": "photos/MAD_KRIDER_ELIJAH_2026-12-01.jpg"
+  },
+  {
+   "key": "VAN_GILBERT_ZACKARY_2026-12-01",
+   "name": "Zackary Michael Gilbert",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1796117650,
+   "photo": null
+  },
+  {
+   "key": "VAN_EVANS_DERECK_2026-12-01",
+   "name": "Dereck Allan Evans",
+   "age": "40",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Traffic-Driving W/Lic Susp Prior Inf [Am]",
+   "more": 1,
+   "ts": 1796117650,
+   "photo": "photos/VAN_EVANS_DERECK_2026-12-01.jpg"
+  },
   {
    "key": "VAN_BROWN_JOHNNIECE_2026-11-30",
    "name": "John-Niece Nashawn Renee Brown",
