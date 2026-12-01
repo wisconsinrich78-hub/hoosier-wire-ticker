@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-01T05:34:18+00:00",
+ "updated": "2026-12-01T06:34:22+00:00",
  "items": [
+  {
+   "key": "MAD_WINFREY_PENNY_2026-12-01",
+   "name": "Penny L Winfrey",
+   "age": "61",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796106856,
+   "photo": null
+  },
+  {
+   "key": "ALL_BRICKER_TRACY_2026-12-01",
+   "name": "Tracy Bricker",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Contempt of Court-Criminal",
+   "more": 0,
+   "ts": 1796106855,
+   "photo": "photos/ALL_BRICKER_TRACY_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_HUNT_JERALD_2026-12-01",
+   "name": "Jerald Hunt",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Vehicle Theft",
+   "more": 0,
+   "ts": 1796106854,
+   "photo": "photos/ALL_HUNT_JERALD_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_GRAHAM_JAHKARI_2026-12-01",
+   "name": "Jahkari Graham",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "DISORDERLY CONDUCT a person who recklessly, knowingly, or\u2026",
+   "more": 0,
+   "ts": 1796106853,
+   "photo": "photos/ALL_GRAHAM_JAHKARI_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_TIMMS_BRANDON_2026-12-01",
+   "name": "Brandon Timms",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Invasion of Privacy",
+   "more": 3,
+   "ts": 1796106852,
+   "photo": "photos/ALL_TIMMS_BRANDON_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_SCHAMBERS_KAIDEN_2026-12-01",
+   "name": "Kaiden Schambers",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1796106852,
+   "photo": "photos/ALL_SCHAMBERS_KAIDEN_2026-12-01.jpg"
+  },
+  {
+   "key": "VAN_WOOD_JEREMY_2026-11-30",
+   "name": "Jeremy Michael Wood",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 2,
+   "ts": 1796106851,
+   "photo": "photos/VAN_WOOD_JEREMY_2026-11-30.jpg"
+  },
+  {
+   "key": "VAN_BROWN_TIMOTHY_2026-11-30",
+   "name": "Timothy Michael Brown",
+   "age": "58",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Shoplifting - Prior Unrelated Conviction for Theft or",
+   "more": 0,
+   "ts": 1796106851,
+   "photo": "photos/VAN_BROWN_TIMOTHY_2026-11-30.jpg"
+  },
   {
    "key": "ALL_SMITH_RUSSELL_2026-11-30",
    "name": "Russell Smith",
@@ -255,17 +343,6 @@
    "photo": "photos/ALL_HARBER_CHASE_2026-11-30.jpg"
   },
   {
-   "key": "ALL_MORGANJACKSON_ROBERT_2026-11-30",
-   "name": "Robert Morgan-Jackson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1796081650,
-   "photo": null
-  },
-  {
    "key": "VAN_KRATZER_RANDALL_2026-11-30",
    "name": "Randall Ray Kratzer",
    "age": "41",
@@ -286,28 +363,6 @@
    "more": 0,
    "ts": 1796078050,
    "photo": "photos/VAN_GREER_RONALD_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_WHEATON_MARCUS_2026-11-30",
-   "name": "Marcus Wheaton",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Child Molesting - Statutory Rape, Perp at Least 21 Years",
-   "more": 1,
-   "ts": 1796078048,
-   "photo": "photos/ALL_WHEATON_MARCUS_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_DUNBAR_MICHAEL_2026-11-30",
-   "name": "Michael Dunbar",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796078048,
-   "photo": "photos/ALL_DUNBAR_MICHAEL_2026-11-30.jpg"
   },
   {
    "key": "VAN_WILLIAMS_MELECIA_2026-11-30",
@@ -362,28 +417,6 @@
    "charge": "Rape - Intercourse",
    "more": 2,
    "ts": 1796070851,
-   "photo": null
-  },
-  {
-   "key": "ALL_SMITH_JONAH_2026-11-30",
-   "name": "Jonah Smith",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1796070850,
-   "photo": "photos/ALL_SMITH_JONAH_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_MYINTAUNG_NAI_2026-11-30",
-   "name": "Nai Myintaung",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1796070849,
    "photo": null
   },
   {
@@ -442,28 +475,6 @@
    "photo": "photos/VAN_BURRIS_JORDAN_2026-11-30.jpg"
   },
   {
-   "key": "VAN_LEWIS_HAVERD_2026-11-30",
-   "name": "Haverd Beanland Lewis",
-   "age": "39",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Sex Crime- Child Molest",
-   "more": 0,
-   "ts": 1796063653,
-   "photo": "photos/VAN_LEWIS_HAVERD_2026-11-30.jpg"
-  },
-  {
-   "key": "VAN_THOMAS_THOMAS_2026-11-30",
-   "name": "Thomas Joseph Thomas",
-   "age": "32",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 0,
-   "ts": 1796063653,
-   "photo": "photos/VAN_THOMAS_THOMAS_2026-11-30.jpg"
-  },
-  {
    "key": "POR_MAUPIN_MICHAEL_2026-11-29",
    "name": "Michael Joseph Maupin",
    "age": "27",
@@ -517,20 +528,97 @@
    "more": 0,
    "ts": 1796056460,
    "photo": "photos/MAD_CARTER_JEREMIAH_2026-11-30.jpg"
-  },
-  {
-   "key": "POR_LOZANO_CRYSTAL_2026-11-29",
-   "name": "Crystal Lozano",
-   "age": "42",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Operating While Intoxicated Endangers a Misd",
-   "more": 3,
-   "ts": 1796056457,
-   "photo": "photos/POR_LOZANO_CRYSTAL_2026-11-29.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_WINFREY_PENNY_2026-12-01",
+   "name": "Penny L Winfrey",
+   "age": "61",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796106856,
+   "photo": null
+  },
+  {
+   "key": "ALL_BRICKER_TRACY_2026-12-01",
+   "name": "Tracy Bricker",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Contempt of Court-Criminal",
+   "more": 0,
+   "ts": 1796106855,
+   "photo": "photos/ALL_BRICKER_TRACY_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_HUNT_JERALD_2026-12-01",
+   "name": "Jerald Hunt",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Vehicle Theft",
+   "more": 0,
+   "ts": 1796106854,
+   "photo": "photos/ALL_HUNT_JERALD_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_GRAHAM_JAHKARI_2026-12-01",
+   "name": "Jahkari Graham",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "DISORDERLY CONDUCT a person who recklessly, knowingly, or\u2026",
+   "more": 0,
+   "ts": 1796106853,
+   "photo": "photos/ALL_GRAHAM_JAHKARI_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_TIMMS_BRANDON_2026-12-01",
+   "name": "Brandon Timms",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Invasion of Privacy",
+   "more": 3,
+   "ts": 1796106852,
+   "photo": "photos/ALL_TIMMS_BRANDON_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_SCHAMBERS_KAIDEN_2026-12-01",
+   "name": "Kaiden Schambers",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1796106852,
+   "photo": "photos/ALL_SCHAMBERS_KAIDEN_2026-12-01.jpg"
+  },
+  {
+   "key": "VAN_WOOD_JEREMY_2026-11-30",
+   "name": "Jeremy Michael Wood",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 2,
+   "ts": 1796106851,
+   "photo": "photos/VAN_WOOD_JEREMY_2026-11-30.jpg"
+  },
+  {
+   "key": "VAN_BROWN_TIMOTHY_2026-11-30",
+   "name": "Timothy Michael Brown",
+   "age": "58",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Shoplifting - Prior Unrelated Conviction for Theft or",
+   "more": 0,
+   "ts": 1796106851,
+   "photo": "photos/VAN_BROWN_TIMOTHY_2026-11-30.jpg"
+  },
   {
    "key": "ALL_SMITH_RUSSELL_2026-11-30",
    "name": "Russell Smith",
