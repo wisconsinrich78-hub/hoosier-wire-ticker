@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-01T17:34:17+00:00",
+ "updated": "2026-12-01T18:34:21+00:00",
  "items": [
+  {
+   "key": "VAN_COLLIER_EMON_2026-12-01",
+   "name": "Emon Tymalik Collier",
+   "age": "25",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796150051,
+   "photo": "photos/VAN_COLLIER_EMON_2026-12-01.jpg"
+  },
+  {
+   "key": "VAN_TAMARE_ALEX_2026-12-01",
+   "name": "Alex Tj Tamare",
+   "age": "23",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 1,
+   "ts": 1796150050,
+   "photo": "photos/VAN_TAMARE_ALEX_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_BILLINGSLEY_MICHAEL_2026-12-01",
+   "name": "Michael Billingsley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery - Adult Knowing Presence of Child Less Than 16\u2026",
+   "more": 1,
+   "ts": 1796150049,
+   "photo": "photos/ALL_BILLINGSLEY_MICHAEL_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_JOHNSON_QUALESHA_2026-12-01",
+   "name": "Qualesha Johnson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug",
+   "more": 1,
+   "ts": 1796150048,
+   "photo": "photos/ALL_JOHNSON_QUALESHA_2026-12-01.jpg"
+  },
   {
    "key": "MAD_JUSTICE_NIKKI_2026-12-01",
    "name": "Nikki Lea Justice",
@@ -376,28 +420,6 @@
    "photo": "photos/VAN_LEWIS_MICHAEL_2026-11-30.jpg"
   },
   {
-   "key": "ALL_DIBBLE_DANYAL_2026-11-30",
-   "name": "Danyal Dibble",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 0,
-   "ts": 1796099650,
-   "photo": "photos/ALL_DIBBLE_DANYAL_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_COLLINS_RAYSHON_2026-11-30",
-   "name": "Rayshon Collins",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Prior Conviction",
-   "more": 1,
-   "ts": 1796099649,
-   "photo": "photos/ALL_COLLINS_RAYSHON_2026-11-30.jpg"
-  },
-  {
    "key": "MAD_ABEL_SARAH_2026-11-30",
    "name": "Sarah Jane Abel",
    "age": "46",
@@ -464,28 +486,6 @@
    "photo": "photos/VAN_KASMER_LUKUS_2026-11-30.jpg"
   },
   {
-   "key": "VAN_KRATZER_RANDALL_2026-11-30",
-   "name": "Randall Ray Kratzer",
-   "age": "41",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Correction- Sex Offender Registration Violation",
-   "more": 1,
-   "ts": 1796078050,
-   "photo": "photos/VAN_KRATZER_RANDALL_2026-11-30.jpg"
-  },
-  {
-   "key": "VAN_GREER_RONALD_2026-11-30",
-   "name": "Ronald Lewis Greer",
-   "age": "58",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1796078050,
-   "photo": "photos/VAN_GREER_RONALD_2026-11-30.jpg"
-  },
-  {
    "key": "MAD_WILSON_NATHANIEL_2026-11-30",
    "name": "Nathaniel James Wilson",
    "age": "23",
@@ -531,6 +531,50 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_COLLIER_EMON_2026-12-01",
+   "name": "Emon Tymalik Collier",
+   "age": "25",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796150051,
+   "photo": "photos/VAN_COLLIER_EMON_2026-12-01.jpg"
+  },
+  {
+   "key": "VAN_TAMARE_ALEX_2026-12-01",
+   "name": "Alex Tj Tamare",
+   "age": "23",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 1,
+   "ts": 1796150050,
+   "photo": "photos/VAN_TAMARE_ALEX_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_BILLINGSLEY_MICHAEL_2026-12-01",
+   "name": "Michael Billingsley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery - Adult Knowing Presence of Child Less Than 16\u2026",
+   "more": 1,
+   "ts": 1796150049,
+   "photo": "photos/ALL_BILLINGSLEY_MICHAEL_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_JOHNSON_QUALESHA_2026-12-01",
+   "name": "Qualesha Johnson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug",
+   "more": 1,
+   "ts": 1796150048,
+   "photo": "photos/ALL_JOHNSON_QUALESHA_2026-12-01.jpg"
+  },
   {
    "key": "MAD_JUSTICE_NIKKI_2026-12-01",
    "name": "Nikki Lea Justice",
@@ -2389,17 +2433,6 @@
    "more": 0,
    "ts": 1795891658,
    "photo": null
-  },
-  {
-   "key": "ALL_MARTINEZ_JOSEPH_2026-11-28",
-   "name": "Joseph Martinez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Residential Entry",
-   "more": 2,
-   "ts": 1795888028,
-   "photo": "photos/ALL_MARTINEZ_JOSEPH_2026-11-28.jpg"
   },
   {
    "key": "VAN_FULLER_DANIEL_2026-11-28",
