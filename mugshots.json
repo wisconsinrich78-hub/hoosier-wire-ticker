@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-01T09:34:31+00:00",
+ "updated": "2026-12-01T16:34:23+00:00",
  "items": [
+  {
+   "key": "POR_BUCKMAN_MAURICE_2026-11-30",
+   "name": "Maurice M L Buckman",
+   "age": "30",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1796142856,
+   "photo": "photos/POR_BUCKMAN_MAURICE_2026-11-30.jpg"
+  },
+  {
+   "key": "MAD_WARD_RACHEL_2026-12-01",
+   "name": "Rachel Elysa Ward",
+   "age": "32",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796142854,
+   "photo": "photos/MAD_WARD_RACHEL_2026-12-01.jpg"
+  },
+  {
+   "key": "POR_MANSON_ANTHONY_2026-11-30",
+   "name": "Anthony Eljuan Manson",
+   "age": "36",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 2,
+   "ts": 1796142854,
+   "photo": "photos/POR_MANSON_ANTHONY_2026-11-30.jpg"
+  },
+  {
+   "key": "POR_LORENZO_MARTIN_2026-11-30",
+   "name": "Martin Joseph Lorenzo",
+   "age": "60",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Murder",
+   "more": 3,
+   "ts": 1796142853,
+   "photo": "photos/POR_LORENZO_MARTIN_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_SHANNON_MICHAEL_2026-12-01",
+   "name": "Michael Shannon",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "False Identity Statement",
+   "more": 2,
+   "ts": 1796142852,
+   "photo": "photos/ALL_SHANNON_MICHAEL_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_KERSEY_JULIUS_2026-12-01",
+   "name": "Julius Kersey",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 1,
+   "ts": 1796142851,
+   "photo": "photos/ALL_KERSEY_JULIUS_2026-12-01.jpg"
+  },
+  {
+   "key": "POR_CRAGUE_LOGAN_2026-11-30",
+   "name": "Logan Andrew Crague",
+   "age": "25",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Resisting Law Enforcement Def. Uses a Vehicle.",
+   "more": 1,
+   "ts": 1796142850,
+   "photo": "photos/POR_CRAGUE_LOGAN_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_PORTEE_LASHAY_2026-12-01",
+   "name": "Lashay Portee",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation",
+   "more": 0,
+   "ts": 1796142850,
+   "photo": "photos/ALL_PORTEE_LASHAY_2026-12-01.jpg"
+  },
   {
    "key": "MAD_KRIDER_ELIJAH_2026-12-01",
    "name": "Elijah Abraham Krider",
@@ -343,39 +431,6 @@
    "photo": null
   },
   {
-   "key": "ALL_TROSCLAIR_RONALD_2026-11-30",
-   "name": "Ronald Trosclair",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Battery Committed with a Deadly Weapon",
-   "more": 0,
-   "ts": 1796088850,
-   "photo": "photos/ALL_TROSCLAIR_RONALD_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_MORENO_JOANN_2026-11-30",
-   "name": "Joann Moreno",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Theft All Other Larceny Value of Property at Least 750 and Less Than\u2026",
-   "more": 0,
-   "ts": 1796085249,
-   "photo": "photos/ALL_MORENO_JOANN_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_HOCHSTUHL_ADARYLL_2026-11-30",
-   "name": "Adaryll Hochstuhl",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Crim Reck Shooting Into an Inhabited Dwelling or Other Bldg or Place\u2026",
-   "more": 0,
-   "ts": 1796085248,
-   "photo": "photos/ALL_HOCHSTUHL_ADARYLL_2026-11-30.jpg"
-  },
-  {
    "key": "VAN_KASMER_LUKUS_2026-11-30",
    "name": "Lukus Andrew Kasmer",
    "age": "19",
@@ -473,64 +528,97 @@
    "more": 1,
    "ts": 1796063658,
    "photo": "photos/MAD_BRISKER_DONOVAN_2026-11-30.jpg"
-  },
-  {
-   "key": "POR_MONETTE_MELISSA_2026-11-29",
-   "name": "Melissa Rae Monette",
-   "age": "46",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Synthetic Urine : B : a",
-   "more": 1,
-   "ts": 1796063656,
-   "photo": "photos/POR_MONETTE_MELISSA_2026-11-29.jpg"
-  },
-  {
-   "key": "POR_MAUPIN_MICHAEL_2026-11-29",
-   "name": "Michael Joseph Maupin",
-   "age": "27",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Possession of Paraphernalia",
-   "more": 0,
-   "ts": 1796060064,
-   "photo": "photos/POR_MAUPIN_MICHAEL_2026-11-29.jpg"
-  },
-  {
-   "key": "MAD_STEPHENSON_JERRY_2026-11-30",
-   "name": "Jerry Duane Stephenson",
-   "age": "36",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Computer trespass",
-   "more": 1,
-   "ts": 1796056465,
-   "photo": "photos/MAD_STEPHENSON_JERRY_2026-11-30.jpg"
-  },
-  {
-   "key": "MAD_LONG_MICHAEL_2026-11-30",
-   "name": "Michael T Long",
-   "age": "61",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Court Commitment",
-   "more": 0,
-   "ts": 1796056463,
-   "photo": "photos/MAD_LONG_MICHAEL_2026-11-30.jpg"
-  },
-  {
-   "key": "MAD_LAWLER_BRITTANY_2026-11-30",
-   "name": "Brittany Reshae Lawler",
-   "age": "35",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for Other Jurisdiction - Jail Booking",
-   "more": 1,
-   "ts": 1796056462,
-   "photo": "photos/MAD_LAWLER_BRITTANY_2026-11-30.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_BUCKMAN_MAURICE_2026-11-30",
+   "name": "Maurice M L Buckman",
+   "age": "30",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1796142856,
+   "photo": "photos/POR_BUCKMAN_MAURICE_2026-11-30.jpg"
+  },
+  {
+   "key": "MAD_WARD_RACHEL_2026-12-01",
+   "name": "Rachel Elysa Ward",
+   "age": "32",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796142854,
+   "photo": "photos/MAD_WARD_RACHEL_2026-12-01.jpg"
+  },
+  {
+   "key": "POR_MANSON_ANTHONY_2026-11-30",
+   "name": "Anthony Eljuan Manson",
+   "age": "36",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 2,
+   "ts": 1796142854,
+   "photo": "photos/POR_MANSON_ANTHONY_2026-11-30.jpg"
+  },
+  {
+   "key": "POR_LORENZO_MARTIN_2026-11-30",
+   "name": "Martin Joseph Lorenzo",
+   "age": "60",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Murder",
+   "more": 3,
+   "ts": 1796142853,
+   "photo": "photos/POR_LORENZO_MARTIN_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_SHANNON_MICHAEL_2026-12-01",
+   "name": "Michael Shannon",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "False Identity Statement",
+   "more": 2,
+   "ts": 1796142852,
+   "photo": "photos/ALL_SHANNON_MICHAEL_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_KERSEY_JULIUS_2026-12-01",
+   "name": "Julius Kersey",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 1,
+   "ts": 1796142851,
+   "photo": "photos/ALL_KERSEY_JULIUS_2026-12-01.jpg"
+  },
+  {
+   "key": "POR_CRAGUE_LOGAN_2026-11-30",
+   "name": "Logan Andrew Crague",
+   "age": "25",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Resisting Law Enforcement Def. Uses a Vehicle.",
+   "more": 1,
+   "ts": 1796142850,
+   "photo": "photos/POR_CRAGUE_LOGAN_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_PORTEE_LASHAY_2026-12-01",
+   "name": "Lashay Portee",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation",
+   "more": 0,
+   "ts": 1796142850,
+   "photo": "photos/ALL_PORTEE_LASHAY_2026-12-01.jpg"
+  },
   {
    "key": "MAD_KRIDER_ELIJAH_2026-12-01",
    "name": "Elijah Abraham Krider",
@@ -2411,17 +2499,6 @@
    "more": 2,
    "ts": 1795884429,
    "photo": "photos/ALL_UEJIMA_SETH_2026-11-28.jpg"
-  },
-  {
-   "key": "MAD_EADS_WILLIAM_2026-11-28",
-   "name": "William Broderick Eads",
-   "age": "28",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle while intoxicated- endangerment",
-   "more": 0,
-   "ts": 1795859232,
-   "photo": null
   },
   {
    "key": "VAN_LIBOKMETO_ALINTON_2026-11-28",
