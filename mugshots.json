@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-01T06:34:22+00:00",
+ "updated": "2026-12-01T07:34:38+00:00",
  "items": [
+  {
+   "key": "VAN_BROWN_JOHNNIECE_2026-11-30",
+   "name": "John-Niece Nashawn Renee Brown",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1796110458,
+   "photo": "photos/VAN_BROWN_JOHNNIECE_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_MCCOWAN_VASCO_2026-12-01",
+   "name": "Vasco Mccowan",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 0,
+   "ts": 1796110455,
+   "photo": "photos/ALL_MCCOWAN_VASCO_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_HOLMES_CHARLES_2026-12-01",
+   "name": "Charles Holmes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 2,
+   "ts": 1796110454,
+   "photo": "photos/ALL_HOLMES_CHARLES_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_CHANDLER_STEVEN_2026-12-01",
+   "name": "Steven Chandler",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1796110453,
+   "photo": "photos/ALL_CHANDLER_STEVEN_2026-12-01.jpg"
+  },
   {
    "key": "MAD_WINFREY_PENNY_2026-12-01",
    "name": "Penny L Winfrey",
@@ -299,28 +343,6 @@
    "photo": "photos/ALL_HOCHSTUHL_ADARYLL_2026-11-30.jpg"
   },
   {
-   "key": "ALL_BROWN_DARIUS_2026-11-30",
-   "name": "Darius Brown",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
-   "more": 2,
-   "ts": 1796085247,
-   "photo": "photos/ALL_BROWN_DARIUS_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_BOLEN_ANGIE_2026-11-30",
-   "name": "Angie Bolen",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796085246,
-   "photo": "photos/ALL_BOLEN_ANGIE_2026-11-30.jpg"
-  },
-  {
    "key": "VAN_KASMER_LUKUS_2026-11-30",
    "name": "Lukus Andrew Kasmer",
    "age": "19",
@@ -330,17 +352,6 @@
    "more": 1,
    "ts": 1796081652,
    "photo": "photos/VAN_KASMER_LUKUS_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_HARBER_CHASE_2026-11-30",
-   "name": "Chase Harber",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Theft of a Firearm",
-   "more": 1,
-   "ts": 1796081650,
-   "photo": "photos/ALL_HARBER_CHASE_2026-11-30.jpg"
   },
   {
    "key": "VAN_KRATZER_RANDALL_2026-11-30",
@@ -464,17 +475,6 @@
    "photo": "photos/POR_MONETTE_MELISSA_2026-11-29.jpg"
   },
   {
-   "key": "VAN_BURRIS_JORDAN_2026-11-30",
-   "name": "Jordan Clark Burris",
-   "age": "30",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 0,
-   "ts": 1796063653,
-   "photo": "photos/VAN_BURRIS_JORDAN_2026-11-30.jpg"
-  },
-  {
    "key": "POR_MAUPIN_MICHAEL_2026-11-29",
    "name": "Michael Joseph Maupin",
    "age": "27",
@@ -531,6 +531,50 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_BROWN_JOHNNIECE_2026-11-30",
+   "name": "John-Niece Nashawn Renee Brown",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1796110458,
+   "photo": "photos/VAN_BROWN_JOHNNIECE_2026-11-30.jpg"
+  },
+  {
+   "key": "ALL_MCCOWAN_VASCO_2026-12-01",
+   "name": "Vasco Mccowan",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 0,
+   "ts": 1796110455,
+   "photo": "photos/ALL_MCCOWAN_VASCO_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_HOLMES_CHARLES_2026-12-01",
+   "name": "Charles Holmes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 2,
+   "ts": 1796110454,
+   "photo": "photos/ALL_HOLMES_CHARLES_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_CHANDLER_STEVEN_2026-12-01",
+   "name": "Steven Chandler",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1796110453,
+   "photo": "photos/ALL_CHANDLER_STEVEN_2026-12-01.jpg"
+  },
   {
    "key": "MAD_WINFREY_PENNY_2026-12-01",
    "name": "Penny L Winfrey",
@@ -2389,17 +2433,6 @@
    "more": 1,
    "ts": 1795852028,
    "photo": "photos/ALL_GRAY_LATASHA_2026-11-28.jpg"
-  },
-  {
-   "key": "VAN_JOHNSON_TRAVIS_2026-11-27",
-   "name": "Travis Devin Johnson",
-   "age": "38",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1795848434,
-   "photo": "photos/VAN_JOHNSON_TRAVIS_2026-11-27.jpg"
   },
   {
    "key": "VAN_TRIPLETT_MICHAEL_2026-11-27",
