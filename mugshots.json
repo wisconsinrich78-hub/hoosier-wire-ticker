@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-01T00:34:24+00:00",
+ "updated": "2026-12-01T01:34:27+00:00",
  "items": [
+  {
+   "key": "VAN_GIBSON_ERIYON_2026-11-30",
+   "name": "Eriyon Damon Gibson",
+   "age": "25",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796088851,
+   "photo": "photos/VAN_GIBSON_ERIYON_2026-11-30.jpg"
+  },
+  {
+   "key": "VAN_CARRIER_WILLIAM_2026-11-30",
+   "name": "William Gregory Carrier",
+   "age": "69",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1796088851,
+   "photo": null
+  },
+  {
+   "key": "ALL_TROSCLAIR_RONALD_2026-11-30",
+   "name": "Ronald Trosclair",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Battery Committed with a Deadly Weapon",
+   "more": 0,
+   "ts": 1796088850,
+   "photo": "photos/ALL_TROSCLAIR_RONALD_2026-11-30.jpg"
+  },
   {
    "key": "ALL_MORENO_JOANN_2026-11-30",
    "name": "Joann Moreno",
@@ -343,17 +376,6 @@
    "photo": "photos/ALL_GUINES_GIA_2026-11-30.jpg"
   },
   {
-   "key": "ALL_GARLAND_VANESSA_2026-11-30",
-   "name": "Vanessa Garland",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1796060056,
-   "photo": "photos/ALL_GARLAND_VANESSA_2026-11-30.jpg"
-  },
-  {
    "key": "MAD_STEPHENSON_JERRY_2026-11-30",
    "name": "Jerry Duane Stephenson",
    "age": "36",
@@ -486,17 +508,6 @@
    "photo": "photos/POR_GOODMAN_CASMIR_2026-11-29.jpg"
   },
   {
-   "key": "VAN_SMITH_TANEE_2026-11-29",
-   "name": "Tanee Diane Smith",
-   "age": "32",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Resisting Law Enforcement (A Misd)",
-   "more": 4,
-   "ts": 1796013252,
-   "photo": null
-  },
-  {
    "key": "POR_MILLER_SARA_2026-11-29",
    "name": "Sara Ann Miller",
    "age": "31",
@@ -506,17 +517,6 @@
    "more": 2,
    "ts": 1796009654,
    "photo": "photos/POR_MILLER_SARA_2026-11-29.jpg"
-  },
-  {
-   "key": "VAN_MARTIN_ROBERT_2026-11-29",
-   "name": "Robert Lee Martin",
-   "age": "66",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possess Paraphernalia",
-   "more": 1,
-   "ts": 1796009650,
-   "photo": "photos/VAN_MARTIN_ROBERT_2026-11-29.jpg"
   },
   {
    "key": "POR_GARZA_LUCIANO_2026-11-28",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_GIBSON_ERIYON_2026-11-30",
+   "name": "Eriyon Damon Gibson",
+   "age": "25",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796088851,
+   "photo": "photos/VAN_GIBSON_ERIYON_2026-11-30.jpg"
+  },
+  {
+   "key": "VAN_CARRIER_WILLIAM_2026-11-30",
+   "name": "William Gregory Carrier",
+   "age": "69",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1796088851,
+   "photo": null
+  },
+  {
+   "key": "ALL_TROSCLAIR_RONALD_2026-11-30",
+   "name": "Ronald Trosclair",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Battery Committed with a Deadly Weapon",
+   "more": 0,
+   "ts": 1796088850,
+   "photo": "photos/ALL_TROSCLAIR_RONALD_2026-11-30.jpg"
+  },
   {
    "key": "ALL_MORENO_JOANN_2026-11-30",
    "name": "Joann Moreno",
