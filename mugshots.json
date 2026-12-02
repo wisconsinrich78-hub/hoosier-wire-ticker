@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:34:27+00:00",
+ "updated": "2026-12-02T00:34:17+00:00",
  "items": [
   {
    "key": "POR_MYERS_MARK_2026-11-30",
@@ -2391,15 +2391,15 @@
    "photo": "photos/ALL_MURPHY_SHANNON_2026-11-29.jpg"
   },
   {
-   "key": "MAD_WILLEMSEN_JESSE_2026-11-28",
-   "name": "Jesse Willemsen",
-   "age": "23",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1795930491,
-   "photo": null
+   "key": "VAN_ELLIS_LESLIE_2026-11-28",
+   "name": "Leslie Franklin Ellis",
+   "age": "48",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Battery- Bodily Injury - Misdemeanor",
+   "more": 2,
+   "ts": 1795930471,
+   "photo": "photos/VAN_ELLIS_LESLIE_2026-11-28.jpg"
   },
   {
    "key": "VAN_MARTS_MARSHA_2026-11-28",
@@ -2411,17 +2411,6 @@
    "more": 0,
    "ts": 1795930471,
    "photo": "photos/VAN_MARTS_MARSHA_2026-11-28.jpg"
-  },
-  {
-   "key": "VAN_ELLIS_LESLIE_2026-11-28",
-   "name": "Leslie Franklin Ellis",
-   "age": "48",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Battery- Bodily Injury - Misdemeanor",
-   "more": 2,
-   "ts": 1795930471,
-   "photo": "photos/VAN_ELLIS_LESLIE_2026-11-28.jpg"
   },
   {
    "key": "ALL_PETTIE_TWYMON_2026-11-28",
@@ -2446,17 +2435,6 @@
    "photo": "photos/ALL_TOTTEN_ISAIAH_2026-11-28.jpg"
   },
   {
-   "key": "POR_CROSBY_BRANDON_2026-11-28",
-   "name": "Brandon Lee Crosby",
-   "age": "31",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1795926855,
-   "photo": "photos/POR_CROSBY_BRANDON_2026-11-28.jpg"
-  },
-  {
    "key": "ALL_HAIRSTON_ARCHIE_2026-11-28",
    "name": "Archie Hairston",
    "age": "",
@@ -2468,15 +2446,15 @@
    "photo": "photos/ALL_HAIRSTON_ARCHIE_2026-11-28.jpg"
   },
   {
-   "key": "VAN_GARNES_ANGELIQUE_2026-11-28",
-   "name": "Angelique Aaron Garnes",
-   "age": "37",
-   "county": "Vanderburgh County",
-   "region": "south",
+   "key": "POR_CROSBY_BRANDON_2026-11-28",
+   "name": "Brandon Lee Crosby",
+   "age": "31",
+   "county": "Porter County",
+   "region": "northwest",
    "charge": "Criminal Trespass",
    "more": 0,
-   "ts": 1795926854,
-   "photo": "photos/VAN_GARNES_ANGELIQUE_2026-11-28.jpg"
+   "ts": 1795926855,
+   "photo": "photos/POR_CROSBY_BRANDON_2026-11-28.jpg"
   },
   {
    "key": "ALL_MARTINEZLAZARO_PABLO_2026-11-28",
@@ -2488,6 +2466,17 @@
    "more": 2,
    "ts": 1795926854,
    "photo": "photos/ALL_MARTINEZLAZARO_PABLO_2026-11-28.jpg"
+  },
+  {
+   "key": "VAN_GARNES_ANGELIQUE_2026-11-28",
+   "name": "Angelique Aaron Garnes",
+   "age": "37",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1795926854,
+   "photo": "photos/VAN_GARNES_ANGELIQUE_2026-11-28.jpg"
   },
   {
    "key": "VAN_240375_UNKNOWN_2026-11-28",
@@ -2523,28 +2512,6 @@
    "photo": "photos/VAN_SOLIS_JUAN_2026-11-28.jpg"
   },
   {
-   "key": "ALL_MITCHELL_BRITTNEY_2026-11-28",
-   "name": "Brittney Mitchell",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Conversion",
-   "more": 2,
-   "ts": 1795916055,
-   "photo": "photos/ALL_MITCHELL_BRITTNEY_2026-11-28.jpg"
-  },
-  {
-   "key": "ALL_NICHOLS_LINDA_2026-11-28",
-   "name": "Linda Nichols",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 0,
-   "ts": 1795916054,
-   "photo": null
-  },
-  {
    "key": "VAN_ALDRIDGE_MORGAN_2026-11-28",
    "name": "Morgan Brittany Aldridge",
    "age": "30",
@@ -2554,17 +2521,6 @@
    "more": 0,
    "ts": 1795912463,
    "photo": "photos/VAN_ALDRIDGE_MORGAN_2026-11-28.jpg"
-  },
-  {
-   "key": "ALL_WILLIAMS_BENJAMIN_2026-11-28",
-   "name": "Benjamin Williams",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Parole Revocation",
-   "more": 0,
-   "ts": 1795912451,
-   "photo": "photos/ALL_WILLIAMS_BENJAMIN_2026-11-28.jpg"
   },
   {
    "key": "POR_RIGGINS_GARRY_2026-11-27",
