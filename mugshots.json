@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-02T17:34:37+00:00",
+ "updated": "2026-12-02T18:34:22+00:00",
  "items": [
+  {
+   "key": "POR_BODNAR_JOHN_2026-12-01",
+   "name": "John Charles Bodnar",
+   "age": "68",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Family Offense- Invasion of Privacy",
+   "more": 0,
+   "ts": 1796236450,
+   "photo": "photos/POR_BODNAR_JOHN_2026-12-01.jpg"
+  },
+  {
+   "key": "VAN_NORDBY_ASHLEY_2026-12-02",
+   "name": "Ashley Renee Nordby",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 0,
+   "ts": 1796236447,
+   "photo": "photos/VAN_NORDBY_ASHLEY_2026-12-02.jpg"
+  },
   {
    "key": "ALL_MCCORMICK_DUSTIN_2026-12-02",
    "name": "Dustin Mccormick",
@@ -464,17 +486,6 @@
    "photo": "photos/VAN_PETTY_STEVEN_2026-12-01.jpg"
   },
   {
-   "key": "VAN_BOSBY_DOROTHY_2026-12-01",
-   "name": "Dorothy Denee Bosby",
-   "age": "33",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possess Paraphernalia",
-   "more": 3,
-   "ts": 1796175252,
-   "photo": null
-  },
-  {
    "key": "POR_MYERS_MARK_2026-11-30",
    "name": "Mark Anthony Myers",
    "age": "60",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1796160850,
    "photo": "photos/POR_GAST_BRANDON_2026-11-30.jpg"
-  },
-  {
-   "key": "MAD_SCHULTE_DAVID_2026-12-01",
-   "name": "David Vernon Schulte",
-   "age": "41",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation of Probation - Jail Booking",
-   "more": 0,
-   "ts": 1796153661,
-   "photo": "photos/MAD_SCHULTE_DAVID_2026-12-01.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_BODNAR_JOHN_2026-12-01",
+   "name": "John Charles Bodnar",
+   "age": "68",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Family Offense- Invasion of Privacy",
+   "more": 0,
+   "ts": 1796236450,
+   "photo": "photos/POR_BODNAR_JOHN_2026-12-01.jpg"
+  },
+  {
+   "key": "VAN_NORDBY_ASHLEY_2026-12-02",
+   "name": "Ashley Renee Nordby",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 0,
+   "ts": 1796236447,
+   "photo": "photos/VAN_NORDBY_ASHLEY_2026-12-02.jpg"
+  },
   {
    "key": "ALL_MCCORMICK_DUSTIN_2026-12-02",
    "name": "Dustin Mccormick",
