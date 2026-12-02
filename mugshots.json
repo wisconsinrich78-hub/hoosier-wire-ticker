@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-02T22:34:30+00:00",
+ "updated": "2026-12-02T23:34:23+00:00",
  "items": [
+  {
+   "key": "MAD_GAAR_MITCHELL_2026-12-02",
+   "name": "Mitchell Walton Second Gaar",
+   "age": "41",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796254455,
+   "photo": "photos/MAD_GAAR_MITCHELL_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_BLAND_KAYA_2026-12-02",
+   "name": "Kaya Bland",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1796254448,
+   "photo": "photos/ALL_BLAND_KAYA_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_BROWN_SHAWNTE_2026-12-02",
+   "name": "Shawnte Brown",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Contempt of Court-Civil",
+   "more": 0,
+   "ts": 1796254448,
+   "photo": "photos/ALL_BROWN_SHAWNTE_2026-12-02.jpg"
+  },
   {
    "key": "MAD_GRAHAM_DEVON_2026-12-02",
    "name": "Devon Robert Graham",
@@ -365,28 +398,6 @@
    "photo": "photos/ALL_ORTEGA_BELINDA_2026-12-02.jpg"
   },
   {
-   "key": "ALL_HOLLON_TYLER_2026-12-02",
-   "name": "Tyler Hollon",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 1,
-   "ts": 1796200449,
-   "photo": "photos/ALL_HOLLON_TYLER_2026-12-02.jpg"
-  },
-  {
-   "key": "ALL_LIDSTER_ANTHONY_2026-12-02",
-   "name": "Anthony Lidster",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Strangulation Aggravated Injury",
-   "more": 2,
-   "ts": 1796196850,
-   "photo": "photos/ALL_LIDSTER_ANTHONY_2026-12-02.jpg"
-  },
-  {
    "key": "MAD_ZACHARY_KENNETH_2026-12-02",
    "name": "Kenneth Gene Zachary",
    "age": "54",
@@ -517,20 +528,42 @@
    "more": 2,
    "ts": 1796178851,
    "photo": null
-  },
-  {
-   "key": "VAN_GANDER_JENNIFER_2026-12-01",
-   "name": "Jennifer Lynn Gander",
-   "age": "44",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possession Schedule I, II, III, IV, V",
-   "more": 0,
-   "ts": 1796178851,
-   "photo": "photos/VAN_GANDER_JENNIFER_2026-12-01.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_GAAR_MITCHELL_2026-12-02",
+   "name": "Mitchell Walton Second Gaar",
+   "age": "41",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796254455,
+   "photo": "photos/MAD_GAAR_MITCHELL_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_BLAND_KAYA_2026-12-02",
+   "name": "Kaya Bland",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1796254448,
+   "photo": "photos/ALL_BLAND_KAYA_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_BROWN_SHAWNTE_2026-12-02",
+   "name": "Shawnte Brown",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Contempt of Court-Civil",
+   "more": 0,
+   "ts": 1796254448,
+   "photo": "photos/ALL_BROWN_SHAWNTE_2026-12-02.jpg"
+  },
   {
    "key": "MAD_GRAHAM_DEVON_2026-12-02",
    "name": "Devon Robert Graham",
@@ -2697,17 +2730,6 @@
    "more": 0,
    "ts": 1795998852,
    "photo": "photos/ALL_FERNANDEZ_JOHN_2026-11-29.jpg"
-  },
-  {
-   "key": "MAD_MARTIN_JACOB_2026-11-29",
-   "name": "Jacob Jay Martin",
-   "age": "45",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1795995256,
-   "photo": "photos/MAD_MARTIN_JACOB_2026-11-29.jpg"
   },
   {
    "key": "VAN_GREGORY_LASHONDA_2026-11-29",
