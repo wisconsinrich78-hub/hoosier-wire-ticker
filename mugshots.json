@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-02T01:34:26+00:00",
+ "updated": "2026-12-02T02:34:25+00:00",
  "items": [
+  {
+   "key": "VAN_MERIWEATHER_LINYEA_2026-12-01",
+   "name": "Linyea Jaquai Meriweather",
+   "age": "19",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 2,
+   "ts": 1796178851,
+   "photo": null
+  },
+  {
+   "key": "VAN_GANDER_JENNIFER_2026-12-01",
+   "name": "Jennifer Lynn Gander",
+   "age": "44",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possession Schedule I, II, III, IV, V",
+   "more": 0,
+   "ts": 1796178851,
+   "photo": "photos/VAN_GANDER_JENNIFER_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_MARTINEZMARTINEZ_JUAN_2026-12-01",
+   "name": "Juan Martinezmartinez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Unlicense Driver",
+   "more": 0,
+   "ts": 1796178850,
+   "photo": "photos/ALL_MARTINEZMARTINEZ_JUAN_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_WOLF_BRITTNEY_2026-12-01",
+   "name": "Brittney Wolf",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft Shoplifting Value of Property at Least 750 and Less Than 50K",
+   "more": 1,
+   "ts": 1796178849,
+   "photo": "photos/ALL_WOLF_BRITTNEY_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_HARRIS_TREY_2026-12-01",
+   "name": "Trey Harris",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement - Physical",
+   "more": 1,
+   "ts": 1796178848,
+   "photo": "photos/ALL_HARRIS_TREY_2026-12-01.jpg"
+  },
   {
    "key": "MAD_DAVIS_DAYTREON_2026-12-01",
    "name": "Daytreon Martaz Davis",
@@ -409,17 +464,6 @@
    "photo": "photos/POR_CRAGUE_LOGAN_2026-11-30.jpg"
   },
   {
-   "key": "ALL_PORTEE_LASHAY_2026-12-01",
-   "name": "Lashay Portee",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Intimidation",
-   "more": 0,
-   "ts": 1796142850,
-   "photo": "photos/ALL_PORTEE_LASHAY_2026-12-01.jpg"
-  },
-  {
    "key": "MAD_KRIDER_ELIJAH_2026-12-01",
    "name": "Elijah Abraham Krider",
    "age": "35",
@@ -453,39 +497,6 @@
    "photo": "photos/VAN_EVANS_DERECK_2026-12-01.jpg"
   },
   {
-   "key": "VAN_BROWN_JOHNNIECE_2026-11-30",
-   "name": "John-Niece Nashawn Renee Brown",
-   "age": "30",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1796110458,
-   "photo": "photos/VAN_BROWN_JOHNNIECE_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_MCCOWAN_VASCO_2026-12-01",
-   "name": "Vasco Mccowan",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Driving While Suspended - Prior",
-   "more": 0,
-   "ts": 1796110455,
-   "photo": "photos/ALL_MCCOWAN_VASCO_2026-12-01.jpg"
-  },
-  {
-   "key": "ALL_HOLMES_CHARLES_2026-12-01",
-   "name": "Charles Holmes",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 2,
-   "ts": 1796110454,
-   "photo": "photos/ALL_HOLMES_CHARLES_2026-12-01.jpg"
-  },
-  {
    "key": "MAD_WINFREY_PENNY_2026-12-01",
    "name": "Penny L Winfrey",
    "age": "61",
@@ -495,17 +506,6 @@
    "more": 0,
    "ts": 1796106856,
    "photo": null
-  },
-  {
-   "key": "VAN_WOOD_JEREMY_2026-11-30",
-   "name": "Jeremy Michael Wood",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 2,
-   "ts": 1796106851,
-   "photo": "photos/VAN_WOOD_JEREMY_2026-11-30.jpg"
   },
   {
    "key": "POR_HARRIS_AVA_2026-11-30",
@@ -531,6 +531,61 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_MERIWEATHER_LINYEA_2026-12-01",
+   "name": "Linyea Jaquai Meriweather",
+   "age": "19",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 2,
+   "ts": 1796178851,
+   "photo": null
+  },
+  {
+   "key": "VAN_GANDER_JENNIFER_2026-12-01",
+   "name": "Jennifer Lynn Gander",
+   "age": "44",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possession Schedule I, II, III, IV, V",
+   "more": 0,
+   "ts": 1796178851,
+   "photo": "photos/VAN_GANDER_JENNIFER_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_MARTINEZMARTINEZ_JUAN_2026-12-01",
+   "name": "Juan Martinezmartinez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Unlicense Driver",
+   "more": 0,
+   "ts": 1796178850,
+   "photo": "photos/ALL_MARTINEZMARTINEZ_JUAN_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_WOLF_BRITTNEY_2026-12-01",
+   "name": "Brittney Wolf",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft Shoplifting Value of Property at Least 750 and Less Than 50K",
+   "more": 1,
+   "ts": 1796178849,
+   "photo": "photos/ALL_WOLF_BRITTNEY_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_HARRIS_TREY_2026-12-01",
+   "name": "Trey Harris",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement - Physical",
+   "more": 1,
+   "ts": 1796178848,
+   "photo": "photos/ALL_HARRIS_TREY_2026-12-01.jpg"
+  },
   {
    "key": "MAD_DAVIS_DAYTREON_2026-12-01",
    "name": "Daytreon Martaz Davis",
