@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-02T09:34:24+00:00",
+ "updated": "2026-12-02T16:34:28+00:00",
  "items": [
+  {
+   "key": "MAD_WHITLEY_TROY_2026-12-02",
+   "name": "Troy Michael Whitley",
+   "age": "30",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Violation Community Corrections",
+   "more": 1,
+   "ts": 1796229263,
+   "photo": "photos/MAD_WHITLEY_TROY_2026-12-02.jpg"
+  },
+  {
+   "key": "MAD_SANFORD_GEORGE_2026-12-02",
+   "name": "George Lee Junior Sanford",
+   "age": "40",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Theft- all other larceny - value up to $750",
+   "more": 8,
+   "ts": 1796229262,
+   "photo": "photos/MAD_SANFORD_GEORGE_2026-12-02.jpg"
+  },
+  {
+   "key": "MAD_MEZICK_WILLIAM_2026-12-02",
+   "name": "William Howard Mezick",
+   "age": "53",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796229261,
+   "photo": "photos/MAD_MEZICK_WILLIAM_2026-12-02.jpg"
+  },
+  {
+   "key": "MAD_ISBELL_GAVIN_2026-12-02",
+   "name": "Gavin Tre-Chance Isbell",
+   "age": "32",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796229259,
+   "photo": "photos/MAD_ISBELL_GAVIN_2026-12-02.jpg"
+  },
+  {
+   "key": "MAD_JARRETT_JON_2026-12-02",
+   "name": "Jon David Jarrett",
+   "age": "58",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Failure To Appear - Jail Booking",
+   "more": 0,
+   "ts": 1796229259,
+   "photo": "photos/MAD_JARRETT_JON_2026-12-02.jpg"
+  },
+  {
+   "key": "POR_ZEHNER_DOUGLAS_2026-12-01",
+   "name": "Douglas Paul Zehner",
+   "age": "29",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Adult Knowing Presence of Child Less Than 16 Years\u2026",
+   "more": 2,
+   "ts": 1796229256,
+   "photo": "photos/POR_ZEHNER_DOUGLAS_2026-12-01.jpg"
+  },
+  {
+   "key": "VAN_HOLBERT_JESSICA_2026-12-02",
+   "name": "Jessica Raelynn Holbert",
+   "age": "19",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1796229252,
+   "photo": null
+  },
+  {
+   "key": "VAN_FULKERSON_ANTHONY_2026-12-02",
+   "name": "Anthony Joel Fulkerson",
+   "age": "50",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 0,
+   "ts": 1796229252,
+   "photo": "photos/VAN_FULKERSON_ANTHONY_2026-12-02.jpg"
+  },
+  {
+   "key": "VAN_ERHARD_ROMAN_2026-12-02",
+   "name": "Roman George Erhard",
+   "age": "57",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Methamphetamine",
+   "more": 4,
+   "ts": 1796229252,
+   "photo": "photos/VAN_ERHARD_ROMAN_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_HANDSCHY_BREANNA_2026-12-02",
+   "name": "Breanna Handschy",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1796229247,
+   "photo": "photos/ALL_HANDSCHY_BREANNA_2026-12-02.jpg"
+  },
   {
    "key": "VAN_DEJOURNETT_JAKAYLA_2026-12-02",
    "name": "Jakayla Tonya Dejournett",
@@ -332,17 +442,6 @@
    "photo": "photos/ALL_WOLF_BRITTNEY_2026-12-01.jpg"
   },
   {
-   "key": "ALL_HARRIS_TREY_2026-12-01",
-   "name": "Trey Harris",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement - Physical",
-   "more": 1,
-   "ts": 1796178848,
-   "photo": "photos/ALL_HARRIS_TREY_2026-12-01.jpg"
-  },
-  {
    "key": "MAD_DAVIS_DAYTREON_2026-12-01",
    "name": "Daytreon Martaz Davis",
    "age": "29",
@@ -372,17 +471,6 @@
    "region": "south",
    "charge": "Controlled Substance- Possess Paraphernalia",
    "more": 3,
-   "ts": 1796175252,
-   "photo": null
-  },
-  {
-   "key": "VAN_PAGE_BRANDON_2026-12-01",
-   "name": "Brandon Lee Page",
-   "age": "41",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/",
-   "more": 1,
    "ts": 1796175252,
    "photo": null
   },
@@ -420,28 +508,6 @@
    "photo": "photos/POR_RAUNER_KACEY_2026-11-30.jpg"
   },
   {
-   "key": "VAN_FUSSNER_TRACY_2026-12-01",
-   "name": "Tracy Allen Fussner",
-   "age": "54",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Parole Violation",
-   "more": 0,
-   "ts": 1796164452,
-   "photo": null
-  },
-  {
-   "key": "VAN_MORRIS_ANTONIO_2026-12-01",
-   "name": "Antonio Will Morris",
-   "age": "50",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1796164452,
-   "photo": "photos/VAN_MORRIS_ANTONIO_2026-12-01.jpg"
-  },
-  {
    "key": "POR_GAST_BRANDON_2026-11-30",
    "name": "Brandon David Gast",
    "age": "38",
@@ -462,75 +528,119 @@
    "more": 0,
    "ts": 1796153661,
    "photo": "photos/MAD_SCHULTE_DAVID_2026-12-01.jpg"
+  }
+ ],
+ "all_items": [
+  {
+   "key": "MAD_WHITLEY_TROY_2026-12-02",
+   "name": "Troy Michael Whitley",
+   "age": "30",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Violation Community Corrections",
+   "more": 1,
+   "ts": 1796229263,
+   "photo": "photos/MAD_WHITLEY_TROY_2026-12-02.jpg"
   },
   {
-   "key": "MAD_JUSTICE_NIKKI_2026-12-01",
-   "name": "Nikki Lea Justice",
-   "age": "48",
+   "key": "MAD_SANFORD_GEORGE_2026-12-02",
+   "name": "George Lee Junior Sanford",
+   "age": "40",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Theft- all other larceny - value up to $750",
+   "more": 8,
+   "ts": 1796229262,
+   "photo": "photos/MAD_SANFORD_GEORGE_2026-12-02.jpg"
+  },
+  {
+   "key": "MAD_MEZICK_WILLIAM_2026-12-02",
+   "name": "William Howard Mezick",
+   "age": "53",
    "county": "Madison County",
    "region": "central",
    "charge": "",
    "more": 0,
-   "ts": 1796146449,
-   "photo": "photos/MAD_JUSTICE_NIKKI_2026-12-01.jpg"
+   "ts": 1796229261,
+   "photo": "photos/MAD_MEZICK_WILLIAM_2026-12-02.jpg"
   },
   {
-   "key": "POR_BUCKMAN_MAURICE_2026-11-30",
-   "name": "Maurice M L Buckman",
-   "age": "30",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1796142856,
-   "photo": "photos/POR_BUCKMAN_MAURICE_2026-11-30.jpg"
-  },
-  {
-   "key": "MAD_WARD_RACHEL_2026-12-01",
-   "name": "Rachel Elysa Ward",
+   "key": "MAD_ISBELL_GAVIN_2026-12-02",
+   "name": "Gavin Tre-Chance Isbell",
    "age": "32",
    "county": "Madison County",
    "region": "central",
    "charge": "",
    "more": 0,
-   "ts": 1796142854,
-   "photo": "photos/MAD_WARD_RACHEL_2026-12-01.jpg"
+   "ts": 1796229259,
+   "photo": "photos/MAD_ISBELL_GAVIN_2026-12-02.jpg"
   },
   {
-   "key": "POR_MANSON_ANTHONY_2026-11-30",
-   "name": "Anthony Eljuan Manson",
-   "age": "36",
+   "key": "MAD_JARRETT_JON_2026-12-02",
+   "name": "Jon David Jarrett",
+   "age": "58",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Failure To Appear - Jail Booking",
+   "more": 0,
+   "ts": 1796229259,
+   "photo": "photos/MAD_JARRETT_JON_2026-12-02.jpg"
+  },
+  {
+   "key": "POR_ZEHNER_DOUGLAS_2026-12-01",
+   "name": "Douglas Paul Zehner",
+   "age": "29",
    "county": "Porter County",
    "region": "northwest",
-   "charge": "Failure to Appear",
+   "charge": "Domestic Battery-Adult Knowing Presence of Child Less Than 16 Years\u2026",
    "more": 2,
-   "ts": 1796142854,
-   "photo": "photos/POR_MANSON_ANTHONY_2026-11-30.jpg"
+   "ts": 1796229256,
+   "photo": "photos/POR_ZEHNER_DOUGLAS_2026-12-01.jpg"
   },
   {
-   "key": "POR_LORENZO_MARTIN_2026-11-30",
-   "name": "Martin Joseph Lorenzo",
-   "age": "60",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Murder",
-   "more": 3,
-   "ts": 1796142853,
-   "photo": "photos/POR_LORENZO_MARTIN_2026-11-30.jpg"
+   "key": "VAN_HOLBERT_JESSICA_2026-12-02",
+   "name": "Jessica Raelynn Holbert",
+   "age": "19",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1796229252,
+   "photo": null
   },
   {
-   "key": "POR_CRAGUE_LOGAN_2026-11-30",
-   "name": "Logan Andrew Crague",
-   "age": "25",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Resisting Law Enforcement Def. Uses a Vehicle.",
-   "more": 1,
-   "ts": 1796142850,
-   "photo": "photos/POR_CRAGUE_LOGAN_2026-11-30.jpg"
-  }
- ],
- "all_items": [
+   "key": "VAN_FULKERSON_ANTHONY_2026-12-02",
+   "name": "Anthony Joel Fulkerson",
+   "age": "50",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 0,
+   "ts": 1796229252,
+   "photo": "photos/VAN_FULKERSON_ANTHONY_2026-12-02.jpg"
+  },
+  {
+   "key": "VAN_ERHARD_ROMAN_2026-12-02",
+   "name": "Roman George Erhard",
+   "age": "57",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Methamphetamine",
+   "more": 4,
+   "ts": 1796229252,
+   "photo": "photos/VAN_ERHARD_ROMAN_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_HANDSCHY_BREANNA_2026-12-02",
+   "name": "Breanna Handschy",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1796229247,
+   "photo": "photos/ALL_HANDSCHY_BREANNA_2026-12-02.jpg"
+  },
   {
    "key": "VAN_DEJOURNETT_JAKAYLA_2026-12-02",
    "name": "Jakayla Tonya Dejournett",
@@ -2512,28 +2622,6 @@
    "photo": "photos/ALL_WILLIAMS_DERRICK_2026-11-29.jpg"
   },
   {
-   "key": "MAD_FREELAND_BRANDON_2026-11-29",
-   "name": "Brandon Michael Freeland",
-   "age": "36",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Domestic battery-moderate bodily injury",
-   "more": 1,
-   "ts": 1795970066,
-   "photo": "photos/MAD_FREELAND_BRANDON_2026-11-29.jpg"
-  },
-  {
-   "key": "MAD_CHEATHAM_MICHAEL_2026-11-29",
-   "name": "Michael G Cheatham",
-   "age": "44",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Domestic battery (A/M) Simple",
-   "more": 1,
-   "ts": 1795970065,
-   "photo": "photos/MAD_CHEATHAM_MICHAEL_2026-11-29.jpg"
-  },
-  {
    "key": "VAN_WELLS_DAMYAS_2026-11-29",
    "name": "Damyas Rasheed Wells",
    "age": "22",
@@ -2545,17 +2633,6 @@
    "photo": "photos/VAN_WELLS_DAMYAS_2026-11-29.jpg"
   },
   {
-   "key": "VAN_FLAX_DAVID_2026-11-29",
-   "name": "David M Flax",
-   "age": "34",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Writ of Attachment",
-   "more": 3,
-   "ts": 1795970061,
-   "photo": "photos/VAN_FLAX_DAVID_2026-11-29.jpg"
-  },
-  {
    "key": "ALL_NELSON_WESLEY_2026-11-29",
    "name": "Wesley Nelson",
    "age": "",
@@ -2565,17 +2642,6 @@
    "more": 1,
    "ts": 1795970052,
    "photo": "photos/ALL_NELSON_WESLEY_2026-11-29.jpg"
-  },
-  {
-   "key": "ALL_TARVIN_DYLAN_2026-11-29",
-   "name": "Dylan Tarvin",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1795970051,
-   "photo": "photos/ALL_TARVIN_DYLAN_2026-11-29.jpg"
   },
   {
    "key": "ALL_BOLLHEIMER_DANNASIA_2026-11-29",
@@ -2600,17 +2666,6 @@
    "photo": "photos/ALL_REINA_DONALD_2026-11-29.jpg"
   },
   {
-   "key": "ALL_GLADDEN_TRENYAH_2026-11-29",
-   "name": "Trenyah Gladden",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1795970049,
-   "photo": "photos/ALL_GLADDEN_TRENYAH_2026-11-29.jpg"
-  },
-  {
    "key": "ALL_FREELAND_TYLER_2026-11-29",
    "name": "Tyler Freeland",
    "age": "",
@@ -2620,6 +2675,17 @@
    "more": 2,
    "ts": 1795970049,
    "photo": null
+  },
+  {
+   "key": "ALL_GLADDEN_TRENYAH_2026-11-29",
+   "name": "Trenyah Gladden",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1795970049,
+   "photo": "photos/ALL_GLADDEN_TRENYAH_2026-11-29.jpg"
   },
   {
    "key": "ALL_GILHERNANDEZ_ETHAN_2026-11-29",
