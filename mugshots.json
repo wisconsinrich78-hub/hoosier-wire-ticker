@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-02T05:34:25+00:00",
+ "updated": "2026-12-02T06:34:25+00:00",
  "items": [
+  {
+   "key": "MAD_ZACHARY_KENNETH_2026-12-02",
+   "name": "Kenneth Gene Zachary",
+   "age": "54",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796193261,
+   "photo": "photos/MAD_ZACHARY_KENNETH_2026-12-02.jpg"
+  },
+  {
+   "key": "MAD_SIMS_JERRY_2026-12-02",
+   "name": "Jerry Eugene Sims",
+   "age": "63",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operating a vehicle with BAC .08 to .15",
+   "more": 0,
+   "ts": 1796193260,
+   "photo": "photos/MAD_SIMS_JERRY_2026-12-02.jpg"
+  },
+  {
+   "key": "VAN_PENDLETON_JALEN_2026-12-01",
+   "name": "Jalen Devon Pendleton",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Moderate Bodily Injury",
+   "more": 3,
+   "ts": 1796193252,
+   "photo": "photos/VAN_PENDLETON_JALEN_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_GONCE_CHRISTOPHER_2026-12-02",
+   "name": "Christopher Gonce",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Paraphernalia",
+   "more": 2,
+   "ts": 1796193250,
+   "photo": "photos/ALL_GONCE_CHRISTOPHER_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_NELSON_CHANCELLOR_2026-12-02",
+   "name": "Chancellor Nelson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 0,
+   "ts": 1796193249,
+   "photo": "photos/ALL_NELSON_CHANCELLOR_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_SANDERS_TONY_2026-12-02",
+   "name": "Tony Sanders",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796193248,
+   "photo": "photos/ALL_SANDERS_TONY_2026-12-02.jpg"
+  },
   {
    "key": "VAN_CROW_MICHAEL_2026-12-01",
    "name": "Michael Scott Crow",
@@ -387,17 +453,6 @@
    "photo": "photos/ALL_BARNES_SEMAJ_2026-12-01.jpg"
   },
   {
-   "key": "ALL_MILLAGE_JEREMY_2026-12-01",
-   "name": "Jeremy Millage",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Theft All Other Larceny Prior Unrelated Conviction Theft or Conversion",
-   "more": 2,
-   "ts": 1796157246,
-   "photo": "photos/ALL_MILLAGE_JEREMY_2026-12-01.jpg"
-  },
-  {
    "key": "MAD_SCHULTE_DAVID_2026-12-01",
    "name": "David Vernon Schulte",
    "age": "41",
@@ -407,39 +462,6 @@
    "more": 0,
    "ts": 1796153661,
    "photo": "photos/MAD_SCHULTE_DAVID_2026-12-01.jpg"
-  },
-  {
-   "key": "VAN_CALDER_DAVID_2026-12-01",
-   "name": "David Maurice Calder",
-   "age": "59",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796153652,
-   "photo": "photos/VAN_CALDER_DAVID_2026-12-01.jpg"
-  },
-  {
-   "key": "ALL_SUDDERTH_AMANDA_2026-12-01",
-   "name": "Amanda Sudderth",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796153650,
-   "photo": "photos/ALL_SUDDERTH_AMANDA_2026-12-01.jpg"
-  },
-  {
-   "key": "ALL_BILLINGSLEY_MICHAEL_2026-12-01",
-   "name": "Michael Billingsley",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery - Adult Knowing Presence of Child Less Than 16\u2026",
-   "more": 1,
-   "ts": 1796150049,
-   "photo": "photos/ALL_BILLINGSLEY_MICHAEL_2026-12-01.jpg"
   },
   {
    "key": "MAD_JUSTICE_NIKKI_2026-12-01",
@@ -506,31 +528,75 @@
    "more": 1,
    "ts": 1796142850,
    "photo": "photos/POR_CRAGUE_LOGAN_2026-11-30.jpg"
-  },
+  }
+ ],
+ "all_items": [
   {
-   "key": "MAD_KRIDER_ELIJAH_2026-12-01",
-   "name": "Elijah Abraham Krider",
-   "age": "35",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operator Never Licensed",
-   "more": 1,
-   "ts": 1796117660,
-   "photo": "photos/MAD_KRIDER_ELIJAH_2026-12-01.jpg"
-  },
-  {
-   "key": "MAD_WINFREY_PENNY_2026-12-01",
-   "name": "Penny L Winfrey",
-   "age": "61",
+   "key": "MAD_ZACHARY_KENNETH_2026-12-02",
+   "name": "Kenneth Gene Zachary",
+   "age": "54",
    "county": "Madison County",
    "region": "central",
    "charge": "",
    "more": 0,
-   "ts": 1796106856,
-   "photo": null
-  }
- ],
- "all_items": [
+   "ts": 1796193261,
+   "photo": "photos/MAD_ZACHARY_KENNETH_2026-12-02.jpg"
+  },
+  {
+   "key": "MAD_SIMS_JERRY_2026-12-02",
+   "name": "Jerry Eugene Sims",
+   "age": "63",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operating a vehicle with BAC .08 to .15",
+   "more": 0,
+   "ts": 1796193260,
+   "photo": "photos/MAD_SIMS_JERRY_2026-12-02.jpg"
+  },
+  {
+   "key": "VAN_PENDLETON_JALEN_2026-12-01",
+   "name": "Jalen Devon Pendleton",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Moderate Bodily Injury",
+   "more": 3,
+   "ts": 1796193252,
+   "photo": "photos/VAN_PENDLETON_JALEN_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_GONCE_CHRISTOPHER_2026-12-02",
+   "name": "Christopher Gonce",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Paraphernalia",
+   "more": 2,
+   "ts": 1796193250,
+   "photo": "photos/ALL_GONCE_CHRISTOPHER_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_NELSON_CHANCELLOR_2026-12-02",
+   "name": "Chancellor Nelson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 0,
+   "ts": 1796193249,
+   "photo": "photos/ALL_NELSON_CHANCELLOR_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_SANDERS_TONY_2026-12-02",
+   "name": "Tony Sanders",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796193248,
+   "photo": "photos/ALL_SANDERS_TONY_2026-12-02.jpg"
+  },
   {
    "key": "VAN_CROW_MICHAEL_2026-12-01",
    "name": "Michael Scott Crow",
@@ -2598,28 +2664,6 @@
    "more": 1,
    "ts": 1795934055,
    "photo": "photos/VAN_MALCOLM_BRANDON_2026-11-28.jpg"
-  },
-  {
-   "key": "VAN_MANGOLD_JERRY_2026-11-28",
-   "name": "Jerry Lee Mangold",
-   "age": "46",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1795934055,
-   "photo": "photos/VAN_MANGOLD_JERRY_2026-11-28.jpg"
-  },
-  {
-   "key": "VAN_SMITH_ALEXANDRIA_2026-11-28",
-   "name": "Alexandria Lavonne Smith",
-   "age": "31",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1795934055,
-   "photo": "photos/VAN_SMITH_ALEXANDRIA_2026-11-28.jpg"
   },
   {
    "key": "ALL_MURPHY_SHANNON_2026-11-29",
