@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-02T04:34:23+00:00",
+ "updated": "2026-12-02T05:34:25+00:00",
  "items": [
+  {
+   "key": "VAN_CROW_MICHAEL_2026-12-01",
+   "name": "Michael Scott Crow",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1796189649,
+   "photo": null
+  },
+  {
+   "key": "ALL_FRESHLEY_KYASIA_2026-12-01",
+   "name": "Kyasia Freshley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possess Marijuana/Hashish",
+   "more": 0,
+   "ts": 1796189647,
+   "photo": "photos/ALL_FRESHLEY_KYASIA_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_BEAVERS_CAMBREN_2026-12-02",
+   "name": "Cambren Beavers",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 2,
+   "ts": 1796189646,
+   "photo": "photos/ALL_BEAVERS_CAMBREN_2026-12-02.jpg"
+  },
   {
    "key": "MAD_PHILPOT_ANGELA_2026-12-01",
    "name": "Angela Marie Philpot",
@@ -387,17 +420,6 @@
    "photo": "photos/VAN_CALDER_DAVID_2026-12-01.jpg"
   },
   {
-   "key": "VAN_MARTINEZ_ANTHONY_2026-12-01",
-   "name": "Anthony Joseph Guzman Martinez",
-   "age": "25",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Omvwi-O R V- Operate / Influence Liquor/Drugs [Bm]",
-   "more": 0,
-   "ts": 1796153652,
-   "photo": "photos/VAN_MARTINEZ_ANTHONY_2026-12-01.jpg"
-  },
-  {
    "key": "ALL_SUDDERTH_AMANDA_2026-12-01",
    "name": "Amanda Sudderth",
    "age": "",
@@ -418,17 +440,6 @@
    "more": 1,
    "ts": 1796150049,
    "photo": "photos/ALL_BILLINGSLEY_MICHAEL_2026-12-01.jpg"
-  },
-  {
-   "key": "ALL_JOHNSON_QUALESHA_2026-12-01",
-   "name": "Qualesha Johnson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Cocaine or Narcotic Drug",
-   "more": 1,
-   "ts": 1796150048,
-   "photo": "photos/ALL_JOHNSON_QUALESHA_2026-12-01.jpg"
   },
   {
    "key": "MAD_JUSTICE_NIKKI_2026-12-01",
@@ -486,17 +497,6 @@
    "photo": "photos/POR_LORENZO_MARTIN_2026-11-30.jpg"
   },
   {
-   "key": "ALL_SHANNON_MICHAEL_2026-12-01",
-   "name": "Michael Shannon",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "False Identity Statement",
-   "more": 2,
-   "ts": 1796142852,
-   "photo": "photos/ALL_SHANNON_MICHAEL_2026-12-01.jpg"
-  },
-  {
    "key": "POR_CRAGUE_LOGAN_2026-11-30",
    "name": "Logan Andrew Crague",
    "age": "25",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_CROW_MICHAEL_2026-12-01",
+   "name": "Michael Scott Crow",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1796189649,
+   "photo": null
+  },
+  {
+   "key": "ALL_FRESHLEY_KYASIA_2026-12-01",
+   "name": "Kyasia Freshley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possess Marijuana/Hashish",
+   "more": 0,
+   "ts": 1796189647,
+   "photo": "photos/ALL_FRESHLEY_KYASIA_2026-12-01.jpg"
+  },
+  {
+   "key": "ALL_BEAVERS_CAMBREN_2026-12-02",
+   "name": "Cambren Beavers",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 2,
+   "ts": 1796189646,
+   "photo": "photos/ALL_BEAVERS_CAMBREN_2026-12-02.jpg"
+  },
   {
    "key": "MAD_PHILPOT_ANGELA_2026-12-01",
    "name": "Angela Marie Philpot",
