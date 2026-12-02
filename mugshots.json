@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-02T20:34:22+00:00",
+ "updated": "2026-12-02T21:34:22+00:00",
  "items": [
+  {
+   "key": "ALL_CUSICK_AUSTIN_2026-12-02",
+   "name": "Austin Cusick",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1796247246,
+   "photo": "photos/ALL_CUSICK_AUSTIN_2026-12-02.jpg"
+  },
   {
    "key": "POR_GONZALEZ_RICARDO_2026-12-01",
    "name": "Ricardo Gonzalez",
@@ -398,17 +409,6 @@
    "photo": "photos/ALL_NELSON_CHANCELLOR_2026-12-02.jpg"
   },
   {
-   "key": "ALL_SANDERS_TONY_2026-12-02",
-   "name": "Tony Sanders",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796193248,
-   "photo": "photos/ALL_SANDERS_TONY_2026-12-02.jpg"
-  },
-  {
    "key": "VAN_CROW_MICHAEL_2026-12-01",
    "name": "Michael Scott Crow",
    "age": "43",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_CUSICK_AUSTIN_2026-12-02",
+   "name": "Austin Cusick",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1796247246,
+   "photo": "photos/ALL_CUSICK_AUSTIN_2026-12-02.jpg"
+  },
   {
    "key": "POR_GONZALEZ_RICARDO_2026-12-01",
    "name": "Ricardo Gonzalez",
@@ -2675,17 +2686,6 @@
    "more": 0,
    "ts": 1795991647,
    "photo": null
-  },
-  {
-   "key": "MAD_PLOUGHMAN_CURTIS_2026-11-29",
-   "name": "Curtis Thomas Ploughman",
-   "age": "49",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation of Probation - Jail Booking",
-   "more": 0,
-   "ts": 1795988057,
-   "photo": "photos/MAD_PLOUGHMAN_CURTIS_2026-11-29.jpg"
   },
   {
    "key": "ALL_SIN_YA_2026-11-29",
