@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-02T02:34:25+00:00",
+ "updated": "2026-12-02T03:34:21+00:00",
  "items": [
+  {
+   "key": "MAD_WILLIAMS_PAULDANIEL_2026-12-01",
+   "name": "Paul-Daniel David Williams",
+   "age": "26",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796182456,
+   "photo": "photos/MAD_WILLIAMS_PAULDANIEL_2026-12-01.jpg"
+  },
+  {
+   "key": "VAN_JACKSON_ROBERT_2026-12-01",
+   "name": "Robert John Jackson",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Dealing Cocaine or Narcotic Drug",
+   "more": 2,
+   "ts": 1796182448,
+   "photo": "photos/VAN_JACKSON_ROBERT_2026-12-01.jpg"
+  },
+  {
+   "key": "VAN_CARTER_BROOKE_2026-12-01",
+   "name": "Brooke Nicole Carter",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Cocaine or Narcotic Drug",
+   "more": 0,
+   "ts": 1796182448,
+   "photo": null
+  },
   {
    "key": "VAN_MERIWEATHER_LINYEA_2026-12-01",
    "name": "Linyea Jaquai Meriweather",
@@ -475,28 +508,6 @@
    "photo": "photos/MAD_KRIDER_ELIJAH_2026-12-01.jpg"
   },
   {
-   "key": "VAN_GILBERT_ZACKARY_2026-12-01",
-   "name": "Zackary Michael Gilbert",
-   "age": "33",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Parole Violation",
-   "more": 0,
-   "ts": 1796117650,
-   "photo": null
-  },
-  {
-   "key": "VAN_EVANS_DERECK_2026-12-01",
-   "name": "Dereck Allan Evans",
-   "age": "40",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Traffic-Driving W/Lic Susp Prior Inf [Am]",
-   "more": 1,
-   "ts": 1796117650,
-   "photo": "photos/VAN_EVANS_DERECK_2026-12-01.jpg"
-  },
-  {
    "key": "MAD_WINFREY_PENNY_2026-12-01",
    "name": "Penny L Winfrey",
    "age": "61",
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1796103249,
    "photo": "photos/POR_HARRIS_AVA_2026-11-30.jpg"
-  },
-  {
-   "key": "MAD_SMALL_CHRISTOPHER_2026-11-30",
-   "name": "Christopher James Small",
-   "age": "37",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession paraphernalia",
-   "more": 1,
-   "ts": 1796099660,
-   "photo": "photos/MAD_SMALL_CHRISTOPHER_2026-11-30.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_WILLIAMS_PAULDANIEL_2026-12-01",
+   "name": "Paul-Daniel David Williams",
+   "age": "26",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796182456,
+   "photo": "photos/MAD_WILLIAMS_PAULDANIEL_2026-12-01.jpg"
+  },
+  {
+   "key": "VAN_JACKSON_ROBERT_2026-12-01",
+   "name": "Robert John Jackson",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Dealing Cocaine or Narcotic Drug",
+   "more": 2,
+   "ts": 1796182448,
+   "photo": "photos/VAN_JACKSON_ROBERT_2026-12-01.jpg"
+  },
+  {
+   "key": "VAN_CARTER_BROOKE_2026-12-01",
+   "name": "Brooke Nicole Carter",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Cocaine or Narcotic Drug",
+   "more": 0,
+   "ts": 1796182448,
+   "photo": null
+  },
   {
    "key": "VAN_MERIWEATHER_LINYEA_2026-12-01",
    "name": "Linyea Jaquai Meriweather",
