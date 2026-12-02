@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-02T06:50:21+00:00",
+ "updated": "2026-12-02T07:34:26+00:00",
  "items": [
+  {
+   "key": "ALL_LIDSTER_ANTHONY_2026-12-02",
+   "name": "Anthony Lidster",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Strangulation Aggravated Injury",
+   "more": 2,
+   "ts": 1796196850,
+   "photo": "photos/ALL_LIDSTER_ANTHONY_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_HECKMAN_ASHLEY_2026-12-02",
+   "name": "Ashley Heckman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Institutional Criminal Mischief - Structure for Religious Worship",
+   "more": 0,
+   "ts": 1796196849,
+   "photo": "photos/ALL_HECKMAN_ASHLEY_2026-12-02.jpg"
+  },
   {
    "key": "MAD_ZACHARY_KENNETH_2026-12-02",
    "name": "Kenneth Gene Zachary",
@@ -398,17 +420,6 @@
    "photo": "photos/ALL_GOVAN_TRESSA_2026-12-01.jpg"
   },
   {
-   "key": "ALL_BOOKER_JUSTIN_2026-12-01",
-   "name": "Justin Booker",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated > .08% and < .15%",
-   "more": 0,
-   "ts": 1796164449,
-   "photo": "photos/ALL_BOOKER_JUSTIN_2026-12-01.jpg"
-  },
-  {
    "key": "POR_GAST_BRANDON_2026-11-30",
    "name": "Brandon David Gast",
    "age": "38",
@@ -440,17 +451,6 @@
    "more": 0,
    "ts": 1796160847,
    "photo": null
-  },
-  {
-   "key": "ALL_BARNES_SEMAJ_2026-12-01",
-   "name": "Semaj Barnes",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1796160846,
-   "photo": "photos/ALL_BARNES_SEMAJ_2026-12-01.jpg"
   },
   {
    "key": "MAD_SCHULTE_DAVID_2026-12-01",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_LIDSTER_ANTHONY_2026-12-02",
+   "name": "Anthony Lidster",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Strangulation Aggravated Injury",
+   "more": 2,
+   "ts": 1796196850,
+   "photo": "photos/ALL_LIDSTER_ANTHONY_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_HECKMAN_ASHLEY_2026-12-02",
+   "name": "Ashley Heckman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Institutional Criminal Mischief - Structure for Religious Worship",
+   "more": 0,
+   "ts": 1796196849,
+   "photo": "photos/ALL_HECKMAN_ASHLEY_2026-12-02.jpg"
+  },
   {
    "key": "MAD_ZACHARY_KENNETH_2026-12-02",
    "name": "Kenneth Gene Zachary",
@@ -2620,17 +2642,6 @@
    "more": 2,
    "ts": 1795937659,
    "photo": null
-  },
-  {
-   "key": "VAN_MCGILLICUDDY_DAVID_2026-11-29",
-   "name": "David Allen Mcgillicuddy",
-   "age": "43",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Parole Violation",
-   "more": 0,
-   "ts": 1795937659,
-   "photo": "photos/VAN_MCGILLICUDDY_DAVID_2026-11-29.jpg"
   },
   {
    "key": "ALL_KELLEY_ALEXANDER_2026-11-29",
