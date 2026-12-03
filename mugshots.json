@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-03T01:34:25+00:00",
+ "updated": "2026-12-03T04:34:21+00:00",
  "items": [
+  {
+   "key": "ALL_TALLEY_BRUCE_2026-12-02",
+   "name": "Bruce Talley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1796272446,
+   "photo": "photos/ALL_TALLEY_BRUCE_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_REED_JOHN_2026-12-02",
+   "name": "John Reed",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 0,
+   "ts": 1796272445,
+   "photo": "photos/ALL_REED_JOHN_2026-12-02.jpg"
+  },
   {
    "key": "POR_HUYNH_CUONG_2026-12-02",
    "name": "Cuong Q Huynh",
@@ -365,17 +387,6 @@
    "photo": "photos/VAN_ERHARD_ROMAN_2026-12-02.jpg"
   },
   {
-   "key": "ALL_HANDSCHY_BREANNA_2026-12-02",
-   "name": "Breanna Handschy",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1796229247,
-   "photo": "photos/ALL_HANDSCHY_BREANNA_2026-12-02.jpg"
-  },
-  {
    "key": "VAN_DEJOURNETT_JAKAYLA_2026-12-02",
    "name": "Jakayla Tonya Dejournett",
    "age": "27",
@@ -385,17 +396,6 @@
    "more": 2,
    "ts": 1796204051,
    "photo": "photos/VAN_DEJOURNETT_JAKAYLA_2026-12-02.jpg"
-  },
-  {
-   "key": "ALL_WILLIAMS_SHAWN_2026-12-02",
-   "name": "Shawn Williams",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1796204048,
-   "photo": "photos/ALL_WILLIAMS_SHAWN_2026-12-02.jpg"
   },
   {
    "key": "VAN_GEORGES_MALACHI_2026-12-02",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_TALLEY_BRUCE_2026-12-02",
+   "name": "Bruce Talley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1796272446,
+   "photo": "photos/ALL_TALLEY_BRUCE_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_REED_JOHN_2026-12-02",
+   "name": "John Reed",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 0,
+   "ts": 1796272445,
+   "photo": "photos/ALL_REED_JOHN_2026-12-02.jpg"
+  },
   {
    "key": "POR_HUYNH_CUONG_2026-12-02",
    "name": "Cuong Q Huynh",
