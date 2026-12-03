@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-03T18:34:28+00:00",
+ "updated": "2026-12-03T19:34:30+00:00",
  "items": [
+  {
+   "key": "MAD_SMITH_TORI_2026-12-03",
+   "name": "Tori Lynn Smith",
+   "age": "48",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796326461,
+   "photo": "photos/MAD_SMITH_TORI_2026-12-03.jpg"
+  },
+  {
+   "key": "MAD_OLIVER_GENETTA_2026-12-03",
+   "name": "Genetta Lynn Oliver",
+   "age": "55",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796326459,
+   "photo": "photos/MAD_OLIVER_GENETTA_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_HERNANDEZ_REYNALDO_2026-12-03",
+   "name": "Reynaldo Hernandez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 2,
+   "ts": 1796326451,
+   "photo": "photos/ALL_HERNANDEZ_REYNALDO_2026-12-03.jpg"
+  },
+  {
+   "key": "VAN_LITSEY_SKYLER_2026-12-03",
+   "name": "Skyler Danielle Litsey",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Shoplifting - Nibrs",
+   "more": 2,
+   "ts": 1796326450,
+   "photo": "photos/VAN_LITSEY_SKYLER_2026-12-03.jpg"
+  },
+  {
+   "key": "VAN_PETTY_STEVEN_2026-12-03",
+   "name": "Steven Michael Petty",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 1,
+   "ts": 1796326450,
+   "photo": "photos/VAN_PETTY_STEVEN_2026-12-03.jpg"
+  },
   {
    "key": "VAN_BLUNK_TANNER_2026-12-03",
    "name": "Tanner Daniel Blunk",
@@ -196,28 +251,6 @@
    "region": "south",
    "charge": "Motor Vehicle- Driving While Suspended- Prior Suspension Wit",
    "more": 2,
-   "ts": 1796319251,
-   "photo": null
-  },
-  {
-   "key": "VAN_CROWE_ALANDRA_2026-12-03",
-   "name": "Alandra Cyian Crowe",
-   "age": "29",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-Moderate Bodily Injury",
-   "more": 1,
-   "ts": 1796319251,
-   "photo": null
-  },
-  {
-   "key": "VAN_ASHWORTH_JERRY_2026-12-02",
-   "name": "Jerry Robert Ashworth",
-   "age": "46",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
    "ts": 1796319251,
    "photo": null
   },
@@ -495,42 +528,64 @@
    "more": 1,
    "ts": 1796261653,
    "photo": "photos/ALL_UTTER_MARK_2026-12-02.jpg"
-  },
+  }
+ ],
+ "all_items": [
   {
-   "key": "ALL_LYKINS_BETHANY_2026-12-02",
-   "name": "Bethany Lykins",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1796261652,
-   "photo": null
-  },
-  {
-   "key": "ALL_WHITE_JAYDYN_2026-12-02",
-   "name": "Jaydyn White",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Theft of a Firearm",
-   "more": 1,
-   "ts": 1796258052,
-   "photo": "photos/ALL_WHITE_JAYDYN_2026-12-02.jpg"
-  },
-  {
-   "key": "MAD_GAAR_MITCHELL_2026-12-02",
-   "name": "Mitchell Walton Second Gaar",
-   "age": "41",
+   "key": "MAD_SMITH_TORI_2026-12-03",
+   "name": "Tori Lynn Smith",
+   "age": "48",
    "county": "Madison County",
    "region": "central",
    "charge": "",
    "more": 0,
-   "ts": 1796254455,
-   "photo": "photos/MAD_GAAR_MITCHELL_2026-12-02.jpg"
-  }
- ],
- "all_items": [
+   "ts": 1796326461,
+   "photo": "photos/MAD_SMITH_TORI_2026-12-03.jpg"
+  },
+  {
+   "key": "MAD_OLIVER_GENETTA_2026-12-03",
+   "name": "Genetta Lynn Oliver",
+   "age": "55",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796326459,
+   "photo": "photos/MAD_OLIVER_GENETTA_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_HERNANDEZ_REYNALDO_2026-12-03",
+   "name": "Reynaldo Hernandez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 2,
+   "ts": 1796326451,
+   "photo": "photos/ALL_HERNANDEZ_REYNALDO_2026-12-03.jpg"
+  },
+  {
+   "key": "VAN_LITSEY_SKYLER_2026-12-03",
+   "name": "Skyler Danielle Litsey",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Shoplifting - Nibrs",
+   "more": 2,
+   "ts": 1796326450,
+   "photo": "photos/VAN_LITSEY_SKYLER_2026-12-03.jpg"
+  },
+  {
+   "key": "VAN_PETTY_STEVEN_2026-12-03",
+   "name": "Steven Michael Petty",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 1,
+   "ts": 1796326450,
+   "photo": "photos/VAN_PETTY_STEVEN_2026-12-03.jpg"
+  },
   {
    "key": "VAN_BLUNK_TANNER_2026-12-03",
    "name": "Tanner Daniel Blunk",
@@ -2752,28 +2807,6 @@
    "more": 2,
    "ts": 1796070849,
    "photo": null
-  },
-  {
-   "key": "MAD_BURRIS_BROCK_2026-11-30",
-   "name": "Brock Burris",
-   "age": "25",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for Other Jurisdiction - Jail Booking",
-   "more": 2,
-   "ts": 1796067256,
-   "photo": null
-  },
-  {
-   "key": "VAN_WOODARD_MARCUS_2026-11-30",
-   "name": "Marcus De`Shaun Woodard",
-   "age": "30",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796067252,
-   "photo": "photos/VAN_WOODARD_MARCUS_2026-11-30.jpg"
   },
   {
    "key": "ALL_RUDICILL_CRAIG_2026-11-30",
