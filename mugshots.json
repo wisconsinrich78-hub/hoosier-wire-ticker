@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-03T17:34:32+00:00",
+ "updated": "2026-12-03T18:34:28+00:00",
  "items": [
+  {
+   "key": "VAN_BLUNK_TANNER_2026-12-03",
+   "name": "Tanner Daniel Blunk",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 5,
+   "ts": 1796322853,
+   "photo": "photos/VAN_BLUNK_TANNER_2026-12-03.jpg"
+  },
+  {
+   "key": "VAN_FUELLING_KRISTOFER_2026-12-03",
+   "name": "Kristofer Keith Fuelling",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Court Ordered Confinement",
+   "more": 1,
+   "ts": 1796322853,
+   "photo": "photos/VAN_FUELLING_KRISTOFER_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_BAILEY_RICHARD_2026-12-03",
+   "name": "Richard Bailey",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation",
+   "more": 0,
+   "ts": 1796322851,
+   "photo": "photos/ALL_BAILEY_RICHARD_2026-12-03.jpg"
+  },
   {
    "key": "MAD_MOCK_KRISTINA_2026-12-03",
    "name": "Kristina Lynn Mock",
@@ -184,28 +217,6 @@
    "county": "Vanderburgh County",
    "region": "south",
    "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796319251,
-   "photo": null
-  },
-  {
-   "key": "VAN_MATTHEWS_SAMUEL_2026-12-02",
-   "name": "Samuel Dewayne Matthews",
-   "age": "37",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-W/Prior Unrelated Conviction (S)",
-   "more": 2,
-   "ts": 1796319251,
-   "photo": null
-  },
-  {
-   "key": "VAN_EDWARDS_CAROL_2026-12-02",
-   "name": "Carol Marie Edwards",
-   "age": "63",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possess Methamphetamine",
    "more": 0,
    "ts": 1796319251,
    "photo": null
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1796254455,
    "photo": "photos/MAD_GAAR_MITCHELL_2026-12-02.jpg"
-  },
-  {
-   "key": "ALL_BLAND_KAYA_2026-12-02",
-   "name": "Kaya Bland",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1796254448,
-   "photo": "photos/ALL_BLAND_KAYA_2026-12-02.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_BLUNK_TANNER_2026-12-03",
+   "name": "Tanner Daniel Blunk",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 5,
+   "ts": 1796322853,
+   "photo": "photos/VAN_BLUNK_TANNER_2026-12-03.jpg"
+  },
+  {
+   "key": "VAN_FUELLING_KRISTOFER_2026-12-03",
+   "name": "Kristofer Keith Fuelling",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Court Ordered Confinement",
+   "more": 1,
+   "ts": 1796322853,
+   "photo": "photos/VAN_FUELLING_KRISTOFER_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_BAILEY_RICHARD_2026-12-03",
+   "name": "Richard Bailey",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation",
+   "more": 0,
+   "ts": 1796322851,
+   "photo": "photos/ALL_BAILEY_RICHARD_2026-12-03.jpg"
+  },
   {
    "key": "MAD_MOCK_KRISTINA_2026-12-03",
    "name": "Kristina Lynn Mock",
@@ -2754,39 +2787,6 @@
    "photo": "photos/ALL_RUDICILL_CRAIG_2026-11-30.jpg"
   },
   {
-   "key": "MAD_BRISKER_DONOVAN_2026-11-30",
-   "name": "Donovan Isiah Brisker",
-   "age": "36",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Return to County Jail Per Court Order - Jail Bookings",
-   "more": 1,
-   "ts": 1796063658,
-   "photo": "photos/MAD_BRISKER_DONOVAN_2026-11-30.jpg"
-  },
-  {
-   "key": "POR_MONETTE_MELISSA_2026-11-29",
-   "name": "Melissa Rae Monette",
-   "age": "46",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Synthetic Urine : B : a",
-   "more": 1,
-   "ts": 1796063656,
-   "photo": "photos/POR_MONETTE_MELISSA_2026-11-29.jpg"
-  },
-  {
-   "key": "VAN_BURRIS_JORDAN_2026-11-30",
-   "name": "Jordan Clark Burris",
-   "age": "30",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 0,
-   "ts": 1796063653,
-   "photo": "photos/VAN_BURRIS_JORDAN_2026-11-30.jpg"
-  },
-  {
    "key": "VAN_LEWIS_HAVERD_2026-11-30",
    "name": "Haverd Beanland Lewis",
    "age": "39",
@@ -2796,39 +2796,6 @@
    "more": 0,
    "ts": 1796063653,
    "photo": "photos/VAN_LEWIS_HAVERD_2026-11-30.jpg"
-  },
-  {
-   "key": "VAN_THOMAS_THOMAS_2026-11-30",
-   "name": "Thomas Joseph Thomas",
-   "age": "32",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 0,
-   "ts": 1796063653,
-   "photo": "photos/VAN_THOMAS_THOMAS_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_WELLS_CHAD_2026-11-30",
-   "name": "Chad Wells",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Parole Revocation",
-   "more": 0,
-   "ts": 1796063651,
-   "photo": "photos/ALL_WELLS_CHAD_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_KELLY_KEVIN_2026-11-30",
-   "name": "Kevin Kelly",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1796063651,
-   "photo": "photos/ALL_KELLY_KEVIN_2026-11-30.jpg"
   },
   {
    "key": "POR_MAUPIN_MICHAEL_2026-11-29",
