@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-03T22:34:42+00:00",
+ "updated": "2026-12-03T23:34:22+00:00",
  "items": [
+  {
+   "key": "MAD_BREWER_JONATHAN_2026-12-03",
+   "name": "Jonathan S Brewer",
+   "age": "49",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796340854,
+   "photo": "photos/MAD_BREWER_JONATHAN_2026-12-03.jpg"
+  },
+  {
+   "key": "VAN_THRUSTON_DAMAREO_2026-12-03",
+   "name": "Damareo Lavad Thruston",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796340850,
+   "photo": "photos/VAN_THRUSTON_DAMAREO_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_SMITH_LADONTIS_2026-12-03",
+   "name": "Ladontis Smith",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation",
+   "more": 1,
+   "ts": 1796340849,
+   "photo": "photos/ALL_SMITH_LADONTIS_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_FINCHER_JAMER_2026-12-03",
+   "name": "Jamer Fincher",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "POSSESS MARIJUANA/HASHISH - PRIOR CONVICTION & MORE THAN 30g",
+   "more": 1,
+   "ts": 1796340848,
+   "photo": "photos/ALL_FINCHER_JAMER_2026-12-03.jpg"
+  },
   {
    "key": "MAD_MOLINAREYES_BRYAN_2026-12-03",
    "name": "Bryan Alexander Molina-Reyes",
@@ -354,17 +398,6 @@
    "photo": null
   },
   {
-   "key": "VAN_FORD_JAMIE_2026-12-02",
-   "name": "Jamie Daniel Ford",
-   "age": "55",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 2,
-   "ts": 1796319252,
-   "photo": null
-  },
-  {
    "key": "ALL_CHAPMAN_LAMOND_2026-12-03",
    "name": "Lamond Chapman",
    "age": "",
@@ -495,42 +528,53 @@
    "more": 9,
    "ts": 1796315652,
    "photo": "photos/POR_LANGENDORFER_RONALD_2026-12-02.jpg"
-  },
-  {
-   "key": "ALL_PHILLIPS_TIFFANY_2026-12-03",
-   "name": "Tiffany Phillips",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated > or = to .15%",
-   "more": 2,
-   "ts": 1796315648,
-   "photo": "photos/ALL_PHILLIPS_TIFFANY_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_DERRICK_ANGEL_2026-12-03",
-   "name": "Angel Derrick",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possess Marijuana/Hashish",
-   "more": 1,
-   "ts": 1796315647,
-   "photo": "photos/ALL_DERRICK_ANGEL_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_RODMAN_LINDEN_2026-12-03",
-   "name": "Linden Rodman",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 1,
-   "ts": 1796315646,
-   "photo": "photos/ALL_RODMAN_LINDEN_2026-12-03.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_BREWER_JONATHAN_2026-12-03",
+   "name": "Jonathan S Brewer",
+   "age": "49",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796340854,
+   "photo": "photos/MAD_BREWER_JONATHAN_2026-12-03.jpg"
+  },
+  {
+   "key": "VAN_THRUSTON_DAMAREO_2026-12-03",
+   "name": "Damareo Lavad Thruston",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796340850,
+   "photo": "photos/VAN_THRUSTON_DAMAREO_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_SMITH_LADONTIS_2026-12-03",
+   "name": "Ladontis Smith",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation",
+   "more": 1,
+   "ts": 1796340849,
+   "photo": "photos/ALL_SMITH_LADONTIS_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_FINCHER_JAMER_2026-12-03",
+   "name": "Jamer Fincher",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "POSSESS MARIJUANA/HASHISH - PRIOR CONVICTION & MORE THAN 30g",
+   "more": 1,
+   "ts": 1796340848,
+   "photo": "photos/ALL_FINCHER_JAMER_2026-12-03.jpg"
+  },
   {
    "key": "MAD_MOLINAREYES_BRYAN_2026-12-03",
    "name": "Bryan Alexander Molina-Reyes",
@@ -2829,39 +2873,6 @@
    "more": 0,
    "ts": 1796085246,
    "photo": "photos/ALL_BOLEN_ANGIE_2026-11-30.jpg"
-  },
-  {
-   "key": "VAN_KASMER_LUKUS_2026-11-30",
-   "name": "Lukus Andrew Kasmer",
-   "age": "19",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 1,
-   "ts": 1796081652,
-   "photo": "photos/VAN_KASMER_LUKUS_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_HARBER_CHASE_2026-11-30",
-   "name": "Chase Harber",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Theft of a Firearm",
-   "more": 1,
-   "ts": 1796081650,
-   "photo": "photos/ALL_HARBER_CHASE_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_MORGANJACKSON_ROBERT_2026-11-30",
-   "name": "Robert Morgan-Jackson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1796081650,
-   "photo": null
   },
   {
    "key": "ALL_SMITH_JONAH_2026-11-30",
