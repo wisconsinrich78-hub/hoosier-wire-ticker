@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-03T00:34:26+00:00",
+ "updated": "2026-12-03T01:34:25+00:00",
  "items": [
+  {
+   "key": "POR_HUYNH_CUONG_2026-12-02",
+   "name": "Cuong Q Huynh",
+   "age": "39",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1796261653,
+   "photo": "photos/POR_HUYNH_CUONG_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_UTTER_MARK_2026-12-02",
+   "name": "Mark Utter",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug",
+   "more": 1,
+   "ts": 1796261653,
+   "photo": "photos/ALL_UTTER_MARK_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_LYKINS_BETHANY_2026-12-02",
+   "name": "Bethany Lykins",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1796261652,
+   "photo": null
+  },
   {
    "key": "ALL_WHITE_JAYDYN_2026-12-02",
    "name": "Jaydyn White",
@@ -376,28 +409,6 @@
    "photo": "photos/VAN_GEORGES_MALACHI_2026-12-02.jpg"
   },
   {
-   "key": "ALL_JACKSON_DAVID_2026-12-02",
-   "name": "David Jackson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Burglary - Dwelling",
-   "more": 1,
-   "ts": 1796200452,
-   "photo": "photos/ALL_JACKSON_DAVID_2026-12-02.jpg"
-  },
-  {
-   "key": "ALL_CHANDLER_DIONTE_2026-12-02",
-   "name": "Dionte Chandler",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 1,
-   "ts": 1796200451,
-   "photo": "photos/ALL_CHANDLER_DIONTE_2026-12-02.jpg"
-  },
-  {
    "key": "MAD_ZACHARY_KENNETH_2026-12-02",
    "name": "Kenneth Gene Zachary",
    "age": "54",
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1796182448,
    "photo": null
-  },
-  {
-   "key": "VAN_MERIWEATHER_LINYEA_2026-12-01",
-   "name": "Linyea Jaquai Meriweather",
-   "age": "19",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 2,
-   "ts": 1796178851,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "POR_HUYNH_CUONG_2026-12-02",
+   "name": "Cuong Q Huynh",
+   "age": "39",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1796261653,
+   "photo": "photos/POR_HUYNH_CUONG_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_UTTER_MARK_2026-12-02",
+   "name": "Mark Utter",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug",
+   "more": 1,
+   "ts": 1796261653,
+   "photo": "photos/ALL_UTTER_MARK_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_LYKINS_BETHANY_2026-12-02",
+   "name": "Bethany Lykins",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1796261652,
+   "photo": null
+  },
   {
    "key": "ALL_WHITE_JAYDYN_2026-12-02",
    "name": "Jaydyn White",
