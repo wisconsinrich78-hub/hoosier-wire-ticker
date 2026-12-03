@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-03T09:35:05+00:00",
+ "updated": "2026-12-03T16:34:38+00:00",
  "items": [
+  {
+   "key": "MAD_ROGERS_KATELYN_2026-12-03",
+   "name": "Katelyn Dawn Rogers",
+   "age": "28",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796315668,
+   "photo": "photos/MAD_ROGERS_KATELYN_2026-12-03.jpg"
+  },
+  {
+   "key": "MAD_MITCHUM_CHRISTOPHER_2026-12-03",
+   "name": "Christopher Alonzo Junior Mitchum",
+   "age": "31",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796315667,
+   "photo": "photos/MAD_MITCHUM_CHRISTOPHER_2026-12-03.jpg"
+  },
+  {
+   "key": "MAD_MAXWELL_BRIAN_2026-12-03",
+   "name": "Brian Michael Maxwell",
+   "age": "56",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery (A/M) Simple",
+   "more": 0,
+   "ts": 1796315666,
+   "photo": "photos/MAD_MAXWELL_BRIAN_2026-12-03.jpg"
+  },
+  {
+   "key": "MAD_GEE_SCHYLER_2026-12-03",
+   "name": "Schyler Cole Gee",
+   "age": "25",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Failure To Appear - Jail Booking",
+   "more": 1,
+   "ts": 1796315664,
+   "photo": "photos/MAD_GEE_SCHYLER_2026-12-03.jpg"
+  },
+  {
+   "key": "MAD_ELLIOTT_JERRY_2026-12-03",
+   "name": "Jerry Mitchell Elliott",
+   "age": "34",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796315663,
+   "photo": "photos/MAD_ELLIOTT_JERRY_2026-12-03.jpg"
+  },
+  {
+   "key": "POR_SUTHERLAND_WILLIAM_2026-12-02",
+   "name": "William Lee Sutherland",
+   "age": "41",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1796315659,
+   "photo": "photos/POR_SUTHERLAND_WILLIAM_2026-12-02.jpg"
+  },
+  {
+   "key": "POR_BOFFO_DALTON_2026-12-02",
+   "name": "Dalton Dakota Boffo",
+   "age": "33",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1796315657,
+   "photo": "photos/POR_BOFFO_DALTON_2026-12-02.jpg"
+  },
+  {
+   "key": "POR_SOMMERFELD_CARA_2026-12-02",
+   "name": "Cara Joy Sommerfeld",
+   "age": "61",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia",
+   "more": 0,
+   "ts": 1796315655,
+   "photo": "photos/POR_SOMMERFELD_CARA_2026-12-02.jpg"
+  },
+  {
+   "key": "POR_LANGENDORFER_RONALD_2026-12-02",
+   "name": "Ronald James Langendorfer",
+   "age": "69",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Child Solicitation",
+   "more": 9,
+   "ts": 1796315652,
+   "photo": "photos/POR_LANGENDORFER_RONALD_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_PHILLIPS_TIFFANY_2026-12-03",
+   "name": "Tiffany Phillips",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > or = to .15%",
+   "more": 2,
+   "ts": 1796315648,
+   "photo": "photos/ALL_PHILLIPS_TIFFANY_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_DERRICK_ANGEL_2026-12-03",
+   "name": "Angel Derrick",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possess Marijuana/Hashish",
+   "more": 1,
+   "ts": 1796315647,
+   "photo": "photos/ALL_DERRICK_ANGEL_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_RODMAN_LINDEN_2026-12-03",
+   "name": "Linden Rodman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 1,
+   "ts": 1796315646,
+   "photo": "photos/ALL_RODMAN_LINDEN_2026-12-03.jpg"
+  },
   {
    "key": "POR_ZAMBRANA_JOSE_2026-12-02",
    "name": "Jose Calazan Zambrana",
@@ -200,28 +332,6 @@
    "photo": null
   },
   {
-   "key": "ALL_BEHL_BRYAN_2026-12-02",
-   "name": "Bryan Behl",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Failure to Report Accident",
-   "more": 0,
-   "ts": 1796250850,
-   "photo": null
-  },
-  {
-   "key": "ALL_CUSICK_AUSTIN_2026-12-02",
-   "name": "Austin Cusick",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796247246,
-   "photo": "photos/ALL_CUSICK_AUSTIN_2026-12-02.jpg"
-  },
-  {
    "key": "POR_GONZALEZ_RICARDO_2026-12-01",
    "name": "Ricardo Gonzalez",
    "age": "36",
@@ -231,17 +341,6 @@
    "more": 0,
    "ts": 1796243652,
    "photo": "photos/POR_GONZALEZ_RICARDO_2026-12-01.jpg"
-  },
-  {
-   "key": "ALL_THOMAS_SHAQUILLE_2026-12-02",
-   "name": "Shaquille Thomas",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Contempt of Court-Civil",
-   "more": 0,
-   "ts": 1796243651,
-   "photo": "photos/ALL_THOMAS_SHAQUILLE_2026-12-02.jpg"
   },
   {
    "key": "MAD_ROYCE_ADRIAN_2026-12-02",
@@ -429,108 +528,141 @@
    "more": 1,
    "ts": 1796200454,
    "photo": "photos/VAN_GEORGES_MALACHI_2026-12-02.jpg"
-  },
-  {
-   "key": "MAD_ZACHARY_KENNETH_2026-12-02",
-   "name": "Kenneth Gene Zachary",
-   "age": "54",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796193261,
-   "photo": "photos/MAD_ZACHARY_KENNETH_2026-12-02.jpg"
-  },
-  {
-   "key": "MAD_SIMS_JERRY_2026-12-02",
-   "name": "Jerry Eugene Sims",
-   "age": "63",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle with BAC .08 to .15",
-   "more": 0,
-   "ts": 1796193260,
-   "photo": "photos/MAD_SIMS_JERRY_2026-12-02.jpg"
-  },
-  {
-   "key": "VAN_PENDLETON_JALEN_2026-12-01",
-   "name": "Jalen Devon Pendleton",
-   "age": "33",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-Moderate Bodily Injury",
-   "more": 3,
-   "ts": 1796193252,
-   "photo": "photos/VAN_PENDLETON_JALEN_2026-12-01.jpg"
-  },
-  {
-   "key": "VAN_CROW_MICHAEL_2026-12-01",
-   "name": "Michael Scott Crow",
-   "age": "43",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1796189649,
-   "photo": null
-  },
-  {
-   "key": "MAD_PHILPOT_ANGELA_2026-12-01",
-   "name": "Angela Marie Philpot",
-   "age": "41",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle while intoxicated",
-   "more": 1,
-   "ts": 1796186057,
-   "photo": "photos/MAD_PHILPOT_ANGELA_2026-12-01.jpg"
-  },
-  {
-   "key": "VAN_HEAVRIN_JAMES_2026-12-01",
-   "name": "James Patrick Heavrin",
-   "age": "47",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-Simple Assault",
-   "more": 0,
-   "ts": 1796186047,
-   "photo": null
-  },
-  {
-   "key": "VAN_THOMAS_COLIN_2026-12-01",
-   "name": "Colin Samuel Thomas",
-   "age": "31",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-W/Prior Unrelated Conviction (S)",
-   "more": 0,
-   "ts": 1796186047,
-   "photo": null
-  },
-  {
-   "key": "VAN_JONES_KEDOSHA_2026-12-01",
-   "name": "Kedosha Movita Jones",
-   "age": "31",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Weapon/Instrument of Violence-Straw Purchase of a Handgun",
-   "more": 3,
-   "ts": 1796186047,
-   "photo": "photos/VAN_JONES_KEDOSHA_2026-12-01.jpg"
-  },
-  {
-   "key": "MAD_WILLIAMS_PAULDANIEL_2026-12-01",
-   "name": "Paul-Daniel David Williams",
-   "age": "26",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796182456,
-   "photo": "photos/MAD_WILLIAMS_PAULDANIEL_2026-12-01.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_ROGERS_KATELYN_2026-12-03",
+   "name": "Katelyn Dawn Rogers",
+   "age": "28",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796315668,
+   "photo": "photos/MAD_ROGERS_KATELYN_2026-12-03.jpg"
+  },
+  {
+   "key": "MAD_MITCHUM_CHRISTOPHER_2026-12-03",
+   "name": "Christopher Alonzo Junior Mitchum",
+   "age": "31",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796315667,
+   "photo": "photos/MAD_MITCHUM_CHRISTOPHER_2026-12-03.jpg"
+  },
+  {
+   "key": "MAD_MAXWELL_BRIAN_2026-12-03",
+   "name": "Brian Michael Maxwell",
+   "age": "56",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery (A/M) Simple",
+   "more": 0,
+   "ts": 1796315666,
+   "photo": "photos/MAD_MAXWELL_BRIAN_2026-12-03.jpg"
+  },
+  {
+   "key": "MAD_GEE_SCHYLER_2026-12-03",
+   "name": "Schyler Cole Gee",
+   "age": "25",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Failure To Appear - Jail Booking",
+   "more": 1,
+   "ts": 1796315664,
+   "photo": "photos/MAD_GEE_SCHYLER_2026-12-03.jpg"
+  },
+  {
+   "key": "MAD_ELLIOTT_JERRY_2026-12-03",
+   "name": "Jerry Mitchell Elliott",
+   "age": "34",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796315663,
+   "photo": "photos/MAD_ELLIOTT_JERRY_2026-12-03.jpg"
+  },
+  {
+   "key": "POR_SUTHERLAND_WILLIAM_2026-12-02",
+   "name": "William Lee Sutherland",
+   "age": "41",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1796315659,
+   "photo": "photos/POR_SUTHERLAND_WILLIAM_2026-12-02.jpg"
+  },
+  {
+   "key": "POR_BOFFO_DALTON_2026-12-02",
+   "name": "Dalton Dakota Boffo",
+   "age": "33",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1796315657,
+   "photo": "photos/POR_BOFFO_DALTON_2026-12-02.jpg"
+  },
+  {
+   "key": "POR_SOMMERFELD_CARA_2026-12-02",
+   "name": "Cara Joy Sommerfeld",
+   "age": "61",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia",
+   "more": 0,
+   "ts": 1796315655,
+   "photo": "photos/POR_SOMMERFELD_CARA_2026-12-02.jpg"
+  },
+  {
+   "key": "POR_LANGENDORFER_RONALD_2026-12-02",
+   "name": "Ronald James Langendorfer",
+   "age": "69",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Child Solicitation",
+   "more": 9,
+   "ts": 1796315652,
+   "photo": "photos/POR_LANGENDORFER_RONALD_2026-12-02.jpg"
+  },
+  {
+   "key": "ALL_PHILLIPS_TIFFANY_2026-12-03",
+   "name": "Tiffany Phillips",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > or = to .15%",
+   "more": 2,
+   "ts": 1796315648,
+   "photo": "photos/ALL_PHILLIPS_TIFFANY_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_DERRICK_ANGEL_2026-12-03",
+   "name": "Angel Derrick",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possess Marijuana/Hashish",
+   "more": 1,
+   "ts": 1796315647,
+   "photo": "photos/ALL_DERRICK_ANGEL_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_RODMAN_LINDEN_2026-12-03",
+   "name": "Linden Rodman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 1,
+   "ts": 1796315646,
+   "photo": "photos/ALL_RODMAN_LINDEN_2026-12-03.jpg"
+  },
   {
    "key": "POR_ZAMBRANA_JOSE_2026-12-02",
    "name": "Jose Calazan Zambrana",
@@ -2455,83 +2587,6 @@
    "more": 1,
    "ts": 1796060056,
    "photo": "photos/ALL_GARLAND_VANESSA_2026-11-30.jpg"
-  },
-  {
-   "key": "MAD_STEPHENSON_JERRY_2026-11-30",
-   "name": "Jerry Duane Stephenson",
-   "age": "36",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Computer trespass",
-   "more": 1,
-   "ts": 1796056465,
-   "photo": "photos/MAD_STEPHENSON_JERRY_2026-11-30.jpg"
-  },
-  {
-   "key": "MAD_LONG_MICHAEL_2026-11-30",
-   "name": "Michael T Long",
-   "age": "61",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Court Commitment",
-   "more": 0,
-   "ts": 1796056463,
-   "photo": "photos/MAD_LONG_MICHAEL_2026-11-30.jpg"
-  },
-  {
-   "key": "MAD_LAWLER_BRITTANY_2026-11-30",
-   "name": "Brittany Reshae Lawler",
-   "age": "35",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for Other Jurisdiction - Jail Booking",
-   "more": 1,
-   "ts": 1796056462,
-   "photo": "photos/MAD_LAWLER_BRITTANY_2026-11-30.jpg"
-  },
-  {
-   "key": "MAD_CARTER_JEREMIAH_2026-11-30",
-   "name": "Jeremiah Rashod Carter",
-   "age": "27",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Failure To Appear - Jail Booking",
-   "more": 0,
-   "ts": 1796056460,
-   "photo": "photos/MAD_CARTER_JEREMIAH_2026-11-30.jpg"
-  },
-  {
-   "key": "POR_LOZANO_CRYSTAL_2026-11-29",
-   "name": "Crystal Lozano",
-   "age": "42",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Operating While Intoxicated Endangers a Misd",
-   "more": 3,
-   "ts": 1796056457,
-   "photo": "photos/POR_LOZANO_CRYSTAL_2026-11-29.jpg"
-  },
-  {
-   "key": "ALL_PAYTON_BRANDON_2026-11-30",
-   "name": "Brandon Payton",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Prior Conviction",
-   "more": 0,
-   "ts": 1796056453,
-   "photo": "photos/ALL_PAYTON_BRANDON_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_BENITEZ_EMMANUEL_2026-11-30",
-   "name": "Emmanuel Benitez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1796056451,
-   "photo": "photos/ALL_BENITEZ_EMMANUEL_2026-11-30.jpg"
   },
   {
    "key": "VAN_HOWARD_MYESHIA_2026-11-30",
