@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-03T04:34:21+00:00",
+ "updated": "2026-12-03T06:34:29+00:00",
  "items": [
+  {
+   "key": "ALL_SALLEY_DENNIS_2026-12-03",
+   "name": "Dennis Salley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1796279651,
+   "photo": "photos/ALL_SALLEY_DENNIS_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_HARDESTY_KEVIN_2026-12-03",
+   "name": "Kevin Hardesty",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Habitual Traffic Violator",
+   "more": 0,
+   "ts": 1796279650,
+   "photo": "photos/ALL_HARDESTY_KEVIN_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_AMOS_WILLIAM_2026-12-03",
+   "name": "William Amos",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Invasion of Privacy",
+   "more": 0,
+   "ts": 1796279649,
+   "photo": "photos/ALL_AMOS_WILLIAM_2026-12-03.jpg"
+  },
   {
    "key": "ALL_TALLEY_BRUCE_2026-12-02",
    "name": "Bruce Talley",
@@ -255,39 +288,6 @@
    "photo": "photos/ALL_MCCORMICK_DUSTIN_2026-12-02.jpg"
   },
   {
-   "key": "ALL_WALKER_JAMES_2026-12-02",
-   "name": "James Walker",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Sexual Misconduct with a Minor/Intercourse",
-   "more": 0,
-   "ts": 1796232856,
-   "photo": "photos/ALL_WALKER_JAMES_2026-12-02.jpg"
-  },
-  {
-   "key": "ALL_MADDOX_NATHAN_2026-12-02",
-   "name": "Nathan Maddox",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Conversion",
-   "more": 0,
-   "ts": 1796232854,
-   "photo": "photos/ALL_MADDOX_NATHAN_2026-12-02.jpg"
-  },
-  {
-   "key": "ALL_SHEPPARD_PATRICIA_2026-12-02",
-   "name": "Patricia Sheppard",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Intimidation with a Deadly Weapon",
-   "more": 0,
-   "ts": 1796232852,
-   "photo": null
-  },
-  {
    "key": "MAD_WHITLEY_TROY_2026-12-02",
    "name": "Troy Michael Whitley",
    "age": "30",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_SALLEY_DENNIS_2026-12-03",
+   "name": "Dennis Salley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1796279651,
+   "photo": "photos/ALL_SALLEY_DENNIS_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_HARDESTY_KEVIN_2026-12-03",
+   "name": "Kevin Hardesty",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Habitual Traffic Violator",
+   "more": 0,
+   "ts": 1796279650,
+   "photo": "photos/ALL_HARDESTY_KEVIN_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_AMOS_WILLIAM_2026-12-03",
+   "name": "William Amos",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Invasion of Privacy",
+   "more": 0,
+   "ts": 1796279649,
+   "photo": "photos/ALL_AMOS_WILLIAM_2026-12-03.jpg"
+  },
   {
    "key": "ALL_TALLEY_BRUCE_2026-12-02",
    "name": "Bruce Talley",
@@ -2576,39 +2609,6 @@
    "more": 1,
    "ts": 1796020452,
    "photo": "photos/ALL_CALHOUN_WILLIE_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_DERRICK_JAMESHIA_2026-11-30",
-   "name": "Jameshia Derrick",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Driving While Suspended - Prior",
-   "more": 0,
-   "ts": 1796020451,
-   "photo": "photos/ALL_DERRICK_JAMESHIA_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_DORKINS_ANTHONY_2026-11-30",
-   "name": "Anthony Dorkins",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 0,
-   "ts": 1796020451,
-   "photo": "photos/ALL_DORKINS_ANTHONY_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_RUDD_JETT_2026-11-30",
-   "name": "Jett Rudd",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Conversion",
-   "more": 1,
-   "ts": 1796020450,
-   "photo": "photos/ALL_RUDD_JETT_2026-11-30.jpg"
   },
   {
    "key": "POR_MILLER_SARA_2026-11-29",
