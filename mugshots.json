@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-03T20:34:27+00:00",
+ "updated": "2026-12-03T21:34:43+00:00",
  "items": [
+  {
+   "key": "MAD_OVERTON_MICHAEL_2026-12-03",
+   "name": "Michael Ray Overton",
+   "age": "26",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796333672,
+   "photo": null
+  },
+  {
+   "key": "VAN_WATKINS_DELTRICE_2026-12-03",
+   "name": "Deltrice Lamecia Watkins",
+   "age": "53",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796333656,
+   "photo": "photos/VAN_WATKINS_DELTRICE_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_VALENCIAMACIAS_JUAN_2026-12-03",
+   "name": "Juan Valencia-Macias",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 1,
+   "ts": 1796333654,
+   "photo": "photos/ALL_VALENCIAMACIAS_JUAN_2026-12-03.jpg"
+  },
   {
    "key": "MAD_ANDERSON_JULIUS_2026-12-03",
    "name": "Julius Anderson",
@@ -299,17 +332,6 @@
    "photo": null
   },
   {
-   "key": "VAN_HAYS_DERECO_2026-12-02",
-   "name": "Dereco Desentae Hays",
-   "age": "39",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Manufacture/Dealing Methamphetamine",
-   "more": 5,
-   "ts": 1796319252,
-   "photo": null
-  },
-  {
    "key": "ALL_CHAPMAN_LAMOND_2026-12-03",
    "name": "Lamond Chapman",
    "age": "",
@@ -506,31 +528,42 @@
    "more": 2,
    "ts": 1796283250,
    "photo": null
-  },
-  {
-   "key": "ALL_SALLEY_DENNIS_2026-12-03",
-   "name": "Dennis Salley",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 1,
-   "ts": 1796279651,
-   "photo": "photos/ALL_SALLEY_DENNIS_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_HARDESTY_KEVIN_2026-12-03",
-   "name": "Kevin Hardesty",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Habitual Traffic Violator",
-   "more": 0,
-   "ts": 1796279650,
-   "photo": "photos/ALL_HARDESTY_KEVIN_2026-12-03.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_OVERTON_MICHAEL_2026-12-03",
+   "name": "Michael Ray Overton",
+   "age": "26",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796333672,
+   "photo": null
+  },
+  {
+   "key": "VAN_WATKINS_DELTRICE_2026-12-03",
+   "name": "Deltrice Lamecia Watkins",
+   "age": "53",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796333656,
+   "photo": "photos/VAN_WATKINS_DELTRICE_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_VALENCIAMACIAS_JUAN_2026-12-03",
+   "name": "Juan Valencia-Macias",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 1,
+   "ts": 1796333654,
+   "photo": "photos/ALL_VALENCIAMACIAS_JUAN_2026-12-03.jpg"
+  },
   {
    "key": "MAD_ANDERSON_JULIUS_2026-12-03",
    "name": "Julius Anderson",
@@ -2818,17 +2851,6 @@
    "more": 0,
    "ts": 1796078048,
    "photo": "photos/ALL_DUNBAR_MICHAEL_2026-11-30.jpg"
-  },
-  {
-   "key": "VAN_WILLIAMS_MELECIA_2026-11-30",
-   "name": "Melecia Terice Williams",
-   "age": "31",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796074449,
-   "photo": "photos/VAN_WILLIAMS_MELECIA_2026-11-30.jpg"
   },
   {
    "key": "ALL_SMITH_JONAH_2026-11-30",
