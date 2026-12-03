@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-03T06:34:29+00:00",
+ "updated": "2026-12-03T07:34:37+00:00",
  "items": [
+  {
+   "key": "ALL_FREEMAN_BOBBY_2026-12-03",
+   "name": "Bobby Freeman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1796283250,
+   "photo": null
+  },
   {
    "key": "ALL_SALLEY_DENNIS_2026-12-03",
    "name": "Dennis Salley",
@@ -277,17 +288,6 @@
    "photo": "photos/VAN_NORDBY_ASHLEY_2026-12-02.jpg"
   },
   {
-   "key": "ALL_MCCORMICK_DUSTIN_2026-12-02",
-   "name": "Dustin Mccormick",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Conversion",
-   "more": 0,
-   "ts": 1796232858,
-   "photo": "photos/ALL_MCCORMICK_DUSTIN_2026-12-02.jpg"
-  },
-  {
    "key": "MAD_WHITLEY_TROY_2026-12-02",
    "name": "Troy Michael Whitley",
    "age": "30",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_FREEMAN_BOBBY_2026-12-03",
+   "name": "Bobby Freeman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1796283250,
+   "photo": null
+  },
   {
    "key": "ALL_SALLEY_DENNIS_2026-12-03",
    "name": "Dennis Salley",
@@ -2554,39 +2565,6 @@
    "more": 0,
    "ts": 1796027648,
    "photo": "photos/ALL_VARGAS_RAIBER_2026-11-30.jpg"
-  },
-  {
-   "key": "VAN_GREENWELL_MARK_2026-11-30",
-   "name": "Mark Joseph Greenwell",
-   "age": "51",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 4,
-   "ts": 1796024052,
-   "photo": null
-  },
-  {
-   "key": "VAN_ALLARD_JOHN_2026-11-29",
-   "name": "John Wesley Allard",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
-   "more": 2,
-   "ts": 1796024052,
-   "photo": "photos/VAN_ALLARD_JOHN_2026-11-29.jpg"
-  },
-  {
-   "key": "ALL_MOORE_ANIYAH_2026-11-30",
-   "name": "Aniyah Moore",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Public Intoxication",
-   "more": 0,
-   "ts": 1796024051,
-   "photo": "photos/ALL_MOORE_ANIYAH_2026-11-30.jpg"
   },
   {
    "key": "VAN_ROGERS_DAVID_2026-11-29",
