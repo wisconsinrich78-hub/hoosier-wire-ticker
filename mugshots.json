@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-03T08:34:46+00:00",
+ "updated": "2026-12-03T09:35:05+00:00",
  "items": [
+  {
+   "key": "POR_ZAMBRANA_JOSE_2026-12-02",
+   "name": "Jose Calazan Zambrana",
+   "age": "31",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Driving While Suspended- Prior Suspension Within 10\u2026",
+   "more": 0,
+   "ts": 1796290486,
+   "photo": "photos/POR_ZAMBRANA_JOSE_2026-12-02.jpg"
+  },
   {
    "key": "MAD_COLEMAN_LENORA_2026-12-03",
    "name": "Lenora J Coleman",
@@ -517,20 +528,20 @@
    "more": 0,
    "ts": 1796182456,
    "photo": "photos/MAD_WILLIAMS_PAULDANIEL_2026-12-01.jpg"
-  },
-  {
-   "key": "VAN_JACKSON_ROBERT_2026-12-01",
-   "name": "Robert John Jackson",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Dealing Cocaine or Narcotic Drug",
-   "more": 2,
-   "ts": 1796182448,
-   "photo": "photos/VAN_JACKSON_ROBERT_2026-12-01.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_ZAMBRANA_JOSE_2026-12-02",
+   "name": "Jose Calazan Zambrana",
+   "age": "31",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Driving While Suspended- Prior Suspension Within 10\u2026",
+   "more": 0,
+   "ts": 1796290486,
+   "photo": "photos/POR_ZAMBRANA_JOSE_2026-12-02.jpg"
+  },
   {
    "key": "MAD_COLEMAN_LENORA_2026-12-03",
    "name": "Lenora J Coleman",
@@ -2523,17 +2534,6 @@
    "photo": "photos/ALL_BENITEZ_EMMANUEL_2026-11-30.jpg"
   },
   {
-   "key": "VAN_JOHNSON_DEDRICK_2026-11-30",
-   "name": "Dedrick Lamont Johnson",
-   "age": "34",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Murder- Attempted",
-   "more": 3,
-   "ts": 1796031249,
-   "photo": "photos/VAN_JOHNSON_DEDRICK_2026-11-30.jpg"
-  },
-  {
    "key": "VAN_HOWARD_MYESHIA_2026-11-30",
    "name": "Myeshia Alezay Howard",
    "age": "27",
@@ -2543,6 +2543,17 @@
    "more": 1,
    "ts": 1796031249,
    "photo": "photos/VAN_HOWARD_MYESHIA_2026-11-30.jpg"
+  },
+  {
+   "key": "VAN_JOHNSON_DEDRICK_2026-11-30",
+   "name": "Dedrick Lamont Johnson",
+   "age": "34",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Murder- Attempted",
+   "more": 3,
+   "ts": 1796031249,
+   "photo": "photos/VAN_JOHNSON_DEDRICK_2026-11-30.jpg"
   },
   {
    "key": "ALL_CHILLOUS_QUINESHA_2026-11-30",
