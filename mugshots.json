@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:34:23+00:00",
+ "updated": "2026-12-03T00:25:32+00:00",
  "items": [
   {
    "key": "MAD_GAAR_MITCHELL_2026-12-02",
@@ -2545,94 +2545,6 @@
    "photo": "photos/ALL_RUDD_JETT_2026-11-30.jpg"
   },
   {
-   "key": "ALL_EGGERSON_LORENZO_2026-11-29",
-   "name": "Lorenzo Eggerson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 1,
-   "ts": 1796016853,
-   "photo": "photos/ALL_EGGERSON_LORENZO_2026-11-29.jpg"
-  },
-  {
-   "key": "ALL_SCOTT_JAMES_2026-11-29",
-   "name": "James Scott",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Unlawful Possession of Syringe",
-   "more": 4,
-   "ts": 1796016852,
-   "photo": "photos/ALL_SCOTT_JAMES_2026-11-29.jpg"
-  },
-  {
-   "key": "ALL_WILLIAMS_CARL_2026-11-30",
-   "name": "Carl Williams",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Driving While Suspended - Prior",
-   "more": 1,
-   "ts": 1796016851,
-   "photo": "photos/ALL_WILLIAMS_CARL_2026-11-30.jpg"
-  },
-  {
-   "key": "POR_MARTINO_DAVID_2026-11-29",
-   "name": "David Alan Martino",
-   "age": "22",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "35-42-2-1 (B)(1) (Simple Assault) : Battery Against A Public Safety\u2026",
-   "more": 2,
-   "ts": 1796013258,
-   "photo": "photos/POR_MARTINO_DAVID_2026-11-29.jpg"
-  },
-  {
-   "key": "POR_GOODMAN_CASMIR_2026-11-29",
-   "name": "Casmir Quinn Goodman",
-   "age": "24",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endangerment",
-   "more": 4,
-   "ts": 1796013255,
-   "photo": "photos/POR_GOODMAN_CASMIR_2026-11-29.jpg"
-  },
-  {
-   "key": "VAN_SMITH_TANEE_2026-11-29",
-   "name": "Tanee Diane Smith",
-   "age": "32",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Resisting Law Enforcement (A Misd)",
-   "more": 4,
-   "ts": 1796013252,
-   "photo": null
-  },
-  {
-   "key": "ALL_WEAVER_LOGAN_2026-11-29",
-   "name": "Logan Weaver",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 1,
-   "ts": 1796013251,
-   "photo": "photos/ALL_WEAVER_LOGAN_2026-11-29.jpg"
-  },
-  {
-   "key": "ALL_ARGUELLOVELANDIA_KEVINN_2026-11-29",
-   "name": "Kevinn Arguellovelandia",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1796013250,
-   "photo": null
-  },
-  {
    "key": "POR_MILLER_SARA_2026-11-29",
    "name": "Sara Ann Miller",
    "age": "31",
@@ -2642,17 +2554,6 @@
    "more": 2,
    "ts": 1796009654,
    "photo": "photos/POR_MILLER_SARA_2026-11-29.jpg"
-  },
-  {
-   "key": "VAN_MARTIN_ROBERT_2026-11-29",
-   "name": "Robert Lee Martin",
-   "age": "66",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possess Paraphernalia",
-   "more": 1,
-   "ts": 1796009650,
-   "photo": "photos/VAN_MARTIN_ROBERT_2026-11-29.jpg"
   },
   {
    "key": "VAN_DEVOY_NICOLE_2026-11-29",
@@ -2666,15 +2567,15 @@
    "photo": null
   },
   {
-   "key": "VAN_BARNETT_ANTHONY_2026-11-29",
-   "name": "Anthony Allen Barnett",
-   "age": "50",
+   "key": "VAN_MARTIN_ROBERT_2026-11-29",
+   "name": "Robert Lee Martin",
+   "age": "66",
    "county": "Vanderburgh County",
    "region": "south",
-   "charge": "Unlawful Carrying of a Handgun W/ Prior Conviction [L5]",
-   "more": 0,
-   "ts": 1796006047,
-   "photo": "photos/VAN_BARNETT_ANTHONY_2026-11-29.jpg"
+   "charge": "Controlled Substance- Possess Paraphernalia",
+   "more": 1,
+   "ts": 1796009650,
+   "photo": "photos/VAN_MARTIN_ROBERT_2026-11-29.jpg"
   },
   {
    "key": "VAN_BANKS_JASON_2026-11-29",
@@ -2686,6 +2587,17 @@
    "more": 0,
    "ts": 1796006047,
    "photo": "photos/VAN_BANKS_JASON_2026-11-29.jpg"
+  },
+  {
+   "key": "VAN_BARNETT_ANTHONY_2026-11-29",
+   "name": "Anthony Allen Barnett",
+   "age": "50",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Unlawful Carrying of a Handgun W/ Prior Conviction [L5]",
+   "more": 0,
+   "ts": 1796006047,
+   "photo": "photos/VAN_BARNETT_ANTHONY_2026-11-29.jpg"
   },
   {
    "key": "ALL_SHUFORD_JENIFER_2026-11-29",
@@ -2719,17 +2631,6 @@
    "more": 1,
    "ts": 1795998856,
    "photo": "photos/POR_GARZA_LUCIANO_2026-11-28.jpg"
-  },
-  {
-   "key": "ALL_FERNANDEZ_JOHN_2026-11-29",
-   "name": "John Fernandez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1795998852,
-   "photo": "photos/ALL_FERNANDEZ_JOHN_2026-11-29.jpg"
   },
   {
    "key": "VAN_GREGORY_LASHONDA_2026-11-29",
