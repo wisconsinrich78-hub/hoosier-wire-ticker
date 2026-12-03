@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-03T19:34:30+00:00",
+ "updated": "2026-12-03T20:34:27+00:00",
  "items": [
+  {
+   "key": "MAD_ANDERSON_JULIUS_2026-12-03",
+   "name": "Julius Anderson",
+   "age": "50",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796330054,
+   "photo": null
+  },
+  {
+   "key": "VAN_LUCAS_KELVIN_2026-12-03",
+   "name": "Kelvin Eugene Lucas",
+   "age": "52",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796330051,
+   "photo": "photos/VAN_LUCAS_KELVIN_2026-12-03.jpg"
+  },
+  {
+   "key": "VAN_BULLINGTON_GARY_2026-12-03",
+   "name": "Gary Allen Bullington",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1796330050,
+   "photo": null
+  },
+  {
+   "key": "VAN_LATHAM_JEFFREY_2026-12-03",
+   "name": "Jeffrey Scott Latham",
+   "age": "56",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1796330050,
+   "photo": null
+  },
+  {
+   "key": "ALL_PATTIN_ARA_2026-12-03",
+   "name": "Ara Pattin",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1796330049,
+   "photo": "photos/ALL_PATTIN_ARA_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_BAKER_TABITHA_2026-12-03",
+   "name": "Tabitha Baker",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Public Intoxication",
+   "more": 0,
+   "ts": 1796330048,
+   "photo": "photos/ALL_BAKER_TABITHA_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_ROSE_ALEXANDER_2026-12-03",
+   "name": "Alexander Rose",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1796330047,
+   "photo": "photos/ALL_ROSE_ALEXANDER_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_KELSAW_NEVAEH_2026-12-03",
+   "name": "Nevaeh Kelsaw",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft Shoplifting",
+   "more": 0,
+   "ts": 1796330045,
+   "photo": "photos/ALL_KELSAW_NEVAEH_2026-12-03.jpg"
+  },
   {
    "key": "MAD_SMITH_TORI_2026-12-03",
    "name": "Tori Lynn Smith",
@@ -222,39 +310,6 @@
    "photo": null
   },
   {
-   "key": "VAN_HARRIS_JERRY_2026-12-03",
-   "name": "Jerry Wayne Harris",
-   "age": "64",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- with P",
-   "more": 3,
-   "ts": 1796319251,
-   "photo": null
-  },
-  {
-   "key": "VAN_BLACHER_CHRISTOPHER_2026-12-03",
-   "name": "Christopher Lloyd Harry Blacher",
-   "age": "50",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 5,
-   "ts": 1796319251,
-   "photo": null
-  },
-  {
-   "key": "VAN_JONES_JASON_2026-12-03",
-   "name": "Jason Jabbar Jones",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Driving While Suspended- Prior Suspension Wit",
-   "more": 2,
-   "ts": 1796319251,
-   "photo": null
-  },
-  {
    "key": "ALL_CHAPMAN_LAMOND_2026-12-03",
    "name": "Lamond Chapman",
    "age": "",
@@ -473,64 +528,97 @@
    "more": 0,
    "ts": 1796279650,
    "photo": "photos/ALL_HARDESTY_KEVIN_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_AMOS_WILLIAM_2026-12-03",
-   "name": "William Amos",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 0,
-   "ts": 1796279649,
-   "photo": "photos/ALL_AMOS_WILLIAM_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_TALLEY_BRUCE_2026-12-02",
-   "name": "Bruce Talley",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1796272446,
-   "photo": "photos/ALL_TALLEY_BRUCE_2026-12-02.jpg"
-  },
-  {
-   "key": "ALL_REED_JOHN_2026-12-02",
-   "name": "John Reed",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 0,
-   "ts": 1796272445,
-   "photo": "photos/ALL_REED_JOHN_2026-12-02.jpg"
-  },
-  {
-   "key": "POR_HUYNH_CUONG_2026-12-02",
-   "name": "Cuong Q Huynh",
-   "age": "39",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796261653,
-   "photo": "photos/POR_HUYNH_CUONG_2026-12-02.jpg"
-  },
-  {
-   "key": "ALL_UTTER_MARK_2026-12-02",
-   "name": "Mark Utter",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Cocaine or Narcotic Drug",
-   "more": 1,
-   "ts": 1796261653,
-   "photo": "photos/ALL_UTTER_MARK_2026-12-02.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_ANDERSON_JULIUS_2026-12-03",
+   "name": "Julius Anderson",
+   "age": "50",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796330054,
+   "photo": null
+  },
+  {
+   "key": "VAN_LUCAS_KELVIN_2026-12-03",
+   "name": "Kelvin Eugene Lucas",
+   "age": "52",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796330051,
+   "photo": "photos/VAN_LUCAS_KELVIN_2026-12-03.jpg"
+  },
+  {
+   "key": "VAN_BULLINGTON_GARY_2026-12-03",
+   "name": "Gary Allen Bullington",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1796330050,
+   "photo": null
+  },
+  {
+   "key": "VAN_LATHAM_JEFFREY_2026-12-03",
+   "name": "Jeffrey Scott Latham",
+   "age": "56",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1796330050,
+   "photo": null
+  },
+  {
+   "key": "ALL_PATTIN_ARA_2026-12-03",
+   "name": "Ara Pattin",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1796330049,
+   "photo": "photos/ALL_PATTIN_ARA_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_BAKER_TABITHA_2026-12-03",
+   "name": "Tabitha Baker",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Public Intoxication",
+   "more": 0,
+   "ts": 1796330048,
+   "photo": "photos/ALL_BAKER_TABITHA_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_ROSE_ALEXANDER_2026-12-03",
+   "name": "Alexander Rose",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1796330047,
+   "photo": "photos/ALL_ROSE_ALEXANDER_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_KELSAW_NEVAEH_2026-12-03",
+   "name": "Nevaeh Kelsaw",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft Shoplifting",
+   "more": 0,
+   "ts": 1796330045,
+   "photo": "photos/ALL_KELSAW_NEVAEH_2026-12-03.jpg"
+  },
   {
    "key": "MAD_SMITH_TORI_2026-12-03",
    "name": "Tori Lynn Smith",
@@ -2743,50 +2831,6 @@
    "photo": "photos/VAN_WILLIAMS_MELECIA_2026-11-30.jpg"
   },
   {
-   "key": "MAD_WILSON_NATHANIEL_2026-11-30",
-   "name": "Nathaniel James Wilson",
-   "age": "23",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Court Commitment",
-   "more": 0,
-   "ts": 1796070859,
-   "photo": "photos/MAD_WILSON_NATHANIEL_2026-11-30.jpg"
-  },
-  {
-   "key": "MAD_THOMPSON_COREY_2026-11-30",
-   "name": "Corey Dejuan Thompson",
-   "age": "38",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796070858,
-   "photo": "photos/MAD_THOMPSON_COREY_2026-11-30.jpg"
-  },
-  {
-   "key": "POR_FEENEY_MICHAEL_2026-11-29",
-   "name": "Michael James Feeney",
-   "age": "42",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Family Offense- Invasion of Privacy",
-   "more": 0,
-   "ts": 1796070854,
-   "photo": "photos/POR_FEENEY_MICHAEL_2026-11-29.jpg"
-  },
-  {
-   "key": "VAN_WILLIAMS_FRANK_2026-11-30",
-   "name": "Frank Devon Williams",
-   "age": "44",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Rape - Intercourse",
-   "more": 2,
-   "ts": 1796070851,
-   "photo": null
-  },
-  {
    "key": "ALL_SMITH_JONAH_2026-11-30",
    "name": "Jonah Smith",
    "age": "",
@@ -2796,17 +2840,6 @@
    "more": 0,
    "ts": 1796070850,
    "photo": "photos/ALL_SMITH_JONAH_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_MYINTAUNG_NAI_2026-11-30",
-   "name": "Nai Myintaung",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1796070849,
-   "photo": null
   },
   {
    "key": "ALL_RUDICILL_CRAIG_2026-11-30",
