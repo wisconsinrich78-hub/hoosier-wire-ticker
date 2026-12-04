@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-04T01:34:33+00:00",
+ "updated": "2026-12-04T02:34:22+00:00",
  "items": [
+  {
+   "key": "MAD_WRIGHT_MICHAEL_2026-12-03",
+   "name": "Michael Cody Wright",
+   "age": "43",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796351660,
+   "photo": "photos/MAD_WRIGHT_MICHAEL_2026-12-03.jpg"
+  },
+  {
+   "key": "VAN_FANFAN_SNYDER_2026-12-03",
+   "name": "Snyder Fanfan",
+   "age": "18",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Intimidation with a Deadly Weapon",
+   "more": 1,
+   "ts": 1796351648,
+   "photo": "photos/VAN_FANFAN_SNYDER_2026-12-03.jpg"
+  },
   {
    "key": "MAD_PENNINGTON_FRANK_2026-12-03",
    "name": "Frank J Pennington",
@@ -464,17 +486,6 @@
    "photo": null
   },
   {
-   "key": "VAN_HODGESMITH_FREDERICK_2026-12-02",
-   "name": "Frederick Cordez Hodge Smith",
-   "age": "39",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft- Shoplifting - Prior Unrelated Conviction for Theft or",
-   "more": 1,
-   "ts": 1796319252,
-   "photo": null
-  },
-  {
    "key": "ALL_CHAPMAN_LAMOND_2026-12-03",
    "name": "Lamond Chapman",
    "age": "",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1796315666,
    "photo": "photos/MAD_MAXWELL_BRIAN_2026-12-03.jpg"
-  },
-  {
-   "key": "MAD_GEE_SCHYLER_2026-12-03",
-   "name": "Schyler Cole Gee",
-   "age": "25",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Failure To Appear - Jail Booking",
-   "more": 1,
-   "ts": 1796315664,
-   "photo": "photos/MAD_GEE_SCHYLER_2026-12-03.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_WRIGHT_MICHAEL_2026-12-03",
+   "name": "Michael Cody Wright",
+   "age": "43",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796351660,
+   "photo": "photos/MAD_WRIGHT_MICHAEL_2026-12-03.jpg"
+  },
+  {
+   "key": "VAN_FANFAN_SNYDER_2026-12-03",
+   "name": "Snyder Fanfan",
+   "age": "18",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Intimidation with a Deadly Weapon",
+   "more": 1,
+   "ts": 1796351648,
+   "photo": "photos/VAN_FANFAN_SNYDER_2026-12-03.jpg"
+  },
   {
    "key": "MAD_PENNINGTON_FRANK_2026-12-03",
    "name": "Frank J Pennington",
