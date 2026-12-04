@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-04T16:34:46+00:00",
+ "updated": "2026-12-04T17:34:31+00:00",
  "items": [
+  {
+   "key": "MAD_PURNELL_JAMES_2026-12-04",
+   "name": "James Fredrick Third Purnell",
+   "age": "23",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Battery- bodily injury - A/M",
+   "more": 0,
+   "ts": 1796405663,
+   "photo": "photos/MAD_PURNELL_JAMES_2026-12-04.jpg"
+  },
+  {
+   "key": "VAN_HEINLIN_MICHAEL_2026-12-04",
+   "name": "Michael Curtis Heinlin",
+   "age": "44",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Invasion of Privacy",
+   "more": 1,
+   "ts": 1796405654,
+   "photo": null
+  },
+  {
+   "key": "ALL_WELLS_VINCENT_2026-12-04",
+   "name": "Vincent Wells",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation with a Deadly Weapon",
+   "more": 0,
+   "ts": 1796405652,
+   "photo": "photos/ALL_WELLS_VINCENT_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_DURNELL_JALYN_2026-12-04",
+   "name": "Jalyn Durnell",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1796405651,
+   "photo": null
+  },
+  {
+   "key": "ALL_THOMPSON_GAVIN_2026-12-04",
+   "name": "Gavin Thompson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Invasion of Privacy",
+   "more": 3,
+   "ts": 1796405650,
+   "photo": "photos/ALL_THOMPSON_GAVIN_2026-12-04.jpg"
+  },
   {
    "key": "MAD_SWIFT_SHANE_2026-12-04",
    "name": "Shane Michael-Allen Swift",
@@ -409,17 +464,6 @@
    "photo": "photos/ALL_GRAY_CADARIUS_2026-12-03.jpg"
   },
   {
-   "key": "ALL_AGEE_ANYA_2026-12-03",
-   "name": "Anya Agee",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796348048,
-   "photo": "photos/ALL_AGEE_ANYA_2026-12-03.jpg"
-  },
-  {
    "key": "VAN_ZAVALA_RUBI_2026-12-03",
    "name": "Rubi Montle Zavala",
    "age": "37",
@@ -429,28 +473,6 @@
    "more": 2,
    "ts": 1796344451,
    "photo": "photos/VAN_ZAVALA_RUBI_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_DEAN_MALIK_2026-12-03",
-   "name": "Malik Dean",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1796344450,
-   "photo": "photos/ALL_DEAN_MALIK_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_CASON_CAMILLE_2026-12-03",
-   "name": "Camille Cason",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass Meeting Level 6 Felony Requirements",
-   "more": 2,
-   "ts": 1796344449,
-   "photo": null
   },
   {
    "key": "MAD_BREWER_JONATHAN_2026-12-03",
@@ -506,31 +528,64 @@
    "more": 0,
    "ts": 1796337255,
    "photo": "photos/VAN_BALDWIN_DAVID_2026-12-03.jpg"
-  },
-  {
-   "key": "VAN_PEEK_JOSEPH_2026-12-03",
-   "name": "Joseph Benjamin Peek",
-   "age": "44",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 1,
-   "ts": 1796337255,
-   "photo": "photos/VAN_PEEK_JOSEPH_2026-12-03.jpg"
-  },
-  {
-   "key": "MAD_OVERTON_MICHAEL_2026-12-03",
-   "name": "Michael Ray Overton",
-   "age": "26",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796333672,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_PURNELL_JAMES_2026-12-04",
+   "name": "James Fredrick Third Purnell",
+   "age": "23",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Battery- bodily injury - A/M",
+   "more": 0,
+   "ts": 1796405663,
+   "photo": "photos/MAD_PURNELL_JAMES_2026-12-04.jpg"
+  },
+  {
+   "key": "VAN_HEINLIN_MICHAEL_2026-12-04",
+   "name": "Michael Curtis Heinlin",
+   "age": "44",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Invasion of Privacy",
+   "more": 1,
+   "ts": 1796405654,
+   "photo": null
+  },
+  {
+   "key": "ALL_WELLS_VINCENT_2026-12-04",
+   "name": "Vincent Wells",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation with a Deadly Weapon",
+   "more": 0,
+   "ts": 1796405652,
+   "photo": "photos/ALL_WELLS_VINCENT_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_DURNELL_JALYN_2026-12-04",
+   "name": "Jalyn Durnell",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1796405651,
+   "photo": null
+  },
+  {
+   "key": "ALL_THOMPSON_GAVIN_2026-12-04",
+   "name": "Gavin Thompson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Invasion of Privacy",
+   "more": 3,
+   "ts": 1796405650,
+   "photo": "photos/ALL_THOMPSON_GAVIN_2026-12-04.jpg"
+  },
   {
    "key": "MAD_SWIFT_SHANE_2026-12-04",
    "name": "Shane Michael-Allen Swift",
@@ -2818,28 +2873,6 @@
    "more": 1,
    "ts": 1796150048,
    "photo": "photos/ALL_JOHNSON_QUALESHA_2026-12-01.jpg"
-  },
-  {
-   "key": "MAD_JUSTICE_NIKKI_2026-12-01",
-   "name": "Nikki Lea Justice",
-   "age": "48",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796146449,
-   "photo": "photos/MAD_JUSTICE_NIKKI_2026-12-01.jpg"
-  },
-  {
-   "key": "VAN_COOK_DEONTAY_2026-12-01",
-   "name": "Deontay Jerome Cook",
-   "age": "28",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796146447,
-   "photo": "photos/VAN_COOK_DEONTAY_2026-12-01.jpg"
   },
   {
    "key": "ALL_MCCOWAN_VASCO_2026-12-01",
