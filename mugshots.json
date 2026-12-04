@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-04T07:34:26+00:00",
+ "updated": "2026-12-04T08:34:20+00:00",
  "items": [
+  {
+   "key": "MAD_SHIELDS_JOCELYN_2026-12-04",
+   "name": "Jocelyn Lee Shields",
+   "age": "41",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operating a vehicle while intoxicated",
+   "more": 1,
+   "ts": 1796373255,
+   "photo": null
+  },
+  {
+   "key": "POR_JONES_TERRY_2026-12-03",
+   "name": "Terry Dewayne Jones",
+   "age": "26",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1796373251,
+   "photo": "photos/POR_JONES_TERRY_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_SHEPHERD_LINCOLN_2026-12-04",
+   "name": "Lincoln Shepherd",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Dealing in Cocaine or Narcotic Drug",
+   "more": 1,
+   "ts": 1796373245,
+   "photo": "photos/ALL_SHEPHERD_LINCOLN_2026-12-04.jpg"
+  },
   {
    "key": "ALL_JACKSON_MICHAEL_2026-12-04",
    "name": "Michael Jackson",
@@ -409,17 +442,6 @@
    "photo": "photos/ALL_PATTIN_ARA_2026-12-03.jpg"
   },
   {
-   "key": "ALL_BAKER_TABITHA_2026-12-03",
-   "name": "Tabitha Baker",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Public Intoxication",
-   "more": 0,
-   "ts": 1796330048,
-   "photo": "photos/ALL_BAKER_TABITHA_2026-12-03.jpg"
-  },
-  {
    "key": "MAD_SMITH_TORI_2026-12-03",
    "name": "Tori Lynn Smith",
    "age": "48",
@@ -506,31 +528,42 @@
    "more": 0,
    "ts": 1796319257,
    "photo": "photos/MAD_BARBEE_JOSHUA_2026-12-03.jpg"
+  }
+ ],
+ "all_items": [
+  {
+   "key": "MAD_SHIELDS_JOCELYN_2026-12-04",
+   "name": "Jocelyn Lee Shields",
+   "age": "41",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operating a vehicle while intoxicated",
+   "more": 1,
+   "ts": 1796373255,
+   "photo": null
   },
   {
-   "key": "POR_ROBINSON_PATRICK_2026-12-02",
-   "name": "Patrick Dangelo Robinson",
-   "age": "37",
+   "key": "POR_JONES_TERRY_2026-12-03",
+   "name": "Terry Dewayne Jones",
+   "age": "26",
    "county": "Porter County",
    "region": "northwest",
    "charge": "Failure to Appear",
    "more": 0,
-   "ts": 1796319255,
-   "photo": "photos/POR_ROBINSON_PATRICK_2026-12-02.jpg"
+   "ts": 1796373251,
+   "photo": "photos/POR_JONES_TERRY_2026-12-03.jpg"
   },
   {
-   "key": "VAN_CARPIOMEZA_AUGUSTO_2026-12-02",
-   "name": "Augusto Victor Carpio Meza",
-   "age": "30",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Operating Without Ever Obtaining License",
+   "key": "ALL_SHEPHERD_LINCOLN_2026-12-04",
+   "name": "Lincoln Shepherd",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Dealing in Cocaine or Narcotic Drug",
    "more": 1,
-   "ts": 1796319252,
-   "photo": null
-  }
- ],
- "all_items": [
+   "ts": 1796373245,
+   "photo": "photos/ALL_SHEPHERD_LINCOLN_2026-12-04.jpg"
+  },
   {
    "key": "ALL_JACKSON_MICHAEL_2026-12-04",
    "name": "Michael Jackson",
