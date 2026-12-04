@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-03T23:34:22+00:00",
+ "updated": "2026-12-04T00:34:29+00:00",
  "items": [
+  {
+   "key": "VAN_ZAVALA_RUBI_2026-12-03",
+   "name": "Rubi Montle Zavala",
+   "age": "37",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Failure to Appear-Original Charge Misd",
+   "more": 2,
+   "ts": 1796344451,
+   "photo": "photos/VAN_ZAVALA_RUBI_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_DEAN_MALIK_2026-12-03",
+   "name": "Malik Dean",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1796344450,
+   "photo": "photos/ALL_DEAN_MALIK_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_CASON_CAMILLE_2026-12-03",
+   "name": "Camille Cason",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass Meeting Level 6 Felony Requirements",
+   "more": 2,
+   "ts": 1796344449,
+   "photo": null
+  },
   {
    "key": "MAD_BREWER_JONATHAN_2026-12-03",
    "name": "Jonathan S Brewer",
@@ -387,17 +420,6 @@
    "photo": null
   },
   {
-   "key": "VAN_MOORE_JAMES_2026-12-02",
-   "name": "James Micheal Moore",
-   "age": "34",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 3,
-   "ts": 1796319252,
-   "photo": null
-  },
-  {
    "key": "ALL_CHAPMAN_LAMOND_2026-12-03",
    "name": "Lamond Chapman",
    "age": "",
@@ -506,31 +528,42 @@
    "more": 0,
    "ts": 1796315657,
    "photo": "photos/POR_BOFFO_DALTON_2026-12-02.jpg"
-  },
-  {
-   "key": "POR_SOMMERFELD_CARA_2026-12-02",
-   "name": "Cara Joy Sommerfeld",
-   "age": "61",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia",
-   "more": 0,
-   "ts": 1796315655,
-   "photo": "photos/POR_SOMMERFELD_CARA_2026-12-02.jpg"
-  },
-  {
-   "key": "POR_LANGENDORFER_RONALD_2026-12-02",
-   "name": "Ronald James Langendorfer",
-   "age": "69",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Child Solicitation",
-   "more": 9,
-   "ts": 1796315652,
-   "photo": "photos/POR_LANGENDORFER_RONALD_2026-12-02.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_ZAVALA_RUBI_2026-12-03",
+   "name": "Rubi Montle Zavala",
+   "age": "37",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Failure to Appear-Original Charge Misd",
+   "more": 2,
+   "ts": 1796344451,
+   "photo": "photos/VAN_ZAVALA_RUBI_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_DEAN_MALIK_2026-12-03",
+   "name": "Malik Dean",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1796344450,
+   "photo": "photos/ALL_DEAN_MALIK_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_CASON_CAMILLE_2026-12-03",
+   "name": "Camille Cason",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass Meeting Level 6 Felony Requirements",
+   "more": 2,
+   "ts": 1796344449,
+   "photo": null
+  },
   {
    "key": "MAD_BREWER_JONATHAN_2026-12-03",
    "name": "Jonathan S Brewer",
@@ -2644,149 +2677,6 @@
    "photo": "photos/VAN_BROWN_TIMOTHY_2026-11-30.jpg"
   },
   {
-   "key": "ALL_SMITH_RUSSELL_2026-11-30",
-   "name": "Russell Smith",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Dealing in Methamphetamine",
-   "more": 0,
-   "ts": 1796103251,
-   "photo": "photos/ALL_SMITH_RUSSELL_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_COLLINS_LARHONDA_2026-11-30",
-   "name": "Larhonda Collins",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 1,
-   "ts": 1796103250,
-   "photo": "photos/ALL_COLLINS_LARHONDA_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_PARKER_PAIGE_2026-11-30",
-   "name": "Paige Parker",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 0,
-   "ts": 1796103249,
-   "photo": "photos/ALL_PARKER_PAIGE_2026-11-30.jpg"
-  },
-  {
-   "key": "POR_HARRIS_AVA_2026-11-30",
-   "name": "Ava Simone Harris",
-   "age": "26",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1796103249,
-   "photo": "photos/POR_HARRIS_AVA_2026-11-30.jpg"
-  },
-  {
-   "key": "VAN_BUTLER_JOSEPH_2026-11-30",
-   "name": "Joseph Charles Butler",
-   "age": "38",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1796103248,
-   "photo": "photos/VAN_BUTLER_JOSEPH_2026-11-30.jpg"
-  },
-  {
-   "key": "VAN_AUBREY_MARVIN_2026-11-30",
-   "name": "Marvin Dwight Aubrey",
-   "age": "49",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1796103248,
-   "photo": "photos/VAN_AUBREY_MARVIN_2026-11-30.jpg"
-  },
-  {
-   "key": "MAD_SMALL_CHRISTOPHER_2026-11-30",
-   "name": "Christopher James Small",
-   "age": "37",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession paraphernalia",
-   "more": 1,
-   "ts": 1796099660,
-   "photo": "photos/MAD_SMALL_CHRISTOPHER_2026-11-30.jpg"
-  },
-  {
-   "key": "VAN_KEMMERER_JAMES_2026-11-30",
-   "name": "James Alan Kemmerer",
-   "age": "38",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Failure to Appear-Original Charge Misd",
-   "more": 0,
-   "ts": 1796099652,
-   "photo": null
-  },
-  {
-   "key": "VAN_LEWIS_MICHAEL_2026-11-30",
-   "name": "Michael Dwayne Lewis",
-   "age": "32",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Traffic-Operate W/O Ever Receiving Lic Prior",
-   "more": 1,
-   "ts": 1796099652,
-   "photo": "photos/VAN_LEWIS_MICHAEL_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_DIBBLE_DANYAL_2026-11-30",
-   "name": "Danyal Dibble",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 0,
-   "ts": 1796099650,
-   "photo": "photos/ALL_DIBBLE_DANYAL_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_COLLINS_RAYSHON_2026-11-30",
-   "name": "Rayshon Collins",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Prior Conviction",
-   "more": 1,
-   "ts": 1796099649,
-   "photo": "photos/ALL_COLLINS_RAYSHON_2026-11-30.jpg"
-  },
-  {
-   "key": "MAD_ABEL_SARAH_2026-11-30",
-   "name": "Sarah Jane Abel",
-   "age": "46",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating vehicle with suspended or revoked registration/knowingly\u2026",
-   "more": 3,
-   "ts": 1796096056,
-   "photo": "photos/MAD_ABEL_SARAH_2026-11-30.jpg"
-  },
-  {
-   "key": "POR_MIDDLEBORN_JOHN_2026-11-30",
-   "name": "John Michael Middleborn",
-   "age": "19",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia",
-   "more": 0,
-   "ts": 1796096054,
-   "photo": "photos/POR_MIDDLEBORN_JOHN_2026-11-30.jpg"
-  },
-  {
    "key": "VAN_BROOKS_EMILY_2026-11-30",
    "name": "Emily Marie Brooks",
    "age": "20",
@@ -2798,28 +2688,6 @@
    "photo": "photos/VAN_BROOKS_EMILY_2026-11-30.jpg"
   },
   {
-   "key": "VAN_GIBSON_ERIYON_2026-11-30",
-   "name": "Eriyon Damon Gibson",
-   "age": "25",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796088851,
-   "photo": "photos/VAN_GIBSON_ERIYON_2026-11-30.jpg"
-  },
-  {
-   "key": "VAN_CARRIER_WILLIAM_2026-11-30",
-   "name": "William Gregory Carrier",
-   "age": "69",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1796088851,
-   "photo": null
-  },
-  {
    "key": "ALL_TROSCLAIR_RONALD_2026-11-30",
    "name": "Ronald Trosclair",
    "age": "",
@@ -2829,50 +2697,6 @@
    "more": 0,
    "ts": 1796088850,
    "photo": "photos/ALL_TROSCLAIR_RONALD_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_MORENO_JOANN_2026-11-30",
-   "name": "Joann Moreno",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Theft All Other Larceny Value of Property at Least 750 and Less Than\u2026",
-   "more": 0,
-   "ts": 1796085249,
-   "photo": "photos/ALL_MORENO_JOANN_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_HOCHSTUHL_ADARYLL_2026-11-30",
-   "name": "Adaryll Hochstuhl",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Crim Reck Shooting Into an Inhabited Dwelling or Other Bldg or Place\u2026",
-   "more": 0,
-   "ts": 1796085248,
-   "photo": "photos/ALL_HOCHSTUHL_ADARYLL_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_BROWN_DARIUS_2026-11-30",
-   "name": "Darius Brown",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
-   "more": 2,
-   "ts": 1796085247,
-   "photo": "photos/ALL_BROWN_DARIUS_2026-11-30.jpg"
-  },
-  {
-   "key": "ALL_BOLEN_ANGIE_2026-11-30",
-   "name": "Angie Bolen",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796085246,
-   "photo": "photos/ALL_BOLEN_ANGIE_2026-11-30.jpg"
   },
   {
    "key": "ALL_SMITH_JONAH_2026-11-30",
