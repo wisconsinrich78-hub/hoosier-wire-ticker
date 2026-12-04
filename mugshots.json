@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-04T02:34:22+00:00",
+ "updated": "2026-12-04T03:34:24+00:00",
  "items": [
+  {
+   "key": "VAN_WETZEL_DARRELL_2026-12-03",
+   "name": "Darrell Lee Wetzel",
+   "age": "53",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 3,
+   "ts": 1796355250,
+   "photo": "photos/VAN_WETZEL_DARRELL_2026-12-03.jpg"
+  },
   {
    "key": "MAD_WRIGHT_MICHAEL_2026-12-03",
    "name": "Michael Cody Wright",
@@ -475,17 +486,6 @@
    "photo": null
   },
   {
-   "key": "VAN_MARVEL_DEREK_2026-12-02",
-   "name": "Derek Daniel Marvel",
-   "age": "41",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
-   "more": 3,
-   "ts": 1796319252,
-   "photo": null
-  },
-  {
    "key": "ALL_CHAPMAN_LAMOND_2026-12-03",
    "name": "Lamond Chapman",
    "age": "",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_WETZEL_DARRELL_2026-12-03",
+   "name": "Darrell Lee Wetzel",
+   "age": "53",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 3,
+   "ts": 1796355250,
+   "photo": "photos/VAN_WETZEL_DARRELL_2026-12-03.jpg"
+  },
   {
    "key": "MAD_WRIGHT_MICHAEL_2026-12-03",
    "name": "Michael Cody Wright",
