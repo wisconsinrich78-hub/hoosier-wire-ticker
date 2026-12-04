@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-04T04:34:21+00:00",
+ "updated": "2026-12-04T05:34:26+00:00",
  "items": [
+  {
+   "key": "POR_KUSSART_IAN_2026-12-03",
+   "name": "Ian Michael Kussart",
+   "age": "19",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Resisting Law Enforcement Def. Uses a Vehicle.",
+   "more": 2,
+   "ts": 1796362451,
+   "photo": "photos/POR_KUSSART_IAN_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_GARZA_JUAN_2026-12-03",
+   "name": "Juan Garza",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1796362446,
+   "photo": "photos/ALL_GARZA_JUAN_2026-12-03.jpg"
+  },
   {
    "key": "MAD_SANTIAGOBAUTISTA_EFRAIN_2026-12-03",
    "name": "Efrain Santiago Bautista",
@@ -453,17 +475,6 @@
    "photo": "photos/VAN_FUELLING_KRISTOFER_2026-12-03.jpg"
   },
   {
-   "key": "ALL_BAILEY_RICHARD_2026-12-03",
-   "name": "Richard Bailey",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Intimidation",
-   "more": 0,
-   "ts": 1796322851,
-   "photo": "photos/ALL_BAILEY_RICHARD_2026-12-03.jpg"
-  },
-  {
    "key": "MAD_MOCK_KRISTINA_2026-12-03",
    "name": "Kristina Lynn Mock",
    "age": "40",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1796315668,
    "photo": "photos/MAD_ROGERS_KATELYN_2026-12-03.jpg"
-  },
-  {
-   "key": "MAD_MITCHUM_CHRISTOPHER_2026-12-03",
-   "name": "Christopher Alonzo Junior Mitchum",
-   "age": "31",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796315667,
-   "photo": "photos/MAD_MITCHUM_CHRISTOPHER_2026-12-03.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_KUSSART_IAN_2026-12-03",
+   "name": "Ian Michael Kussart",
+   "age": "19",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Resisting Law Enforcement Def. Uses a Vehicle.",
+   "more": 2,
+   "ts": 1796362451,
+   "photo": "photos/POR_KUSSART_IAN_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_GARZA_JUAN_2026-12-03",
+   "name": "Juan Garza",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1796362446,
+   "photo": "photos/ALL_GARZA_JUAN_2026-12-03.jpg"
+  },
   {
    "key": "MAD_SANTIAGOBAUTISTA_EFRAIN_2026-12-03",
    "name": "Efrain Santiago Bautista",
