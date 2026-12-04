@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-04T05:34:26+00:00",
+ "updated": "2026-12-04T06:34:23+00:00",
  "items": [
+  {
+   "key": "MAD_SORIANO_BLAS_2026-12-04",
+   "name": "Blas Soriano",
+   "age": "19",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operating a vehicle while intoxicated",
+   "more": 4,
+   "ts": 1796366058,
+   "photo": "photos/MAD_SORIANO_BLAS_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_BROOKS_DHAMONTRE_2026-12-04",
+   "name": "Dhamontre Brooks",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
+   "more": 3,
+   "ts": 1796366047,
+   "photo": "photos/ALL_BROOKS_DHAMONTRE_2026-12-04.jpg"
+  },
   {
    "key": "POR_KUSSART_IAN_2026-12-03",
    "name": "Ian Michael Kussart",
@@ -420,17 +442,6 @@
    "photo": "photos/MAD_OLIVER_GENETTA_2026-12-03.jpg"
   },
   {
-   "key": "ALL_HERNANDEZ_REYNALDO_2026-12-03",
-   "name": "Reynaldo Hernandez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Driving While Suspended - Prior",
-   "more": 2,
-   "ts": 1796326451,
-   "photo": "photos/ALL_HERNANDEZ_REYNALDO_2026-12-03.jpg"
-  },
-  {
    "key": "VAN_LITSEY_SKYLER_2026-12-03",
    "name": "Skyler Danielle Litsey",
    "age": "26",
@@ -517,20 +528,31 @@
    "more": 1,
    "ts": 1796319252,
    "photo": null
-  },
-  {
-   "key": "MAD_ROGERS_KATELYN_2026-12-03",
-   "name": "Katelyn Dawn Rogers",
-   "age": "28",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796315668,
-   "photo": "photos/MAD_ROGERS_KATELYN_2026-12-03.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_SORIANO_BLAS_2026-12-04",
+   "name": "Blas Soriano",
+   "age": "19",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operating a vehicle while intoxicated",
+   "more": 4,
+   "ts": 1796366058,
+   "photo": "photos/MAD_SORIANO_BLAS_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_BROOKS_DHAMONTRE_2026-12-04",
+   "name": "Dhamontre Brooks",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
+   "more": 3,
+   "ts": 1796366047,
+   "photo": "photos/ALL_BROOKS_DHAMONTRE_2026-12-04.jpg"
+  },
   {
    "key": "POR_KUSSART_IAN_2026-12-03",
    "name": "Ian Michael Kussart",
@@ -2732,28 +2754,6 @@
    "photo": "photos/ALL_CHANDLER_STEVEN_2026-12-01.jpg"
   },
   {
-   "key": "MAD_WINFREY_PENNY_2026-12-01",
-   "name": "Penny L Winfrey",
-   "age": "61",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796106856,
-   "photo": null
-  },
-  {
-   "key": "ALL_BRICKER_TRACY_2026-12-01",
-   "name": "Tracy Bricker",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Contempt of Court-Criminal",
-   "more": 0,
-   "ts": 1796106855,
-   "photo": "photos/ALL_BRICKER_TRACY_2026-12-01.jpg"
-  },
-  {
    "key": "ALL_HUNT_JERALD_2026-12-01",
    "name": "Jerald Hunt",
    "age": "",
@@ -2763,61 +2763,6 @@
    "more": 0,
    "ts": 1796106854,
    "photo": "photos/ALL_HUNT_JERALD_2026-12-01.jpg"
-  },
-  {
-   "key": "ALL_GRAHAM_JAHKARI_2026-12-01",
-   "name": "Jahkari Graham",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "DISORDERLY CONDUCT a person who recklessly, knowingly, or\u2026",
-   "more": 0,
-   "ts": 1796106853,
-   "photo": "photos/ALL_GRAHAM_JAHKARI_2026-12-01.jpg"
-  },
-  {
-   "key": "ALL_TIMMS_BRANDON_2026-12-01",
-   "name": "Brandon Timms",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 3,
-   "ts": 1796106852,
-   "photo": "photos/ALL_TIMMS_BRANDON_2026-12-01.jpg"
-  },
-  {
-   "key": "ALL_SCHAMBERS_KAIDEN_2026-12-01",
-   "name": "Kaiden Schambers",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1796106852,
-   "photo": "photos/ALL_SCHAMBERS_KAIDEN_2026-12-01.jpg"
-  },
-  {
-   "key": "VAN_WOOD_JEREMY_2026-11-30",
-   "name": "Jeremy Michael Wood",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 2,
-   "ts": 1796106851,
-   "photo": "photos/VAN_WOOD_JEREMY_2026-11-30.jpg"
-  },
-  {
-   "key": "VAN_BROWN_TIMOTHY_2026-11-30",
-   "name": "Timothy Michael Brown",
-   "age": "58",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft- Shoplifting - Prior Unrelated Conviction for Theft or",
-   "more": 0,
-   "ts": 1796106851,
-   "photo": "photos/VAN_BROWN_TIMOTHY_2026-11-30.jpg"
   },
   {
    "key": "VAN_BROOKS_EMILY_2026-11-30",
