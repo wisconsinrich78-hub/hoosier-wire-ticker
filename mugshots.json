@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-04T20:34:29+00:00",
+ "updated": "2026-12-04T21:34:31+00:00",
  "items": [
+  {
+   "key": "MAD_KIMBLE_MATTHEW_2026-12-04",
+   "name": "Matthew Lee Kimble",
+   "age": "49",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Criminal Recklessness (A/M)",
+   "more": 0,
+   "ts": 1796420061,
+   "photo": "photos/MAD_KIMBLE_MATTHEW_2026-12-04.jpg"
+  },
+  {
+   "key": "VAN_FULKS_JASON_2026-12-04",
+   "name": "Jason Duane Fulks",
+   "age": "46",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1796420053,
+   "photo": "photos/VAN_FULKS_JASON_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_BOOKER_WILLIAM_2026-12-04",
+   "name": "William Booker",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1796420052,
+   "photo": "photos/ALL_BOOKER_WILLIAM_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_MILLER_MANUEL_2026-12-04",
+   "name": "Manuel Miller",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Parole Revocation",
+   "more": 0,
+   "ts": 1796420050,
+   "photo": "photos/ALL_MILLER_MANUEL_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_MORALESCARIAS_VICTORADOLFO_2026-12-04",
+   "name": "Victoradolfo Moralescarias",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796420049,
+   "photo": null
+  },
   {
    "key": "ALL_ZIMMERMAN_ANTHONY_2026-12-04",
    "name": "Anthony Zimmerman",
@@ -464,17 +519,6 @@
    "photo": "photos/POR_KUSSART_IAN_2026-12-03.jpg"
   },
   {
-   "key": "ALL_GARZA_JUAN_2026-12-03",
-   "name": "Juan Garza",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1796362446,
-   "photo": "photos/ALL_GARZA_JUAN_2026-12-03.jpg"
-  },
-  {
    "key": "MAD_SANTIAGOBAUTISTA_EFRAIN_2026-12-03",
    "name": "Efrain Santiago Bautista",
    "age": "30",
@@ -484,53 +528,64 @@
    "more": 0,
    "ts": 1796358856,
    "photo": null
-  },
-  {
-   "key": "ALL_WIN_RAMESH_2026-12-03",
-   "name": "Ramesh Win",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1796358845,
-   "photo": "photos/ALL_WIN_RAMESH_2026-12-03.jpg"
-  },
-  {
-   "key": "VAN_WETZEL_DARRELL_2026-12-03",
-   "name": "Darrell Lee Wetzel",
-   "age": "53",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 3,
-   "ts": 1796355250,
-   "photo": "photos/VAN_WETZEL_DARRELL_2026-12-03.jpg"
-  },
-  {
-   "key": "MAD_WRIGHT_MICHAEL_2026-12-03",
-   "name": "Michael Cody Wright",
-   "age": "43",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796351660,
-   "photo": "photos/MAD_WRIGHT_MICHAEL_2026-12-03.jpg"
-  },
-  {
-   "key": "VAN_FANFAN_SNYDER_2026-12-03",
-   "name": "Snyder Fanfan",
-   "age": "18",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Intimidation with a Deadly Weapon",
-   "more": 1,
-   "ts": 1796351648,
-   "photo": "photos/VAN_FANFAN_SNYDER_2026-12-03.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_KIMBLE_MATTHEW_2026-12-04",
+   "name": "Matthew Lee Kimble",
+   "age": "49",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Criminal Recklessness (A/M)",
+   "more": 0,
+   "ts": 1796420061,
+   "photo": "photos/MAD_KIMBLE_MATTHEW_2026-12-04.jpg"
+  },
+  {
+   "key": "VAN_FULKS_JASON_2026-12-04",
+   "name": "Jason Duane Fulks",
+   "age": "46",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1796420053,
+   "photo": "photos/VAN_FULKS_JASON_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_BOOKER_WILLIAM_2026-12-04",
+   "name": "William Booker",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1796420052,
+   "photo": "photos/ALL_BOOKER_WILLIAM_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_MILLER_MANUEL_2026-12-04",
+   "name": "Manuel Miller",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Parole Revocation",
+   "more": 0,
+   "ts": 1796420050,
+   "photo": "photos/ALL_MILLER_MANUEL_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_MORALESCARIAS_VICTORADOLFO_2026-12-04",
+   "name": "Victoradolfo Moralescarias",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796420049,
+   "photo": null
+  },
   {
    "key": "ALL_ZIMMERMAN_ANTHONY_2026-12-04",
    "name": "Anthony Zimmerman",
@@ -2851,50 +2906,6 @@
    "more": 0,
    "ts": 1796164449,
    "photo": "photos/ALL_BOOKER_JUSTIN_2026-12-01.jpg"
-  },
-  {
-   "key": "POR_GAST_BRANDON_2026-11-30",
-   "name": "Brandon David Gast",
-   "age": "38",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796160850,
-   "photo": "photos/POR_GAST_BRANDON_2026-11-30.jpg"
-  },
-  {
-   "key": "VAN_ROBERTSON_GEORGE_2026-12-01",
-   "name": "George James Robertson",
-   "age": "27",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796160848,
-   "photo": null
-  },
-  {
-   "key": "VAN_RILEY_MATHEW_2026-12-01",
-   "name": "Mathew Dylan Allen Riley",
-   "age": "23",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796160847,
-   "photo": null
-  },
-  {
-   "key": "ALL_BARNES_SEMAJ_2026-12-01",
-   "name": "Semaj Barnes",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1796160846,
-   "photo": "photos/ALL_BARNES_SEMAJ_2026-12-01.jpg"
   },
   {
    "key": "VAN_MARTINEZ_ANTHONY_2026-12-01",
