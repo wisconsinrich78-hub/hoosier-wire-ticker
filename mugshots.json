@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-04T21:34:31+00:00",
+ "updated": "2026-12-04T22:34:26+00:00",
  "items": [
+  {
+   "key": "VAN_OLDHAM_BRYANT_2026-12-04",
+   "name": "Bryant Keith Oldham",
+   "age": "57",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Invasion of Privacy",
+   "more": 0,
+   "ts": 1796423648,
+   "photo": "photos/VAN_OLDHAM_BRYANT_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_BULLOCK_JAYCOB_2026-12-04",
+   "name": "Jaycob Bullock",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possess Marijuana/Hashish",
+   "more": 0,
+   "ts": 1796423647,
+   "photo": "photos/ALL_BULLOCK_JAYCOB_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_TRACEY_JAKOB_2026-12-04",
+   "name": "Jakob Tracey",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery - Moderate Bodily Injury",
+   "more": 0,
+   "ts": 1796423646,
+   "photo": "photos/ALL_TRACEY_JAKOB_2026-12-04.jpg"
+  },
   {
    "key": "MAD_KIMBLE_MATTHEW_2026-12-04",
    "name": "Matthew Lee Kimble",
@@ -475,17 +508,6 @@
    "photo": "photos/ALL_JACKSON_MICHAEL_2026-12-04.jpg"
   },
   {
-   "key": "ALL_WALLEN_CONDON_2026-12-04",
-   "name": "Condon Wallen",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Paraphernalia",
-   "more": 2,
-   "ts": 1796369646,
-   "photo": "photos/ALL_WALLEN_CONDON_2026-12-04.jpg"
-  },
-  {
    "key": "MAD_SORIANO_BLAS_2026-12-04",
    "name": "Blas Soriano",
    "age": "19",
@@ -497,17 +519,6 @@
    "photo": "photos/MAD_SORIANO_BLAS_2026-12-04.jpg"
   },
   {
-   "key": "ALL_BROOKS_DHAMONTRE_2026-12-04",
-   "name": "Dhamontre Brooks",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
-   "more": 3,
-   "ts": 1796366047,
-   "photo": "photos/ALL_BROOKS_DHAMONTRE_2026-12-04.jpg"
-  },
-  {
    "key": "POR_KUSSART_IAN_2026-12-03",
    "name": "Ian Michael Kussart",
    "age": "19",
@@ -517,20 +528,42 @@
    "more": 2,
    "ts": 1796362451,
    "photo": "photos/POR_KUSSART_IAN_2026-12-03.jpg"
-  },
-  {
-   "key": "MAD_SANTIAGOBAUTISTA_EFRAIN_2026-12-03",
-   "name": "Efrain Santiago Bautista",
-   "age": "30",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796358856,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_OLDHAM_BRYANT_2026-12-04",
+   "name": "Bryant Keith Oldham",
+   "age": "57",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Invasion of Privacy",
+   "more": 0,
+   "ts": 1796423648,
+   "photo": "photos/VAN_OLDHAM_BRYANT_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_BULLOCK_JAYCOB_2026-12-04",
+   "name": "Jaycob Bullock",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possess Marijuana/Hashish",
+   "more": 0,
+   "ts": 1796423647,
+   "photo": "photos/ALL_BULLOCK_JAYCOB_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_TRACEY_JAKOB_2026-12-04",
+   "name": "Jakob Tracey",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery - Moderate Bodily Injury",
+   "more": 0,
+   "ts": 1796423646,
+   "photo": "photos/ALL_TRACEY_JAKOB_2026-12-04.jpg"
+  },
   {
    "key": "MAD_KIMBLE_MATTHEW_2026-12-04",
    "name": "Matthew Lee Kimble",
@@ -2862,50 +2895,6 @@
    "more": 1,
    "ts": 1796164455,
    "photo": "photos/POR_RAUNER_KACEY_2026-11-30.jpg"
-  },
-  {
-   "key": "VAN_FUSSNER_TRACY_2026-12-01",
-   "name": "Tracy Allen Fussner",
-   "age": "54",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Parole Violation",
-   "more": 0,
-   "ts": 1796164452,
-   "photo": null
-  },
-  {
-   "key": "VAN_MORRIS_ANTONIO_2026-12-01",
-   "name": "Antonio Will Morris",
-   "age": "50",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1796164452,
-   "photo": "photos/VAN_MORRIS_ANTONIO_2026-12-01.jpg"
-  },
-  {
-   "key": "ALL_GOVAN_TRESSA_2026-12-01",
-   "name": "Tressa Govan",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1796164450,
-   "photo": "photos/ALL_GOVAN_TRESSA_2026-12-01.jpg"
-  },
-  {
-   "key": "ALL_BOOKER_JUSTIN_2026-12-01",
-   "name": "Justin Booker",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated > .08% and < .15%",
-   "more": 0,
-   "ts": 1796164449,
-   "photo": "photos/ALL_BOOKER_JUSTIN_2026-12-01.jpg"
   },
   {
    "key": "VAN_MARTINEZ_ANTHONY_2026-12-01",
