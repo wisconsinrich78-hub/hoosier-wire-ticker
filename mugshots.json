@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-04T00:34:29+00:00",
+ "updated": "2026-12-04T01:34:33+00:00",
  "items": [
+  {
+   "key": "MAD_PENNINGTON_FRANK_2026-12-03",
+   "name": "Frank J Pennington",
+   "age": "53",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Interfere in the reporting of a crime",
+   "more": 1,
+   "ts": 1796348062,
+   "photo": null
+  },
+  {
+   "key": "MAD_BRAXTON_EDWARD_2026-12-03",
+   "name": "Edward Tyrone Junior Braxton",
+   "age": "31",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Failure To Appear - Jail Booking",
+   "more": 0,
+   "ts": 1796348056,
+   "photo": "photos/MAD_BRAXTON_EDWARD_2026-12-03.jpg"
+  },
+  {
+   "key": "VAN_LOVAN_JOHN_2026-12-03",
+   "name": "John Douglas Lovan",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 0,
+   "ts": 1796348051,
+   "photo": "photos/VAN_LOVAN_JOHN_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_NYEIN_AUNG_2026-12-03",
+   "name": "Aung Nyein",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1796348050,
+   "photo": "photos/ALL_NYEIN_AUNG_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_GRAY_CADARIUS_2026-12-03",
+   "name": "Cadarius Gray",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Habitual Traffic Violator",
+   "more": 0,
+   "ts": 1796348049,
+   "photo": "photos/ALL_GRAY_CADARIUS_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_AGEE_ANYA_2026-12-03",
+   "name": "Anya Agee",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1796348048,
+   "photo": "photos/ALL_AGEE_ANYA_2026-12-03.jpg"
+  },
   {
    "key": "VAN_ZAVALA_RUBI_2026-12-03",
    "name": "Rubi Montle Zavala",
@@ -409,17 +475,6 @@
    "photo": null
   },
   {
-   "key": "VAN_MASON_PRESTON_2026-12-02",
-   "name": "Preston Ranard Mason",
-   "age": "36",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Child Molesting",
-   "more": 4,
-   "ts": 1796319252,
-   "photo": null
-  },
-  {
    "key": "ALL_CHAPMAN_LAMOND_2026-12-03",
    "name": "Lamond Chapman",
    "age": "",
@@ -429,28 +484,6 @@
    "more": 2,
    "ts": 1796319249,
    "photo": "photos/ALL_CHAPMAN_LAMOND_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_JONES_ROBERT_2026-12-03",
-   "name": "Robert Jones",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery Enhanced with Previous Unrelated Conviction (S)",
-   "more": 0,
-   "ts": 1796319248,
-   "photo": "photos/ALL_JONES_ROBERT_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_FRANTZ_ARNOLD_2026-12-03",
-   "name": "Arnold Frantz",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy Prior Conviction",
-   "more": 0,
-   "ts": 1796319247,
-   "photo": "photos/ALL_FRANTZ_ARNOLD_2026-12-03.jpg"
   },
   {
    "key": "MAD_ROGERS_KATELYN_2026-12-03",
@@ -495,42 +528,75 @@
    "more": 1,
    "ts": 1796315664,
    "photo": "photos/MAD_GEE_SCHYLER_2026-12-03.jpg"
-  },
-  {
-   "key": "MAD_ELLIOTT_JERRY_2026-12-03",
-   "name": "Jerry Mitchell Elliott",
-   "age": "34",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796315663,
-   "photo": "photos/MAD_ELLIOTT_JERRY_2026-12-03.jpg"
-  },
-  {
-   "key": "POR_SUTHERLAND_WILLIAM_2026-12-02",
-   "name": "William Lee Sutherland",
-   "age": "41",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796315659,
-   "photo": "photos/POR_SUTHERLAND_WILLIAM_2026-12-02.jpg"
-  },
-  {
-   "key": "POR_BOFFO_DALTON_2026-12-02",
-   "name": "Dalton Dakota Boffo",
-   "age": "33",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796315657,
-   "photo": "photos/POR_BOFFO_DALTON_2026-12-02.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_PENNINGTON_FRANK_2026-12-03",
+   "name": "Frank J Pennington",
+   "age": "53",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Interfere in the reporting of a crime",
+   "more": 1,
+   "ts": 1796348062,
+   "photo": null
+  },
+  {
+   "key": "MAD_BRAXTON_EDWARD_2026-12-03",
+   "name": "Edward Tyrone Junior Braxton",
+   "age": "31",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Failure To Appear - Jail Booking",
+   "more": 0,
+   "ts": 1796348056,
+   "photo": "photos/MAD_BRAXTON_EDWARD_2026-12-03.jpg"
+  },
+  {
+   "key": "VAN_LOVAN_JOHN_2026-12-03",
+   "name": "John Douglas Lovan",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 0,
+   "ts": 1796348051,
+   "photo": "photos/VAN_LOVAN_JOHN_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_NYEIN_AUNG_2026-12-03",
+   "name": "Aung Nyein",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1796348050,
+   "photo": "photos/ALL_NYEIN_AUNG_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_GRAY_CADARIUS_2026-12-03",
+   "name": "Cadarius Gray",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Habitual Traffic Violator",
+   "more": 0,
+   "ts": 1796348049,
+   "photo": "photos/ALL_GRAY_CADARIUS_2026-12-03.jpg"
+  },
+  {
+   "key": "ALL_AGEE_ANYA_2026-12-03",
+   "name": "Anya Agee",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1796348048,
+   "photo": "photos/ALL_AGEE_ANYA_2026-12-03.jpg"
+  },
   {
    "key": "VAN_ZAVALA_RUBI_2026-12-03",
    "name": "Rubi Montle Zavala",
