@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-04T19:34:25+00:00",
+ "updated": "2026-12-04T20:34:29+00:00",
  "items": [
+  {
+   "key": "ALL_ZIMMERMAN_ANTHONY_2026-12-04",
+   "name": "Anthony Zimmerman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Fraud 750 - 50K",
+   "more": 2,
+   "ts": 1796416449,
+   "photo": "photos/ALL_ZIMMERMAN_ANTHONY_2026-12-04.jpg"
+  },
   {
    "key": "MAD_IMEL_MICHAEL_2026-12-04",
    "name": "Michael Wayne Imel",
@@ -517,20 +528,20 @@
    "more": 1,
    "ts": 1796351648,
    "photo": "photos/VAN_FANFAN_SNYDER_2026-12-03.jpg"
-  },
-  {
-   "key": "MAD_PENNINGTON_FRANK_2026-12-03",
-   "name": "Frank J Pennington",
-   "age": "53",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Interfere in the reporting of a crime",
-   "more": 1,
-   "ts": 1796348062,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_ZIMMERMAN_ANTHONY_2026-12-04",
+   "name": "Anthony Zimmerman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Fraud 750 - 50K",
+   "more": 2,
+   "ts": 1796416449,
+   "photo": "photos/ALL_ZIMMERMAN_ANTHONY_2026-12-04.jpg"
+  },
   {
    "key": "MAD_IMEL_MICHAEL_2026-12-04",
    "name": "Michael Wayne Imel",
@@ -2884,17 +2895,6 @@
    "more": 0,
    "ts": 1796160846,
    "photo": "photos/ALL_BARNES_SEMAJ_2026-12-01.jpg"
-  },
-  {
-   "key": "ALL_MILLAGE_JEREMY_2026-12-01",
-   "name": "Jeremy Millage",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Theft All Other Larceny Prior Unrelated Conviction Theft or Conversion",
-   "more": 2,
-   "ts": 1796157246,
-   "photo": "photos/ALL_MILLAGE_JEREMY_2026-12-01.jpg"
   },
   {
    "key": "VAN_MARTINEZ_ANTHONY_2026-12-01",
