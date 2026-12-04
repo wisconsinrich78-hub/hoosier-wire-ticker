@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-04T03:34:24+00:00",
+ "updated": "2026-12-04T04:34:21+00:00",
  "items": [
+  {
+   "key": "MAD_SANTIAGOBAUTISTA_EFRAIN_2026-12-03",
+   "name": "Efrain Santiago Bautista",
+   "age": "30",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796358856,
+   "photo": null
+  },
+  {
+   "key": "ALL_WIN_RAMESH_2026-12-03",
+   "name": "Ramesh Win",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1796358845,
+   "photo": "photos/ALL_WIN_RAMESH_2026-12-03.jpg"
+  },
   {
    "key": "VAN_WETZEL_DARRELL_2026-12-03",
    "name": "Darrell Lee Wetzel",
@@ -486,17 +508,6 @@
    "photo": null
   },
   {
-   "key": "ALL_CHAPMAN_LAMOND_2026-12-03",
-   "name": "Lamond Chapman",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
-   "more": 2,
-   "ts": 1796319249,
-   "photo": "photos/ALL_CHAPMAN_LAMOND_2026-12-03.jpg"
-  },
-  {
    "key": "MAD_ROGERS_KATELYN_2026-12-03",
    "name": "Katelyn Dawn Rogers",
    "age": "28",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1796315667,
    "photo": "photos/MAD_MITCHUM_CHRISTOPHER_2026-12-03.jpg"
-  },
-  {
-   "key": "MAD_MAXWELL_BRIAN_2026-12-03",
-   "name": "Brian Michael Maxwell",
-   "age": "56",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Domestic battery (A/M) Simple",
-   "more": 0,
-   "ts": 1796315666,
-   "photo": "photos/MAD_MAXWELL_BRIAN_2026-12-03.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_SANTIAGOBAUTISTA_EFRAIN_2026-12-03",
+   "name": "Efrain Santiago Bautista",
+   "age": "30",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796358856,
+   "photo": null
+  },
+  {
+   "key": "ALL_WIN_RAMESH_2026-12-03",
+   "name": "Ramesh Win",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1796358845,
+   "photo": "photos/ALL_WIN_RAMESH_2026-12-03.jpg"
+  },
   {
    "key": "VAN_WETZEL_DARRELL_2026-12-03",
    "name": "Darrell Lee Wetzel",
