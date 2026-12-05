@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-05T03:34:24+00:00",
+ "updated": "2026-12-05T04:34:25+00:00",
  "items": [
+  {
+   "key": "VAN_NORRICK_GAVIN_2026-12-04",
+   "name": "Gavin Wayne Condo Norrick",
+   "age": "25",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Resisting Law Enforcement-Creates Substantial Risk Injury L5",
+   "more": 7,
+   "ts": 1796445251,
+   "photo": null
+  },
+  {
+   "key": "ALL_JONES_QUINTON_2026-12-04",
+   "name": "Quinton Jones",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1796445250,
+   "photo": "photos/ALL_JONES_QUINTON_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_SANDERS_TIMOTHY_2026-12-04",
+   "name": "Timothy Sanders",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Dealing in Cocaine or Narcotic Drug",
+   "more": 0,
+   "ts": 1796445248,
+   "photo": "photos/ALL_SANDERS_TIMOTHY_2026-12-04.jpg"
+  },
   {
    "key": "MAD_HERNANDEZALVAREZ_ANDERSON_2026-12-04",
    "name": "Anderson J Hernandez-Alvarez",
@@ -354,28 +387,6 @@
    "photo": "photos/ALL_MILLER_MANUEL_2026-12-04.jpg"
   },
   {
-   "key": "ALL_MORALESCARIAS_VICTORADOLFO_2026-12-04",
-   "name": "Victoradolfo Moralescarias",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796420049,
-   "photo": null
-  },
-  {
-   "key": "ALL_ZIMMERMAN_ANTHONY_2026-12-04",
-   "name": "Anthony Zimmerman",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Fraud 750 - 50K",
-   "more": 2,
-   "ts": 1796416449,
-   "photo": "photos/ALL_ZIMMERMAN_ANTHONY_2026-12-04.jpg"
-  },
-  {
    "key": "MAD_IMEL_MICHAEL_2026-12-04",
    "name": "Michael Wayne Imel",
    "age": "45",
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1796402077,
    "photo": "photos/MAD_SWIFT_SHANE_2026-12-04.jpg"
-  },
-  {
-   "key": "MAD_HITE_THOMAS_2026-12-04",
-   "name": "Thomas Noel Third Hite",
-   "age": "38",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for Parole Violation - Jail Booking",
-   "more": 0,
-   "ts": 1796402074,
-   "photo": "photos/MAD_HITE_THOMAS_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_NORRICK_GAVIN_2026-12-04",
+   "name": "Gavin Wayne Condo Norrick",
+   "age": "25",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Resisting Law Enforcement-Creates Substantial Risk Injury L5",
+   "more": 7,
+   "ts": 1796445251,
+   "photo": null
+  },
+  {
+   "key": "ALL_JONES_QUINTON_2026-12-04",
+   "name": "Quinton Jones",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1796445250,
+   "photo": "photos/ALL_JONES_QUINTON_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_SANDERS_TIMOTHY_2026-12-04",
+   "name": "Timothy Sanders",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Dealing in Cocaine or Narcotic Drug",
+   "more": 0,
+   "ts": 1796445248,
+   "photo": "photos/ALL_SANDERS_TIMOTHY_2026-12-04.jpg"
+  },
   {
    "key": "MAD_HERNANDEZALVAREZ_ANDERSON_2026-12-04",
    "name": "Anderson J Hernandez-Alvarez",
