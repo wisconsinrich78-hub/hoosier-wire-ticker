@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-05T18:34:38+00:00",
+ "updated": "2026-12-05T19:34:24+00:00",
  "items": [
+  {
+   "key": "POR_KOWALCZYK_MELISSA_2026-12-04",
+   "name": "Melissa Marie Kowalczyk",
+   "age": "46",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1796499252,
+   "photo": "photos/POR_KOWALCZYK_MELISSA_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_GAGNON_STEVEN_2026-12-05",
+   "name": "Steven Gagnon",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1796499247,
+   "photo": null
+  },
   {
    "key": "POR_HERNANDEZ_PAUL_2026-12-04",
    "name": "Paul Francisco Hernandez",
@@ -464,17 +486,6 @@
    "photo": "photos/VAN_MILLS_MICAH_2026-12-04.jpg"
   },
   {
-   "key": "ALL_FINCHER_JAMAL_2026-12-04",
-   "name": "Jamal Fincher",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Driving While Suspended - Prior",
-   "more": 1,
-   "ts": 1796438047,
-   "photo": "photos/ALL_FINCHER_JAMAL_2026-12-04.jpg"
-  },
-  {
    "key": "VAN_CUSHING_ALEXA_2026-12-04",
    "name": "Alexa Faith Cushing",
    "age": "20",
@@ -517,20 +528,31 @@
    "more": 1,
    "ts": 1796430865,
    "photo": "photos/MAD_MINNICK_PEGGY_2026-12-04.jpg"
-  },
-  {
-   "key": "VAN_CALHOUN_KESHIA_2026-12-04",
-   "name": "Keshia Marie Calhoun",
-   "age": "34",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796430854,
-   "photo": "photos/VAN_CALHOUN_KESHIA_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_KOWALCZYK_MELISSA_2026-12-04",
+   "name": "Melissa Marie Kowalczyk",
+   "age": "46",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1796499252,
+   "photo": "photos/POR_KOWALCZYK_MELISSA_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_GAGNON_STEVEN_2026-12-05",
+   "name": "Steven Gagnon",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1796499247,
+   "photo": null
+  },
   {
    "key": "POR_HERNANDEZ_PAUL_2026-12-04",
    "name": "Paul Francisco Hernandez",
@@ -2906,50 +2928,6 @@
    "more": 0,
    "ts": 1796243651,
    "photo": "photos/ALL_THOMAS_SHAQUILLE_2026-12-02.jpg"
-  },
-  {
-   "key": "MAD_ROYCE_ADRIAN_2026-12-02",
-   "name": "Adrian Carl Royce",
-   "age": "36",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796240055,
-   "photo": "photos/MAD_ROYCE_ADRIAN_2026-12-02.jpg"
-  },
-  {
-   "key": "MAD_FLEENOR_CODY_2026-12-02",
-   "name": "Cody Dylan Fleenor",
-   "age": "34",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796240051,
-   "photo": "photos/MAD_FLEENOR_CODY_2026-12-02.jpg"
-  },
-  {
-   "key": "POR_GAGE_ARIEL_2026-12-01",
-   "name": "Ariel Brijae Gage",
-   "age": "28",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Commitment Prior Charge/ Sentence",
-   "more": 0,
-   "ts": 1796240047,
-   "photo": "photos/POR_GAGE_ARIEL_2026-12-01.jpg"
-  },
-  {
-   "key": "VAN_CORNISH_ANGELA_2026-12-02",
-   "name": "Angela Marie Cornish",
-   "age": "46",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possession Schedule I, II, III, IV, V",
-   "more": 1,
-   "ts": 1796240044,
-   "photo": null
   },
   {
    "key": "POR_BODNAR_JOHN_2026-12-01",
