@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-05T07:34:25+00:00",
+ "updated": "2026-12-05T08:34:36+00:00",
  "items": [
+  {
+   "key": "MAD_JOHNSON_SIDNEY_2026-12-05",
+   "name": "Sidney Paul Johnson",
+   "age": "67",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Criminal trespass",
+   "more": 0,
+   "ts": 1796459664,
+   "photo": "photos/MAD_JOHNSON_SIDNEY_2026-12-05.jpg"
+  },
+  {
+   "key": "POR_SCOTT_ROBERT_2026-12-04",
+   "name": "Robert Lewis Scott",
+   "age": "58",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1796459656,
+   "photo": "photos/POR_SCOTT_ROBERT_2026-12-04.jpg"
+  },
+  {
+   "key": "POR_DURR_RAMON_2026-12-04",
+   "name": "Ramon Scott Durr",
+   "age": "31",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Weapon/Instrument of Violence- Possess Firearm by a Serious Violent\u2026",
+   "more": 3,
+   "ts": 1796459653,
+   "photo": "photos/POR_DURR_RAMON_2026-12-04.jpg"
+  },
   {
    "key": "MAD_KISSEE_JAMES_2026-12-05",
    "name": "James Kent Kissee",
@@ -495,42 +528,42 @@
    "more": 0,
    "ts": 1796412846,
    "photo": "photos/VAN_WHEELER_DARIAN_2026-12-04.jpg"
-  },
-  {
-   "key": "MAD_SMITH_ARMANI_2026-12-04",
-   "name": "Armani Smith",
-   "age": "19",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796409263,
-   "photo": null
-  },
-  {
-   "key": "MAD_SCRUGGS_EMERY_2026-12-04",
-   "name": "Emery Dewayne Junior Scruggs",
-   "age": "19",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Domestic battery-w/prior unrelated conviction for battery against\u2026",
-   "more": 0,
-   "ts": 1796409261,
-   "photo": "photos/MAD_SCRUGGS_EMERY_2026-12-04.jpg"
-  },
-  {
-   "key": "MAD_HOWE_TOUSHA_2026-12-04",
-   "name": "Tousha Monique Howe",
-   "age": "55",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796409258,
-   "photo": "photos/MAD_HOWE_TOUSHA_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_JOHNSON_SIDNEY_2026-12-05",
+   "name": "Sidney Paul Johnson",
+   "age": "67",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Criminal trespass",
+   "more": 0,
+   "ts": 1796459664,
+   "photo": "photos/MAD_JOHNSON_SIDNEY_2026-12-05.jpg"
+  },
+  {
+   "key": "POR_SCOTT_ROBERT_2026-12-04",
+   "name": "Robert Lewis Scott",
+   "age": "58",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1796459656,
+   "photo": "photos/POR_SCOTT_ROBERT_2026-12-04.jpg"
+  },
+  {
+   "key": "POR_DURR_RAMON_2026-12-04",
+   "name": "Ramon Scott Durr",
+   "age": "31",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Weapon/Instrument of Violence- Possess Firearm by a Serious Violent\u2026",
+   "more": 3,
+   "ts": 1796459653,
+   "photo": "photos/POR_DURR_RAMON_2026-12-04.jpg"
+  },
   {
    "key": "MAD_KISSEE_JAMES_2026-12-05",
    "name": "James Kent Kissee",
