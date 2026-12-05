@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-05T17:34:26+00:00",
+ "updated": "2026-12-05T18:34:38+00:00",
  "items": [
+  {
+   "key": "POR_HERNANDEZ_PAUL_2026-12-04",
+   "name": "Paul Francisco Hernandez",
+   "age": "49",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Commitment Prior Charge",
+   "more": 0,
+   "ts": 1796495661,
+   "photo": "photos/POR_HERNANDEZ_PAUL_2026-12-04.jpg"
+  },
+  {
+   "key": "POR_DELACRUZ_CHAD_2026-12-04",
+   "name": "Chad Eric Delacruz",
+   "age": "41",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1796495658,
+   "photo": "photos/POR_DELACRUZ_CHAD_2026-12-04.jpg"
+  },
+  {
+   "key": "POR_SELIGER_RYAN_2026-12-04",
+   "name": "Ryan Keith Seliger",
+   "age": "40",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Weekender",
+   "more": 1,
+   "ts": 1796495657,
+   "photo": "photos/POR_SELIGER_RYAN_2026-12-04.jpg"
+  },
+  {
+   "key": "POR_RENNALLS_JAMAL_2026-12-04",
+   "name": "Jamal Curtis Rennalls",
+   "age": "35",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Operating While Intoxicated Endangers a Misd",
+   "more": 3,
+   "ts": 1796495654,
+   "photo": "photos/POR_RENNALLS_JAMAL_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_MCGINNIS_BRITTNEY_2026-12-05",
+   "name": "Brittney Mcginnis",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Invasion of Privacy Prior Conviction",
+   "more": 3,
+   "ts": 1796495650,
+   "photo": "photos/ALL_MCGINNIS_BRITTNEY_2026-12-05.jpg"
+  },
   {
    "key": "MAD_BAINES_JAKYRA_2026-12-05",
    "name": "Jakyra A Baines",
@@ -442,17 +497,6 @@
    "photo": "photos/VAN_GREEN_KEVIN_2026-12-04.jpg"
   },
   {
-   "key": "ALL_SNYDER_JOHN_2026-12-04",
-   "name": "John Snyder",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated > .08% and < .15%",
-   "more": 1,
-   "ts": 1796434450,
-   "photo": "photos/ALL_SNYDER_JOHN_2026-12-04.jpg"
-  },
-  {
    "key": "MAD_RITENOUR_DANNIE_2026-12-04",
    "name": "Dannie Lee Junior Ritenour",
    "age": "69",
@@ -484,53 +528,64 @@
    "more": 0,
    "ts": 1796430854,
    "photo": "photos/VAN_CALHOUN_KESHIA_2026-12-04.jpg"
-  },
-  {
-   "key": "VAN_CHRISTMAS_DAISEY_2026-12-04",
-   "name": "Daisey May Christmas",
-   "age": "37",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796430854,
-   "photo": "photos/VAN_CHRISTMAS_DAISEY_2026-12-04.jpg"
-  },
-  {
-   "key": "VAN_STEELEY_CRYSTAL_2026-12-04",
-   "name": "Crystal Rae Steeley",
-   "age": "49",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Order- Disorderly Conduct",
-   "more": 0,
-   "ts": 1796430853,
-   "photo": null
-  },
-  {
-   "key": "MAD_REEDER_KIRSTEN_2026-12-04",
-   "name": "Kirsten Sue Reeder",
-   "age": "34",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796427269,
-   "photo": "photos/MAD_REEDER_KIRSTEN_2026-12-04.jpg"
-  },
-  {
-   "key": "MAD_HUDSON_KEVIN_2026-12-04",
-   "name": "Kevin M Hudson",
-   "age": "51",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796427264,
-   "photo": "photos/MAD_HUDSON_KEVIN_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_HERNANDEZ_PAUL_2026-12-04",
+   "name": "Paul Francisco Hernandez",
+   "age": "49",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Commitment Prior Charge",
+   "more": 0,
+   "ts": 1796495661,
+   "photo": "photos/POR_HERNANDEZ_PAUL_2026-12-04.jpg"
+  },
+  {
+   "key": "POR_DELACRUZ_CHAD_2026-12-04",
+   "name": "Chad Eric Delacruz",
+   "age": "41",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1796495658,
+   "photo": "photos/POR_DELACRUZ_CHAD_2026-12-04.jpg"
+  },
+  {
+   "key": "POR_SELIGER_RYAN_2026-12-04",
+   "name": "Ryan Keith Seliger",
+   "age": "40",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Weekender",
+   "more": 1,
+   "ts": 1796495657,
+   "photo": "photos/POR_SELIGER_RYAN_2026-12-04.jpg"
+  },
+  {
+   "key": "POR_RENNALLS_JAMAL_2026-12-04",
+   "name": "Jamal Curtis Rennalls",
+   "age": "35",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Operating While Intoxicated Endangers a Misd",
+   "more": 3,
+   "ts": 1796495654,
+   "photo": "photos/POR_RENNALLS_JAMAL_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_MCGINNIS_BRITTNEY_2026-12-05",
+   "name": "Brittney Mcginnis",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Invasion of Privacy Prior Conviction",
+   "more": 3,
+   "ts": 1796495650,
+   "photo": "photos/ALL_MCGINNIS_BRITTNEY_2026-12-05.jpg"
+  },
   {
    "key": "MAD_BAINES_JAKYRA_2026-12-05",
    "name": "Jakyra A Baines",
@@ -2906,17 +2961,6 @@
    "more": 0,
    "ts": 1796236450,
    "photo": "photos/POR_BODNAR_JOHN_2026-12-01.jpg"
-  },
-  {
-   "key": "VAN_NORDBY_ASHLEY_2026-12-02",
-   "name": "Ashley Renee Nordby",
-   "age": "43",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
-   "more": 0,
-   "ts": 1796236447,
-   "photo": "photos/VAN_NORDBY_ASHLEY_2026-12-02.jpg"
   },
   {
    "key": "ALL_MCCORMICK_DUSTIN_2026-12-02",
