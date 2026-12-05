@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-05T21:34:27+00:00",
+ "updated": "2026-12-05T22:34:26+00:00",
  "items": [
+  {
+   "key": "ALL_MIAZGOWICZ_BRENDAN_2026-12-05",
+   "name": "Brendan Miazgowicz",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Habitual Traffic Violator",
+   "more": 0,
+   "ts": 1796510046,
+   "photo": "photos/ALL_MIAZGOWICZ_BRENDAN_2026-12-05.jpg"
+  },
   {
    "key": "ALL_ADKINS_BRITTANY_2026-12-05",
    "name": "Brittany Adkins",
@@ -431,17 +442,6 @@
    "photo": "photos/ALL_BREWER_MICHAEL_2026-12-04.jpg"
   },
   {
-   "key": "ALL_MOORE_RAYMELL_2026-12-04",
-   "name": "Raymell Moore",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possess Marijuana/Hashish",
-   "more": 0,
-   "ts": 1796448847,
-   "photo": "photos/ALL_MOORE_RAYMELL_2026-12-04.jpg"
-  },
-  {
    "key": "VAN_NORRICK_GAVIN_2026-12-04",
    "name": "Gavin Wayne Condo Norrick",
    "age": "25",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_MIAZGOWICZ_BRENDAN_2026-12-05",
+   "name": "Brendan Miazgowicz",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Habitual Traffic Violator",
+   "more": 0,
+   "ts": 1796510046,
+   "photo": "photos/ALL_MIAZGOWICZ_BRENDAN_2026-12-05.jpg"
+  },
   {
    "key": "ALL_ADKINS_BRITTANY_2026-12-05",
    "name": "Brittany Adkins",
@@ -2884,50 +2895,6 @@
    "more": 0,
    "ts": 1796254448,
    "photo": "photos/ALL_BROWN_SHAWNTE_2026-12-02.jpg"
-  },
-  {
-   "key": "MAD_GRAHAM_DEVON_2026-12-02",
-   "name": "Devon Robert Graham",
-   "age": "33",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796250858,
-   "photo": "photos/MAD_GRAHAM_DEVON_2026-12-02.jpg"
-  },
-  {
-   "key": "ALL_GAFF_DAVID_2026-12-02",
-   "name": "David Gaff",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796250852,
-   "photo": "photos/ALL_GAFF_DAVID_2026-12-02.jpg"
-  },
-  {
-   "key": "ALL_SWEETSER_CRYSTAL_2026-12-02",
-   "name": "Crystal Sweetser",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Driving While Suspended - Prior",
-   "more": 0,
-   "ts": 1796250851,
-   "photo": null
-  },
-  {
-   "key": "ALL_BEHL_BRYAN_2026-12-02",
-   "name": "Bryan Behl",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Failure to Report Accident",
-   "more": 0,
-   "ts": 1796250850,
-   "photo": null
   },
   {
    "key": "POR_GONZALEZ_RICARDO_2026-12-01",
