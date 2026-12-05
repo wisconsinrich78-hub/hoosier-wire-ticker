@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-05T20:34:28+00:00",
+ "updated": "2026-12-05T21:34:27+00:00",
  "items": [
+  {
+   "key": "ALL_ADKINS_BRITTANY_2026-12-05",
+   "name": "Brittany Adkins",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 1,
+   "ts": 1796506450,
+   "photo": null
+  },
+  {
+   "key": "ALL_SILVALINARES_GUSTAVO_2026-12-05",
+   "name": "Gustavo Silvalinares",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 3,
+   "ts": 1796506449,
+   "photo": "photos/ALL_SILVALINARES_GUSTAVO_2026-12-05.jpg"
+  },
   {
    "key": "POR_TUCKER_DAWN_2026-12-04",
    "name": "Dawn Marie Tucker",
@@ -431,28 +453,6 @@
    "photo": null
   },
   {
-   "key": "ALL_JONES_QUINTON_2026-12-04",
-   "name": "Quinton Jones",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796445250,
-   "photo": "photos/ALL_JONES_QUINTON_2026-12-04.jpg"
-  },
-  {
-   "key": "ALL_SANDERS_TIMOTHY_2026-12-04",
-   "name": "Timothy Sanders",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Dealing in Cocaine or Narcotic Drug",
-   "more": 0,
-   "ts": 1796445248,
-   "photo": "photos/ALL_SANDERS_TIMOTHY_2026-12-04.jpg"
-  },
-  {
    "key": "MAD_HERNANDEZALVAREZ_ANDERSON_2026-12-04",
    "name": "Anderson J Hernandez-Alvarez",
    "age": "22",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_ADKINS_BRITTANY_2026-12-05",
+   "name": "Brittany Adkins",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 1,
+   "ts": 1796506450,
+   "photo": null
+  },
+  {
+   "key": "ALL_SILVALINARES_GUSTAVO_2026-12-05",
+   "name": "Gustavo Silvalinares",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 3,
+   "ts": 1796506449,
+   "photo": "photos/ALL_SILVALINARES_GUSTAVO_2026-12-05.jpg"
+  },
   {
    "key": "POR_TUCKER_DAWN_2026-12-04",
    "name": "Dawn Marie Tucker",
@@ -2906,17 +2928,6 @@
    "more": 0,
    "ts": 1796250850,
    "photo": null
-  },
-  {
-   "key": "ALL_CUSICK_AUSTIN_2026-12-02",
-   "name": "Austin Cusick",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796247246,
-   "photo": "photos/ALL_CUSICK_AUSTIN_2026-12-02.jpg"
   },
   {
    "key": "POR_GONZALEZ_RICARDO_2026-12-01",
