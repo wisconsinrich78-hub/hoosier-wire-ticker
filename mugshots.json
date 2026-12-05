@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-05T05:34:27+00:00",
+ "updated": "2026-12-05T06:34:29+00:00",
  "items": [
+  {
+   "key": "MAD_WRIGHT_MAURICE_2026-12-05",
+   "name": "Maurice Cleavon Wright",
+   "age": "48",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Deception- identity",
+   "more": 1,
+   "ts": 1796452463,
+   "photo": "photos/MAD_WRIGHT_MAURICE_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_HUGHES_RYAN_2026-12-05",
+   "name": "Ryan Hughes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1796452450,
+   "photo": "photos/ALL_HUGHES_RYAN_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_ROBINSON_ANDRE_2026-12-05",
+   "name": "Andre Robinson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Invasion of Privacy",
+   "more": 1,
+   "ts": 1796452448,
+   "photo": "photos/ALL_ROBINSON_ANDRE_2026-12-05.jpg"
+  },
   {
    "key": "VAN_DANIEL_SHAY_2026-12-04",
    "name": "Shay Orquon Daniel",
@@ -354,28 +387,6 @@
    "photo": "photos/VAN_OLDHAM_BRYANT_2026-12-04.jpg"
   },
   {
-   "key": "ALL_BULLOCK_JAYCOB_2026-12-04",
-   "name": "Jaycob Bullock",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possess Marijuana/Hashish",
-   "more": 0,
-   "ts": 1796423647,
-   "photo": "photos/ALL_BULLOCK_JAYCOB_2026-12-04.jpg"
-  },
-  {
-   "key": "ALL_TRACEY_JAKOB_2026-12-04",
-   "name": "Jakob Tracey",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery - Moderate Bodily Injury",
-   "more": 0,
-   "ts": 1796423646,
-   "photo": "photos/ALL_TRACEY_JAKOB_2026-12-04.jpg"
-  },
-  {
    "key": "MAD_KIMBLE_MATTHEW_2026-12-04",
    "name": "Matthew Lee Kimble",
    "age": "49",
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1796405663,
    "photo": "photos/MAD_PURNELL_JAMES_2026-12-04.jpg"
-  },
-  {
-   "key": "MAD_SWIFT_SHANE_2026-12-04",
-   "name": "Shane Michael-Allen Swift",
-   "age": "37",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation of Probation - Jail Booking",
-   "more": 0,
-   "ts": 1796402077,
-   "photo": "photos/MAD_SWIFT_SHANE_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_WRIGHT_MAURICE_2026-12-05",
+   "name": "Maurice Cleavon Wright",
+   "age": "48",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Deception- identity",
+   "more": 1,
+   "ts": 1796452463,
+   "photo": "photos/MAD_WRIGHT_MAURICE_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_HUGHES_RYAN_2026-12-05",
+   "name": "Ryan Hughes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1796452450,
+   "photo": "photos/ALL_HUGHES_RYAN_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_ROBINSON_ANDRE_2026-12-05",
+   "name": "Andre Robinson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Invasion of Privacy",
+   "more": 1,
+   "ts": 1796452448,
+   "photo": "photos/ALL_ROBINSON_ANDRE_2026-12-05.jpg"
+  },
   {
    "key": "VAN_DANIEL_SHAY_2026-12-04",
    "name": "Shay Orquon Daniel",
@@ -2875,28 +2908,6 @@
    "photo": "photos/ALL_HECKMAN_ASHLEY_2026-12-02.jpg"
   },
   {
-   "key": "MAD_ZACHARY_KENNETH_2026-12-02",
-   "name": "Kenneth Gene Zachary",
-   "age": "54",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796193261,
-   "photo": "photos/MAD_ZACHARY_KENNETH_2026-12-02.jpg"
-  },
-  {
-   "key": "MAD_SIMS_JERRY_2026-12-02",
-   "name": "Jerry Eugene Sims",
-   "age": "63",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle with BAC .08 to .15",
-   "more": 0,
-   "ts": 1796193260,
-   "photo": "photos/MAD_SIMS_JERRY_2026-12-02.jpg"
-  },
-  {
    "key": "VAN_PENDLETON_JALEN_2026-12-01",
    "name": "Jalen Devon Pendleton",
    "age": "33",
@@ -2928,17 +2939,6 @@
    "more": 0,
    "ts": 1796193249,
    "photo": "photos/ALL_NELSON_CHANCELLOR_2026-12-02.jpg"
-  },
-  {
-   "key": "ALL_SANDERS_TONY_2026-12-02",
-   "name": "Tony Sanders",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796193248,
-   "photo": "photos/ALL_SANDERS_TONY_2026-12-02.jpg"
   },
   {
    "key": "ALL_FRESHLEY_KYASIA_2026-12-01",
