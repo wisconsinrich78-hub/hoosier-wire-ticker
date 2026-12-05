@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-05T09:34:27+00:00",
+ "updated": "2026-12-05T16:34:40+00:00",
  "items": [
+  {
+   "key": "MAD_BAINES_JAKYRA_2026-12-05",
+   "name": "Jakyra A Baines",
+   "age": "27",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operating a vehicle while intoxicated- endangerment",
+   "more": 1,
+   "ts": 1796488462,
+   "photo": "photos/MAD_BAINES_JAKYRA_2026-12-05.jpg"
+  },
+  {
+   "key": "POR_CATALANO_MICHAEL_2026-12-04",
+   "name": "Michael Jospeh Catalano",
+   "age": "53",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Prior Conviction",
+   "more": 3,
+   "ts": 1796488460,
+   "photo": "photos/POR_CATALANO_MICHAEL_2026-12-04.jpg"
+  },
+  {
+   "key": "POR_EASTON_CHRISTA_2026-12-04",
+   "name": "Christa Lee Easton",
+   "age": "47",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1796488457,
+   "photo": "photos/POR_EASTON_CHRISTA_2026-12-04.jpg"
+  },
+  {
+   "key": "VAN_STEELE_JUSTIN_2026-12-05",
+   "name": "Justin Steven Steele",
+   "age": "40",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Operating with Controlled Substance in Body",
+   "more": 2,
+   "ts": 1796488454,
+   "photo": "photos/VAN_STEELE_JUSTIN_2026-12-05.jpg"
+  },
+  {
+   "key": "VAN_BUCKNER_KENNETH_2026-12-05",
+   "name": "Kenneth Allen Buckner",
+   "age": "37",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Methamphetamine",
+   "more": 0,
+   "ts": 1796488453,
+   "photo": "photos/VAN_BUCKNER_KENNETH_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_HARMEYER_RYAN_2026-12-05",
+   "name": "Ryan Harmeyer",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "DISORDERLY CONDUCT a person who recklessly, knowingly, or\u2026",
+   "more": 0,
+   "ts": 1796488452,
+   "photo": "photos/ALL_HARMEYER_RYAN_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_KNUTH_FREDRICK_2026-12-05",
+   "name": "Fredrick Knuth",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1796488451,
+   "photo": "photos/ALL_KNUTH_FREDRICK_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_WILSON_AKIRA_2026-12-05",
+   "name": "Akira Wilson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possess Marijuana/Hashish",
+   "more": 2,
+   "ts": 1796488449,
+   "photo": "photos/ALL_WILSON_AKIRA_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_JOHNSON_STEPHEN_2026-12-05",
+   "name": "Stephen Johnson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > or = to .15%",
+   "more": 2,
+   "ts": 1796488448,
+   "photo": "photos/ALL_JOHNSON_STEPHEN_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_DOMINGUEZ_YUSTON_2026-12-05",
+   "name": "Yuston Dominguez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Mischief",
+   "more": 1,
+   "ts": 1796488446,
+   "photo": null
+  },
   {
    "key": "MAD_TRIMBLE_BRIAN_2026-12-05",
    "name": "Brian Chad Trimble",
@@ -343,17 +453,6 @@
    "photo": "photos/ALL_SNYDER_JOHN_2026-12-04.jpg"
   },
   {
-   "key": "ALL_KING_JEREMIAH_2026-12-04",
-   "name": "Jeremiah King",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Confinement",
-   "more": 3,
-   "ts": 1796434449,
-   "photo": "photos/ALL_KING_JEREMIAH_2026-12-04.jpg"
-  },
-  {
    "key": "MAD_RITENOUR_DANNIE_2026-12-04",
    "name": "Dannie Lee Junior Ritenour",
    "age": "69",
@@ -409,39 +508,6 @@
    "photo": null
   },
   {
-   "key": "ALL_JEROME_MICHAEL_2026-12-04",
-   "name": "Michael Jerome",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Methamphetamine",
-   "more": 2,
-   "ts": 1796430852,
-   "photo": "photos/ALL_JEROME_MICHAEL_2026-12-04.jpg"
-  },
-  {
-   "key": "ALL_WOODS_ANDREW_2026-12-04",
-   "name": "Andrew Woods",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Conversion",
-   "more": 0,
-   "ts": 1796430851,
-   "photo": "photos/ALL_WOODS_ANDREW_2026-12-04.jpg"
-  },
-  {
-   "key": "ALL_WILLIAMS_CLARENCE_2026-12-04",
-   "name": "Clarence Williams",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796430849,
-   "photo": null
-  },
-  {
    "key": "MAD_REEDER_KIRSTEN_2026-12-04",
    "name": "Kirsten Sue Reeder",
    "age": "34",
@@ -462,75 +528,119 @@
    "more": 0,
    "ts": 1796427264,
    "photo": "photos/MAD_HUDSON_KEVIN_2026-12-04.jpg"
-  },
-  {
-   "key": "POR_OLIVER_BYRON_2026-12-03",
-   "name": "Byron Calvonte Oliver",
-   "age": "30",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1796427258,
-   "photo": "photos/POR_OLIVER_BYRON_2026-12-03.jpg"
-  },
-  {
-   "key": "VAN_BENTON_MATTHEW_2026-12-04",
-   "name": "Matthew Dale Benton",
-   "age": "29",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endang",
-   "more": 3,
-   "ts": 1796427255,
-   "photo": "photos/VAN_BENTON_MATTHEW_2026-12-04.jpg"
-  },
-  {
-   "key": "ALL_BEACHEM_FAITH_2026-12-04",
-   "name": "Faith Beachem",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1796427253,
-   "photo": "photos/ALL_BEACHEM_FAITH_2026-12-04.jpg"
-  },
-  {
-   "key": "VAN_OLDHAM_BRYANT_2026-12-04",
-   "name": "Bryant Keith Oldham",
-   "age": "57",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Family Offense- Invasion of Privacy",
-   "more": 0,
-   "ts": 1796423648,
-   "photo": "photos/VAN_OLDHAM_BRYANT_2026-12-04.jpg"
-  },
-  {
-   "key": "MAD_KIMBLE_MATTHEW_2026-12-04",
-   "name": "Matthew Lee Kimble",
-   "age": "49",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Criminal Recklessness (A/M)",
-   "more": 0,
-   "ts": 1796420061,
-   "photo": "photos/MAD_KIMBLE_MATTHEW_2026-12-04.jpg"
-  },
-  {
-   "key": "VAN_FULKS_JASON_2026-12-04",
-   "name": "Jason Duane Fulks",
-   "age": "46",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1796420053,
-   "photo": "photos/VAN_FULKS_JASON_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_BAINES_JAKYRA_2026-12-05",
+   "name": "Jakyra A Baines",
+   "age": "27",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operating a vehicle while intoxicated- endangerment",
+   "more": 1,
+   "ts": 1796488462,
+   "photo": "photos/MAD_BAINES_JAKYRA_2026-12-05.jpg"
+  },
+  {
+   "key": "POR_CATALANO_MICHAEL_2026-12-04",
+   "name": "Michael Jospeh Catalano",
+   "age": "53",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Prior Conviction",
+   "more": 3,
+   "ts": 1796488460,
+   "photo": "photos/POR_CATALANO_MICHAEL_2026-12-04.jpg"
+  },
+  {
+   "key": "POR_EASTON_CHRISTA_2026-12-04",
+   "name": "Christa Lee Easton",
+   "age": "47",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1796488457,
+   "photo": "photos/POR_EASTON_CHRISTA_2026-12-04.jpg"
+  },
+  {
+   "key": "VAN_STEELE_JUSTIN_2026-12-05",
+   "name": "Justin Steven Steele",
+   "age": "40",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Operating with Controlled Substance in Body",
+   "more": 2,
+   "ts": 1796488454,
+   "photo": "photos/VAN_STEELE_JUSTIN_2026-12-05.jpg"
+  },
+  {
+   "key": "VAN_BUCKNER_KENNETH_2026-12-05",
+   "name": "Kenneth Allen Buckner",
+   "age": "37",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Methamphetamine",
+   "more": 0,
+   "ts": 1796488453,
+   "photo": "photos/VAN_BUCKNER_KENNETH_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_HARMEYER_RYAN_2026-12-05",
+   "name": "Ryan Harmeyer",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "DISORDERLY CONDUCT a person who recklessly, knowingly, or\u2026",
+   "more": 0,
+   "ts": 1796488452,
+   "photo": "photos/ALL_HARMEYER_RYAN_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_KNUTH_FREDRICK_2026-12-05",
+   "name": "Fredrick Knuth",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1796488451,
+   "photo": "photos/ALL_KNUTH_FREDRICK_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_WILSON_AKIRA_2026-12-05",
+   "name": "Akira Wilson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possess Marijuana/Hashish",
+   "more": 2,
+   "ts": 1796488449,
+   "photo": "photos/ALL_WILSON_AKIRA_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_JOHNSON_STEPHEN_2026-12-05",
+   "name": "Stephen Johnson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > or = to .15%",
+   "more": 2,
+   "ts": 1796488448,
+   "photo": "photos/ALL_JOHNSON_STEPHEN_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_DOMINGUEZ_YUSTON_2026-12-05",
+   "name": "Yuston Dominguez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Mischief",
+   "more": 1,
+   "ts": 1796488446,
+   "photo": null
+  },
   {
    "key": "MAD_TRIMBLE_BRIAN_2026-12-05",
    "name": "Brian Chad Trimble",
@@ -2853,61 +2963,6 @@
    "photo": null
   },
   {
-   "key": "MAD_WHITLEY_TROY_2026-12-02",
-   "name": "Troy Michael Whitley",
-   "age": "30",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation Community Corrections",
-   "more": 1,
-   "ts": 1796229263,
-   "photo": "photos/MAD_WHITLEY_TROY_2026-12-02.jpg"
-  },
-  {
-   "key": "MAD_SANFORD_GEORGE_2026-12-02",
-   "name": "George Lee Junior Sanford",
-   "age": "40",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Theft- all other larceny - value up to $750",
-   "more": 8,
-   "ts": 1796229262,
-   "photo": "photos/MAD_SANFORD_GEORGE_2026-12-02.jpg"
-  },
-  {
-   "key": "MAD_MEZICK_WILLIAM_2026-12-02",
-   "name": "William Howard Mezick",
-   "age": "53",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796229261,
-   "photo": "photos/MAD_MEZICK_WILLIAM_2026-12-02.jpg"
-  },
-  {
-   "key": "MAD_ISBELL_GAVIN_2026-12-02",
-   "name": "Gavin Tre-Chance Isbell",
-   "age": "32",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796229259,
-   "photo": "photos/MAD_ISBELL_GAVIN_2026-12-02.jpg"
-  },
-  {
-   "key": "MAD_JARRETT_JON_2026-12-02",
-   "name": "Jon David Jarrett",
-   "age": "58",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Failure To Appear - Jail Booking",
-   "more": 0,
-   "ts": 1796229259,
-   "photo": "photos/MAD_JARRETT_JON_2026-12-02.jpg"
-  },
-  {
    "key": "POR_ZEHNER_DOUGLAS_2026-12-01",
    "name": "Douglas Paul Zehner",
    "age": "29",
@@ -2917,28 +2972,6 @@
    "more": 2,
    "ts": 1796229256,
    "photo": "photos/POR_ZEHNER_DOUGLAS_2026-12-01.jpg"
-  },
-  {
-   "key": "VAN_HOLBERT_JESSICA_2026-12-02",
-   "name": "Jessica Raelynn Holbert",
-   "age": "19",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1796229252,
-   "photo": null
-  },
-  {
-   "key": "VAN_FULKERSON_ANTHONY_2026-12-02",
-   "name": "Anthony Joel Fulkerson",
-   "age": "50",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
-   "more": 0,
-   "ts": 1796229252,
-   "photo": "photos/VAN_FULKERSON_ANTHONY_2026-12-02.jpg"
   },
   {
    "key": "VAN_ERHARD_ROMAN_2026-12-02",
