@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-05T19:34:24+00:00",
+ "updated": "2026-12-05T20:34:28+00:00",
  "items": [
+  {
+   "key": "POR_TUCKER_DAWN_2026-12-04",
+   "name": "Dawn Marie Tucker",
+   "age": "48",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Moderate Bodily Injury",
+   "more": 0,
+   "ts": 1796502854,
+   "photo": "photos/POR_TUCKER_DAWN_2026-12-04.jpg"
+  },
   {
    "key": "POR_KOWALCZYK_MELISSA_2026-12-04",
    "name": "Melissa Marie Kowalczyk",
@@ -517,20 +528,20 @@
    "more": 0,
    "ts": 1796430867,
    "photo": "photos/MAD_RITENOUR_DANNIE_2026-12-04.jpg"
-  },
-  {
-   "key": "MAD_MINNICK_PEGGY_2026-12-04",
-   "name": "Peggy Minnick",
-   "age": "75",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle while intoxicated",
-   "more": 1,
-   "ts": 1796430865,
-   "photo": "photos/MAD_MINNICK_PEGGY_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_TUCKER_DAWN_2026-12-04",
+   "name": "Dawn Marie Tucker",
+   "age": "48",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Moderate Bodily Injury",
+   "more": 0,
+   "ts": 1796502854,
+   "photo": "photos/POR_TUCKER_DAWN_2026-12-04.jpg"
+  },
   {
    "key": "POR_KOWALCZYK_MELISSA_2026-12-04",
    "name": "Melissa Marie Kowalczyk",
@@ -2917,17 +2928,6 @@
    "more": 0,
    "ts": 1796243652,
    "photo": "photos/POR_GONZALEZ_RICARDO_2026-12-01.jpg"
-  },
-  {
-   "key": "ALL_THOMAS_SHAQUILLE_2026-12-02",
-   "name": "Shaquille Thomas",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Contempt of Court-Civil",
-   "more": 0,
-   "ts": 1796243651,
-   "photo": "photos/ALL_THOMAS_SHAQUILLE_2026-12-02.jpg"
   },
   {
    "key": "POR_BODNAR_JOHN_2026-12-01",
