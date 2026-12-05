@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-05T00:50:09+00:00",
+ "updated": "2026-12-05T01:34:34+00:00",
  "items": [
+  {
+   "key": "VAN_CUSHING_ALEXA_2026-12-04",
+   "name": "Alexa Faith Cushing",
+   "age": "20",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1796434452,
+   "photo": null
+  },
+  {
+   "key": "VAN_GREEN_KEVIN_2026-12-04",
+   "name": "Kevin Dewayne Green",
+   "age": "18",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft - Firearm [L5]",
+   "more": 1,
+   "ts": 1796434452,
+   "photo": "photos/VAN_GREEN_KEVIN_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_SNYDER_JOHN_2026-12-04",
+   "name": "John Snyder",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > .08% and < .15%",
+   "more": 1,
+   "ts": 1796434450,
+   "photo": "photos/ALL_SNYDER_JOHN_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_KING_JEREMIAH_2026-12-04",
+   "name": "Jeremiah King",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Confinement",
+   "more": 3,
+   "ts": 1796434449,
+   "photo": "photos/ALL_KING_JEREMIAH_2026-12-04.jpg"
+  },
   {
    "key": "MAD_RITENOUR_DANNIE_2026-12-04",
    "name": "Dannie Lee Junior Ritenour",
@@ -420,28 +464,6 @@
    "photo": "photos/ALL_WELLS_VINCENT_2026-12-04.jpg"
   },
   {
-   "key": "ALL_DURNELL_JALYN_2026-12-04",
-   "name": "Jalyn Durnell",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1796405651,
-   "photo": null
-  },
-  {
-   "key": "ALL_THOMPSON_GAVIN_2026-12-04",
-   "name": "Gavin Thompson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 3,
-   "ts": 1796405650,
-   "photo": "photos/ALL_THOMPSON_GAVIN_2026-12-04.jpg"
-  },
-  {
    "key": "MAD_SWIFT_SHANE_2026-12-04",
    "name": "Shane Michael-Allen Swift",
    "age": "37",
@@ -506,31 +528,53 @@
    "more": 1,
    "ts": 1796402060,
    "photo": "photos/POR_RAHMAN_DASHAWN_2026-12-03.jpg"
-  },
-  {
-   "key": "VAN_WAGGONERCORNWELL_KELSEY_2026-12-04",
-   "name": "Kelsey Nicole Waggoner-Cornwell",
-   "age": "36",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Vccc Filed Ptr",
-   "more": 0,
-   "ts": 1796402055,
-   "photo": "photos/VAN_WAGGONERCORNWELL_KELSEY_2026-12-04.jpg"
-  },
-  {
-   "key": "VAN_FAIRCHILD_AMANDA_2026-12-04",
-   "name": "Amanda Renee Fairchild",
-   "age": "43",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Auto Theft - Where Intent Is to Deprive Owner of Value or",
-   "more": 1,
-   "ts": 1796402055,
-   "photo": "photos/VAN_FAIRCHILD_AMANDA_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_CUSHING_ALEXA_2026-12-04",
+   "name": "Alexa Faith Cushing",
+   "age": "20",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1796434452,
+   "photo": null
+  },
+  {
+   "key": "VAN_GREEN_KEVIN_2026-12-04",
+   "name": "Kevin Dewayne Green",
+   "age": "18",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft - Firearm [L5]",
+   "more": 1,
+   "ts": 1796434452,
+   "photo": "photos/VAN_GREEN_KEVIN_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_SNYDER_JOHN_2026-12-04",
+   "name": "John Snyder",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > .08% and < .15%",
+   "more": 1,
+   "ts": 1796434450,
+   "photo": "photos/ALL_SNYDER_JOHN_2026-12-04.jpg"
+  },
+  {
+   "key": "ALL_KING_JEREMIAH_2026-12-04",
+   "name": "Jeremiah King",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Confinement",
+   "more": 3,
+   "ts": 1796434449,
+   "photo": "photos/ALL_KING_JEREMIAH_2026-12-04.jpg"
+  },
   {
    "key": "MAD_RITENOUR_DANNIE_2026-12-04",
    "name": "Dannie Lee Junior Ritenour",
