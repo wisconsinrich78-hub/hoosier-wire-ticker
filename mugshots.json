@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-05T23:34:25+00:00",
+ "updated": "2026-12-06T00:34:23+00:00",
  "items": [
+  {
+   "key": "MAD_BARKDULL_MICHELLE_2026-12-05",
+   "name": "Michelle C Barkdull",
+   "age": "37",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operating a vehicle with BAC of .15 or more",
+   "more": 1,
+   "ts": 1796517253,
+   "photo": "photos/MAD_BARKDULL_MICHELLE_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_BOVENSCHEN_DEVIN_2026-12-05",
+   "name": "Devin Bovenschen",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "False Identity Statement",
+   "more": 1,
+   "ts": 1796517247,
+   "photo": "photos/ALL_BOVENSCHEN_DEVIN_2026-12-05.jpg"
+  },
   {
    "key": "ALL_SPAW_LARYN_2026-12-05",
    "name": "Laryn Spaw",
@@ -420,17 +442,6 @@
    "photo": "photos/MAD_WRIGHT_MAURICE_2026-12-05.jpg"
   },
   {
-   "key": "ALL_HUGHES_RYAN_2026-12-05",
-   "name": "Ryan Hughes",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1796452450,
-   "photo": "photos/ALL_HUGHES_RYAN_2026-12-05.jpg"
-  },
-  {
    "key": "VAN_DANIEL_SHAY_2026-12-04",
    "name": "Shay Orquon Daniel",
    "age": "47",
@@ -517,20 +528,31 @@
    "more": 1,
    "ts": 1796434452,
    "photo": "photos/VAN_GREEN_KEVIN_2026-12-04.jpg"
-  },
-  {
-   "key": "MAD_RITENOUR_DANNIE_2026-12-04",
-   "name": "Dannie Lee Junior Ritenour",
-   "age": "69",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Court Commitment",
-   "more": 0,
-   "ts": 1796430867,
-   "photo": "photos/MAD_RITENOUR_DANNIE_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_BARKDULL_MICHELLE_2026-12-05",
+   "name": "Michelle C Barkdull",
+   "age": "37",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operating a vehicle with BAC of .15 or more",
+   "more": 1,
+   "ts": 1796517253,
+   "photo": "photos/MAD_BARKDULL_MICHELLE_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_BOVENSCHEN_DEVIN_2026-12-05",
+   "name": "Devin Bovenschen",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "False Identity Statement",
+   "more": 1,
+   "ts": 1796517247,
+   "photo": "photos/ALL_BOVENSCHEN_DEVIN_2026-12-05.jpg"
+  },
   {
    "key": "ALL_SPAW_LARYN_2026-12-05",
    "name": "Laryn Spaw",
@@ -2842,17 +2864,6 @@
    "photo": "photos/ALL_REED_JOHN_2026-12-02.jpg"
   },
   {
-   "key": "POR_HUYNH_CUONG_2026-12-02",
-   "name": "Cuong Q Huynh",
-   "age": "39",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796261653,
-   "photo": "photos/POR_HUYNH_CUONG_2026-12-02.jpg"
-  },
-  {
    "key": "ALL_UTTER_MARK_2026-12-02",
    "name": "Mark Utter",
    "age": "",
@@ -2862,17 +2873,6 @@
    "more": 1,
    "ts": 1796261653,
    "photo": "photos/ALL_UTTER_MARK_2026-12-02.jpg"
-  },
-  {
-   "key": "ALL_LYKINS_BETHANY_2026-12-02",
-   "name": "Bethany Lykins",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1796261652,
-   "photo": null
   },
   {
    "key": "ALL_WHITE_JAYDYN_2026-12-02",
