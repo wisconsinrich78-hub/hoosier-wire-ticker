@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-06T19:34:22+00:00",
+ "updated": "2026-12-06T20:34:30+00:00",
  "items": [
+  {
+   "key": "POR_WILLIAMS_INFANT_2026-12-05",
+   "name": "Infant Williams",
+   "age": "25",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Public Administration- Resisting Law Enforcement",
+   "more": 0,
+   "ts": 1796589253,
+   "photo": "photos/POR_WILLIAMS_INFANT_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_BOATMAN_ANDRE_2026-12-06",
+   "name": "Andre Boatman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Vehicle Theft",
+   "more": 2,
+   "ts": 1796589249,
+   "photo": "photos/ALL_BOATMAN_ANDRE_2026-12-06.jpg"
+  },
   {
    "key": "MAD_BAUTISTACRUZ_LUIS_2026-12-06",
    "name": "Luis Bautista-Cruz",
@@ -420,17 +442,6 @@
    "photo": null
   },
   {
-   "key": "ALL_MIAZGOWICZ_BRENDAN_2026-12-05",
-   "name": "Brendan Miazgowicz",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Habitual Traffic Violator",
-   "more": 0,
-   "ts": 1796510046,
-   "photo": "photos/ALL_MIAZGOWICZ_BRENDAN_2026-12-05.jpg"
-  },
-  {
    "key": "POR_TUCKER_DAWN_2026-12-04",
    "name": "Dawn Marie Tucker",
    "age": "48",
@@ -517,20 +528,31 @@
    "more": 3,
    "ts": 1796488460,
    "photo": "photos/POR_CATALANO_MICHAEL_2026-12-04.jpg"
-  },
-  {
-   "key": "POR_EASTON_CHRISTA_2026-12-04",
-   "name": "Christa Lee Easton",
-   "age": "47",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796488457,
-   "photo": "photos/POR_EASTON_CHRISTA_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_WILLIAMS_INFANT_2026-12-05",
+   "name": "Infant Williams",
+   "age": "25",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Public Administration- Resisting Law Enforcement",
+   "more": 0,
+   "ts": 1796589253,
+   "photo": "photos/POR_WILLIAMS_INFANT_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_BOATMAN_ANDRE_2026-12-06",
+   "name": "Andre Boatman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Vehicle Theft",
+   "more": 2,
+   "ts": 1796589249,
+   "photo": "photos/ALL_BOATMAN_ANDRE_2026-12-06.jpg"
+  },
   {
    "key": "MAD_BAUTISTACRUZ_LUIS_2026-12-06",
    "name": "Luis Bautista-Cruz",
@@ -2554,94 +2576,6 @@
    "more": 1,
    "ts": 1796333654,
    "photo": "photos/ALL_VALENCIAMACIAS_JUAN_2026-12-03.jpg"
-  },
-  {
-   "key": "MAD_ANDERSON_JULIUS_2026-12-03",
-   "name": "Julius Anderson",
-   "age": "50",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796330054,
-   "photo": null
-  },
-  {
-   "key": "VAN_LUCAS_KELVIN_2026-12-03",
-   "name": "Kelvin Eugene Lucas",
-   "age": "52",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796330051,
-   "photo": "photos/VAN_LUCAS_KELVIN_2026-12-03.jpg"
-  },
-  {
-   "key": "VAN_BULLINGTON_GARY_2026-12-03",
-   "name": "Gary Allen Bullington",
-   "age": "26",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1796330050,
-   "photo": null
-  },
-  {
-   "key": "VAN_LATHAM_JEFFREY_2026-12-03",
-   "name": "Jeffrey Scott Latham",
-   "age": "56",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Parole Violation",
-   "more": 0,
-   "ts": 1796330050,
-   "photo": null
-  },
-  {
-   "key": "ALL_PATTIN_ARA_2026-12-03",
-   "name": "Ara Pattin",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1796330049,
-   "photo": "photos/ALL_PATTIN_ARA_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_BAKER_TABITHA_2026-12-03",
-   "name": "Tabitha Baker",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Public Intoxication",
-   "more": 0,
-   "ts": 1796330048,
-   "photo": "photos/ALL_BAKER_TABITHA_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_ROSE_ALEXANDER_2026-12-03",
-   "name": "Alexander Rose",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796330047,
-   "photo": "photos/ALL_ROSE_ALEXANDER_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_KELSAW_NEVAEH_2026-12-03",
-   "name": "Nevaeh Kelsaw",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Theft Shoplifting",
-   "more": 0,
-   "ts": 1796330045,
-   "photo": "photos/ALL_KELSAW_NEVAEH_2026-12-03.jpg"
   },
   {
    "key": "ALL_HERNANDEZ_REYNALDO_2026-12-03",
