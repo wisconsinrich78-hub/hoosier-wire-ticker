@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-06T05:34:26+00:00",
+ "updated": "2026-12-06T06:34:31+00:00",
  "items": [
+  {
+   "key": "MAD_TITUS_JEFFREY_2026-12-06",
+   "name": "Jeffrey A Titus",
+   "age": "67",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796538863,
+   "photo": null
+  },
+  {
+   "key": "VAN_KUHS_RYAN_2026-12-05",
+   "name": "Ryan Deshawn Kuhs",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Battery \u2013 Bodily Waste -Felony",
+   "more": 1,
+   "ts": 1796538850,
+   "photo": "photos/VAN_KUHS_RYAN_2026-12-05.jpg"
+  },
   {
    "key": "VAN_DECASAS_REBECA_2026-12-05",
    "name": "Rebeca De Casas",
@@ -506,31 +528,31 @@
    "more": 3,
    "ts": 1796459653,
    "photo": "photos/POR_DURR_RAMON_2026-12-04.jpg"
-  },
+  }
+ ],
+ "all_items": [
   {
-   "key": "MAD_KISSEE_JAMES_2026-12-05",
-   "name": "James Kent Kissee",
-   "age": "39",
+   "key": "MAD_TITUS_JEFFREY_2026-12-06",
+   "name": "Jeffrey A Titus",
+   "age": "67",
    "county": "Madison County",
    "region": "central",
    "charge": "",
    "more": 0,
-   "ts": 1796456054,
+   "ts": 1796538863,
    "photo": null
   },
   {
-   "key": "MAD_GRIMES_HUNTER_2026-12-05",
-   "name": "Hunter Thomas Grimes",
-   "age": "27",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession marijuana/hash oil/hashish/salvia",
-   "more": 2,
-   "ts": 1796456052,
-   "photo": "photos/MAD_GRIMES_HUNTER_2026-12-05.jpg"
-  }
- ],
- "all_items": [
+   "key": "VAN_KUHS_RYAN_2026-12-05",
+   "name": "Ryan Deshawn Kuhs",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Battery \u2013 Bodily Waste -Felony",
+   "more": 1,
+   "ts": 1796538850,
+   "photo": "photos/VAN_KUHS_RYAN_2026-12-05.jpg"
+  },
   {
    "key": "VAN_DECASAS_REBECA_2026-12-05",
    "name": "Rebeca De Casas",
