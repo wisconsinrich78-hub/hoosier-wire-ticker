@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:34:40+00:00",
+ "updated": "2026-12-06T17:34:22+00:00",
  "items": [
   {
    "key": "MAD_BAUTISTACRUZ_LUIS_2026-12-06",
@@ -2743,34 +2743,45 @@
    "photo": "photos/MAD_MOCK_KRISTINA_2026-12-03.jpg"
   },
   {
-   "key": "MAD_BARBEE_JOSHUA_2026-12-03",
-   "name": "Joshua Lee Barbee",
-   "age": "37",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796319257,
-   "photo": "photos/MAD_BARBEE_JOSHUA_2026-12-03.jpg"
-  },
-  {
-   "key": "POR_ROBINSON_PATRICK_2026-12-02",
-   "name": "Patrick Dangelo Robinson",
-   "age": "37",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1796319255,
-   "photo": "photos/POR_ROBINSON_PATRICK_2026-12-02.jpg"
-  },
-  {
    "key": "VAN_CARPIOMEZA_AUGUSTO_2026-12-02",
    "name": "Augusto Victor Carpio Meza",
    "age": "30",
    "county": "Vanderburgh County",
    "region": "south",
    "charge": "Motor Vehicle- Operating Without Ever Obtaining License",
+   "more": 1,
+   "ts": 1796319252,
+   "photo": null
+  },
+  {
+   "key": "VAN_COTTRELL_TYLER_2026-12-02",
+   "name": "Tyler Jordan Cottrell",
+   "age": "21",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 1,
+   "ts": 1796319252,
+   "photo": null
+  },
+  {
+   "key": "VAN_HAYS_DERECO_2026-12-02",
+   "name": "Dereco Desentae Hays",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Manufacture/Dealing Methamphetamine",
+   "more": 5,
+   "ts": 1796319252,
+   "photo": null
+  },
+  {
+   "key": "VAN_HODGESMITH_FREDERICK_2026-12-02",
+   "name": "Frederick Cordez Hodge Smith",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Shoplifting - Prior Unrelated Conviction for Theft or",
    "more": 1,
    "ts": 1796319252,
    "photo": null
@@ -2783,17 +2794,6 @@
    "region": "south",
    "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
    "more": 3,
-   "ts": 1796319252,
-   "photo": null
-  },
-  {
-   "key": "VAN_HODGESMITH_FREDERICK_2026-12-02",
-   "name": "Frederick Cordez Hodge Smith",
-   "age": "39",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft- Shoplifting - Prior Unrelated Conviction for Theft or",
-   "more": 1,
    "ts": 1796319252,
    "photo": null
   },
@@ -2820,61 +2820,6 @@
    "photo": null
   },
   {
-   "key": "VAN_FORD_JAMIE_2026-12-02",
-   "name": "Jamie Daniel Ford",
-   "age": "55",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 2,
-   "ts": 1796319252,
-   "photo": null
-  },
-  {
-   "key": "VAN_COTTRELL_TYLER_2026-12-02",
-   "name": "Tyler Jordan Cottrell",
-   "age": "21",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1796319252,
-   "photo": null
-  },
-  {
-   "key": "VAN_CALDER_DAVID_2026-12-02",
-   "name": "David Maurice Calder",
-   "age": "59",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796319252,
-   "photo": null
-  },
-  {
-   "key": "VAN_HAYS_DERECO_2026-12-02",
-   "name": "Dereco Desentae Hays",
-   "age": "39",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Manufacture/Dealing Methamphetamine",
-   "more": 5,
-   "ts": 1796319252,
-   "photo": null
-  },
-  {
-   "key": "VAN_HARRIS_JERRY_2026-12-03",
-   "name": "Jerry Wayne Harris",
-   "age": "64",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- with P",
-   "more": 3,
-   "ts": 1796319251,
-   "photo": null
-  },
-  {
    "key": "VAN_BLACHER_CHRISTOPHER_2026-12-03",
    "name": "Christopher Lloyd Harry Blacher",
    "age": "50",
@@ -2883,105 +2828,6 @@
    "charge": "Public Administration- Fail to Appear",
    "more": 5,
    "ts": 1796319251,
-   "photo": null
-  },
-  {
-   "key": "VAN_JONES_JASON_2026-12-03",
-   "name": "Jason Jabbar Jones",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Driving While Suspended- Prior Suspension Wit",
-   "more": 2,
-   "ts": 1796319251,
-   "photo": null
-  },
-  {
-   "key": "VAN_CROWE_ALANDRA_2026-12-03",
-   "name": "Alandra Cyian Crowe",
-   "age": "29",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-Moderate Bodily Injury",
-   "more": 1,
-   "ts": 1796319251,
-   "photo": null
-  },
-  {
-   "key": "VAN_ASHWORTH_JERRY_2026-12-02",
-   "name": "Jerry Robert Ashworth",
-   "age": "46",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796319251,
-   "photo": null
-  },
-  {
-   "key": "VAN_MATTHEWS_SAMUEL_2026-12-02",
-   "name": "Samuel Dewayne Matthews",
-   "age": "37",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-W/Prior Unrelated Conviction (S)",
-   "more": 2,
-   "ts": 1796319251,
-   "photo": null
-  },
-  {
-   "key": "VAN_EDWARDS_CAROL_2026-12-02",
-   "name": "Carol Marie Edwards",
-   "age": "63",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possess Methamphetamine",
-   "more": 0,
-   "ts": 1796319251,
-   "photo": null
-  },
-  {
-   "key": "VAN_WILKERSON_SHAUNTAVIA_2026-12-02",
-   "name": "Shauntavia Latrice Wilkerson",
-   "age": "39",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1796319251,
-   "photo": null
-  },
-  {
-   "key": "VAN_WILLIAMS_JACQUEL_2026-12-02",
-   "name": "Jacquel Marqus Williams",
-   "age": "31",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 1,
-   "ts": 1796319251,
-   "photo": null
-  },
-  {
-   "key": "VAN_SANCHEZ_AMANDA_2026-12-03",
-   "name": "Amanda Lynn Sanchez",
-   "age": "46",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 1,
-   "ts": 1796319250,
-   "photo": null
-  },
-  {
-   "key": "VAN_SMITH_BRYAN_2026-12-03",
-   "name": "Bryan Joseph Smith",
-   "age": "74",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possess Cocaine or Narcotic Drug",
-   "more": 3,
-   "ts": 1796319250,
    "photo": null
   },
   {
@@ -3005,17 +2851,6 @@
    "more": 0,
    "ts": 1796319248,
    "photo": "photos/ALL_JONES_ROBERT_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_FRANTZ_ARNOLD_2026-12-03",
-   "name": "Arnold Frantz",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy Prior Conviction",
-   "more": 0,
-   "ts": 1796319247,
-   "photo": "photos/ALL_FRANTZ_ARNOLD_2026-12-03.jpg"
   },
   {
    "key": "POR_SOMMERFELD_CARA_2026-12-02",
