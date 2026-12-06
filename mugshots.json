@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-06T06:34:31+00:00",
+ "updated": "2026-12-06T07:34:25+00:00",
  "items": [
+  {
+   "key": "VAN_LEAGUE_STEPHANIE_2026-12-06",
+   "name": "Stephanie Brooke League",
+   "age": "46",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endang",
+   "more": 1,
+   "ts": 1796542444,
+   "photo": "photos/VAN_LEAGUE_STEPHANIE_2026-12-06.jpg"
+  },
   {
    "key": "MAD_TITUS_JEFFREY_2026-12-06",
    "name": "Jeffrey A Titus",
@@ -517,20 +528,20 @@
    "more": 0,
    "ts": 1796459656,
    "photo": "photos/POR_SCOTT_ROBERT_2026-12-04.jpg"
-  },
-  {
-   "key": "POR_DURR_RAMON_2026-12-04",
-   "name": "Ramon Scott Durr",
-   "age": "31",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Weapon/Instrument of Violence- Possess Firearm by a Serious Violent\u2026",
-   "more": 3,
-   "ts": 1796459653,
-   "photo": "photos/POR_DURR_RAMON_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_LEAGUE_STEPHANIE_2026-12-06",
+   "name": "Stephanie Brooke League",
+   "age": "46",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endang",
+   "more": 1,
+   "ts": 1796542444,
+   "photo": "photos/VAN_LEAGUE_STEPHANIE_2026-12-06.jpg"
+  },
   {
    "key": "MAD_TITUS_JEFFREY_2026-12-06",
    "name": "Jeffrey A Titus",
@@ -2994,17 +3005,6 @@
    "more": 1,
    "ts": 1796286869,
    "photo": "photos/MAD_COLEMAN_LENORA_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_FREEMAN_BOBBY_2026-12-03",
-   "name": "Bobby Freeman",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1796283250,
-   "photo": null
   },
   {
    "key": "ALL_SALLEY_DENNIS_2026-12-03",
