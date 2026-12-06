@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:34:31+00:00",
+ "updated": "2026-12-06T23:34:24+00:00",
  "items": [
   {
    "key": "MAD_KELLEY_TIRONE_2026-12-06",
@@ -2488,50 +2488,6 @@
    "more": 2,
    "ts": 1796344449,
    "photo": null
-  },
-  {
-   "key": "MAD_BREWER_JONATHAN_2026-12-03",
-   "name": "Jonathan S Brewer",
-   "age": "49",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796340854,
-   "photo": "photos/MAD_BREWER_JONATHAN_2026-12-03.jpg"
-  },
-  {
-   "key": "VAN_THRUSTON_DAMAREO_2026-12-03",
-   "name": "Damareo Lavad Thruston",
-   "age": "43",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796340850,
-   "photo": "photos/VAN_THRUSTON_DAMAREO_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_SMITH_LADONTIS_2026-12-03",
-   "name": "Ladontis Smith",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Intimidation",
-   "more": 1,
-   "ts": 1796340849,
-   "photo": "photos/ALL_SMITH_LADONTIS_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_FINCHER_JAMER_2026-12-03",
-   "name": "Jamer Fincher",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "POSSESS MARIJUANA/HASHISH - PRIOR CONVICTION & MORE THAN 30g",
-   "more": 1,
-   "ts": 1796340848,
-   "photo": "photos/ALL_FINCHER_JAMER_2026-12-03.jpg"
   },
   {
    "key": "POR_HIBBARD_DENNIS_2026-12-02",
