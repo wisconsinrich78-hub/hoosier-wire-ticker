@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-06T08:34:29+00:00",
+ "updated": "2026-12-06T09:34:23+00:00",
  "items": [
+  {
+   "key": "ALL_HOUSTON_MICHAEL_2026-12-06",
+   "name": "Michael Houston",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1796549650,
+   "photo": "photos/ALL_HOUSTON_MICHAEL_2026-12-06.jpg"
+  },
+  {
+   "key": "VAN_LARA_JASON_2026-12-06",
+   "name": "Jason Richard Lara",
+   "age": "41",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Correction- Sex Offender Fail to Possess Indiana Drivers Lic",
+   "more": 3,
+   "ts": 1796549648,
+   "photo": "photos/VAN_LARA_JASON_2026-12-06.jpg"
+  },
   {
    "key": "POR_EVANS_JAVON_2026-12-05",
    "name": "Javon Oshae Evans",
@@ -486,17 +508,6 @@
    "photo": "photos/VAN_BUCKNER_KENNETH_2026-12-05.jpg"
   },
   {
-   "key": "ALL_HARMEYER_RYAN_2026-12-05",
-   "name": "Ryan Harmeyer",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "DISORDERLY CONDUCT a person who recklessly, knowingly, or\u2026",
-   "more": 0,
-   "ts": 1796488452,
-   "photo": "photos/ALL_HARMEYER_RYAN_2026-12-05.jpg"
-  },
-  {
    "key": "MAD_TRIMBLE_BRIAN_2026-12-05",
    "name": "Brian Chad Trimble",
    "age": "39",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1796463259,
    "photo": null
-  },
-  {
-   "key": "POR_VEASEY_YOTAHM_2026-12-04",
-   "name": "Yotahm Veasey",
-   "age": "33",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1796463254,
-   "photo": "photos/POR_VEASEY_YOTAHM_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_HOUSTON_MICHAEL_2026-12-06",
+   "name": "Michael Houston",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1796549650,
+   "photo": "photos/ALL_HOUSTON_MICHAEL_2026-12-06.jpg"
+  },
+  {
+   "key": "VAN_LARA_JASON_2026-12-06",
+   "name": "Jason Richard Lara",
+   "age": "41",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Correction- Sex Offender Fail to Possess Indiana Drivers Lic",
+   "more": 3,
+   "ts": 1796549648,
+   "photo": "photos/VAN_LARA_JASON_2026-12-06.jpg"
+  },
   {
    "key": "POR_EVANS_JAVON_2026-12-05",
    "name": "Javon Oshae Evans",
