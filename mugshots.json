@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:34:22+00:00",
+ "updated": "2026-12-06T19:34:22+00:00",
  "items": [
   {
    "key": "MAD_BAUTISTACRUZ_LUIS_2026-12-06",
@@ -2644,28 +2644,6 @@
    "photo": "photos/ALL_KELSAW_NEVAEH_2026-12-03.jpg"
   },
   {
-   "key": "MAD_SMITH_TORI_2026-12-03",
-   "name": "Tori Lynn Smith",
-   "age": "48",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796326461,
-   "photo": "photos/MAD_SMITH_TORI_2026-12-03.jpg"
-  },
-  {
-   "key": "MAD_OLIVER_GENETTA_2026-12-03",
-   "name": "Genetta Lynn Oliver",
-   "age": "55",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796326459,
-   "photo": "photos/MAD_OLIVER_GENETTA_2026-12-03.jpg"
-  },
-  {
    "key": "ALL_HERNANDEZ_REYNALDO_2026-12-03",
    "name": "Reynaldo Hernandez",
    "age": "",
@@ -2686,17 +2664,6 @@
    "more": 2,
    "ts": 1796326450,
    "photo": "photos/VAN_LITSEY_SKYLER_2026-12-03.jpg"
-  },
-  {
-   "key": "VAN_PETTY_STEVEN_2026-12-03",
-   "name": "Steven Michael Petty",
-   "age": "33",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 1,
-   "ts": 1796326450,
-   "photo": "photos/VAN_PETTY_STEVEN_2026-12-03.jpg"
   },
   {
    "key": "ALL_BAILEY_RICHARD_2026-12-03",
