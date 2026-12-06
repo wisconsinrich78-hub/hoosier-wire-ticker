@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-06T01:34:31+00:00",
+ "updated": "2026-12-06T02:34:32+00:00",
  "items": [
+  {
+   "key": "MAD_NEAL_BONNIE_2026-12-05",
+   "name": "Bonnie Leah Neal",
+   "age": "33",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery-adult knowing presence of child less than 16 years\u2026",
+   "more": 0,
+   "ts": 1796524462,
+   "photo": null
+  },
+  {
+   "key": "MAD_JAMES_CHRISTOPHER_2026-12-05",
+   "name": "Christopher Lee James",
+   "age": "36",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Confinement",
+   "more": 0,
+   "ts": 1796524459,
+   "photo": "photos/MAD_JAMES_CHRISTOPHER_2026-12-05.jpg"
+  },
+  {
+   "key": "POR_SHUPE_TRAVIS_2026-12-05",
+   "name": "Travis Jayden Shupe",
+   "age": "22",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 1,
+   "ts": 1796524452,
+   "photo": "photos/POR_SHUPE_TRAVIS_2026-12-05.jpg"
+  },
+  {
+   "key": "VAN_MILLER_NICHOLAS_2026-12-05",
+   "name": "Nicholas Scott Miller",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Resisting Law Enforcement (A Misd)",
+   "more": 1,
+   "ts": 1796524448,
+   "photo": null
+  },
+  {
+   "key": "VAN_MCKINNEY_LARAUGHN_2026-12-05",
+   "name": "Laraughn Marquis Mckinney",
+   "age": "18",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 1,
+   "ts": 1796524448,
+   "photo": "photos/VAN_MCKINNEY_LARAUGHN_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_RUIZSIAN_SELVIN_2026-12-05",
+   "name": "Selvin Ruizsian",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Leaving the Scene of a Crash - Property Damage",
+   "more": 3,
+   "ts": 1796524447,
+   "photo": "photos/ALL_RUIZSIAN_SELVIN_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_ESTUARDO_JAVIER_2026-12-05",
+   "name": "Javier Estuardo",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Unlicense Driver",
+   "more": 0,
+   "ts": 1796524446,
+   "photo": null
+  },
   {
    "key": "MAD_MANZANARES_EDUAR_2026-12-05",
    "name": "Eduar J Manzanares",
@@ -376,28 +453,6 @@
    "photo": null
   },
   {
-   "key": "ALL_NORD_JESSE_2026-12-05",
-   "name": "Jesse Nord",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Public Intoxication",
-   "more": 0,
-   "ts": 1796463250,
-   "photo": "photos/ALL_NORD_JESSE_2026-12-05.jpg"
-  },
-  {
-   "key": "ALL_LEWIS_DANIEL_2026-12-05",
-   "name": "Daniel Lewis",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 2,
-   "ts": 1796463249,
-   "photo": "photos/ALL_LEWIS_DANIEL_2026-12-05.jpg"
-  },
-  {
    "key": "MAD_JOHNSON_SIDNEY_2026-12-05",
    "name": "Sidney Paul Johnson",
    "age": "67",
@@ -473,64 +528,86 @@
    "more": 1,
    "ts": 1796456049,
    "photo": "photos/VAN_ANDERSON_NAQWEZ_2026-12-04.jpg"
-  },
-  {
-   "key": "MAD_WRIGHT_MAURICE_2026-12-05",
-   "name": "Maurice Cleavon Wright",
-   "age": "48",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Deception- identity",
-   "more": 1,
-   "ts": 1796452463,
-   "photo": "photos/MAD_WRIGHT_MAURICE_2026-12-05.jpg"
-  },
-  {
-   "key": "VAN_DANIEL_SHAY_2026-12-04",
-   "name": "Shay Orquon Daniel",
-   "age": "47",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Fraud on a Financial Institution",
-   "more": 2,
-   "ts": 1796448850,
-   "photo": "photos/VAN_DANIEL_SHAY_2026-12-04.jpg"
-  },
-  {
-   "key": "VAN_NORRICK_GAVIN_2026-12-04",
-   "name": "Gavin Wayne Condo Norrick",
-   "age": "25",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Resisting Law Enforcement-Creates Substantial Risk Injury L5",
-   "more": 7,
-   "ts": 1796445251,
-   "photo": null
-  },
-  {
-   "key": "MAD_HERNANDEZALVAREZ_ANDERSON_2026-12-04",
-   "name": "Anderson J Hernandez-Alvarez",
-   "age": "22",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796441654,
-   "photo": null
-  },
-  {
-   "key": "VAN_FRIERSON_ALLEN_2026-12-04",
-   "name": "Allen Spencer Frierson",
-   "age": "62",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 1,
-   "ts": 1796441648,
-   "photo": "photos/VAN_FRIERSON_ALLEN_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_NEAL_BONNIE_2026-12-05",
+   "name": "Bonnie Leah Neal",
+   "age": "33",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery-adult knowing presence of child less than 16 years\u2026",
+   "more": 0,
+   "ts": 1796524462,
+   "photo": null
+  },
+  {
+   "key": "MAD_JAMES_CHRISTOPHER_2026-12-05",
+   "name": "Christopher Lee James",
+   "age": "36",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Confinement",
+   "more": 0,
+   "ts": 1796524459,
+   "photo": "photos/MAD_JAMES_CHRISTOPHER_2026-12-05.jpg"
+  },
+  {
+   "key": "POR_SHUPE_TRAVIS_2026-12-05",
+   "name": "Travis Jayden Shupe",
+   "age": "22",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 1,
+   "ts": 1796524452,
+   "photo": "photos/POR_SHUPE_TRAVIS_2026-12-05.jpg"
+  },
+  {
+   "key": "VAN_MILLER_NICHOLAS_2026-12-05",
+   "name": "Nicholas Scott Miller",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Resisting Law Enforcement (A Misd)",
+   "more": 1,
+   "ts": 1796524448,
+   "photo": null
+  },
+  {
+   "key": "VAN_MCKINNEY_LARAUGHN_2026-12-05",
+   "name": "Laraughn Marquis Mckinney",
+   "age": "18",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 1,
+   "ts": 1796524448,
+   "photo": "photos/VAN_MCKINNEY_LARAUGHN_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_RUIZSIAN_SELVIN_2026-12-05",
+   "name": "Selvin Ruizsian",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Leaving the Scene of a Crash - Property Damage",
+   "more": 3,
+   "ts": 1796524447,
+   "photo": "photos/ALL_RUIZSIAN_SELVIN_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_ESTUARDO_JAVIER_2026-12-05",
+   "name": "Javier Estuardo",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Unlicense Driver",
+   "more": 0,
+   "ts": 1796524446,
+   "photo": null
+  },
   {
    "key": "MAD_MANZANARES_EDUAR_2026-12-05",
    "name": "Eduar J Manzanares",
