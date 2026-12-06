@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-06T00:34:23+00:00",
+ "updated": "2026-12-06T01:34:31+00:00",
  "items": [
+  {
+   "key": "MAD_MANZANARES_EDUAR_2026-12-05",
+   "name": "Eduar J Manzanares",
+   "age": "42",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796520859,
+   "photo": null
+  },
+  {
+   "key": "VAN_LITTLEPAGE_COREY_2026-12-05",
+   "name": "Corey Dale Littlepage",
+   "age": "41",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Child Support - Writ of Attachment",
+   "more": 1,
+   "ts": 1796520851,
+   "photo": null
+  },
+  {
+   "key": "VAN_HUCKFELDT_NIABI_2026-12-05",
+   "name": "Niabi Chantal Huckfeldt",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Shoplifting - Nibrs",
+   "more": 2,
+   "ts": 1796520851,
+   "photo": null
+  },
+  {
+   "key": "VAN_STOKES_SAMANTHA_2026-12-05",
+   "name": "Samantha Louise Stokes",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1796520851,
+   "photo": "photos/VAN_STOKES_SAMANTHA_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_RAPHAEL_DJYMY_2026-12-05",
+   "name": "Djymy Raphael",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 0,
+   "ts": 1796520849,
+   "photo": null
+  },
   {
    "key": "MAD_BARKDULL_MICHELLE_2026-12-05",
    "name": "Michelle C Barkdull",
@@ -387,17 +442,6 @@
    "photo": null
   },
   {
-   "key": "ALL_PE_SU_2026-12-05",
-   "name": "Su Pe",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Public Intoxication",
-   "more": 0,
-   "ts": 1796456052,
-   "photo": "photos/ALL_PE_SU_2026-12-05.jpg"
-  },
-  {
    "key": "MAD_GRIMES_HUNTER_2026-12-05",
    "name": "Hunter Thomas Grimes",
    "age": "27",
@@ -484,53 +528,64 @@
    "more": 1,
    "ts": 1796441648,
    "photo": "photos/VAN_FRIERSON_ALLEN_2026-12-04.jpg"
-  },
+  }
+ ],
+ "all_items": [
   {
-   "key": "MAD_ERWIN_JOSHUA_2026-12-04",
-   "name": "Joshua Martin Erwin",
-   "age": "31",
+   "key": "MAD_MANZANARES_EDUAR_2026-12-05",
+   "name": "Eduar J Manzanares",
+   "age": "42",
    "county": "Madison County",
    "region": "central",
    "charge": "",
    "more": 0,
-   "ts": 1796438058,
-   "photo": "photos/MAD_ERWIN_JOSHUA_2026-12-04.jpg"
-  },
-  {
-   "key": "VAN_MILLS_MICAH_2026-12-04",
-   "name": "Micah David Mills",
-   "age": "19",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Strangulation",
-   "more": 1,
-   "ts": 1796438053,
-   "photo": "photos/VAN_MILLS_MICAH_2026-12-04.jpg"
-  },
-  {
-   "key": "VAN_CUSHING_ALEXA_2026-12-04",
-   "name": "Alexa Faith Cushing",
-   "age": "20",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-Simple Assault",
-   "more": 0,
-   "ts": 1796434452,
+   "ts": 1796520859,
    "photo": null
   },
   {
-   "key": "VAN_GREEN_KEVIN_2026-12-04",
-   "name": "Kevin Dewayne Green",
-   "age": "18",
+   "key": "VAN_LITTLEPAGE_COREY_2026-12-05",
+   "name": "Corey Dale Littlepage",
+   "age": "41",
    "county": "Vanderburgh County",
    "region": "south",
-   "charge": "Theft - Firearm [L5]",
+   "charge": "Child Support - Writ of Attachment",
    "more": 1,
-   "ts": 1796434452,
-   "photo": "photos/VAN_GREEN_KEVIN_2026-12-04.jpg"
-  }
- ],
- "all_items": [
+   "ts": 1796520851,
+   "photo": null
+  },
+  {
+   "key": "VAN_HUCKFELDT_NIABI_2026-12-05",
+   "name": "Niabi Chantal Huckfeldt",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Shoplifting - Nibrs",
+   "more": 2,
+   "ts": 1796520851,
+   "photo": null
+  },
+  {
+   "key": "VAN_STOKES_SAMANTHA_2026-12-05",
+   "name": "Samantha Louise Stokes",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1796520851,
+   "photo": "photos/VAN_STOKES_SAMANTHA_2026-12-05.jpg"
+  },
+  {
+   "key": "ALL_RAPHAEL_DJYMY_2026-12-05",
+   "name": "Djymy Raphael",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 0,
+   "ts": 1796520849,
+   "photo": null
+  },
   {
    "key": "MAD_BARKDULL_MICHELLE_2026-12-05",
    "name": "Michelle C Barkdull",
