@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:34:22+00:00",
+ "updated": "2026-12-06T18:34:22+00:00",
  "items": [
   {
    "key": "MAD_BAUTISTACRUZ_LUIS_2026-12-06",
@@ -2699,28 +2699,6 @@
    "photo": "photos/VAN_PETTY_STEVEN_2026-12-03.jpg"
   },
   {
-   "key": "VAN_BLUNK_TANNER_2026-12-03",
-   "name": "Tanner Daniel Blunk",
-   "age": "26",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 5,
-   "ts": 1796322853,
-   "photo": "photos/VAN_BLUNK_TANNER_2026-12-03.jpg"
-  },
-  {
-   "key": "VAN_FUELLING_KRISTOFER_2026-12-03",
-   "name": "Kristofer Keith Fuelling",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 1,
-   "ts": 1796322853,
-   "photo": "photos/VAN_FUELLING_KRISTOFER_2026-12-03.jpg"
-  },
-  {
    "key": "ALL_BAILEY_RICHARD_2026-12-03",
    "name": "Richard Bailey",
    "age": "",
@@ -2730,17 +2708,6 @@
    "more": 0,
    "ts": 1796322851,
    "photo": "photos/ALL_BAILEY_RICHARD_2026-12-03.jpg"
-  },
-  {
-   "key": "MAD_MOCK_KRISTINA_2026-12-03",
-   "name": "Kristina Lynn Mock",
-   "age": "40",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796319264,
-   "photo": "photos/MAD_MOCK_KRISTINA_2026-12-03.jpg"
   },
   {
    "key": "VAN_CARPIOMEZA_AUGUSTO_2026-12-02",
