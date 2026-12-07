@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-07T09:34:52+00:00",
+ "updated": "2026-12-07T16:35:29+00:00",
  "items": [
+  {
+   "key": "MAD_NOBURE_DAEYON_2026-12-07",
+   "name": "Daeyon Lshaun Nobure",
+   "age": "20",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796661311,
+   "photo": "photos/MAD_NOBURE_DAEYON_2026-12-07.jpg"
+  },
+  {
+   "key": "MAD_HUFFMAN_DONNA_2026-12-07",
+   "name": "Donna Sharline Huffman",
+   "age": "58",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Violation of Probation - Jail Booking",
+   "more": 0,
+   "ts": 1796661306,
+   "photo": "photos/MAD_HUFFMAN_DONNA_2026-12-07.jpg"
+  },
+  {
+   "key": "VAN_JOYCE_TRAIEVANTE_2026-12-07",
+   "name": "Traievante Allen Joyce",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Invasion of Privacy",
+   "more": 4,
+   "ts": 1796661283,
+   "photo": null
+  },
+  {
+   "key": "VAN_AUGUSTE_TIANNA_2026-12-07",
+   "name": "Tianna Lee Ann Auguste",
+   "age": "24",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Deadly Weapon",
+   "more": 0,
+   "ts": 1796661282,
+   "photo": "photos/VAN_AUGUSTE_TIANNA_2026-12-07.jpg"
+  },
+  {
+   "key": "VAN_OAKLEY_TAMMY_2026-12-07",
+   "name": "Tammy Renee Oakley",
+   "age": "55",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1796661279,
+   "photo": null
+  },
+  {
+   "key": "VAN_ROBB_JEREMY_2026-12-07",
+   "name": "Jeremy Allen Robb",
+   "age": "44",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Vccc Filed Ptr",
+   "more": 0,
+   "ts": 1796661276,
+   "photo": "photos/VAN_ROBB_JEREMY_2026-12-07.jpg"
+  },
+  {
+   "key": "VAN_LAMBLE_LORI_2026-12-07",
+   "name": "Lori Beth Lamble",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 1,
+   "ts": 1796661273,
+   "photo": "photos/VAN_LAMBLE_LORI_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_GARNER_ALISON_2026-12-07",
+   "name": "Alison Garner",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Prostitution",
+   "more": 5,
+   "ts": 1796661265,
+   "photo": "photos/ALL_GARNER_ALISON_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_MELARAMARTINEZ_JORGE_2026-12-07",
+   "name": "Jorge Melara-Martinez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Unlicense Driver",
+   "more": 2,
+   "ts": 1796661260,
+   "photo": "photos/ALL_MELARAMARTINEZ_JORGE_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_DORVIL_SYLVIO_2026-12-07",
+   "name": "Sylvio Dorvil",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1796661257,
+   "photo": "photos/ALL_DORVIL_SYLVIO_2026-12-07.jpg"
+  },
   {
    "key": "VAN_MOORE_LOGAN_2026-12-07",
    "name": "Logan Glackman Moore",
@@ -266,17 +376,6 @@
    "photo": "photos/VAN_FULKERSON_JENNIFER_2026-12-06.jpg"
   },
   {
-   "key": "ALL_SANTANA_ALAN_2026-12-06",
-   "name": "Alan Santana",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1796607248,
-   "photo": "photos/ALL_SANTANA_ALAN_2026-12-06.jpg"
-  },
-  {
    "key": "VAN_HAMILTON_LORI_2026-12-06",
    "name": "Lori Ann Hamilton",
    "age": "53",
@@ -308,28 +407,6 @@
    "more": 2,
    "ts": 1796596455,
    "photo": null
-  },
-  {
-   "key": "ALL_MCCORMICK_JEFFERY_2026-12-06",
-   "name": "Jeffery Mccormick",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Paraphernalia",
-   "more": 0,
-   "ts": 1796596448,
-   "photo": "photos/ALL_MCCORMICK_JEFFERY_2026-12-06.jpg"
-  },
-  {
-   "key": "ALL_KIRORI_SHAEANA_2026-12-06",
-   "name": "Shaeana Kirori",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 2,
-   "ts": 1796596445,
-   "photo": "photos/ALL_KIRORI_SHAEANA_2026-12-06.jpg"
   },
   {
    "key": "POR_WILLIAMS_INFANT_2026-12-05",
@@ -387,17 +464,6 @@
    "photo": "photos/VAN_GIBLIN_KYLE_2026-12-06.jpg"
   },
   {
-   "key": "VAN_LARA_JASON_2026-12-06",
-   "name": "Jason Richard Lara",
-   "age": "41",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Correction- Sex Offender Fail to Possess Indiana Drivers Lic",
-   "more": 3,
-   "ts": 1796549648,
-   "photo": "photos/VAN_LARA_JASON_2026-12-06.jpg"
-  },
-  {
    "key": "POR_EVANS_JAVON_2026-12-05",
    "name": "Javon Oshae Evans",
    "age": "30",
@@ -409,39 +475,6 @@
    "photo": "photos/POR_EVANS_JAVON_2026-12-05.jpg"
   },
   {
-   "key": "VAN_BAKER_JONTE_2026-12-06",
-   "name": "Jonte Tredon Baker",
-   "age": "21",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Leaving the Scene of a Crash- Property Damage",
-   "more": 3,
-   "ts": 1796546051,
-   "photo": "photos/VAN_BAKER_JONTE_2026-12-06.jpg"
-  },
-  {
-   "key": "VAN_RENDER_AMIYAH_2026-12-06",
-   "name": "Amiyah Lamyrikal Render",
-   "age": "22",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-W/Prior Unrelated Conviction (S)",
-   "more": 0,
-   "ts": 1796546050,
-   "photo": "photos/VAN_RENDER_AMIYAH_2026-12-06.jpg"
-  },
-  {
-   "key": "VAN_LEAGUE_STEPHANIE_2026-12-06",
-   "name": "Stephanie Brooke League",
-   "age": "46",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endang",
-   "more": 1,
-   "ts": 1796542444,
-   "photo": "photos/VAN_LEAGUE_STEPHANIE_2026-12-06.jpg"
-  },
-  {
    "key": "MAD_TITUS_JEFFREY_2026-12-06",
    "name": "Jeffrey A Titus",
    "age": "67",
@@ -451,17 +484,6 @@
    "more": 0,
    "ts": 1796538863,
    "photo": null
-  },
-  {
-   "key": "VAN_KUHS_RYAN_2026-12-05",
-   "name": "Ryan Deshawn Kuhs",
-   "age": "32",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Battery \u2013 Bodily Waste -Felony",
-   "more": 1,
-   "ts": 1796538850,
-   "photo": "photos/VAN_KUHS_RYAN_2026-12-05.jpg"
   },
   {
    "key": "MAD_VAJNER_BRANDON_2026-12-05",
@@ -506,31 +528,119 @@
    "more": 1,
    "ts": 1796524452,
    "photo": "photos/POR_SHUPE_TRAVIS_2026-12-05.jpg"
-  },
+  }
+ ],
+ "all_items": [
   {
-   "key": "MAD_MANZANARES_EDUAR_2026-12-05",
-   "name": "Eduar J Manzanares",
-   "age": "42",
+   "key": "MAD_NOBURE_DAEYON_2026-12-07",
+   "name": "Daeyon Lshaun Nobure",
+   "age": "20",
    "county": "Madison County",
    "region": "central",
    "charge": "",
    "more": 0,
-   "ts": 1796520859,
+   "ts": 1796661311,
+   "photo": "photos/MAD_NOBURE_DAEYON_2026-12-07.jpg"
+  },
+  {
+   "key": "MAD_HUFFMAN_DONNA_2026-12-07",
+   "name": "Donna Sharline Huffman",
+   "age": "58",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Violation of Probation - Jail Booking",
+   "more": 0,
+   "ts": 1796661306,
+   "photo": "photos/MAD_HUFFMAN_DONNA_2026-12-07.jpg"
+  },
+  {
+   "key": "VAN_JOYCE_TRAIEVANTE_2026-12-07",
+   "name": "Traievante Allen Joyce",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Invasion of Privacy",
+   "more": 4,
+   "ts": 1796661283,
    "photo": null
   },
   {
-   "key": "MAD_BARKDULL_MICHELLE_2026-12-05",
-   "name": "Michelle C Barkdull",
-   "age": "37",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle with BAC of .15 or more",
+   "key": "VAN_AUGUSTE_TIANNA_2026-12-07",
+   "name": "Tianna Lee Ann Auguste",
+   "age": "24",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Deadly Weapon",
+   "more": 0,
+   "ts": 1796661282,
+   "photo": "photos/VAN_AUGUSTE_TIANNA_2026-12-07.jpg"
+  },
+  {
+   "key": "VAN_OAKLEY_TAMMY_2026-12-07",
+   "name": "Tammy Renee Oakley",
+   "age": "55",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1796661279,
+   "photo": null
+  },
+  {
+   "key": "VAN_ROBB_JEREMY_2026-12-07",
+   "name": "Jeremy Allen Robb",
+   "age": "44",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Vccc Filed Ptr",
+   "more": 0,
+   "ts": 1796661276,
+   "photo": "photos/VAN_ROBB_JEREMY_2026-12-07.jpg"
+  },
+  {
+   "key": "VAN_LAMBLE_LORI_2026-12-07",
+   "name": "Lori Beth Lamble",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
    "more": 1,
-   "ts": 1796517253,
-   "photo": "photos/MAD_BARKDULL_MICHELLE_2026-12-05.jpg"
-  }
- ],
- "all_items": [
+   "ts": 1796661273,
+   "photo": "photos/VAN_LAMBLE_LORI_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_GARNER_ALISON_2026-12-07",
+   "name": "Alison Garner",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Prostitution",
+   "more": 5,
+   "ts": 1796661265,
+   "photo": "photos/ALL_GARNER_ALISON_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_MELARAMARTINEZ_JORGE_2026-12-07",
+   "name": "Jorge Melara-Martinez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Unlicense Driver",
+   "more": 2,
+   "ts": 1796661260,
+   "photo": "photos/ALL_MELARAMARTINEZ_JORGE_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_DORVIL_SYLVIO_2026-12-07",
+   "name": "Sylvio Dorvil",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1796661257,
+   "photo": "photos/ALL_DORVIL_SYLVIO_2026-12-07.jpg"
+  },
   {
    "key": "VAN_MOORE_LOGAN_2026-12-07",
    "name": "Logan Glackman Moore",
@@ -2325,39 +2435,6 @@
    "photo": "photos/ALL_THOMPSON_GAVIN_2026-12-04.jpg"
   },
   {
-   "key": "MAD_SWIFT_SHANE_2026-12-04",
-   "name": "Shane Michael-Allen Swift",
-   "age": "37",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation of Probation - Jail Booking",
-   "more": 0,
-   "ts": 1796402077,
-   "photo": "photos/MAD_SWIFT_SHANE_2026-12-04.jpg"
-  },
-  {
-   "key": "MAD_HITE_THOMAS_2026-12-04",
-   "name": "Thomas Noel Third Hite",
-   "age": "38",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for Parole Violation - Jail Booking",
-   "more": 0,
-   "ts": 1796402074,
-   "photo": "photos/MAD_HITE_THOMAS_2026-12-04.jpg"
-  },
-  {
-   "key": "POR_TROUT_WESLEY_2026-12-03",
-   "name": "Wesley Darrell Trout",
-   "age": "28",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1796402068,
-   "photo": "photos/POR_TROUT_WESLEY_2026-12-03.jpg"
-  },
-  {
    "key": "POR_HEARNE_BREON_2026-12-03",
    "name": "Breon Ulysses Hearne",
    "age": "20",
@@ -2367,17 +2444,6 @@
    "more": 0,
    "ts": 1796402065,
    "photo": "photos/POR_HEARNE_BREON_2026-12-03.jpg"
-  },
-  {
-   "key": "POR_GILMORE_CLYDE_2026-12-03",
-   "name": "Clyde Phil Gilmore",
-   "age": "28",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796402063,
-   "photo": "photos/POR_GILMORE_CLYDE_2026-12-03.jpg"
   },
   {
    "key": "POR_RAHMAN_DASHAWN_2026-12-03",
@@ -2391,17 +2457,6 @@
    "photo": "photos/POR_RAHMAN_DASHAWN_2026-12-03.jpg"
   },
   {
-   "key": "VAN_WAGGONERCORNWELL_KELSEY_2026-12-04",
-   "name": "Kelsey Nicole Waggoner-Cornwell",
-   "age": "36",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Vccc Filed Ptr",
-   "more": 0,
-   "ts": 1796402055,
-   "photo": "photos/VAN_WAGGONERCORNWELL_KELSEY_2026-12-04.jpg"
-  },
-  {
    "key": "VAN_FAIRCHILD_AMANDA_2026-12-04",
    "name": "Amanda Renee Fairchild",
    "age": "43",
@@ -2413,81 +2468,15 @@
    "photo": "photos/VAN_FAIRCHILD_AMANDA_2026-12-04.jpg"
   },
   {
-   "key": "VAN_SMITH_KIRSTEN_2026-12-04",
-   "name": "Kirsten Hope Smith",
-   "age": "34",
+   "key": "VAN_WAGGONERCORNWELL_KELSEY_2026-12-04",
+   "name": "Kelsey Nicole Waggoner-Cornwell",
+   "age": "36",
    "county": "Vanderburgh County",
    "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
+   "charge": "Vccc Filed Ptr",
+   "more": 0,
    "ts": 1796402055,
-   "photo": "photos/VAN_SMITH_KIRSTEN_2026-12-04.jpg"
-  },
-  {
-   "key": "VAN_MARKS_DYLAN_2026-12-04",
-   "name": "Dylan Kane James Marks",
-   "age": "24",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
-   "more": 1,
-   "ts": 1796402054,
-   "photo": null
-  },
-  {
-   "key": "VAN_MOREDOCK_TAMARA_2026-12-04",
-   "name": "Tamara Kay Moredock",
-   "age": "59",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Failure to Appear-Original Charge Misd",
-   "more": 3,
-   "ts": 1796402054,
-   "photo": "photos/VAN_MOREDOCK_TAMARA_2026-12-04.jpg"
-  },
-  {
-   "key": "ALL_ALFARO_OCTAVIO_2026-12-04",
-   "name": "Octavio Alfaro",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Leaving the Scene-Driver Fails to Immediately Stop at the Scene of\u2026",
-   "more": 0,
-   "ts": 1796402053,
-   "photo": "photos/ALL_ALFARO_OCTAVIO_2026-12-04.jpg"
-  },
-  {
-   "key": "ALL_HARRIS_MICHELLE_2026-12-04",
-   "name": "Michelle Harris",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Cocaine or Narcotic Drug",
-   "more": 0,
-   "ts": 1796402051,
-   "photo": "photos/ALL_HARRIS_MICHELLE_2026-12-04.jpg"
-  },
-  {
-   "key": "ALL_MARSAW_JERMAINE_2026-12-04",
-   "name": "Jermaine Marsaw",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Prior Conviction",
-   "more": 1,
-   "ts": 1796402050,
-   "photo": "photos/ALL_MARSAW_JERMAINE_2026-12-04.jpg"
-  },
-  {
-   "key": "ALL_HERNANDEZCARVAJAL_JOSE_2026-12-04",
-   "name": "Jose Hernandezcarvajal",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement - Physical",
-   "more": 2,
-   "ts": 1796402049,
-   "photo": "photos/ALL_HERNANDEZCARVAJAL_JOSE_2026-12-04.jpg"
+   "photo": "photos/VAN_WAGGONERCORNWELL_KELSEY_2026-12-04.jpg"
   },
   {
    "key": "POR_RENBARGER_JEREMY_2026-12-03",
