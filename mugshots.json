@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-07T05:35:27+00:00",
+ "updated": "2026-12-07T06:35:46+00:00",
  "items": [
+  {
+   "key": "MAD_STANLEY_TYLOR_2026-12-07",
+   "name": "Tylor J Stanley",
+   "age": "30",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Serious violent felon in possession of firearm",
+   "more": 0,
+   "ts": 1796625334,
+   "photo": "photos/MAD_STANLEY_TYLOR_2026-12-07.jpg"
+  },
+  {
+   "key": "MAD_DUNCAN_NEILL_2026-12-07",
+   "name": "Neill Stuart Duncan",
+   "age": "69",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for 10 day Probation Violation - Jail Booking",
+   "more": 1,
+   "ts": 1796625318,
+   "photo": "photos/MAD_DUNCAN_NEILL_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_BROWN_SHERMAN_2026-12-07",
+   "name": "Sherman Brown",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft - Motor Vehicle Component Part Engine, Frame, Etc",
+   "more": 1,
+   "ts": 1796625274,
+   "photo": "photos/ALL_BROWN_SHERMAN_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_BROWN_SKYLER_2026-12-07",
+   "name": "Skyler Brown",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft - Motor Vehicle Component Part Engine, Frame, Etc",
+   "more": 1,
+   "ts": 1796625269,
+   "photo": "photos/ALL_BROWN_SKYLER_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_CARTER_ZERRIAH_2026-12-07",
+   "name": "Zerriah Carter",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Aggravated Battery",
+   "more": 0,
+   "ts": 1796625264,
+   "photo": "photos/ALL_CARTER_ZERRIAH_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_STOCKMAN_LINDSEY_2026-12-07",
+   "name": "Lindsey Stockman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 3,
+   "ts": 1796625261,
+   "photo": "photos/ALL_STOCKMAN_LINDSEY_2026-12-07.jpg"
+  },
   {
    "key": "VAN_FIELDS_MARIO_2026-12-06",
    "name": "Mario Lamont Fields",
@@ -299,39 +365,6 @@
    "photo": null
   },
   {
-   "key": "ALL_HOLLON_CORBITT_2026-12-06",
-   "name": "Corbitt Hollon",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Paraphernalia",
-   "more": 0,
-   "ts": 1796574851,
-   "photo": "photos/ALL_HOLLON_CORBITT_2026-12-06.jpg"
-  },
-  {
-   "key": "ALL_MORATAYAHERNANDEZ_LUIS_2026-12-06",
-   "name": "Luis Moratayahernandez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 1,
-   "ts": 1796574850,
-   "photo": "photos/ALL_MORATAYAHERNANDEZ_LUIS_2026-12-06.jpg"
-  },
-  {
-   "key": "ALL_HOUSTON_MICHAEL_2026-12-06",
-   "name": "Michael Houston",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 1,
-   "ts": 1796549650,
-   "photo": "photos/ALL_HOUSTON_MICHAEL_2026-12-06.jpg"
-  },
-  {
    "key": "VAN_LARA_JASON_2026-12-06",
    "name": "Jason Richard Lara",
    "age": "41",
@@ -374,17 +407,6 @@
    "more": 0,
    "ts": 1796546050,
    "photo": "photos/VAN_RENDER_AMIYAH_2026-12-06.jpg"
-  },
-  {
-   "key": "ALL_JUAREZ_JOSE_2026-12-06",
-   "name": "Jose Juarez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 0,
-   "ts": 1796546049,
-   "photo": null
   },
   {
    "key": "VAN_LEAGUE_STEPHANIE_2026-12-06",
@@ -506,31 +528,75 @@
    "more": 1,
    "ts": 1796517253,
    "photo": "photos/MAD_BARKDULL_MICHELLE_2026-12-05.jpg"
-  },
-  {
-   "key": "POR_TUCKER_DAWN_2026-12-04",
-   "name": "Dawn Marie Tucker",
-   "age": "48",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Domestic Battery-Moderate Bodily Injury",
-   "more": 0,
-   "ts": 1796502854,
-   "photo": "photos/POR_TUCKER_DAWN_2026-12-04.jpg"
-  },
-  {
-   "key": "POR_KOWALCZYK_MELISSA_2026-12-04",
-   "name": "Melissa Marie Kowalczyk",
-   "age": "46",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796499252,
-   "photo": "photos/POR_KOWALCZYK_MELISSA_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_STANLEY_TYLOR_2026-12-07",
+   "name": "Tylor J Stanley",
+   "age": "30",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Serious violent felon in possession of firearm",
+   "more": 0,
+   "ts": 1796625334,
+   "photo": "photos/MAD_STANLEY_TYLOR_2026-12-07.jpg"
+  },
+  {
+   "key": "MAD_DUNCAN_NEILL_2026-12-07",
+   "name": "Neill Stuart Duncan",
+   "age": "69",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for 10 day Probation Violation - Jail Booking",
+   "more": 1,
+   "ts": 1796625318,
+   "photo": "photos/MAD_DUNCAN_NEILL_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_BROWN_SHERMAN_2026-12-07",
+   "name": "Sherman Brown",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft - Motor Vehicle Component Part Engine, Frame, Etc",
+   "more": 1,
+   "ts": 1796625274,
+   "photo": "photos/ALL_BROWN_SHERMAN_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_BROWN_SKYLER_2026-12-07",
+   "name": "Skyler Brown",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft - Motor Vehicle Component Part Engine, Frame, Etc",
+   "more": 1,
+   "ts": 1796625269,
+   "photo": "photos/ALL_BROWN_SKYLER_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_CARTER_ZERRIAH_2026-12-07",
+   "name": "Zerriah Carter",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Aggravated Battery",
+   "more": 0,
+   "ts": 1796625264,
+   "photo": "photos/ALL_CARTER_ZERRIAH_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_STOCKMAN_LINDSEY_2026-12-07",
+   "name": "Lindsey Stockman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 3,
+   "ts": 1796625261,
+   "photo": "photos/ALL_STOCKMAN_LINDSEY_2026-12-07.jpg"
+  },
   {
    "key": "VAN_FIELDS_MARIO_2026-12-06",
    "name": "Mario Lamont Fields",
@@ -2455,28 +2521,6 @@
    "more": 2,
    "ts": 1796369646,
    "photo": "photos/ALL_WALLEN_CONDON_2026-12-04.jpg"
-  },
-  {
-   "key": "MAD_SORIANO_BLAS_2026-12-04",
-   "name": "Blas Soriano",
-   "age": "19",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle while intoxicated",
-   "more": 4,
-   "ts": 1796366058,
-   "photo": "photos/MAD_SORIANO_BLAS_2026-12-04.jpg"
-  },
-  {
-   "key": "ALL_BROOKS_DHAMONTRE_2026-12-04",
-   "name": "Dhamontre Brooks",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
-   "more": 3,
-   "ts": 1796366047,
-   "photo": "photos/ALL_BROOKS_DHAMONTRE_2026-12-04.jpg"
   },
   {
    "key": "POR_KUSSART_IAN_2026-12-03",
