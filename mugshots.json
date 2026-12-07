@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-07T03:34:29+00:00",
+ "updated": "2026-12-07T04:34:29+00:00",
  "items": [
+  {
+   "key": "VAN_ESCRIBANOCATEMAXCA_SILVESTRE_2026-12-06",
+   "name": "Silvestre Nmn Escribano Catemaxca",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating Without Ever Obtaining License",
+   "more": 0,
+   "ts": 1796618059,
+   "photo": "photos/VAN_ESCRIBANOCATEMAXCA_SILVESTRE_2026-12-06.jpg"
+  },
+  {
+   "key": "POR_ECKSTROM_CATHERINE_2026-12-06",
+   "name": "Catherine Ella Eckstrom",
+   "age": "37",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol",
+   "more": 0,
+   "ts": 1796618059,
+   "photo": "photos/POR_ECKSTROM_CATHERINE_2026-12-06.jpg"
+  },
+  {
+   "key": "VAN_DOWNS_CHARLIE_2026-12-06",
+   "name": "Charlie Wayne Downs",
+   "age": "51",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 1,
+   "ts": 1796618058,
+   "photo": "photos/VAN_DOWNS_CHARLIE_2026-12-06.jpg"
+  },
+  {
+   "key": "ALL_PERRY_TRINITY_2026-12-06",
+   "name": "Trinity Perry",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1796618051,
+   "photo": "photos/ALL_PERRY_TRINITY_2026-12-06.jpg"
+  },
+  {
+   "key": "ALL_BAKER_CLARENCE_2026-12-06",
+   "name": "Clarence Baker",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1796618049,
+   "photo": "photos/ALL_BAKER_CLARENCE_2026-12-06.jpg"
+  },
   {
    "key": "VAN_FLICK_DOLORES_2026-12-06",
    "name": "Dolores Brooks Flick",
@@ -365,17 +420,6 @@
    "photo": "photos/ALL_WALLER_CASEY_2026-12-06.jpg"
   },
   {
-   "key": "ALL_MONTERROSOGRAMJA_JAVIER_2026-12-05",
-   "name": "Javier Monterroso-Gramja",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Unlicense Driver",
-   "more": 0,
-   "ts": 1796531653,
-   "photo": "photos/ALL_MONTERROSOGRAMJA_JAVIER_2026-12-05.jpg"
-  },
-  {
    "key": "MAD_VAJNER_BRANDON_2026-12-05",
    "name": "Brandon Michael Vajner",
    "age": "39",
@@ -442,17 +486,6 @@
    "photo": "photos/VAN_MCKINNEY_LARAUGHN_2026-12-05.jpg"
   },
   {
-   "key": "ALL_RUIZSIAN_SELVIN_2026-12-05",
-   "name": "Selvin Ruizsian",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Leaving the Scene of a Crash - Property Damage",
-   "more": 3,
-   "ts": 1796524447,
-   "photo": "photos/ALL_RUIZSIAN_SELVIN_2026-12-05.jpg"
-  },
-  {
    "key": "MAD_MANZANARES_EDUAR_2026-12-05",
    "name": "Eduar J Manzanares",
    "age": "42",
@@ -461,28 +494,6 @@
    "charge": "",
    "more": 0,
    "ts": 1796520859,
-   "photo": null
-  },
-  {
-   "key": "VAN_LITTLEPAGE_COREY_2026-12-05",
-   "name": "Corey Dale Littlepage",
-   "age": "41",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Child Support - Writ of Attachment",
-   "more": 1,
-   "ts": 1796520851,
-   "photo": null
-  },
-  {
-   "key": "VAN_HUCKFELDT_NIABI_2026-12-05",
-   "name": "Niabi Chantal Huckfeldt",
-   "age": "36",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft- Shoplifting - Nibrs",
-   "more": 2,
-   "ts": 1796520851,
    "photo": null
   },
   {
@@ -517,20 +528,64 @@
    "more": 0,
    "ts": 1796499252,
    "photo": "photos/POR_KOWALCZYK_MELISSA_2026-12-04.jpg"
-  },
-  {
-   "key": "POR_HERNANDEZ_PAUL_2026-12-04",
-   "name": "Paul Francisco Hernandez",
-   "age": "49",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Commitment Prior Charge",
-   "more": 0,
-   "ts": 1796495661,
-   "photo": "photos/POR_HERNANDEZ_PAUL_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_ESCRIBANOCATEMAXCA_SILVESTRE_2026-12-06",
+   "name": "Silvestre Nmn Escribano Catemaxca",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating Without Ever Obtaining License",
+   "more": 0,
+   "ts": 1796618059,
+   "photo": "photos/VAN_ESCRIBANOCATEMAXCA_SILVESTRE_2026-12-06.jpg"
+  },
+  {
+   "key": "POR_ECKSTROM_CATHERINE_2026-12-06",
+   "name": "Catherine Ella Eckstrom",
+   "age": "37",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol",
+   "more": 0,
+   "ts": 1796618059,
+   "photo": "photos/POR_ECKSTROM_CATHERINE_2026-12-06.jpg"
+  },
+  {
+   "key": "VAN_DOWNS_CHARLIE_2026-12-06",
+   "name": "Charlie Wayne Downs",
+   "age": "51",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 1,
+   "ts": 1796618058,
+   "photo": "photos/VAN_DOWNS_CHARLIE_2026-12-06.jpg"
+  },
+  {
+   "key": "ALL_PERRY_TRINITY_2026-12-06",
+   "name": "Trinity Perry",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1796618051,
+   "photo": "photos/ALL_PERRY_TRINITY_2026-12-06.jpg"
+  },
+  {
+   "key": "ALL_BAKER_CLARENCE_2026-12-06",
+   "name": "Clarence Baker",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1796618049,
+   "photo": "photos/ALL_BAKER_CLARENCE_2026-12-06.jpg"
+  },
   {
    "key": "VAN_FLICK_DOLORES_2026-12-06",
    "name": "Dolores Brooks Flick",
