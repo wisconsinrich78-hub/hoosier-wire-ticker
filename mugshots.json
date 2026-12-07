@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-06T23:34:24+00:00",
+ "updated": "2026-12-07T00:34:32+00:00",
  "items": [
+  {
+   "key": "VAN_HAMILTON_LORI_2026-12-06",
+   "name": "Lori Ann Hamilton",
+   "age": "53",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796603650,
+   "photo": null
+  },
   {
    "key": "MAD_KELLEY_TIRONE_2026-12-06",
    "name": "Tirone Roberto Kelley",
@@ -517,20 +528,20 @@
    "more": 1,
    "ts": 1796495657,
    "photo": "photos/POR_SELIGER_RYAN_2026-12-04.jpg"
-  },
-  {
-   "key": "POR_RENNALLS_JAMAL_2026-12-04",
-   "name": "Jamal Curtis Rennalls",
-   "age": "35",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Operating While Intoxicated Endangers a Misd",
-   "more": 3,
-   "ts": 1796495654,
-   "photo": "photos/POR_RENNALLS_JAMAL_2026-12-04.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_HAMILTON_LORI_2026-12-06",
+   "name": "Lori Ann Hamilton",
+   "age": "53",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796603650,
+   "photo": null
+  },
   {
    "key": "MAD_KELLEY_TIRONE_2026-12-06",
    "name": "Tirone Roberto Kelley",
@@ -2325,61 +2336,6 @@
    "photo": "photos/POR_KUSSART_IAN_2026-12-03.jpg"
   },
   {
-   "key": "ALL_GARZA_JUAN_2026-12-03",
-   "name": "Juan Garza",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1796362446,
-   "photo": "photos/ALL_GARZA_JUAN_2026-12-03.jpg"
-  },
-  {
-   "key": "MAD_SANTIAGOBAUTISTA_EFRAIN_2026-12-03",
-   "name": "Efrain Santiago Bautista",
-   "age": "30",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796358856,
-   "photo": null
-  },
-  {
-   "key": "ALL_WIN_RAMESH_2026-12-03",
-   "name": "Ramesh Win",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1796358845,
-   "photo": "photos/ALL_WIN_RAMESH_2026-12-03.jpg"
-  },
-  {
-   "key": "VAN_WETZEL_DARRELL_2026-12-03",
-   "name": "Darrell Lee Wetzel",
-   "age": "53",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 3,
-   "ts": 1796355250,
-   "photo": "photos/VAN_WETZEL_DARRELL_2026-12-03.jpg"
-  },
-  {
-   "key": "MAD_WRIGHT_MICHAEL_2026-12-03",
-   "name": "Michael Cody Wright",
-   "age": "43",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796351660,
-   "photo": "photos/MAD_WRIGHT_MICHAEL_2026-12-03.jpg"
-  },
-  {
    "key": "VAN_FANFAN_SNYDER_2026-12-03",
    "name": "Snyder Fanfan",
    "age": "18",
@@ -2391,39 +2347,6 @@
    "photo": "photos/VAN_FANFAN_SNYDER_2026-12-03.jpg"
   },
   {
-   "key": "MAD_PENNINGTON_FRANK_2026-12-03",
-   "name": "Frank J Pennington",
-   "age": "53",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Interfere in the reporting of a crime",
-   "more": 1,
-   "ts": 1796348062,
-   "photo": null
-  },
-  {
-   "key": "MAD_BRAXTON_EDWARD_2026-12-03",
-   "name": "Edward Tyrone Junior Braxton",
-   "age": "31",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Failure To Appear - Jail Booking",
-   "more": 0,
-   "ts": 1796348056,
-   "photo": "photos/MAD_BRAXTON_EDWARD_2026-12-03.jpg"
-  },
-  {
-   "key": "VAN_LOVAN_JOHN_2026-12-03",
-   "name": "John Douglas Lovan",
-   "age": "32",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
-   "more": 0,
-   "ts": 1796348051,
-   "photo": "photos/VAN_LOVAN_JOHN_2026-12-03.jpg"
-  },
-  {
    "key": "ALL_NYEIN_AUNG_2026-12-03",
    "name": "Aung Nyein",
    "age": "",
@@ -2433,61 +2356,6 @@
    "more": 1,
    "ts": 1796348050,
    "photo": "photos/ALL_NYEIN_AUNG_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_GRAY_CADARIUS_2026-12-03",
-   "name": "Cadarius Gray",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Habitual Traffic Violator",
-   "more": 0,
-   "ts": 1796348049,
-   "photo": "photos/ALL_GRAY_CADARIUS_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_AGEE_ANYA_2026-12-03",
-   "name": "Anya Agee",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796348048,
-   "photo": "photos/ALL_AGEE_ANYA_2026-12-03.jpg"
-  },
-  {
-   "key": "VAN_ZAVALA_RUBI_2026-12-03",
-   "name": "Rubi Montle Zavala",
-   "age": "37",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Failure to Appear-Original Charge Misd",
-   "more": 2,
-   "ts": 1796344451,
-   "photo": "photos/VAN_ZAVALA_RUBI_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_DEAN_MALIK_2026-12-03",
-   "name": "Malik Dean",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1796344450,
-   "photo": "photos/ALL_DEAN_MALIK_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_CASON_CAMILLE_2026-12-03",
-   "name": "Camille Cason",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass Meeting Level 6 Felony Requirements",
-   "more": 2,
-   "ts": 1796344449,
-   "photo": null
   },
   {
    "key": "POR_HIBBARD_DENNIS_2026-12-02",
