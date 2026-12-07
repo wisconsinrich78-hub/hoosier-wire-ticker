@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-07T21:34:56+00:00",
+ "updated": "2026-12-07T22:34:59+00:00",
  "items": [
+  {
+   "key": "POR_LAVALLE_AMANDA_2026-12-06",
+   "name": "Amanda Lea Lavalle",
+   "age": "46",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Resisting Law Enforcement Def. Uses a Vehicle.",
+   "more": 1,
+   "ts": 1796682878,
+   "photo": "photos/POR_LAVALLE_AMANDA_2026-12-06.jpg"
+  },
+  {
+   "key": "VAN_RATCLIFF_TAWONE_2026-12-07",
+   "name": "Tawone Ratcliff",
+   "age": "49",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Court Ordered Confinement",
+   "more": 0,
+   "ts": 1796682868,
+   "photo": null
+  },
+  {
+   "key": "ALL_HAKEY_MARY_2026-12-07",
+   "name": "Mary Hakey",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1796682863,
+   "photo": "photos/ALL_HAKEY_MARY_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_SMITH_DEVORE_2026-12-07",
+   "name": "Devore Smith",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1796682859,
+   "photo": "photos/ALL_SMITH_DEVORE_2026-12-07.jpg"
+  },
   {
    "key": "POR_STEINER_BENJAMIN_2026-12-06",
    "name": "Benjamin James Steiner",
@@ -310,17 +354,6 @@
    "photo": "photos/ALL_MELARAMARTINEZ_JORGE_2026-12-07.jpg"
   },
   {
-   "key": "ALL_DORVIL_SYLVIO_2026-12-07",
-   "name": "Sylvio Dorvil",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1796661257,
-   "photo": "photos/ALL_DORVIL_SYLVIO_2026-12-07.jpg"
-  },
-  {
    "key": "VAN_MOORE_LOGAN_2026-12-07",
    "name": "Logan Glackman Moore",
    "age": "41",
@@ -330,17 +363,6 @@
    "more": 1,
    "ts": 1796636059,
    "photo": "photos/VAN_MOORE_LOGAN_2026-12-07.jpg"
-  },
-  {
-   "key": "ALL_IRBYSANDERS_HEAVYN_2026-12-07",
-   "name": "Heavyn Irby-Sanders",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 3,
-   "ts": 1796636053,
-   "photo": "photos/ALL_IRBYSANDERS_HEAVYN_2026-12-07.jpg"
   },
   {
    "key": "VAN_NORRIS_JEREMY_2026-12-07",
@@ -442,17 +464,6 @@
    "photo": "photos/POR_EVANS_GARRY_2026-12-06.jpg"
   },
   {
-   "key": "VAN_FULKERSON_JENNIFER_2026-12-06",
-   "name": "Jennifer Leann Fulkerson",
-   "age": "39",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Burglary",
-   "more": 2,
-   "ts": 1796607250,
-   "photo": "photos/VAN_FULKERSON_JENNIFER_2026-12-06.jpg"
-  },
-  {
    "key": "MAD_KELLEY_TIRONE_2026-12-06",
    "name": "Tirone Roberto Kelley",
    "age": "34",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1796538863,
    "photo": null
-  },
-  {
-   "key": "MAD_VAJNER_BRANDON_2026-12-05",
-   "name": "Brandon Michael Vajner",
-   "age": "39",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession marijuana/hash oil/hashish/salvia",
-   "more": 1,
-   "ts": 1796528060,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "POR_LAVALLE_AMANDA_2026-12-06",
+   "name": "Amanda Lea Lavalle",
+   "age": "46",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Resisting Law Enforcement Def. Uses a Vehicle.",
+   "more": 1,
+   "ts": 1796682878,
+   "photo": "photos/POR_LAVALLE_AMANDA_2026-12-06.jpg"
+  },
+  {
+   "key": "VAN_RATCLIFF_TAWONE_2026-12-07",
+   "name": "Tawone Ratcliff",
+   "age": "49",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Court Ordered Confinement",
+   "more": 0,
+   "ts": 1796682868,
+   "photo": null
+  },
+  {
+   "key": "ALL_HAKEY_MARY_2026-12-07",
+   "name": "Mary Hakey",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1796682863,
+   "photo": "photos/ALL_HAKEY_MARY_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_SMITH_DEVORE_2026-12-07",
+   "name": "Devore Smith",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1796682859,
+   "photo": "photos/ALL_SMITH_DEVORE_2026-12-07.jpg"
+  },
   {
    "key": "POR_STEINER_BENJAMIN_2026-12-06",
    "name": "Benjamin James Steiner",
