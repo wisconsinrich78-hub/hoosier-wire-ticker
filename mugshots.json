@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-07T22:34:59+00:00",
+ "updated": "2026-12-07T23:35:01+00:00",
  "items": [
+  {
+   "key": "VAN_BLACHER_CHRISTOPHER_2026-12-07",
+   "name": "Christopher Lloyd Harry Blacher",
+   "age": "50",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Methamphetamine",
+   "more": 1,
+   "ts": 1796686462,
+   "photo": null
+  },
   {
    "key": "POR_LAVALLE_AMANDA_2026-12-06",
    "name": "Amanda Lea Lavalle",
@@ -442,17 +453,6 @@
    "photo": "photos/VAN_DOWNS_CHARLIE_2026-12-06.jpg"
   },
   {
-   "key": "VAN_FLICK_DOLORES_2026-12-06",
-   "name": "Dolores Brooks Flick",
-   "age": "57",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Burglary",
-   "more": 2,
-   "ts": 1796614447,
-   "photo": "photos/VAN_FLICK_DOLORES_2026-12-06.jpg"
-  },
-  {
    "key": "POR_EVANS_GARRY_2026-12-06",
    "name": "Garry Lee Evans",
    "age": "53",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_BLACHER_CHRISTOPHER_2026-12-07",
+   "name": "Christopher Lloyd Harry Blacher",
+   "age": "50",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Methamphetamine",
+   "more": 1,
+   "ts": 1796686462,
+   "photo": null
+  },
   {
    "key": "POR_LAVALLE_AMANDA_2026-12-06",
    "name": "Amanda Lea Lavalle",
@@ -2334,39 +2345,6 @@
    "more": 0,
    "ts": 1796430849,
    "photo": null
-  },
-  {
-   "key": "MAD_REEDER_KIRSTEN_2026-12-04",
-   "name": "Kirsten Sue Reeder",
-   "age": "34",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796427269,
-   "photo": "photos/MAD_REEDER_KIRSTEN_2026-12-04.jpg"
-  },
-  {
-   "key": "MAD_HUDSON_KEVIN_2026-12-04",
-   "name": "Kevin M Hudson",
-   "age": "51",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796427264,
-   "photo": "photos/MAD_HUDSON_KEVIN_2026-12-04.jpg"
-  },
-  {
-   "key": "POR_OLIVER_BYRON_2026-12-03",
-   "name": "Byron Calvonte Oliver",
-   "age": "30",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1796427258,
-   "photo": "photos/POR_OLIVER_BYRON_2026-12-03.jpg"
   },
   {
    "key": "VAN_BENTON_MATTHEW_2026-12-04",
