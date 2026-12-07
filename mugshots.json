@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-07T16:35:29+00:00",
+ "updated": "2026-12-07T17:35:19+00:00",
  "items": [
+  {
+   "key": "ALL_FLEMMING_MICHELLE_2026-12-07",
+   "name": "Michelle Flemming",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 1,
+   "ts": 1796664860,
+   "photo": "photos/ALL_FLEMMING_MICHELLE_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_DAVIS_JEDIONA_2026-12-07",
+   "name": "Jediona Davis",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1796664856,
+   "photo": "photos/ALL_DAVIS_JEDIONA_2026-12-07.jpg"
+  },
   {
    "key": "MAD_NOBURE_DAEYON_2026-12-07",
    "name": "Daeyon Lshaun Nobure",
@@ -343,28 +365,6 @@
    "photo": "photos/POR_EVANS_GARRY_2026-12-06.jpg"
   },
   {
-   "key": "ALL_HARRIS_BILLY_2026-12-06",
-   "name": "Billy Harris",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1796610851,
-   "photo": "photos/ALL_HARRIS_BILLY_2026-12-06.jpg"
-  },
-  {
-   "key": "ALL_PATTERSON_BRANDON_2026-12-06",
-   "name": "Brandon Patterson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796610849,
-   "photo": "photos/ALL_PATTERSON_BRANDON_2026-12-06.jpg"
-  },
-  {
    "key": "VAN_FULKERSON_JENNIFER_2026-12-06",
    "name": "Jennifer Leann Fulkerson",
    "age": "39",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_FLEMMING_MICHELLE_2026-12-07",
+   "name": "Michelle Flemming",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 1,
+   "ts": 1796664860,
+   "photo": "photos/ALL_FLEMMING_MICHELLE_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_DAVIS_JEDIONA_2026-12-07",
+   "name": "Jediona Davis",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1796664856,
+   "photo": "photos/ALL_DAVIS_JEDIONA_2026-12-07.jpg"
+  },
   {
    "key": "MAD_NOBURE_DAEYON_2026-12-07",
    "name": "Daeyon Lshaun Nobure",
@@ -2380,17 +2402,6 @@
    "photo": null
   },
   {
-   "key": "MAD_PURNELL_JAMES_2026-12-04",
-   "name": "James Fredrick Third Purnell",
-   "age": "23",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Battery- bodily injury - A/M",
-   "more": 0,
-   "ts": 1796405663,
-   "photo": "photos/MAD_PURNELL_JAMES_2026-12-04.jpg"
-  },
-  {
    "key": "VAN_HEINLIN_MICHAEL_2026-12-04",
    "name": "Michael Curtis Heinlin",
    "age": "44",
@@ -2400,39 +2411,6 @@
    "more": 1,
    "ts": 1796405654,
    "photo": null
-  },
-  {
-   "key": "ALL_WELLS_VINCENT_2026-12-04",
-   "name": "Vincent Wells",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Intimidation with a Deadly Weapon",
-   "more": 0,
-   "ts": 1796405652,
-   "photo": "photos/ALL_WELLS_VINCENT_2026-12-04.jpg"
-  },
-  {
-   "key": "ALL_DURNELL_JALYN_2026-12-04",
-   "name": "Jalyn Durnell",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1796405651,
-   "photo": null
-  },
-  {
-   "key": "ALL_THOMPSON_GAVIN_2026-12-04",
-   "name": "Gavin Thompson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 3,
-   "ts": 1796405650,
-   "photo": "photos/ALL_THOMPSON_GAVIN_2026-12-04.jpg"
   },
   {
    "key": "POR_HEARNE_BREON_2026-12-03",
