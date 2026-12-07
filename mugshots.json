@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-07T06:35:46+00:00",
+ "updated": "2026-12-07T07:35:35+00:00",
  "items": [
+  {
+   "key": "VAN_NORRIS_JEREMY_2026-12-07",
+   "name": "Jeremy Kyle Norris",
+   "age": "40",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Communication- Intimidation",
+   "more": 0,
+   "ts": 1796628877,
+   "photo": "photos/VAN_NORRIS_JEREMY_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_SHAW_CHRISTAN_2026-12-07",
+   "name": "Christan Shaw",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1796628869,
+   "photo": "photos/ALL_SHAW_CHRISTAN_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_PAYTON_ISAIAH_2026-12-07",
+   "name": "Isaiah Payton",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement - Fleeing",
+   "more": 1,
+   "ts": 1796628861,
+   "photo": "photos/ALL_PAYTON_ISAIAH_2026-12-07.jpg"
+  },
   {
    "key": "MAD_STANLEY_TYLOR_2026-12-07",
    "name": "Tylor J Stanley",
@@ -343,28 +376,6 @@
    "photo": "photos/VAN_GIBLIN_KYLE_2026-12-06.jpg"
   },
   {
-   "key": "ALL_VELARDE_MASON_2026-12-06",
-   "name": "Mason Velarde",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 0,
-   "ts": 1796574855,
-   "photo": "photos/ALL_VELARDE_MASON_2026-12-06.jpg"
-  },
-  {
-   "key": "ALL_HERNANDEZ_ANIVAL_2026-12-06",
-   "name": "Anival Hernandez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Unlicense Driver",
-   "more": 0,
-   "ts": 1796574853,
-   "photo": null
-  },
-  {
    "key": "VAN_LARA_JASON_2026-12-06",
    "name": "Jason Richard Lara",
    "age": "41",
@@ -497,17 +508,6 @@
    "photo": "photos/POR_SHUPE_TRAVIS_2026-12-05.jpg"
   },
   {
-   "key": "VAN_MILLER_NICHOLAS_2026-12-05",
-   "name": "Nicholas Scott Miller",
-   "age": "39",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Resisting Law Enforcement (A Misd)",
-   "more": 1,
-   "ts": 1796524448,
-   "photo": null
-  },
-  {
    "key": "MAD_MANZANARES_EDUAR_2026-12-05",
    "name": "Eduar J Manzanares",
    "age": "42",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_NORRIS_JEREMY_2026-12-07",
+   "name": "Jeremy Kyle Norris",
+   "age": "40",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Communication- Intimidation",
+   "more": 0,
+   "ts": 1796628877,
+   "photo": "photos/VAN_NORRIS_JEREMY_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_SHAW_CHRISTAN_2026-12-07",
+   "name": "Christan Shaw",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1796628869,
+   "photo": "photos/ALL_SHAW_CHRISTAN_2026-12-07.jpg"
+  },
+  {
+   "key": "ALL_PAYTON_ISAIAH_2026-12-07",
+   "name": "Isaiah Payton",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement - Fleeing",
+   "more": 1,
+   "ts": 1796628861,
+   "photo": "photos/ALL_PAYTON_ISAIAH_2026-12-07.jpg"
+  },
   {
    "key": "MAD_STANLEY_TYLOR_2026-12-07",
    "name": "Tylor J Stanley",
@@ -2510,17 +2543,6 @@
    "more": 0,
    "ts": 1796369647,
    "photo": "photos/ALL_JACKSON_MICHAEL_2026-12-04.jpg"
-  },
-  {
-   "key": "ALL_WALLEN_CONDON_2026-12-04",
-   "name": "Condon Wallen",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Paraphernalia",
-   "more": 2,
-   "ts": 1796369646,
-   "photo": "photos/ALL_WALLEN_CONDON_2026-12-04.jpg"
   },
   {
    "key": "POR_KUSSART_IAN_2026-12-03",
