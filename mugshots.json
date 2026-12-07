@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-07T04:34:29+00:00",
+ "updated": "2026-12-07T05:35:27+00:00",
  "items": [
+  {
+   "key": "VAN_FIELDS_MARIO_2026-12-06",
+   "name": "Mario Lamont Fields",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-W/Prior Unrelated Conviction (S)",
+   "more": 3,
+   "ts": 1796621651,
+   "photo": "photos/VAN_FIELDS_MARIO_2026-12-06.jpg"
+  },
+  {
+   "key": "ALL_MILLER_NATHANIEL_2026-12-06",
+   "name": "Nathaniel Miller",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery - Moderate Bodily Injury",
+   "more": 1,
+   "ts": 1796621650,
+   "photo": "photos/ALL_MILLER_NATHANIEL_2026-12-06.jpg"
+  },
+  {
+   "key": "ALL_CARTER_DAVARION_2026-12-06",
+   "name": "Davarion Carter",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Aggravated Battery",
+   "more": 0,
+   "ts": 1796621648,
+   "photo": "photos/ALL_CARTER_DAVARION_2026-12-06.jpg"
+  },
   {
    "key": "VAN_ESCRIBANOCATEMAXCA_SILVESTRE_2026-12-06",
    "name": "Silvestre Nmn Escribano Catemaxca",
@@ -354,17 +387,6 @@
    "photo": null
   },
   {
-   "key": "ALL_DELCIDCRUZ_LUIS_2026-12-06",
-   "name": "Luis Delcidcruz",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 2,
-   "ts": 1796546047,
-   "photo": "photos/ALL_DELCIDCRUZ_LUIS_2026-12-06.jpg"
-  },
-  {
    "key": "VAN_LEAGUE_STEPHANIE_2026-12-06",
    "name": "Stephanie Brooke League",
    "age": "46",
@@ -407,17 +429,6 @@
    "more": 0,
    "ts": 1796535249,
    "photo": null
-  },
-  {
-   "key": "ALL_WALLER_CASEY_2026-12-06",
-   "name": "Casey Waller",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated > .08% and < .15%",
-   "more": 0,
-   "ts": 1796535248,
-   "photo": "photos/ALL_WALLER_CASEY_2026-12-06.jpg"
   },
   {
    "key": "MAD_VAJNER_BRANDON_2026-12-05",
@@ -475,17 +486,6 @@
    "photo": null
   },
   {
-   "key": "VAN_MCKINNEY_LARAUGHN_2026-12-05",
-   "name": "Laraughn Marquis Mckinney",
-   "age": "18",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1796524448,
-   "photo": "photos/VAN_MCKINNEY_LARAUGHN_2026-12-05.jpg"
-  },
-  {
    "key": "MAD_MANZANARES_EDUAR_2026-12-05",
    "name": "Eduar J Manzanares",
    "age": "42",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_FIELDS_MARIO_2026-12-06",
+   "name": "Mario Lamont Fields",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-W/Prior Unrelated Conviction (S)",
+   "more": 3,
+   "ts": 1796621651,
+   "photo": "photos/VAN_FIELDS_MARIO_2026-12-06.jpg"
+  },
+  {
+   "key": "ALL_MILLER_NATHANIEL_2026-12-06",
+   "name": "Nathaniel Miller",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery - Moderate Bodily Injury",
+   "more": 1,
+   "ts": 1796621650,
+   "photo": "photos/ALL_MILLER_NATHANIEL_2026-12-06.jpg"
+  },
+  {
+   "key": "ALL_CARTER_DAVARION_2026-12-06",
+   "name": "Davarion Carter",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Aggravated Battery",
+   "more": 0,
+   "ts": 1796621648,
+   "photo": "photos/ALL_CARTER_DAVARION_2026-12-06.jpg"
+  },
   {
    "key": "VAN_ESCRIBANOCATEMAXCA_SILVESTRE_2026-12-06",
    "name": "Silvestre Nmn Escribano Catemaxca",
