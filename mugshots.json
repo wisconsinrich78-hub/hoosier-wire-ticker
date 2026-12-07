@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:35:35+00:00",
+ "updated": "2026-12-07T08:34:49+00:00",
  "items": [
   {
    "key": "VAN_NORRIS_JEREMY_2026-12-07",
@@ -2499,39 +2499,6 @@
    "more": 2,
    "ts": 1796376846,
    "photo": "photos/ALL_RICHARDS_DEVIN_2026-12-04.jpg"
-  },
-  {
-   "key": "MAD_SHIELDS_JOCELYN_2026-12-04",
-   "name": "Jocelyn Lee Shields",
-   "age": "41",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle while intoxicated",
-   "more": 1,
-   "ts": 1796373255,
-   "photo": null
-  },
-  {
-   "key": "POR_JONES_TERRY_2026-12-03",
-   "name": "Terry Dewayne Jones",
-   "age": "26",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1796373251,
-   "photo": "photos/POR_JONES_TERRY_2026-12-03.jpg"
-  },
-  {
-   "key": "ALL_SHEPHERD_LINCOLN_2026-12-04",
-   "name": "Lincoln Shepherd",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Dealing in Cocaine or Narcotic Drug",
-   "more": 1,
-   "ts": 1796373245,
-   "photo": "photos/ALL_SHEPHERD_LINCOLN_2026-12-04.jpg"
   },
   {
    "key": "ALL_JACKSON_MICHAEL_2026-12-04",
