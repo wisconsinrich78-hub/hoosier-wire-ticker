@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-08T05:34:23+00:00",
+ "updated": "2026-12-08T06:34:30+00:00",
  "items": [
+  {
+   "key": "MAD_HARSHMAN_ANNA_2026-12-08",
+   "name": "Anna Christine Harshman",
+   "age": "31",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery-adult knowing presence of child less than 16 years\u2026",
+   "more": 0,
+   "ts": 1796711662,
+   "photo": null
+  },
+  {
+   "key": "ALL_DENTON_LEE_2026-12-08",
+   "name": "Lee Denton",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Organized Retail Theft- Prior",
+   "more": 3,
+   "ts": 1796711655,
+   "photo": "photos/ALL_DENTON_LEE_2026-12-08.jpg"
+  },
+  {
+   "key": "ALL_STEVENSON_TREVOR_2026-12-08",
+   "name": "Trevor Stevenson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > or = to .15%",
+   "more": 0,
+   "ts": 1796711654,
+   "photo": "photos/ALL_STEVENSON_TREVOR_2026-12-08.jpg"
+  },
+  {
+   "key": "ALL_SITTS_AUSTIN_2026-12-08",
+   "name": "Austin Sitts",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug",
+   "more": 0,
+   "ts": 1796711651,
+   "photo": null
+  },
   {
    "key": "MAD_ABBOTT_DOUGLAS_2026-12-07",
    "name": "Douglas Allen Abbott",
@@ -310,17 +354,6 @@
    "photo": "photos/ALL_GRIGSBY_RYAN_2026-12-07.jpg"
   },
   {
-   "key": "ALL_WILLIAMSON_KURT_2026-12-07",
-   "name": "Kurt Williamson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1796672064,
-   "photo": "photos/ALL_WILLIAMSON_KURT_2026-12-07.jpg"
-  },
-  {
    "key": "MAD_GRIMES_HUNTER_2026-12-07",
    "name": "Hunter Thomas Grimes",
    "age": "27",
@@ -352,28 +385,6 @@
    "more": 0,
    "ts": 1796668475,
    "photo": "photos/VAN_BROWN_JOSEPH_2026-12-07.jpg"
-  },
-  {
-   "key": "ALL_SKOWRONSKI_THOMAS_2026-12-07",
-   "name": "Thomas Skowronski",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Prior Conviction",
-   "more": 0,
-   "ts": 1796668465,
-   "photo": "photos/ALL_SKOWRONSKI_THOMAS_2026-12-07.jpg"
-  },
-  {
-   "key": "ALL_KELLEY_AMY_2026-12-07",
-   "name": "Amy Kelley",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Theft All Other Larceny Prior Unrelated Conviction Theft or Conversion",
-   "more": 2,
-   "ts": 1796668460,
-   "photo": "photos/ALL_KELLEY_AMY_2026-12-07.jpg"
   },
   {
    "key": "MAD_NOBURE_DAEYON_2026-12-07",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1796589253,
    "photo": "photos/POR_WILLIAMS_INFANT_2026-12-05.jpg"
-  },
-  {
-   "key": "MAD_BAUTISTACRUZ_LUIS_2026-12-06",
-   "name": "Luis Bautista-Cruz",
-   "age": "27",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for ICE - Jail Booking",
-   "more": 3,
-   "ts": 1796574865,
-   "photo": "photos/MAD_BAUTISTACRUZ_LUIS_2026-12-06.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_HARSHMAN_ANNA_2026-12-08",
+   "name": "Anna Christine Harshman",
+   "age": "31",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery-adult knowing presence of child less than 16 years\u2026",
+   "more": 0,
+   "ts": 1796711662,
+   "photo": null
+  },
+  {
+   "key": "ALL_DENTON_LEE_2026-12-08",
+   "name": "Lee Denton",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Organized Retail Theft- Prior",
+   "more": 3,
+   "ts": 1796711655,
+   "photo": "photos/ALL_DENTON_LEE_2026-12-08.jpg"
+  },
+  {
+   "key": "ALL_STEVENSON_TREVOR_2026-12-08",
+   "name": "Trevor Stevenson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > or = to .15%",
+   "more": 0,
+   "ts": 1796711654,
+   "photo": "photos/ALL_STEVENSON_TREVOR_2026-12-08.jpg"
+  },
+  {
+   "key": "ALL_SITTS_AUSTIN_2026-12-08",
+   "name": "Austin Sitts",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug",
+   "more": 0,
+   "ts": 1796711651,
+   "photo": null
+  },
   {
    "key": "MAD_ABBOTT_DOUGLAS_2026-12-07",
    "name": "Douglas Allen Abbott",
@@ -2191,28 +2235,6 @@
    "more": 1,
    "ts": 1796456049,
    "photo": "photos/VAN_ANDERSON_NAQWEZ_2026-12-04.jpg"
-  },
-  {
-   "key": "MAD_WRIGHT_MAURICE_2026-12-05",
-   "name": "Maurice Cleavon Wright",
-   "age": "48",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Deception- identity",
-   "more": 1,
-   "ts": 1796452463,
-   "photo": "photos/MAD_WRIGHT_MAURICE_2026-12-05.jpg"
-  },
-  {
-   "key": "ALL_HUGHES_RYAN_2026-12-05",
-   "name": "Ryan Hughes",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1796452450,
-   "photo": "photos/ALL_HUGHES_RYAN_2026-12-05.jpg"
   },
   {
    "key": "ALL_ROBINSON_ANDRE_2026-12-05",
