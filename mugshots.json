@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-08T16:34:39+00:00",
+ "updated": "2026-12-08T17:34:25+00:00",
  "items": [
+  {
+   "key": "MAD_SULLIVAN_JEHUD_2026-12-08",
+   "name": "Jehud David Sullivan",
+   "age": "37",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Violation of Probation - Jail Booking",
+   "more": 0,
+   "ts": 1796751263,
+   "photo": "photos/MAD_SULLIVAN_JEHUD_2026-12-08.jpg"
+  },
+  {
+   "key": "MAD_SHEAR_KRISTEN_2026-12-08",
+   "name": "Kristen Lindsay Shear",
+   "age": "39",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Contempt of Court - Jail Booking",
+   "more": 0,
+   "ts": 1796751262,
+   "photo": "photos/MAD_SHEAR_KRISTEN_2026-12-08.jpg"
+  },
   {
    "key": "MAD_MCPHEARSON_JEREMY_2026-12-08",
    "name": "Jeremy Charles Mcphearson",
@@ -506,31 +528,31 @@
    "more": 0,
    "ts": 1796668500,
    "photo": "photos/MAD_GRIMES_HUNTER_2026-12-07.jpg"
-  },
-  {
-   "key": "MAD_DUNN_MARY_2026-12-07",
-   "name": "Mary Loretta Dunn",
-   "age": "57",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession cocaine or narcotic drug",
-   "more": 1,
-   "ts": 1796668498,
-   "photo": "photos/MAD_DUNN_MARY_2026-12-07.jpg"
-  },
-  {
-   "key": "MAD_NOBURE_DAEYON_2026-12-07",
-   "name": "Daeyon Lshaun Nobure",
-   "age": "20",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796661311,
-   "photo": "photos/MAD_NOBURE_DAEYON_2026-12-07.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_SULLIVAN_JEHUD_2026-12-08",
+   "name": "Jehud David Sullivan",
+   "age": "37",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Violation of Probation - Jail Booking",
+   "more": 0,
+   "ts": 1796751263,
+   "photo": "photos/MAD_SULLIVAN_JEHUD_2026-12-08.jpg"
+  },
+  {
+   "key": "MAD_SHEAR_KRISTEN_2026-12-08",
+   "name": "Kristen Lindsay Shear",
+   "age": "39",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Contempt of Court - Jail Booking",
+   "more": 0,
+   "ts": 1796751262,
+   "photo": "photos/MAD_SHEAR_KRISTEN_2026-12-08.jpg"
+  },
   {
    "key": "MAD_MCPHEARSON_JEREMY_2026-12-08",
    "name": "Jeremy Charles Mcphearson",
