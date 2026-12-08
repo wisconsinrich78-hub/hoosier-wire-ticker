@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-08T09:34:26+00:00",
+ "updated": "2026-12-08T16:34:39+00:00",
  "items": [
+  {
+   "key": "MAD_MCPHEARSON_JEREMY_2026-12-08",
+   "name": "Jeremy Charles Mcphearson",
+   "age": "36",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Failure To Appear - Jail Booking",
+   "more": 0,
+   "ts": 1796747672,
+   "photo": "photos/MAD_MCPHEARSON_JEREMY_2026-12-08.jpg"
+  },
+  {
+   "key": "POR_BELL_ROSHAUD_2026-12-07",
+   "name": "Roshaud Jay Bell",
+   "age": "25",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1796747668,
+   "photo": "photos/POR_BELL_ROSHAUD_2026-12-07.jpg"
+  },
+  {
+   "key": "POR_BACH_JESSICA_2026-12-07",
+   "name": "Jessica Ann Bach",
+   "age": "45",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1796747664,
+   "photo": "photos/POR_BACH_JESSICA_2026-12-07.jpg"
+  },
+  {
+   "key": "POR_WARD_CHARLES_2026-12-07",
+   "name": "Charles Louis Ward",
+   "age": "35",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Accident Leave the Scene",
+   "more": 0,
+   "ts": 1796747662,
+   "photo": "photos/POR_WARD_CHARLES_2026-12-07.jpg"
+  },
+  {
+   "key": "POR_PUNIANI_MONICA_2026-12-07",
+   "name": "Monica Kirshna Puniani",
+   "age": "56",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 1,
+   "ts": 1796747656,
+   "photo": "photos/POR_PUNIANI_MONICA_2026-12-07.jpg"
+  },
+  {
+   "key": "VAN_WUNDERLICH_DANIELLE_2026-12-08",
+   "name": "Danielle Nicole Wunderlich",
+   "age": "27",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Writ of Attachment",
+   "more": 1,
+   "ts": 1796747647,
+   "photo": "photos/VAN_WUNDERLICH_DANIELLE_2026-12-08.jpg"
+  },
+  {
+   "key": "VAN_FAIRCHILD_AMBER_2026-12-08",
+   "name": "Amber Nicole Fairchild",
+   "age": "41",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Methamphetamine",
+   "more": 1,
+   "ts": 1796747647,
+   "photo": "photos/VAN_FAIRCHILD_AMBER_2026-12-08.jpg"
+  },
+  {
+   "key": "VAN_KLENCK_TYLER_2026-12-08",
+   "name": "Tyler Jeffery Klenck",
+   "age": "22",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
+   "more": 0,
+   "ts": 1796747646,
+   "photo": "photos/VAN_KLENCK_TYLER_2026-12-08.jpg"
+  },
+  {
+   "key": "VAN_MURRAY_CAMBELL_2026-12-08",
+   "name": "Cambell Faith Murray",
+   "age": "25",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 0,
+   "ts": 1796747646,
+   "photo": "photos/VAN_MURRAY_CAMBELL_2026-12-08.jpg"
+  },
+  {
+   "key": "VAN_SCOTT_MARIAH_2026-12-08",
+   "name": "Mariah Brooke Scott",
+   "age": "23",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
+   "more": 0,
+   "ts": 1796747645,
+   "photo": null
+  },
   {
    "key": "VAN_COLE_DEIRDRA_2026-12-08",
    "name": "Deirdra Jennea Cole",
@@ -332,17 +442,6 @@
    "photo": "photos/POR_LAVALLE_AMANDA_2026-12-06.jpg"
   },
   {
-   "key": "VAN_RATCLIFF_TAWONE_2026-12-07",
-   "name": "Tawone Ratcliff",
-   "age": "49",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 0,
-   "ts": 1796682868,
-   "photo": null
-  },
-  {
    "key": "ALL_HAKEY_MARY_2026-12-07",
    "name": "Mary Hakey",
    "age": "",
@@ -376,17 +475,6 @@
    "photo": "photos/POR_STEINER_BENJAMIN_2026-12-06.jpg"
   },
   {
-   "key": "VAN_RODRIGUEZ_LEILA_2026-12-07",
-   "name": "Leila Rose Rodriguez",
-   "age": "40",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796679262,
-   "photo": "photos/VAN_RODRIGUEZ_LEILA_2026-12-07.jpg"
-  },
-  {
    "key": "ALL_HANCOCK_DALLAS_2026-12-07",
    "name": "Dallas Hancock",
    "age": "",
@@ -398,17 +486,6 @@
    "photo": "photos/ALL_HANCOCK_DALLAS_2026-12-07.jpg"
   },
   {
-   "key": "VAN_STOKES_GREGORY_2026-12-07",
-   "name": "Gregory Lane Stokes",
-   "age": "38",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 2,
-   "ts": 1796675676,
-   "photo": null
-  },
-  {
    "key": "ALL_RAY_DOUGLAS_2026-12-07",
    "name": "Douglas Ray",
    "age": "",
@@ -418,17 +495,6 @@
    "more": 0,
    "ts": 1796675670,
    "photo": "photos/ALL_RAY_DOUGLAS_2026-12-07.jpg"
-  },
-  {
-   "key": "VAN_GRAY_EVANNE_2026-12-07",
-   "name": "Evanne De Gray",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796672077,
-   "photo": "photos/VAN_GRAY_EVANNE_2026-12-07.jpg"
   },
   {
    "key": "MAD_GRIMES_HUNTER_2026-12-07",
@@ -453,17 +519,6 @@
    "photo": "photos/MAD_DUNN_MARY_2026-12-07.jpg"
   },
   {
-   "key": "VAN_BROWN_JOSEPH_2026-12-07",
-   "name": "Joseph Nicholas Brown",
-   "age": "42",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1796668475,
-   "photo": "photos/VAN_BROWN_JOSEPH_2026-12-07.jpg"
-  },
-  {
    "key": "MAD_NOBURE_DAEYON_2026-12-07",
    "name": "Daeyon Lshaun Nobure",
    "age": "20",
@@ -473,64 +528,119 @@
    "more": 0,
    "ts": 1796661311,
    "photo": "photos/MAD_NOBURE_DAEYON_2026-12-07.jpg"
-  },
-  {
-   "key": "MAD_HUFFMAN_DONNA_2026-12-07",
-   "name": "Donna Sharline Huffman",
-   "age": "58",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation of Probation - Jail Booking",
-   "more": 0,
-   "ts": 1796661306,
-   "photo": "photos/MAD_HUFFMAN_DONNA_2026-12-07.jpg"
-  },
-  {
-   "key": "MAD_STANLEY_TYLOR_2026-12-07",
-   "name": "Tylor J Stanley",
-   "age": "30",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Serious violent felon in possession of firearm",
-   "more": 0,
-   "ts": 1796625334,
-   "photo": "photos/MAD_STANLEY_TYLOR_2026-12-07.jpg"
-  },
-  {
-   "key": "MAD_DUNCAN_NEILL_2026-12-07",
-   "name": "Neill Stuart Duncan",
-   "age": "69",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for 10 day Probation Violation - Jail Booking",
-   "more": 1,
-   "ts": 1796625318,
-   "photo": "photos/MAD_DUNCAN_NEILL_2026-12-07.jpg"
-  },
-  {
-   "key": "POR_ECKSTROM_CATHERINE_2026-12-06",
-   "name": "Catherine Ella Eckstrom",
-   "age": "37",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol",
-   "more": 0,
-   "ts": 1796618059,
-   "photo": "photos/POR_ECKSTROM_CATHERINE_2026-12-06.jpg"
-  },
-  {
-   "key": "POR_EVANS_GARRY_2026-12-06",
-   "name": "Garry Lee Evans",
-   "age": "53",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1796610856,
-   "photo": "photos/POR_EVANS_GARRY_2026-12-06.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_MCPHEARSON_JEREMY_2026-12-08",
+   "name": "Jeremy Charles Mcphearson",
+   "age": "36",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Failure To Appear - Jail Booking",
+   "more": 0,
+   "ts": 1796747672,
+   "photo": "photos/MAD_MCPHEARSON_JEREMY_2026-12-08.jpg"
+  },
+  {
+   "key": "POR_BELL_ROSHAUD_2026-12-07",
+   "name": "Roshaud Jay Bell",
+   "age": "25",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1796747668,
+   "photo": "photos/POR_BELL_ROSHAUD_2026-12-07.jpg"
+  },
+  {
+   "key": "POR_BACH_JESSICA_2026-12-07",
+   "name": "Jessica Ann Bach",
+   "age": "45",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1796747664,
+   "photo": "photos/POR_BACH_JESSICA_2026-12-07.jpg"
+  },
+  {
+   "key": "POR_WARD_CHARLES_2026-12-07",
+   "name": "Charles Louis Ward",
+   "age": "35",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Accident Leave the Scene",
+   "more": 0,
+   "ts": 1796747662,
+   "photo": "photos/POR_WARD_CHARLES_2026-12-07.jpg"
+  },
+  {
+   "key": "POR_PUNIANI_MONICA_2026-12-07",
+   "name": "Monica Kirshna Puniani",
+   "age": "56",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 1,
+   "ts": 1796747656,
+   "photo": "photos/POR_PUNIANI_MONICA_2026-12-07.jpg"
+  },
+  {
+   "key": "VAN_WUNDERLICH_DANIELLE_2026-12-08",
+   "name": "Danielle Nicole Wunderlich",
+   "age": "27",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Writ of Attachment",
+   "more": 1,
+   "ts": 1796747647,
+   "photo": "photos/VAN_WUNDERLICH_DANIELLE_2026-12-08.jpg"
+  },
+  {
+   "key": "VAN_FAIRCHILD_AMBER_2026-12-08",
+   "name": "Amber Nicole Fairchild",
+   "age": "41",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Methamphetamine",
+   "more": 1,
+   "ts": 1796747647,
+   "photo": "photos/VAN_FAIRCHILD_AMBER_2026-12-08.jpg"
+  },
+  {
+   "key": "VAN_KLENCK_TYLER_2026-12-08",
+   "name": "Tyler Jeffery Klenck",
+   "age": "22",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
+   "more": 0,
+   "ts": 1796747646,
+   "photo": "photos/VAN_KLENCK_TYLER_2026-12-08.jpg"
+  },
+  {
+   "key": "VAN_MURRAY_CAMBELL_2026-12-08",
+   "name": "Cambell Faith Murray",
+   "age": "25",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 0,
+   "ts": 1796747646,
+   "photo": "photos/VAN_MURRAY_CAMBELL_2026-12-08.jpg"
+  },
+  {
+   "key": "VAN_SCOTT_MARIAH_2026-12-08",
+   "name": "Mariah Brooke Scott",
+   "age": "23",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
+   "more": 0,
+   "ts": 1796747645,
+   "photo": null
+  },
   {
    "key": "VAN_COLE_DEIRDRA_2026-12-08",
    "name": "Deirdra Jennea Cole",
@@ -2105,17 +2215,6 @@
    "photo": "photos/ALL_MCGINNIS_BRITTNEY_2026-12-05.jpg"
   },
   {
-   "key": "MAD_BAINES_JAKYRA_2026-12-05",
-   "name": "Jakyra A Baines",
-   "age": "27",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle while intoxicated- endangerment",
-   "more": 1,
-   "ts": 1796488462,
-   "photo": "photos/MAD_BAINES_JAKYRA_2026-12-05.jpg"
-  },
-  {
    "key": "POR_CATALANO_MICHAEL_2026-12-04",
    "name": "Michael Jospeh Catalano",
    "age": "53",
@@ -2125,17 +2224,6 @@
    "more": 3,
    "ts": 1796488460,
    "photo": "photos/POR_CATALANO_MICHAEL_2026-12-04.jpg"
-  },
-  {
-   "key": "POR_EASTON_CHRISTA_2026-12-04",
-   "name": "Christa Lee Easton",
-   "age": "47",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796488457,
-   "photo": "photos/POR_EASTON_CHRISTA_2026-12-04.jpg"
   },
   {
    "key": "VAN_STEELE_JUSTIN_2026-12-05",
@@ -2171,17 +2259,6 @@
    "photo": "photos/ALL_HARMEYER_RYAN_2026-12-05.jpg"
   },
   {
-   "key": "ALL_KNUTH_FREDRICK_2026-12-05",
-   "name": "Fredrick Knuth",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1796488451,
-   "photo": "photos/ALL_KNUTH_FREDRICK_2026-12-05.jpg"
-  },
-  {
    "key": "ALL_WILSON_AKIRA_2026-12-05",
    "name": "Akira Wilson",
    "age": "",
@@ -2202,17 +2279,6 @@
    "more": 2,
    "ts": 1796488448,
    "photo": "photos/ALL_JOHNSON_STEPHEN_2026-12-05.jpg"
-  },
-  {
-   "key": "ALL_DOMINGUEZ_YUSTON_2026-12-05",
-   "name": "Yuston Dominguez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Mischief",
-   "more": 1,
-   "ts": 1796488446,
-   "photo": null
   },
   {
    "key": "ALL_NORD_JESSE_2026-12-05",
