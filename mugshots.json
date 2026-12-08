@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-08T08:24:37+00:00",
+ "updated": "2026-12-08T08:34:28+00:00",
  "items": [
+  {
+   "key": "MAD_MOORE_FRANCES_2026-12-08",
+   "name": "Frances Lanelle Moore",
+   "age": "49",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796718863,
+   "photo": "photos/MAD_MOORE_FRANCES_2026-12-08.jpg"
+  },
+  {
+   "key": "VAN_JOHNSON_ELIZAH_2026-12-08",
+   "name": "Elizah Jc Johnson",
+   "age": "25",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1796718852,
+   "photo": "photos/VAN_JOHNSON_ELIZAH_2026-12-08.jpg"
+  },
+  {
+   "key": "VAN_STAALENBURG_RUTH_2026-12-08",
+   "name": "Ruth Lillian Staalenburg",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Battery - Against Public Safety Official Engaged in Official",
+   "more": 1,
+   "ts": 1796718851,
+   "photo": "photos/VAN_STAALENBURG_RUTH_2026-12-08.jpg"
+  },
+  {
+   "key": "ALL_FREDERICK_RYAN_2026-12-08",
+   "name": "Ryan Frederick",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 1,
+   "ts": 1796718847,
+   "photo": "photos/ALL_FREDERICK_RYAN_2026-12-08.jpg"
+  },
   {
    "key": "MAD_SIZELOVE_BRIAN_2026-12-08",
    "name": "Brian John Sizelove",
@@ -365,17 +409,6 @@
    "photo": "photos/ALL_DAVIS_PAUL_2026-12-07.jpg"
   },
   {
-   "key": "ALL_SMITH_BRIANNA_2026-12-07",
-   "name": "Brianna Smith",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796675663,
-   "photo": "photos/ALL_SMITH_BRIANNA_2026-12-07.jpg"
-  },
-  {
    "key": "VAN_GRAY_EVANNE_2026-12-07",
    "name": "Evanne De Gray",
    "age": "45",
@@ -453,28 +486,6 @@
    "photo": null
   },
   {
-   "key": "VAN_AUGUSTE_TIANNA_2026-12-07",
-   "name": "Tianna Lee Ann Auguste",
-   "age": "24",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-Deadly Weapon",
-   "more": 0,
-   "ts": 1796661282,
-   "photo": "photos/VAN_AUGUSTE_TIANNA_2026-12-07.jpg"
-  },
-  {
-   "key": "VAN_OAKLEY_TAMMY_2026-12-07",
-   "name": "Tammy Renee Oakley",
-   "age": "55",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1796661279,
-   "photo": null
-  },
-  {
    "key": "MAD_STANLEY_TYLOR_2026-12-07",
    "name": "Tylor J Stanley",
    "age": "30",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1796610856,
    "photo": "photos/POR_EVANS_GARRY_2026-12-06.jpg"
-  },
-  {
-   "key": "MAD_KELLEY_TIRONE_2026-12-06",
-   "name": "Tirone Roberto Kelley",
-   "age": "34",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operator Never Licensed",
-   "more": 1,
-   "ts": 1796596461,
-   "photo": "photos/MAD_KELLEY_TIRONE_2026-12-06.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_MOORE_FRANCES_2026-12-08",
+   "name": "Frances Lanelle Moore",
+   "age": "49",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796718863,
+   "photo": "photos/MAD_MOORE_FRANCES_2026-12-08.jpg"
+  },
+  {
+   "key": "VAN_JOHNSON_ELIZAH_2026-12-08",
+   "name": "Elizah Jc Johnson",
+   "age": "25",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1796718852,
+   "photo": "photos/VAN_JOHNSON_ELIZAH_2026-12-08.jpg"
+  },
+  {
+   "key": "VAN_STAALENBURG_RUTH_2026-12-08",
+   "name": "Ruth Lillian Staalenburg",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Battery - Against Public Safety Official Engaged in Official",
+   "more": 1,
+   "ts": 1796718851,
+   "photo": "photos/VAN_STAALENBURG_RUTH_2026-12-08.jpg"
+  },
+  {
+   "key": "ALL_FREDERICK_RYAN_2026-12-08",
+   "name": "Ryan Frederick",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 1,
+   "ts": 1796718847,
+   "photo": "photos/ALL_FREDERICK_RYAN_2026-12-08.jpg"
+  },
   {
    "key": "MAD_SIZELOVE_BRIAN_2026-12-08",
    "name": "Brian John Sizelove",
@@ -2213,28 +2257,6 @@
    "more": 2,
    "ts": 1796463249,
    "photo": "photos/ALL_LEWIS_DANIEL_2026-12-05.jpg"
-  },
-  {
-   "key": "MAD_JOHNSON_SIDNEY_2026-12-05",
-   "name": "Sidney Paul Johnson",
-   "age": "67",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Criminal trespass",
-   "more": 0,
-   "ts": 1796459664,
-   "photo": "photos/MAD_JOHNSON_SIDNEY_2026-12-05.jpg"
-  },
-  {
-   "key": "POR_SCOTT_ROBERT_2026-12-04",
-   "name": "Robert Lewis Scott",
-   "age": "58",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796459656,
-   "photo": "photos/POR_SCOTT_ROBERT_2026-12-04.jpg"
   },
   {
    "key": "POR_DURR_RAMON_2026-12-04",
