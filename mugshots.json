@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:35:01+00:00",
+ "updated": "2026-12-08T00:14:11+00:00",
  "items": [
   {
    "key": "VAN_BLACHER_CHRISTOPHER_2026-12-07",
@@ -2138,17 +2138,6 @@
    "photo": null
   },
   {
-   "key": "ALL_JONES_QUINTON_2026-12-04",
-   "name": "Quinton Jones",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796445250,
-   "photo": "photos/ALL_JONES_QUINTON_2026-12-04.jpg"
-  },
-  {
    "key": "ALL_SANDERS_TIMOTHY_2026-12-04",
    "name": "Timothy Sanders",
    "age": "",
@@ -2158,39 +2147,6 @@
    "more": 0,
    "ts": 1796445248,
    "photo": "photos/ALL_SANDERS_TIMOTHY_2026-12-04.jpg"
-  },
-  {
-   "key": "MAD_HERNANDEZALVAREZ_ANDERSON_2026-12-04",
-   "name": "Anderson J Hernandez-Alvarez",
-   "age": "22",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796441654,
-   "photo": null
-  },
-  {
-   "key": "VAN_FRIERSON_ALLEN_2026-12-04",
-   "name": "Allen Spencer Frierson",
-   "age": "62",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 1,
-   "ts": 1796441648,
-   "photo": "photos/VAN_FRIERSON_ALLEN_2026-12-04.jpg"
-  },
-  {
-   "key": "MAD_ERWIN_JOSHUA_2026-12-04",
-   "name": "Joshua Martin Erwin",
-   "age": "31",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796438058,
-   "photo": "photos/MAD_ERWIN_JOSHUA_2026-12-04.jpg"
   },
   {
    "key": "VAN_MILLS_MICAH_2026-12-04",
@@ -2259,50 +2215,6 @@
    "photo": "photos/ALL_KING_JEREMIAH_2026-12-04.jpg"
   },
   {
-   "key": "MAD_RITENOUR_DANNIE_2026-12-04",
-   "name": "Dannie Lee Junior Ritenour",
-   "age": "69",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Court Commitment",
-   "more": 0,
-   "ts": 1796430867,
-   "photo": "photos/MAD_RITENOUR_DANNIE_2026-12-04.jpg"
-  },
-  {
-   "key": "MAD_MINNICK_PEGGY_2026-12-04",
-   "name": "Peggy Minnick",
-   "age": "75",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle while intoxicated",
-   "more": 1,
-   "ts": 1796430865,
-   "photo": "photos/MAD_MINNICK_PEGGY_2026-12-04.jpg"
-  },
-  {
-   "key": "VAN_CALHOUN_KESHIA_2026-12-04",
-   "name": "Keshia Marie Calhoun",
-   "age": "34",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796430854,
-   "photo": "photos/VAN_CALHOUN_KESHIA_2026-12-04.jpg"
-  },
-  {
-   "key": "VAN_CHRISTMAS_DAISEY_2026-12-04",
-   "name": "Daisey May Christmas",
-   "age": "37",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796430854,
-   "photo": "photos/VAN_CHRISTMAS_DAISEY_2026-12-04.jpg"
-  },
-  {
    "key": "VAN_STEELEY_CRYSTAL_2026-12-04",
    "name": "Crystal Rae Steeley",
    "age": "49",
@@ -2334,17 +2246,6 @@
    "more": 0,
    "ts": 1796430851,
    "photo": "photos/ALL_WOODS_ANDREW_2026-12-04.jpg"
-  },
-  {
-   "key": "ALL_WILLIAMS_CLARENCE_2026-12-04",
-   "name": "Clarence Williams",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796430849,
-   "photo": null
   },
   {
    "key": "VAN_BENTON_MATTHEW_2026-12-04",
