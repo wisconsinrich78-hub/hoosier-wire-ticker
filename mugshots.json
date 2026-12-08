@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-08T06:34:30+00:00",
+ "updated": "2026-12-08T07:34:26+00:00",
  "items": [
+  {
+   "key": "MAD_SIZELOVE_BRIAN_2026-12-08",
+   "name": "Brian John Sizelove",
+   "age": "63",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Disorderly conduct",
+   "more": 0,
+   "ts": 1796715263,
+   "photo": null
+  },
+  {
+   "key": "VAN_HILLS_JENNIFER_2026-12-07",
+   "name": "Jennifer Lynn Hills",
+   "age": "51",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796715254,
+   "photo": null
+  },
+  {
+   "key": "VAN_BLYTHE_SABRINA_2026-12-08",
+   "name": "Sabrina Nichael Blythe",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 1,
+   "ts": 1796715253,
+   "photo": null
+  },
+  {
+   "key": "ALL_KIRBY_CAYDENCE_2026-12-08",
+   "name": "Caydence Kirby",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1796715250,
+   "photo": "photos/ALL_KIRBY_CAYDENCE_2026-12-08.jpg"
+  },
+  {
+   "key": "ALL_GREEN_KEMIYA_2026-12-08",
+   "name": "Kemiya Green",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 3,
+   "ts": 1796715249,
+   "photo": "photos/ALL_GREEN_KEMIYA_2026-12-08.jpg"
+  },
+  {
+   "key": "ALL_BRYANT_KAYTLYNN_2026-12-08",
+   "name": "Kaytlynn Bryant",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "False Identity Statement",
+   "more": 0,
+   "ts": 1796715247,
+   "photo": "photos/ALL_BRYANT_KAYTLYNN_2026-12-08.jpg"
+  },
   {
    "key": "MAD_HARSHMAN_ANNA_2026-12-08",
    "name": "Anna Christine Harshman",
@@ -310,28 +376,6 @@
    "photo": "photos/ALL_SMITH_BRIANNA_2026-12-07.jpg"
   },
   {
-   "key": "ALL_JAYNE_ALETHEA_2026-12-07",
-   "name": "Alethea Jayne",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Neglect of a Dependent - Resulting in Bodily Injury",
-   "more": 0,
-   "ts": 1796675659,
-   "photo": "photos/ALL_JAYNE_ALETHEA_2026-12-07.jpg"
-  },
-  {
-   "key": "ALL_HOUGH_BRAYDEN_2026-12-07",
-   "name": "Brayden Hough",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Residential Entry",
-   "more": 2,
-   "ts": 1796675656,
-   "photo": null
-  },
-  {
    "key": "VAN_GRAY_EVANNE_2026-12-07",
    "name": "Evanne De Gray",
    "age": "45",
@@ -341,17 +385,6 @@
    "more": 0,
    "ts": 1796672077,
    "photo": "photos/VAN_GRAY_EVANNE_2026-12-07.jpg"
-  },
-  {
-   "key": "ALL_GRIGSBY_RYAN_2026-12-07",
-   "name": "Ryan Grigsby",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Intimidation",
-   "more": 0,
-   "ts": 1796672068,
-   "photo": "photos/ALL_GRIGSBY_RYAN_2026-12-07.jpg"
   },
   {
    "key": "MAD_GRIMES_HUNTER_2026-12-07",
@@ -442,28 +475,6 @@
    "photo": null
   },
   {
-   "key": "VAN_ROBB_JEREMY_2026-12-07",
-   "name": "Jeremy Allen Robb",
-   "age": "44",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Vccc Filed Ptr",
-   "more": 0,
-   "ts": 1796661276,
-   "photo": "photos/VAN_ROBB_JEREMY_2026-12-07.jpg"
-  },
-  {
-   "key": "VAN_LAMBLE_LORI_2026-12-07",
-   "name": "Lori Beth Lamble",
-   "age": "43",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
-   "more": 1,
-   "ts": 1796661273,
-   "photo": "photos/VAN_LAMBLE_LORI_2026-12-07.jpg"
-  },
-  {
    "key": "MAD_STANLEY_TYLOR_2026-12-07",
    "name": "Tylor J Stanley",
    "age": "30",
@@ -517,20 +528,75 @@
    "more": 1,
    "ts": 1796596461,
    "photo": "photos/MAD_KELLEY_TIRONE_2026-12-06.jpg"
-  },
-  {
-   "key": "POR_WILLIAMS_INFANT_2026-12-05",
-   "name": "Infant Williams",
-   "age": "25",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Public Administration- Resisting Law Enforcement",
-   "more": 0,
-   "ts": 1796589253,
-   "photo": "photos/POR_WILLIAMS_INFANT_2026-12-05.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_SIZELOVE_BRIAN_2026-12-08",
+   "name": "Brian John Sizelove",
+   "age": "63",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Disorderly conduct",
+   "more": 0,
+   "ts": 1796715263,
+   "photo": null
+  },
+  {
+   "key": "VAN_HILLS_JENNIFER_2026-12-07",
+   "name": "Jennifer Lynn Hills",
+   "age": "51",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796715254,
+   "photo": null
+  },
+  {
+   "key": "VAN_BLYTHE_SABRINA_2026-12-08",
+   "name": "Sabrina Nichael Blythe",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 1,
+   "ts": 1796715253,
+   "photo": null
+  },
+  {
+   "key": "ALL_KIRBY_CAYDENCE_2026-12-08",
+   "name": "Caydence Kirby",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1796715250,
+   "photo": "photos/ALL_KIRBY_CAYDENCE_2026-12-08.jpg"
+  },
+  {
+   "key": "ALL_GREEN_KEMIYA_2026-12-08",
+   "name": "Kemiya Green",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 3,
+   "ts": 1796715249,
+   "photo": "photos/ALL_GREEN_KEMIYA_2026-12-08.jpg"
+  },
+  {
+   "key": "ALL_BRYANT_KAYTLYNN_2026-12-08",
+   "name": "Kaytlynn Bryant",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "False Identity Statement",
+   "more": 0,
+   "ts": 1796715247,
+   "photo": "photos/ALL_BRYANT_KAYTLYNN_2026-12-08.jpg"
+  },
   {
    "key": "MAD_HARSHMAN_ANNA_2026-12-08",
    "name": "Anna Christine Harshman",
@@ -2182,17 +2248,6 @@
    "photo": "photos/POR_DURR_RAMON_2026-12-04.jpg"
   },
   {
-   "key": "MAD_KISSEE_JAMES_2026-12-05",
-   "name": "James Kent Kissee",
-   "age": "39",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796456054,
-   "photo": null
-  },
-  {
    "key": "ALL_PE_SU_2026-12-05",
    "name": "Su Pe",
    "age": "",
@@ -2204,17 +2259,6 @@
    "photo": "photos/ALL_PE_SU_2026-12-05.jpg"
   },
   {
-   "key": "MAD_GRIMES_HUNTER_2026-12-05",
-   "name": "Hunter Thomas Grimes",
-   "age": "27",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession marijuana/hash oil/hashish/salvia",
-   "more": 2,
-   "ts": 1796456052,
-   "photo": "photos/MAD_GRIMES_HUNTER_2026-12-05.jpg"
-  },
-  {
    "key": "POR_VAZQUEZ_RAUL_2026-12-04",
    "name": "Raul Daniel Vazquez",
    "age": "38",
@@ -2224,17 +2268,6 @@
    "more": 5,
    "ts": 1796456051,
    "photo": "photos/POR_VAZQUEZ_RAUL_2026-12-04.jpg"
-  },
-  {
-   "key": "VAN_ANDERSON_NAQWEZ_2026-12-04",
-   "name": "Naqwez Donlee Anderson",
-   "age": "18",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1796456049,
-   "photo": "photos/VAN_ANDERSON_NAQWEZ_2026-12-04.jpg"
   },
   {
    "key": "ALL_ROBINSON_ANDRE_2026-12-05",
