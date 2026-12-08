@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-08T21:34:31+00:00",
+ "updated": "2026-12-08T22:34:24+00:00",
  "items": [
+  {
+   "key": "MAD_STURGILL_GLENDON_2026-12-08",
+   "name": "Glendon Blaine Junior Sturgill",
+   "age": "55",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796769260,
+   "photo": "photos/MAD_STURGILL_GLENDON_2026-12-08.jpg"
+  },
+  {
+   "key": "VAN_SUTTON_DENNIS_2026-12-08",
+   "name": "Dennis Lee Sutton",
+   "age": "65",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796769247,
+   "photo": "photos/VAN_SUTTON_DENNIS_2026-12-08.jpg"
+  },
   {
    "key": "MAD_COLE_KERWIN_2026-12-08",
    "name": "Kerwin Jaowan Cole",
@@ -453,17 +475,6 @@
    "photo": "photos/ALL_HANKS_RONALD_2026-12-07.jpg"
   },
   {
-   "key": "VAN_KEMPER_KALEB_2026-12-07",
-   "name": "Kaleb Nichilas Kemper",
-   "age": "24",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Strangulation - Against a Pregnant Woman (Simple Assault)",
-   "more": 2,
-   "ts": 1796700852,
-   "photo": null
-  },
-  {
    "key": "MAD_NEAL_MATTHEW_2026-12-07",
    "name": "Matthew Daniel Neal",
    "age": "36",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1796682863,
    "photo": "photos/ALL_HAKEY_MARY_2026-12-07.jpg"
-  },
-  {
-   "key": "ALL_SMITH_DEVORE_2026-12-07",
-   "name": "Devore Smith",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1796682859,
-   "photo": "photos/ALL_SMITH_DEVORE_2026-12-07.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_STURGILL_GLENDON_2026-12-08",
+   "name": "Glendon Blaine Junior Sturgill",
+   "age": "55",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796769260,
+   "photo": "photos/MAD_STURGILL_GLENDON_2026-12-08.jpg"
+  },
+  {
+   "key": "VAN_SUTTON_DENNIS_2026-12-08",
+   "name": "Dennis Lee Sutton",
+   "age": "65",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796769247,
+   "photo": "photos/VAN_SUTTON_DENNIS_2026-12-08.jpg"
+  },
   {
    "key": "MAD_COLE_KERWIN_2026-12-08",
    "name": "Kerwin Jaowan Cole",
