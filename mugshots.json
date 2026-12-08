@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-08T03:34:35+00:00",
+ "updated": "2026-12-08T04:34:45+00:00",
  "items": [
+  {
+   "key": "MAD_PLAKE_GERALD_2026-12-07",
+   "name": "Gerald Albert Plake",
+   "age": "59",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Rle",
+   "more": 3,
+   "ts": 1796704477,
+   "photo": null
+  },
+  {
+   "key": "ALL_HANKS_RONALD_2026-12-07",
+   "name": "Ronald Hanks",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
+   "more": 1,
+   "ts": 1796704452,
+   "photo": "photos/ALL_HANKS_RONALD_2026-12-07.jpg"
+  },
   {
    "key": "VAN_KEMPER_KALEB_2026-12-07",
    "name": "Kaleb Nichilas Kemper",
@@ -332,17 +354,6 @@
    "photo": "photos/ALL_FLEMMING_MICHELLE_2026-12-07.jpg"
   },
   {
-   "key": "ALL_DAVIS_JEDIONA_2026-12-07",
-   "name": "Jediona Davis",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1796664856,
-   "photo": "photos/ALL_DAVIS_JEDIONA_2026-12-07.jpg"
-  },
-  {
    "key": "MAD_NOBURE_DAEYON_2026-12-07",
    "name": "Daeyon Lshaun Nobure",
    "age": "20",
@@ -517,20 +528,31 @@
    "more": 1,
    "ts": 1796574862,
    "photo": "photos/POR_POWELL_VELTA_2026-12-05.jpg"
-  },
-  {
-   "key": "POR_EVANS_JAVON_2026-12-05",
-   "name": "Javon Oshae Evans",
-   "age": "30",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796546054,
-   "photo": "photos/POR_EVANS_JAVON_2026-12-05.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_PLAKE_GERALD_2026-12-07",
+   "name": "Gerald Albert Plake",
+   "age": "59",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Rle",
+   "more": 3,
+   "ts": 1796704477,
+   "photo": null
+  },
+  {
+   "key": "ALL_HANKS_RONALD_2026-12-07",
+   "name": "Ronald Hanks",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
+   "more": 1,
+   "ts": 1796704452,
+   "photo": "photos/ALL_HANKS_RONALD_2026-12-07.jpg"
+  },
   {
    "key": "VAN_KEMPER_KALEB_2026-12-07",
    "name": "Kaleb Nichilas Kemper",
