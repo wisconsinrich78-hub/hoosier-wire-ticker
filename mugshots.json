@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-08T02:34:40+00:00",
+ "updated": "2026-12-08T03:34:35+00:00",
  "items": [
+  {
+   "key": "VAN_KEMPER_KALEB_2026-12-07",
+   "name": "Kaleb Nichilas Kemper",
+   "age": "24",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Strangulation - Against a Pregnant Woman (Simple Assault)",
+   "more": 2,
+   "ts": 1796700852,
+   "photo": null
+  },
   {
    "key": "MAD_NEAL_MATTHEW_2026-12-07",
    "name": "Matthew Daniel Neal",
@@ -420,17 +431,6 @@
    "photo": "photos/VAN_MOORE_LOGAN_2026-12-07.jpg"
   },
   {
-   "key": "VAN_NORRIS_JEREMY_2026-12-07",
-   "name": "Jeremy Kyle Norris",
-   "age": "40",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Communication- Intimidation",
-   "more": 0,
-   "ts": 1796628877,
-   "photo": "photos/VAN_NORRIS_JEREMY_2026-12-07.jpg"
-  },
-  {
    "key": "MAD_STANLEY_TYLOR_2026-12-07",
    "name": "Tylor J Stanley",
    "age": "30",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_KEMPER_KALEB_2026-12-07",
+   "name": "Kaleb Nichilas Kemper",
+   "age": "24",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Strangulation - Against a Pregnant Woman (Simple Assault)",
+   "more": 2,
+   "ts": 1796700852,
+   "photo": null
+  },
   {
    "key": "MAD_NEAL_MATTHEW_2026-12-07",
    "name": "Matthew Daniel Neal",
