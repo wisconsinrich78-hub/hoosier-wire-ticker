@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-08T18:34:30+00:00",
+ "updated": "2026-12-08T19:34:25+00:00",
  "items": [
+  {
+   "key": "VAN_FRANKLIN_MIAHREIGHN_2026-12-08",
+   "name": "Miah-Reighn Caroline Franklin",
+   "age": "24",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Health- Possess Hypodermic Syringe or Needle",
+   "more": 2,
+   "ts": 1796758444,
+   "photo": "photos/VAN_FRANKLIN_MIAHREIGHN_2026-12-08.jpg"
+  },
   {
    "key": "MAD_MEADOWS_MANFORD_2026-12-08",
    "name": "Manford Wayne Junior Meadows",
@@ -453,17 +464,6 @@
    "photo": "photos/ALL_MASCHO_HEATHER_2026-12-07.jpg"
   },
   {
-   "key": "VAN_BLACHER_CHRISTOPHER_2026-12-07",
-   "name": "Christopher Lloyd Harry Blacher",
-   "age": "50",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possess Methamphetamine",
-   "more": 1,
-   "ts": 1796686462,
-   "photo": null
-  },
-  {
    "key": "POR_LAVALLE_AMANDA_2026-12-06",
    "name": "Amanda Lea Lavalle",
    "age": "46",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_FRANKLIN_MIAHREIGHN_2026-12-08",
+   "name": "Miah-Reighn Caroline Franklin",
+   "age": "24",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Health- Possess Hypodermic Syringe or Needle",
+   "more": 2,
+   "ts": 1796758444,
+   "photo": "photos/VAN_FRANKLIN_MIAHREIGHN_2026-12-08.jpg"
+  },
   {
    "key": "MAD_MEADOWS_MANFORD_2026-12-08",
    "name": "Manford Wayne Junior Meadows",
@@ -2169,28 +2180,6 @@
    "more": 0,
    "ts": 1796502854,
    "photo": "photos/POR_TUCKER_DAWN_2026-12-04.jpg"
-  },
-  {
-   "key": "POR_KOWALCZYK_MELISSA_2026-12-04",
-   "name": "Melissa Marie Kowalczyk",
-   "age": "46",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796499252,
-   "photo": "photos/POR_KOWALCZYK_MELISSA_2026-12-04.jpg"
-  },
-  {
-   "key": "ALL_GAGNON_STEVEN_2026-12-05",
-   "name": "Steven Gagnon",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1796499247,
-   "photo": null
   },
   {
    "key": "POR_RENNALLS_JAMAL_2026-12-04",
