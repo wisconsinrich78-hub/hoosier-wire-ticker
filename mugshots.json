@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-08T08:34:28+00:00",
+ "updated": "2026-12-08T09:34:26+00:00",
  "items": [
+  {
+   "key": "VAN_COLE_DEIRDRA_2026-12-08",
+   "name": "Deirdra Jennea Cole",
+   "age": "44",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796722450,
+   "photo": "photos/VAN_COLE_DEIRDRA_2026-12-08.jpg"
+  },
+  {
+   "key": "ALL_MILLER_ROY_2026-12-08",
+   "name": "Roy Miller",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1796722444,
+   "photo": "photos/ALL_MILLER_ROY_2026-12-08.jpg"
+  },
   {
    "key": "MAD_MOORE_FRANCES_2026-12-08",
    "name": "Frances Lanelle Moore",
@@ -398,17 +420,6 @@
    "photo": "photos/ALL_RAY_DOUGLAS_2026-12-07.jpg"
   },
   {
-   "key": "ALL_DAVIS_PAUL_2026-12-07",
-   "name": "Paul Davis",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Battery on a Person Less Than 14 Years Old",
-   "more": 0,
-   "ts": 1796675666,
-   "photo": "photos/ALL_DAVIS_PAUL_2026-12-07.jpg"
-  },
-  {
    "key": "VAN_GRAY_EVANNE_2026-12-07",
    "name": "Evanne De Gray",
    "age": "45",
@@ -475,17 +486,6 @@
    "photo": "photos/MAD_HUFFMAN_DONNA_2026-12-07.jpg"
   },
   {
-   "key": "VAN_JOYCE_TRAIEVANTE_2026-12-07",
-   "name": "Traievante Allen Joyce",
-   "age": "32",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Family Offense- Invasion of Privacy",
-   "more": 4,
-   "ts": 1796661283,
-   "photo": null
-  },
-  {
    "key": "MAD_STANLEY_TYLOR_2026-12-07",
    "name": "Tylor J Stanley",
    "age": "30",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_COLE_DEIRDRA_2026-12-08",
+   "name": "Deirdra Jennea Cole",
+   "age": "44",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796722450,
+   "photo": "photos/VAN_COLE_DEIRDRA_2026-12-08.jpg"
+  },
+  {
+   "key": "ALL_MILLER_ROY_2026-12-08",
+   "name": "Roy Miller",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Disorderly Conduct",
+   "more": 2,
+   "ts": 1796722444,
+   "photo": "photos/ALL_MILLER_ROY_2026-12-08.jpg"
+  },
   {
    "key": "MAD_MOORE_FRANCES_2026-12-08",
    "name": "Frances Lanelle Moore",
@@ -2190,50 +2212,6 @@
    "charge": "Criminal Mischief",
    "more": 1,
    "ts": 1796488446,
-   "photo": null
-  },
-  {
-   "key": "MAD_TRIMBLE_BRIAN_2026-12-05",
-   "name": "Brian Chad Trimble",
-   "age": "39",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796463263,
-   "photo": "photos/MAD_TRIMBLE_BRIAN_2026-12-05.jpg"
-  },
-  {
-   "key": "MAD_MILES_GERALD_2026-12-05",
-   "name": "Gerald W Miles",
-   "age": "52",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796463259,
-   "photo": null
-  },
-  {
-   "key": "POR_VEASEY_YOTAHM_2026-12-04",
-   "name": "Yotahm Veasey",
-   "age": "33",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1796463254,
-   "photo": "photos/POR_VEASEY_YOTAHM_2026-12-04.jpg"
-  },
-  {
-   "key": "VAN_GUSTIN_TIFFANY_2026-12-05",
-   "name": "Tiffany Michelle Gustin",
-   "age": "44",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796463251,
    "photo": null
   },
   {
