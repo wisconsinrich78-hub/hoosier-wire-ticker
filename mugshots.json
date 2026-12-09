@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-09T00:34:31+00:00",
+ "updated": "2026-12-09T01:34:41+00:00",
  "items": [
+  {
+   "key": "MAD_STUTZMAN_TAMMY_2026-12-08",
+   "name": "Tammy Marie Stutzman",
+   "age": "32",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for Parole Violation - Jail Booking",
+   "more": 2,
+   "ts": 1796780076,
+   "photo": "photos/MAD_STUTZMAN_TAMMY_2026-12-08.jpg"
+  },
+  {
+   "key": "POR_TOTH_NICHOLAS_2026-12-08",
+   "name": "Nicholas Richard Toth",
+   "age": "38",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Deception- Identity",
+   "more": 3,
+   "ts": 1796780058,
+   "photo": "photos/POR_TOTH_NICHOLAS_2026-12-08.jpg"
+  },
+  {
+   "key": "VAN_HARVEY_LARRY_2026-12-08",
+   "name": "Larry Junior Harvey",
+   "age": "73",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1796780051,
+   "photo": "photos/VAN_HARVEY_LARRY_2026-12-08.jpg"
+  },
+  {
+   "key": "ALL_LUNA_AARON_2026-12-08",
+   "name": "Aaron Luna",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft from Building",
+   "more": 1,
+   "ts": 1796780047,
+   "photo": "photos/ALL_LUNA_AARON_2026-12-08.jpg"
+  },
   {
    "key": "VAN_EDWARDS_LINDSEY_2026-12-08",
    "name": "Lindsey Dawn Edwards",
@@ -365,17 +409,6 @@
    "photo": null
   },
   {
-   "key": "VAN_HILLS_JENNIFER_2026-12-07",
-   "name": "Jennifer Lynn Hills",
-   "age": "51",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796715254,
-   "photo": null
-  },
-  {
    "key": "ALL_KIRBY_CAYDENCE_2026-12-08",
    "name": "Caydence Kirby",
    "age": "",
@@ -495,42 +528,53 @@
    "more": 1,
    "ts": 1796704452,
    "photo": "photos/ALL_HANKS_RONALD_2026-12-07.jpg"
-  },
-  {
-   "key": "MAD_NEAL_MATTHEW_2026-12-07",
-   "name": "Matthew Daniel Neal",
-   "age": "36",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession methamphetamine",
-   "more": 3,
-   "ts": 1796697275,
-   "photo": null
-  },
-  {
-   "key": "ALL_WOODBERRY_IESHIA_2026-12-07",
-   "name": "Ieshia Woodberry",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1796693652,
-   "photo": "photos/ALL_WOODBERRY_IESHIA_2026-12-07.jpg"
-  },
-  {
-   "key": "ALL_MASCHO_HEATHER_2026-12-07",
-   "name": "Heather Mascho",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Driving While Suspended - Prior",
-   "more": 1,
-   "ts": 1796690053,
-   "photo": "photos/ALL_MASCHO_HEATHER_2026-12-07.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_STUTZMAN_TAMMY_2026-12-08",
+   "name": "Tammy Marie Stutzman",
+   "age": "32",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for Parole Violation - Jail Booking",
+   "more": 2,
+   "ts": 1796780076,
+   "photo": "photos/MAD_STUTZMAN_TAMMY_2026-12-08.jpg"
+  },
+  {
+   "key": "POR_TOTH_NICHOLAS_2026-12-08",
+   "name": "Nicholas Richard Toth",
+   "age": "38",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Deception- Identity",
+   "more": 3,
+   "ts": 1796780058,
+   "photo": "photos/POR_TOTH_NICHOLAS_2026-12-08.jpg"
+  },
+  {
+   "key": "VAN_HARVEY_LARRY_2026-12-08",
+   "name": "Larry Junior Harvey",
+   "age": "73",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1796780051,
+   "photo": "photos/VAN_HARVEY_LARRY_2026-12-08.jpg"
+  },
+  {
+   "key": "ALL_LUNA_AARON_2026-12-08",
+   "name": "Aaron Luna",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft from Building",
+   "more": 1,
+   "ts": 1796780047,
+   "photo": "photos/ALL_LUNA_AARON_2026-12-08.jpg"
+  },
   {
    "key": "VAN_EDWARDS_LINDSEY_2026-12-08",
    "name": "Lindsey Dawn Edwards",
