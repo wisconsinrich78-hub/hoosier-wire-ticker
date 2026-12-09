@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-09T17:34:37+00:00",
+ "updated": "2026-12-09T18:34:30+00:00",
  "items": [
+  {
+   "key": "MAD_MAYNARD_HUNTER_2026-12-09",
+   "name": "Hunter Charles Maynard",
+   "age": "28",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Invasion of privacy (A/M)",
+   "more": 0,
+   "ts": 1796841261,
+   "photo": "photos/MAD_MAYNARD_HUNTER_2026-12-09.jpg"
+  },
+  {
+   "key": "MAD_DIXSON_BRENDEN_2026-12-09",
+   "name": "Brenden Dixson",
+   "age": "23",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Trafficking with an inmate",
+   "more": 0,
+   "ts": 1796841255,
+   "photo": "photos/MAD_DIXSON_BRENDEN_2026-12-09.jpg"
+  },
   {
    "key": "MAD_DELAWTER_CURTIS_2026-12-09",
    "name": "Curtis Lee Delawter",
@@ -506,31 +528,31 @@
    "more": 0,
    "ts": 1796751263,
    "photo": "photos/MAD_SULLIVAN_JEHUD_2026-12-08.jpg"
-  },
-  {
-   "key": "MAD_SHEAR_KRISTEN_2026-12-08",
-   "name": "Kristen Lindsay Shear",
-   "age": "39",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Contempt of Court - Jail Booking",
-   "more": 0,
-   "ts": 1796751262,
-   "photo": "photos/MAD_SHEAR_KRISTEN_2026-12-08.jpg"
-  },
-  {
-   "key": "MAD_MCPHEARSON_JEREMY_2026-12-08",
-   "name": "Jeremy Charles Mcphearson",
-   "age": "36",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Failure To Appear - Jail Booking",
-   "more": 0,
-   "ts": 1796747672,
-   "photo": "photos/MAD_MCPHEARSON_JEREMY_2026-12-08.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_MAYNARD_HUNTER_2026-12-09",
+   "name": "Hunter Charles Maynard",
+   "age": "28",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Invasion of privacy (A/M)",
+   "more": 0,
+   "ts": 1796841261,
+   "photo": "photos/MAD_MAYNARD_HUNTER_2026-12-09.jpg"
+  },
+  {
+   "key": "MAD_DIXSON_BRENDEN_2026-12-09",
+   "name": "Brenden Dixson",
+   "age": "23",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Trafficking with an inmate",
+   "more": 0,
+   "ts": 1796841255,
+   "photo": "photos/MAD_DIXSON_BRENDEN_2026-12-09.jpg"
+  },
   {
    "key": "MAD_DELAWTER_CURTIS_2026-12-09",
    "name": "Curtis Lee Delawter",
