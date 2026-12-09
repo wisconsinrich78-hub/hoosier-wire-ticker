@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-09T16:34:30+00:00",
+ "updated": "2026-12-09T17:34:37+00:00",
  "items": [
+  {
+   "key": "MAD_DELAWTER_CURTIS_2026-12-09",
+   "name": "Curtis Lee Delawter",
+   "age": "39",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Failure To Appear - Jail Booking",
+   "more": 0,
+   "ts": 1796837665,
+   "photo": "photos/MAD_DELAWTER_CURTIS_2026-12-09.jpg"
+  },
+  {
+   "key": "VAN_HEROY_LOGAN_2026-12-09",
+   "name": "Logan Matthew Heroy",
+   "age": "20",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Court Ordered Confinement",
+   "more": 1,
+   "ts": 1796837655,
+   "photo": "photos/VAN_HEROY_LOGAN_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_MARTIN_CANDICE_2026-12-09",
+   "name": "Candice Martin",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1796837651,
+   "photo": "photos/ALL_MARTIN_CANDICE_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_CASTILLO_YASMINE_2026-12-09",
+   "name": "Yasmine Castillo",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1796837648,
+   "photo": "photos/ALL_CASTILLO_YASMINE_2026-12-09.jpg"
+  },
   {
    "key": "POR_SHANNON_BLAINE_2026-12-08",
    "name": "Blaine Edward Shannon",
@@ -288,17 +332,6 @@
    "photo": "photos/ALL_FITTS_PERCY_2026-12-08.jpg"
   },
   {
-   "key": "ALL_VEGA_DANIEL_2026-12-08",
-   "name": "Daniel Vega",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796783648,
-   "photo": "photos/ALL_VEGA_DANIEL_2026-12-08.jpg"
-  },
-  {
    "key": "MAD_STUTZMAN_TAMMY_2026-12-08",
    "name": "Tammy Marie Stutzman",
    "age": "32",
@@ -330,17 +363,6 @@
    "more": 0,
    "ts": 1796780051,
    "photo": "photos/VAN_HARVEY_LARRY_2026-12-08.jpg"
-  },
-  {
-   "key": "ALL_LUNA_AARON_2026-12-08",
-   "name": "Aaron Luna",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Theft from Building",
-   "more": 1,
-   "ts": 1796780047,
-   "photo": "photos/ALL_LUNA_AARON_2026-12-08.jpg"
   },
   {
    "key": "VAN_EDWARDS_LINDSEY_2026-12-08",
@@ -506,31 +528,53 @@
    "more": 0,
    "ts": 1796747672,
    "photo": "photos/MAD_MCPHEARSON_JEREMY_2026-12-08.jpg"
-  },
-  {
-   "key": "POR_BELL_ROSHAUD_2026-12-07",
-   "name": "Roshaud Jay Bell",
-   "age": "25",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1796747668,
-   "photo": "photos/POR_BELL_ROSHAUD_2026-12-07.jpg"
-  },
-  {
-   "key": "POR_BACH_JESSICA_2026-12-07",
-   "name": "Jessica Ann Bach",
-   "age": "45",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1796747664,
-   "photo": "photos/POR_BACH_JESSICA_2026-12-07.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_DELAWTER_CURTIS_2026-12-09",
+   "name": "Curtis Lee Delawter",
+   "age": "39",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Failure To Appear - Jail Booking",
+   "more": 0,
+   "ts": 1796837665,
+   "photo": "photos/MAD_DELAWTER_CURTIS_2026-12-09.jpg"
+  },
+  {
+   "key": "VAN_HEROY_LOGAN_2026-12-09",
+   "name": "Logan Matthew Heroy",
+   "age": "20",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Court Ordered Confinement",
+   "more": 1,
+   "ts": 1796837655,
+   "photo": "photos/VAN_HEROY_LOGAN_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_MARTIN_CANDICE_2026-12-09",
+   "name": "Candice Martin",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1796837651,
+   "photo": "photos/ALL_MARTIN_CANDICE_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_CASTILLO_YASMINE_2026-12-09",
+   "name": "Yasmine Castillo",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1796837648,
+   "photo": "photos/ALL_CASTILLO_YASMINE_2026-12-09.jpg"
+  },
   {
    "key": "POR_SHANNON_BLAINE_2026-12-08",
    "name": "Blaine Edward Shannon",
