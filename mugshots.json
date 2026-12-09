@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-09T05:34:27+00:00",
+ "updated": "2026-12-09T06:34:29+00:00",
  "items": [
+  {
+   "key": "ALL_NEMEROFF_JEREMY_2026-12-09",
+   "name": "Jeremy Nemeroff",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Residential Entry",
+   "more": 3,
+   "ts": 1796798047,
+   "photo": "photos/ALL_NEMEROFF_JEREMY_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_COMBS_TIANA_2026-12-09",
+   "name": "Tiana Combs",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Institutional Criminal Mischief - Structure for Religious Worship",
+   "more": 0,
+   "ts": 1796798046,
+   "photo": "photos/ALL_COMBS_TIANA_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_CHILLOUS_QUINESHA_2026-12-09",
+   "name": "Quinesha Chillous",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Public Intoxication",
+   "more": 1,
+   "ts": 1796798045,
+   "photo": "photos/ALL_CHILLOUS_QUINESHA_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_REYESHERNANDEZ_ILIANA_2026-12-09",
+   "name": "Iliana Reyes-Hernandez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Paraphernalia",
+   "more": 1,
+   "ts": 1796798044,
+   "photo": "photos/ALL_REYESHERNANDEZ_ILIANA_2026-12-09.jpg"
+  },
   {
    "key": "ALL_MAY_JIMMY_2026-12-08",
    "name": "Jimmy May",
@@ -484,53 +528,53 @@
    "more": 3,
    "ts": 1796715249,
    "photo": "photos/ALL_GREEN_KEMIYA_2026-12-08.jpg"
-  },
-  {
-   "key": "ALL_BRYANT_KAYTLYNN_2026-12-08",
-   "name": "Kaytlynn Bryant",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "False Identity Statement",
-   "more": 0,
-   "ts": 1796715247,
-   "photo": "photos/ALL_BRYANT_KAYTLYNN_2026-12-08.jpg"
-  },
-  {
-   "key": "MAD_HARSHMAN_ANNA_2026-12-08",
-   "name": "Anna Christine Harshman",
-   "age": "31",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Domestic battery-adult knowing presence of child less than 16 years\u2026",
-   "more": 0,
-   "ts": 1796711662,
-   "photo": null
-  },
-  {
-   "key": "ALL_DENTON_LEE_2026-12-08",
-   "name": "Lee Denton",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Organized Retail Theft- Prior",
-   "more": 3,
-   "ts": 1796711655,
-   "photo": "photos/ALL_DENTON_LEE_2026-12-08.jpg"
-  },
-  {
-   "key": "ALL_STEVENSON_TREVOR_2026-12-08",
-   "name": "Trevor Stevenson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated > or = to .15%",
-   "more": 0,
-   "ts": 1796711654,
-   "photo": "photos/ALL_STEVENSON_TREVOR_2026-12-08.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_NEMEROFF_JEREMY_2026-12-09",
+   "name": "Jeremy Nemeroff",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Residential Entry",
+   "more": 3,
+   "ts": 1796798047,
+   "photo": "photos/ALL_NEMEROFF_JEREMY_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_COMBS_TIANA_2026-12-09",
+   "name": "Tiana Combs",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Institutional Criminal Mischief - Structure for Religious Worship",
+   "more": 0,
+   "ts": 1796798046,
+   "photo": "photos/ALL_COMBS_TIANA_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_CHILLOUS_QUINESHA_2026-12-09",
+   "name": "Quinesha Chillous",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Public Intoxication",
+   "more": 1,
+   "ts": 1796798045,
+   "photo": "photos/ALL_CHILLOUS_QUINESHA_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_REYESHERNANDEZ_ILIANA_2026-12-09",
+   "name": "Iliana Reyes-Hernandez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Paraphernalia",
+   "more": 1,
+   "ts": 1796798044,
+   "photo": "photos/ALL_REYESHERNANDEZ_ILIANA_2026-12-09.jpg"
+  },
   {
    "key": "ALL_MAY_JIMMY_2026-12-08",
    "name": "Jimmy May",
@@ -2136,17 +2180,6 @@
    "more": 1,
    "ts": 1796542444,
    "photo": "photos/VAN_LEAGUE_STEPHANIE_2026-12-06.jpg"
-  },
-  {
-   "key": "MAD_TITUS_JEFFREY_2026-12-06",
-   "name": "Jeffrey A Titus",
-   "age": "67",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796538863,
-   "photo": null
   },
   {
    "key": "VAN_KUHS_RYAN_2026-12-05",
