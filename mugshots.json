@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-09T18:34:30+00:00",
+ "updated": "2026-12-09T19:34:54+00:00",
  "items": [
+  {
+   "key": "VAN_HENNINGER_LAURA_2026-12-09",
+   "name": "Laura Lee Henninger",
+   "age": "55",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796844862,
+   "photo": "photos/VAN_HENNINGER_LAURA_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_DAVIS_QUENTON_2026-12-09",
+   "name": "Quenton Davis",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796844855,
+   "photo": "photos/ALL_DAVIS_QUENTON_2026-12-09.jpg"
+  },
   {
    "key": "MAD_MAYNARD_HUNTER_2026-12-09",
    "name": "Hunter Charles Maynard",
@@ -343,17 +365,6 @@
    "photo": "photos/VAN_TORRES_VINCENT_2026-12-08.jpg"
   },
   {
-   "key": "ALL_FITTS_PERCY_2026-12-08",
-   "name": "Percy Fitts",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Unlawful Carrying of a Handgun - Prior Conv Within 15 Yrs",
-   "more": 0,
-   "ts": 1796790844,
-   "photo": "photos/ALL_FITTS_PERCY_2026-12-08.jpg"
-  },
-  {
    "key": "MAD_STUTZMAN_TAMMY_2026-12-08",
    "name": "Tammy Marie Stutzman",
    "age": "32",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1796754863,
    "photo": null
-  },
-  {
-   "key": "MAD_SULLIVAN_JEHUD_2026-12-08",
-   "name": "Jehud David Sullivan",
-   "age": "37",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation of Probation - Jail Booking",
-   "more": 0,
-   "ts": 1796751263,
-   "photo": "photos/MAD_SULLIVAN_JEHUD_2026-12-08.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_HENNINGER_LAURA_2026-12-09",
+   "name": "Laura Lee Henninger",
+   "age": "55",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796844862,
+   "photo": "photos/VAN_HENNINGER_LAURA_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_DAVIS_QUENTON_2026-12-09",
+   "name": "Quenton Davis",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796844855,
+   "photo": "photos/ALL_DAVIS_QUENTON_2026-12-09.jpg"
+  },
   {
    "key": "MAD_MAYNARD_HUNTER_2026-12-09",
    "name": "Hunter Charles Maynard",
