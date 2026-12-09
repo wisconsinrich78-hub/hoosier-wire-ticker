@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-09T22:34:27+00:00",
+ "updated": "2026-12-09T23:34:39+00:00",
  "items": [
+  {
+   "key": "MAD_ANDERSON_EMANUEL_2026-12-09",
+   "name": "Emanuel Lee Anderson",
+   "age": "44",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796859262,
+   "photo": "photos/MAD_ANDERSON_EMANUEL_2026-12-09.jpg"
+  },
+  {
+   "key": "POR_TESSENEER_NICOLE_2026-12-08",
+   "name": "Nicole Elizabeth Tesseneer",
+   "age": "42",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Controlled Substance- Possess Paraphernalia",
+   "more": 2,
+   "ts": 1796859255,
+   "photo": "photos/POR_TESSENEER_NICOLE_2026-12-08.jpg"
+  },
+  {
+   "key": "ALL_BILLINGSLEY_BOBBY_2026-12-09",
+   "name": "Bobby Billingsley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 1,
+   "ts": 1796859249,
+   "photo": "photos/ALL_BILLINGSLEY_BOBBY_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_WAIKIKI_BARBARA_2026-12-09",
+   "name": "Barbara Waikiki",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Conversion",
+   "more": 0,
+   "ts": 1796859247,
+   "photo": "photos/ALL_WAIKIKI_BARBARA_2026-12-09.jpg"
+  },
   {
    "key": "MAD_PETERS_ANDREW_2026-12-09",
    "name": "Andrew Lee Peters",
@@ -376,28 +420,6 @@
    "photo": "photos/ALL_NEMEROFF_JEREMY_2026-12-09.jpg"
   },
   {
-   "key": "ALL_COMBS_TIANA_2026-12-09",
-   "name": "Tiana Combs",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Institutional Criminal Mischief - Structure for Religious Worship",
-   "more": 0,
-   "ts": 1796798046,
-   "photo": "photos/ALL_COMBS_TIANA_2026-12-09.jpg"
-  },
-  {
-   "key": "ALL_CHILLOUS_QUINESHA_2026-12-09",
-   "name": "Quinesha Chillous",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Public Intoxication",
-   "more": 1,
-   "ts": 1796798045,
-   "photo": "photos/ALL_CHILLOUS_QUINESHA_2026-12-09.jpg"
-  },
-  {
    "key": "MAD_MURPHY_TANIA_2026-12-08",
    "name": "Tania Murphy",
    "age": "41",
@@ -506,31 +528,53 @@
    "more": 0,
    "ts": 1796769247,
    "photo": "photos/VAN_SUTTON_DENNIS_2026-12-08.jpg"
-  },
+  }
+ ],
+ "all_items": [
   {
-   "key": "MAD_COLE_KERWIN_2026-12-08",
-   "name": "Kerwin Jaowan Cole",
-   "age": "45",
+   "key": "MAD_ANDERSON_EMANUEL_2026-12-09",
+   "name": "Emanuel Lee Anderson",
+   "age": "44",
    "county": "Madison County",
    "region": "central",
    "charge": "",
    "more": 0,
-   "ts": 1796765660,
-   "photo": "photos/MAD_COLE_KERWIN_2026-12-08.jpg"
+   "ts": 1796859262,
+   "photo": "photos/MAD_ANDERSON_EMANUEL_2026-12-09.jpg"
   },
   {
-   "key": "VAN_MCFARLAND_GENEAN_2026-12-08",
-   "name": "Genean Natrice Mcfarland",
-   "age": "53",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
+   "key": "POR_TESSENEER_NICOLE_2026-12-08",
+   "name": "Nicole Elizabeth Tesseneer",
+   "age": "42",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Controlled Substance- Possess Paraphernalia",
+   "more": 2,
+   "ts": 1796859255,
+   "photo": "photos/POR_TESSENEER_NICOLE_2026-12-08.jpg"
+  },
+  {
+   "key": "ALL_BILLINGSLEY_BOBBY_2026-12-09",
+   "name": "Bobby Billingsley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 1,
+   "ts": 1796859249,
+   "photo": "photos/ALL_BILLINGSLEY_BOBBY_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_WAIKIKI_BARBARA_2026-12-09",
+   "name": "Barbara Waikiki",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Conversion",
    "more": 0,
-   "ts": 1796765647,
-   "photo": "photos/VAN_MCFARLAND_GENEAN_2026-12-08.jpg"
-  }
- ],
- "all_items": [
+   "ts": 1796859247,
+   "photo": "photos/ALL_WAIKIKI_BARBARA_2026-12-09.jpg"
+  },
   {
    "key": "MAD_PETERS_ANDREW_2026-12-09",
    "name": "Andrew Lee Peters",
