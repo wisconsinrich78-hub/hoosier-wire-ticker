@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-09T08:34:29+00:00",
+ "updated": "2026-12-09T09:34:21+00:00",
  "items": [
+  {
+   "key": "VAN_LAY_TYLER_2026-12-09",
+   "name": "Tyler Dean Lay",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Operating A Vehicle With An Ace Of .15 Or More",
+   "more": 1,
+   "ts": 1796808846,
+   "photo": "photos/VAN_LAY_TYLER_2026-12-09.jpg"
+  },
   {
    "key": "ALL_HUGHES_MIKAYLA_2026-12-09",
    "name": "Mikayla Hughes",
@@ -508,17 +519,6 @@
    "photo": "photos/VAN_MURRAY_CAMBELL_2026-12-08.jpg"
   },
   {
-   "key": "VAN_SCOTT_MARIAH_2026-12-08",
-   "name": "Mariah Brooke Scott",
-   "age": "23",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
-   "more": 0,
-   "ts": 1796747645,
-   "photo": null
-  },
-  {
    "key": "MAD_MOORE_FRANCES_2026-12-08",
    "name": "Frances Lanelle Moore",
    "age": "49",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_LAY_TYLER_2026-12-09",
+   "name": "Tyler Dean Lay",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Operating A Vehicle With An Ace Of .15 Or More",
+   "more": 1,
+   "ts": 1796808846,
+   "photo": "photos/VAN_LAY_TYLER_2026-12-09.jpg"
+  },
   {
    "key": "ALL_HUGHES_MIKAYLA_2026-12-09",
    "name": "Mikayla Hughes",
@@ -2169,17 +2180,6 @@
    "more": 1,
    "ts": 1796574850,
    "photo": "photos/ALL_MORATAYAHERNANDEZ_LUIS_2026-12-06.jpg"
-  },
-  {
-   "key": "ALL_HOUSTON_MICHAEL_2026-12-06",
-   "name": "Michael Houston",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 1,
-   "ts": 1796549650,
-   "photo": "photos/ALL_HOUSTON_MICHAEL_2026-12-06.jpg"
   },
   {
    "key": "VAN_LARA_JASON_2026-12-06",
