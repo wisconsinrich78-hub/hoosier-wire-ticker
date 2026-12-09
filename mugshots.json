@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-09T07:34:33+00:00",
+ "updated": "2026-12-09T08:34:29+00:00",
  "items": [
+  {
+   "key": "ALL_HUGHES_MIKAYLA_2026-12-09",
+   "name": "Mikayla Hughes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > or = to .15%",
+   "more": 0,
+   "ts": 1796805250,
+   "photo": "photos/ALL_HUGHES_MIKAYLA_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_GOFORTH_DAWN_2026-12-09",
+   "name": "Dawn Goforth",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Methamphetamine",
+   "more": 2,
+   "ts": 1796805249,
+   "photo": "photos/ALL_GOFORTH_DAWN_2026-12-09.jpg"
+  },
   {
    "key": "VAN_VICENTEMONTEJO_LEOBARDO_2026-12-09",
    "name": "Leobardo Vicente Montejo",
@@ -497,17 +519,6 @@
    "photo": null
   },
   {
-   "key": "ALL_MILLER_ROY_2026-12-08",
-   "name": "Roy Miller",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Disorderly Conduct",
-   "more": 2,
-   "ts": 1796722444,
-   "photo": "photos/ALL_MILLER_ROY_2026-12-08.jpg"
-  },
-  {
    "key": "MAD_MOORE_FRANCES_2026-12-08",
    "name": "Frances Lanelle Moore",
    "age": "49",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1796718863,
    "photo": "photos/MAD_MOORE_FRANCES_2026-12-08.jpg"
-  },
-  {
-   "key": "ALL_FREDERICK_RYAN_2026-12-08",
-   "name": "Ryan Frederick",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 1,
-   "ts": 1796718847,
-   "photo": "photos/ALL_FREDERICK_RYAN_2026-12-08.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_HUGHES_MIKAYLA_2026-12-09",
+   "name": "Mikayla Hughes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > or = to .15%",
+   "more": 0,
+   "ts": 1796805250,
+   "photo": "photos/ALL_HUGHES_MIKAYLA_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_GOFORTH_DAWN_2026-12-09",
+   "name": "Dawn Goforth",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Methamphetamine",
+   "more": 2,
+   "ts": 1796805249,
+   "photo": "photos/ALL_GOFORTH_DAWN_2026-12-09.jpg"
+  },
   {
    "key": "VAN_VICENTEMONTEJO_LEOBARDO_2026-12-09",
    "name": "Leobardo Vicente Montejo",
@@ -2171,17 +2193,6 @@
    "photo": "photos/VAN_LARA_JASON_2026-12-06.jpg"
   },
   {
-   "key": "POR_EVANS_JAVON_2026-12-05",
-   "name": "Javon Oshae Evans",
-   "age": "30",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1796546054,
-   "photo": "photos/POR_EVANS_JAVON_2026-12-05.jpg"
-  },
-  {
    "key": "VAN_BAKER_JONTE_2026-12-06",
    "name": "Jonte Tredon Baker",
    "age": "21",
@@ -2202,28 +2213,6 @@
    "more": 0,
    "ts": 1796546050,
    "photo": "photos/VAN_RENDER_AMIYAH_2026-12-06.jpg"
-  },
-  {
-   "key": "ALL_JUAREZ_JOSE_2026-12-06",
-   "name": "Jose Juarez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 0,
-   "ts": 1796546049,
-   "photo": null
-  },
-  {
-   "key": "ALL_DELCIDCRUZ_LUIS_2026-12-06",
-   "name": "Luis Delcidcruz",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 2,
-   "ts": 1796546047,
-   "photo": "photos/ALL_DELCIDCRUZ_LUIS_2026-12-06.jpg"
   },
   {
    "key": "VAN_LEAGUE_STEPHANIE_2026-12-06",
