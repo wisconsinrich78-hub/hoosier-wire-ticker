@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-10T17:34:27+00:00",
+ "updated": "2026-12-10T18:34:25+00:00",
  "items": [
+  {
+   "key": "VAN_TRAFFORD_BLAKE_2026-12-10",
+   "name": "Blake Lee Trafford",
+   "age": "18",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Communication- Interfere in the Reporting of a Crime",
+   "more": 1,
+   "ts": 1796927648,
+   "photo": "photos/VAN_TRAFFORD_BLAKE_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_WELLS_KORY_2026-12-10",
+   "name": "Kory Wells",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1796927646,
+   "photo": "photos/ALL_WELLS_KORY_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_ARNETT_KALAYSHA_2026-12-10",
+   "name": "Kalaysha Arnett",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug",
+   "more": 1,
+   "ts": 1796927645,
+   "photo": "photos/ALL_ARNETT_KALAYSHA_2026-12-10.jpg"
+  },
   {
    "key": "VAN_HARVEY_DAVID_2026-12-10",
    "name": "David Wayne Harvey",
@@ -288,28 +321,6 @@
    "photo": "photos/VAN_SMITH_SHAUN_2026-12-09.jpg"
   },
   {
-   "key": "ALL_CLARK_HUNTER_2026-12-10",
-   "name": "Hunter Clark",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 0,
-   "ts": 1796884447,
-   "photo": "photos/ALL_CLARK_HUNTER_2026-12-10.jpg"
-  },
-  {
-   "key": "ALL_WILSON_BRIAN_2026-12-10",
-   "name": "Brian Wilson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 1,
-   "ts": 1796884446,
-   "photo": "photos/ALL_WILSON_BRIAN_2026-12-10.jpg"
-  },
-  {
    "key": "VAN_SHERIDAN_CHRISTOPHER_2026-12-09",
    "name": "Christopher Adam Sheridan",
    "age": "43",
@@ -486,17 +497,6 @@
    "photo": "photos/MAD_EDWARDS_BRANDAIS_2026-12-09.jpg"
   },
   {
-   "key": "VAN_WILL_JAMES_2026-12-09",
-   "name": "James Richard Will",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Family Offense- Invasion of Privacy",
-   "more": 0,
-   "ts": 1796848450,
-   "photo": "photos/VAN_WILL_JAMES_2026-12-09.jpg"
-  },
-  {
    "key": "MAD_MAYNARD_HUNTER_2026-12-09",
    "name": "Hunter Charles Maynard",
    "age": "28",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_TRAFFORD_BLAKE_2026-12-10",
+   "name": "Blake Lee Trafford",
+   "age": "18",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Communication- Interfere in the Reporting of a Crime",
+   "more": 1,
+   "ts": 1796927648,
+   "photo": "photos/VAN_TRAFFORD_BLAKE_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_WELLS_KORY_2026-12-10",
+   "name": "Kory Wells",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1796927646,
+   "photo": "photos/ALL_WELLS_KORY_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_ARNETT_KALAYSHA_2026-12-10",
+   "name": "Kalaysha Arnett",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug",
+   "more": 1,
+   "ts": 1796927645,
+   "photo": "photos/ALL_ARNETT_KALAYSHA_2026-12-10.jpg"
+  },
   {
    "key": "VAN_HARVEY_DAVID_2026-12-10",
    "name": "David Wayne Harvey",
