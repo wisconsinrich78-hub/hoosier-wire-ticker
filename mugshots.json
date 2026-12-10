@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-10T22:34:31+00:00",
+ "updated": "2026-12-10T23:34:25+00:00",
  "items": [
+  {
+   "key": "VAN_CASSIDY_RICHARD_2026-12-10",
+   "name": "Richard Allen Cassidy",
+   "age": "54",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 1,
+   "ts": 1796945652,
+   "photo": "photos/VAN_CASSIDY_RICHARD_2026-12-10.jpg"
+  },
+  {
+   "key": "VAN_PENNINGTON_CRAIG_2026-12-10",
+   "name": "Craig Allen Pennington",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Ctp - Hold for Community Transition Program",
+   "more": 0,
+   "ts": 1796945651,
+   "photo": "photos/VAN_PENNINGTON_CRAIG_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_MACKE_KIP_2026-12-10",
+   "name": "Kip Macke",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Parole Revocation",
+   "more": 0,
+   "ts": 1796945649,
+   "photo": "photos/ALL_MACKE_KIP_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_MCNEAL_JONERIK_2026-12-10",
+   "name": "Jonerik Mcneal",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1796945648,
+   "photo": "photos/ALL_MCNEAL_JONERIK_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_HELMKE_BRYCE_2026-12-10",
+   "name": "Bryce Helmke",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Parole Revocation",
+   "more": 0,
+   "ts": 1796945646,
+   "photo": "photos/ALL_HELMKE_BRYCE_2026-12-10.jpg"
+  },
   {
    "key": "VAN_HAWES_TIMOTHY_2026-12-10",
    "name": "Timothy Wayne Hawes",
@@ -277,39 +332,6 @@
    "photo": "photos/ALL_BOGAR_CARRIANN_2026-12-10.jpg"
   },
   {
-   "key": "ALL_ARRINGTON_DEONTE_2026-12-10",
-   "name": "Deonte Arrington",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
-   "more": 1,
-   "ts": 1796920457,
-   "photo": "photos/ALL_ARRINGTON_DEONTE_2026-12-10.jpg"
-  },
-  {
-   "key": "ALL_ARNOLD_JACOB_2026-12-10",
-   "name": "Jacob Arnold",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Abandonment or Neglect of Vertebrate Animal",
-   "more": 0,
-   "ts": 1796920454,
-   "photo": "photos/ALL_ARNOLD_JACOB_2026-12-10.jpg"
-  },
-  {
-   "key": "ALL_BOGGS_TAYLOR_2026-12-10",
-   "name": "Taylor Boggs",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated > or = to .15%",
-   "more": 2,
-   "ts": 1796920453,
-   "photo": "photos/ALL_BOGGS_TAYLOR_2026-12-10.jpg"
-  },
-  {
    "key": "VAN_YOUNG_RONALD_2026-12-10",
    "name": "Ronald Eugene Young",
    "age": "37",
@@ -398,17 +420,6 @@
    "photo": "photos/VAN_SHERIDAN_CHRISTOPHER_2026-12-09.jpg"
   },
   {
-   "key": "VAN_SPRINGS_RICHARD_2026-12-09",
-   "name": "Richard Newton Springs",
-   "age": "66",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Health- Possess Hypodermic Syringe or Needle",
-   "more": 3,
-   "ts": 1796877251,
-   "photo": "photos/VAN_SPRINGS_RICHARD_2026-12-09.jpg"
-  },
-  {
    "key": "MAD_REEL_JEFFREY_2026-12-09",
    "name": "Jeffrey V Reel",
    "age": "63",
@@ -440,17 +451,6 @@
    "more": 1,
    "ts": 1796873653,
    "photo": "photos/MAD_AUSTIN_DOREENA_2026-12-09.jpg"
-  },
-  {
-   "key": "VAN_LAWRENCE_RONALD_2026-12-09",
-   "name": "Ronald Pierre Lawrence",
-   "age": "58",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1796873648,
-   "photo": "photos/VAN_LAWRENCE_RONALD_2026-12-09.jpg"
   },
   {
    "key": "POR_HERNANDEZ_LEE_2026-12-08",
@@ -531,6 +531,61 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_CASSIDY_RICHARD_2026-12-10",
+   "name": "Richard Allen Cassidy",
+   "age": "54",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 1,
+   "ts": 1796945652,
+   "photo": "photos/VAN_CASSIDY_RICHARD_2026-12-10.jpg"
+  },
+  {
+   "key": "VAN_PENNINGTON_CRAIG_2026-12-10",
+   "name": "Craig Allen Pennington",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Ctp - Hold for Community Transition Program",
+   "more": 0,
+   "ts": 1796945651,
+   "photo": "photos/VAN_PENNINGTON_CRAIG_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_MACKE_KIP_2026-12-10",
+   "name": "Kip Macke",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Parole Revocation",
+   "more": 0,
+   "ts": 1796945649,
+   "photo": "photos/ALL_MACKE_KIP_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_MCNEAL_JONERIK_2026-12-10",
+   "name": "Jonerik Mcneal",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1796945648,
+   "photo": "photos/ALL_MCNEAL_JONERIK_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_HELMKE_BRYCE_2026-12-10",
+   "name": "Bryce Helmke",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Parole Revocation",
+   "more": 0,
+   "ts": 1796945646,
+   "photo": "photos/ALL_HELMKE_BRYCE_2026-12-10.jpg"
+  },
   {
    "key": "VAN_HAWES_TIMOTHY_2026-12-10",
    "name": "Timothy Wayne Hawes",
