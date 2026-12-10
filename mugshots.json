@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-10T21:34:22+00:00",
+ "updated": "2026-12-10T22:34:31+00:00",
  "items": [
+  {
+   "key": "VAN_HAWES_TIMOTHY_2026-12-10",
+   "name": "Timothy Wayne Hawes",
+   "age": "52",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796942052,
+   "photo": "photos/VAN_HAWES_TIMOTHY_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_STEPHENS_ANDRE_2026-12-10",
+   "name": "Andre Stephens",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Contempt of Court-Civil",
+   "more": 1,
+   "ts": 1796942048,
+   "photo": "photos/ALL_STEPHENS_ANDRE_2026-12-10.jpg"
+  },
   {
    "key": "VAN_CALHOUN_TABITHA_2026-12-10",
    "name": "Tabitha Jane Calhoun",
@@ -288,17 +310,6 @@
    "photo": "photos/ALL_BOGGS_TAYLOR_2026-12-10.jpg"
   },
   {
-   "key": "ALL_CRAGO_ABBIGAIL_2026-12-10",
-   "name": "Abbigail Crago",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Abandonment or Neglect of Vertebrate Animal",
-   "more": 0,
-   "ts": 1796920451,
-   "photo": "photos/ALL_CRAGO_ABBIGAIL_2026-12-10.jpg"
-  },
-  {
    "key": "VAN_YOUNG_RONALD_2026-12-10",
    "name": "Ronald Eugene Young",
    "age": "37",
@@ -442,17 +453,6 @@
    "photo": "photos/VAN_LAWRENCE_RONALD_2026-12-09.jpg"
   },
   {
-   "key": "VAN_GREENLEE_JEREMY_2026-12-09",
-   "name": "Jeremy Ray Greenlee",
-   "age": "36",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1796873647,
-   "photo": "photos/VAN_GREENLEE_JEREMY_2026-12-09.jpg"
-  },
-  {
    "key": "POR_HERNANDEZ_LEE_2026-12-08",
    "name": "Lee Ann Hernandez",
    "age": "47",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_HAWES_TIMOTHY_2026-12-10",
+   "name": "Timothy Wayne Hawes",
+   "age": "52",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796942052,
+   "photo": "photos/VAN_HAWES_TIMOTHY_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_STEPHENS_ANDRE_2026-12-10",
+   "name": "Andre Stephens",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Contempt of Court-Civil",
+   "more": 1,
+   "ts": 1796942048,
+   "photo": "photos/ALL_STEPHENS_ANDRE_2026-12-10.jpg"
+  },
   {
    "key": "VAN_CALHOUN_TABITHA_2026-12-10",
    "name": "Tabitha Jane Calhoun",
@@ -2356,39 +2378,6 @@
    "more": 1,
    "ts": 1796682878,
    "photo": "photos/POR_LAVALLE_AMANDA_2026-12-06.jpg"
-  },
-  {
-   "key": "VAN_RATCLIFF_TAWONE_2026-12-07",
-   "name": "Tawone Ratcliff",
-   "age": "49",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 0,
-   "ts": 1796682868,
-   "photo": null
-  },
-  {
-   "key": "ALL_HAKEY_MARY_2026-12-07",
-   "name": "Mary Hakey",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Home Detention Placement Violation",
-   "more": 0,
-   "ts": 1796682863,
-   "photo": "photos/ALL_HAKEY_MARY_2026-12-07.jpg"
-  },
-  {
-   "key": "ALL_SMITH_DEVORE_2026-12-07",
-   "name": "Devore Smith",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1796682859,
-   "photo": "photos/ALL_SMITH_DEVORE_2026-12-07.jpg"
   },
   {
    "key": "POR_STEINER_BENJAMIN_2026-12-06",
