@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-10T01:34:33+00:00",
+ "updated": "2026-12-10T02:34:21+00:00",
  "items": [
+  {
+   "key": "VAN_WILLIAMS_YUSEF_2026-12-09",
+   "name": "Yusef Abdul Williams",
+   "age": "55",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1796870046,
+   "photo": "photos/VAN_WILLIAMS_YUSEF_2026-12-09.jpg"
+  },
   {
    "key": "VAN_TINSLEY_COREY_2026-12-09",
    "name": "Corey Allen Tinsley",
@@ -517,20 +528,20 @@
    "more": 1,
    "ts": 1796776452,
    "photo": "photos/VAN_EDWARDS_LINDSEY_2026-12-08.jpg"
-  },
-  {
-   "key": "MAD_LAWSON_AMY_2026-12-08",
-   "name": "Amy Joan Lawson",
-   "age": "65",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796772863,
-   "photo": "photos/MAD_LAWSON_AMY_2026-12-08.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_WILLIAMS_YUSEF_2026-12-09",
+   "name": "Yusef Abdul Williams",
+   "age": "55",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1796870046,
+   "photo": "photos/VAN_WILLIAMS_YUSEF_2026-12-09.jpg"
+  },
   {
    "key": "VAN_TINSLEY_COREY_2026-12-09",
    "name": "Corey Allen Tinsley",
