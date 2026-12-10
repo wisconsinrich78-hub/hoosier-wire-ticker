@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-10T06:34:28+00:00",
+ "updated": "2026-12-10T07:34:18+00:00",
  "items": [
+  {
+   "key": "VAN_FERGUSON_ANDREW_2026-12-09",
+   "name": "Andrew Paul Ferguson",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 1,
+   "ts": 1796888049,
+   "photo": "photos/VAN_FERGUSON_ANDREW_2026-12-09.jpg"
+  },
+  {
+   "key": "VAN_EGAN_CHRISTIAN_2026-12-10",
+   "name": "Christian Tyler Egan",
+   "age": "55",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796888048,
+   "photo": "photos/VAN_EGAN_CHRISTIAN_2026-12-10.jpg"
+  },
   {
    "key": "MAD_MEEKER_SARA_2026-12-10",
    "name": "Sara Jane Meeker",
@@ -506,31 +528,31 @@
    "more": 0,
    "ts": 1796834062,
    "photo": "photos/MAD_MERRIMAN_ZACHARIAH_2026-12-09.jpg"
-  },
-  {
-   "key": "MAD_MCCORMICK_KENNETH_2026-12-09",
-   "name": "Kenneth Nathaniel Mccormick",
-   "age": "34",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for Parole Violation - Jail Booking",
-   "more": 3,
-   "ts": 1796834061,
-   "photo": "photos/MAD_MCCORMICK_KENNETH_2026-12-09.jpg"
-  },
-  {
-   "key": "POR_MALONE_MATTHEW_2026-12-08",
-   "name": "Matthew John Malone",
-   "age": "35",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Invasion of Privacy",
-   "more": 0,
-   "ts": 1796834057,
-   "photo": "photos/POR_MALONE_MATTHEW_2026-12-08.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_FERGUSON_ANDREW_2026-12-09",
+   "name": "Andrew Paul Ferguson",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 1,
+   "ts": 1796888049,
+   "photo": "photos/VAN_FERGUSON_ANDREW_2026-12-09.jpg"
+  },
+  {
+   "key": "VAN_EGAN_CHRISTIAN_2026-12-10",
+   "name": "Christian Tyler Egan",
+   "age": "55",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796888048,
+   "photo": "photos/VAN_EGAN_CHRISTIAN_2026-12-10.jpg"
+  },
   {
    "key": "MAD_MEEKER_SARA_2026-12-10",
    "name": "Sara Jane Meeker",
@@ -2378,50 +2400,6 @@
    "more": 1,
    "ts": 1796628861,
    "photo": "photos/ALL_PAYTON_ISAIAH_2026-12-07.jpg"
-  },
-  {
-   "key": "MAD_STANLEY_TYLOR_2026-12-07",
-   "name": "Tylor J Stanley",
-   "age": "30",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Serious violent felon in possession of firearm",
-   "more": 0,
-   "ts": 1796625334,
-   "photo": "photos/MAD_STANLEY_TYLOR_2026-12-07.jpg"
-  },
-  {
-   "key": "MAD_DUNCAN_NEILL_2026-12-07",
-   "name": "Neill Stuart Duncan",
-   "age": "69",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for 10 day Probation Violation - Jail Booking",
-   "more": 1,
-   "ts": 1796625318,
-   "photo": "photos/MAD_DUNCAN_NEILL_2026-12-07.jpg"
-  },
-  {
-   "key": "ALL_BROWN_SHERMAN_2026-12-07",
-   "name": "Sherman Brown",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Theft - Motor Vehicle Component Part Engine, Frame, Etc",
-   "more": 1,
-   "ts": 1796625274,
-   "photo": "photos/ALL_BROWN_SHERMAN_2026-12-07.jpg"
-  },
-  {
-   "key": "ALL_BROWN_SKYLER_2026-12-07",
-   "name": "Skyler Brown",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Theft - Motor Vehicle Component Part Engine, Frame, Etc",
-   "more": 1,
-   "ts": 1796625269,
-   "photo": "photos/ALL_BROWN_SKYLER_2026-12-07.jpg"
   },
   {
    "key": "VAN_FIELDS_MARIO_2026-12-06",
