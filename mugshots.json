@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-10T18:34:25+00:00",
+ "updated": "2026-12-10T19:34:39+00:00",
  "items": [
+  {
+   "key": "MAD_EARLYWINE_BRANDON_2026-12-10",
+   "name": "Brandon Scott Earlywine",
+   "age": "33",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796931268,
+   "photo": "photos/MAD_EARLYWINE_BRANDON_2026-12-10.jpg"
+  },
+  {
+   "key": "VAN_MAHONEY_KEVIN_2026-12-10",
+   "name": "Kevin Lawrence Mahoney",
+   "age": "48",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 1,
+   "ts": 1796931256,
+   "photo": "photos/VAN_MAHONEY_KEVIN_2026-12-10.jpg"
+  },
+  {
+   "key": "VAN_RISSE_DENISE_2026-12-10",
+   "name": "Denise Michelle Risse",
+   "age": "57",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796931254,
+   "photo": "photos/VAN_RISSE_DENISE_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_CONTRERAS_RICHARD_2026-12-10",
+   "name": "Richard Contreras",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Methamphetamine",
+   "more": 0,
+   "ts": 1796931250,
+   "photo": "photos/ALL_CONTRERAS_RICHARD_2026-12-10.jpg"
+  },
   {
    "key": "VAN_TRAFFORD_BLAKE_2026-12-10",
    "name": "Blake Lee Trafford",
@@ -233,17 +277,6 @@
    "photo": "photos/ALL_KOHN_NICOLAS_2026-12-10.jpg"
   },
   {
-   "key": "ALL_STEPHENS_CHRISTOPHER_2026-12-10",
-   "name": "Christopher Stephens",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1796895247,
-   "photo": "photos/ALL_STEPHENS_CHRISTOPHER_2026-12-10.jpg"
-  },
-  {
    "key": "VAN_YOUNG_RONALD_2026-12-10",
    "name": "Ronald Eugene Young",
    "age": "37",
@@ -409,28 +442,6 @@
    "photo": "photos/VAN_WILLIAMS_YUSEF_2026-12-09.jpg"
   },
   {
-   "key": "VAN_TINSLEY_COREY_2026-12-09",
-   "name": "Corey Allen Tinsley",
-   "age": "42",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Writ of Attachment",
-   "more": 0,
-   "ts": 1796866452,
-   "photo": "photos/VAN_TINSLEY_COREY_2026-12-09.jpg"
-  },
-  {
-   "key": "VAN_HARRIS_DARLENE_2026-12-09",
-   "name": "Darlene R Harris",
-   "age": "62",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft- All Other Larceny - Prior Unrelated Conviction for Th",
-   "more": 0,
-   "ts": 1796866452,
-   "photo": "photos/VAN_HARRIS_DARLENE_2026-12-09.jpg"
-  },
-  {
    "key": "POR_HERNANDEZ_LEE_2026-12-08",
    "name": "Lee Ann Hernandez",
    "age": "47",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1796841255,
    "photo": "photos/MAD_DIXSON_BRENDEN_2026-12-09.jpg"
-  },
-  {
-   "key": "MAD_DELAWTER_CURTIS_2026-12-09",
-   "name": "Curtis Lee Delawter",
-   "age": "39",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Failure To Appear - Jail Booking",
-   "more": 0,
-   "ts": 1796837665,
-   "photo": "photos/MAD_DELAWTER_CURTIS_2026-12-09.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_EARLYWINE_BRANDON_2026-12-10",
+   "name": "Brandon Scott Earlywine",
+   "age": "33",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1796931268,
+   "photo": "photos/MAD_EARLYWINE_BRANDON_2026-12-10.jpg"
+  },
+  {
+   "key": "VAN_MAHONEY_KEVIN_2026-12-10",
+   "name": "Kevin Lawrence Mahoney",
+   "age": "48",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 1,
+   "ts": 1796931256,
+   "photo": "photos/VAN_MAHONEY_KEVIN_2026-12-10.jpg"
+  },
+  {
+   "key": "VAN_RISSE_DENISE_2026-12-10",
+   "name": "Denise Michelle Risse",
+   "age": "57",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796931254,
+   "photo": "photos/VAN_RISSE_DENISE_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_CONTRERAS_RICHARD_2026-12-10",
+   "name": "Richard Contreras",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Methamphetamine",
+   "more": 0,
+   "ts": 1796931250,
+   "photo": "photos/ALL_CONTRERAS_RICHARD_2026-12-10.jpg"
+  },
   {
    "key": "VAN_TRAFFORD_BLAKE_2026-12-10",
    "name": "Blake Lee Trafford",
@@ -2380,17 +2424,6 @@
    "photo": null
   },
   {
-   "key": "VAN_GRAY_EVANNE_2026-12-07",
-   "name": "Evanne De Gray",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796672077,
-   "photo": "photos/VAN_GRAY_EVANNE_2026-12-07.jpg"
-  },
-  {
    "key": "ALL_GRIGSBY_RYAN_2026-12-07",
    "name": "Ryan Grigsby",
    "age": "",
@@ -2400,50 +2433,6 @@
    "more": 0,
    "ts": 1796672068,
    "photo": "photos/ALL_GRIGSBY_RYAN_2026-12-07.jpg"
-  },
-  {
-   "key": "ALL_WILLIAMSON_KURT_2026-12-07",
-   "name": "Kurt Williamson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1796672064,
-   "photo": "photos/ALL_WILLIAMSON_KURT_2026-12-07.jpg"
-  },
-  {
-   "key": "MAD_GRIMES_HUNTER_2026-12-07",
-   "name": "Hunter Thomas Grimes",
-   "age": "27",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Court Commitment",
-   "more": 0,
-   "ts": 1796668500,
-   "photo": "photos/MAD_GRIMES_HUNTER_2026-12-07.jpg"
-  },
-  {
-   "key": "MAD_DUNN_MARY_2026-12-07",
-   "name": "Mary Loretta Dunn",
-   "age": "57",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession cocaine or narcotic drug",
-   "more": 1,
-   "ts": 1796668498,
-   "photo": "photos/MAD_DUNN_MARY_2026-12-07.jpg"
-  },
-  {
-   "key": "VAN_BROWN_JOSEPH_2026-12-07",
-   "name": "Joseph Nicholas Brown",
-   "age": "42",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1796668475,
-   "photo": "photos/VAN_BROWN_JOSEPH_2026-12-07.jpg"
   },
   {
    "key": "ALL_SKOWRONSKI_THOMAS_2026-12-07",
