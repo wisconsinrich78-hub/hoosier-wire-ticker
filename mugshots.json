@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-10T20:34:32+00:00",
+ "updated": "2026-12-10T21:34:22+00:00",
  "items": [
+  {
+   "key": "VAN_CALHOUN_TABITHA_2026-12-10",
+   "name": "Tabitha Jane Calhoun",
+   "age": "40",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796938448,
+   "photo": null
+  },
+  {
+   "key": "ALL_HUDSON_MICHAEL_2026-12-10",
+   "name": "Michael Hudson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation with a Deadly Weapon",
+   "more": 3,
+   "ts": 1796938446,
+   "photo": null
+  },
+  {
+   "key": "ALL_ALLEN_MELISSA_2026-12-10",
+   "name": "Melissa Allen",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Parole Revocation",
+   "more": 0,
+   "ts": 1796938445,
+   "photo": "photos/ALL_ALLEN_MELISSA_2026-12-10.jpg"
+  },
   {
    "key": "MAD_BONGE_GARY_2026-12-10",
    "name": "Gary Patrick Bonge",
@@ -266,28 +299,6 @@
    "photo": "photos/ALL_CRAGO_ABBIGAIL_2026-12-10.jpg"
   },
   {
-   "key": "ALL_WAN_DIN_2026-12-10",
-   "name": "Din Wan",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1796920449,
-   "photo": "photos/ALL_WAN_DIN_2026-12-10.jpg"
-  },
-  {
-   "key": "ALL_FOXWORTH_HUSSAIN_2026-12-10",
-   "name": "Hussain Foxworth",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Public Indecency",
-   "more": 1,
-   "ts": 1796920447,
-   "photo": "photos/ALL_FOXWORTH_HUSSAIN_2026-12-10.jpg"
-  },
-  {
    "key": "VAN_YOUNG_RONALD_2026-12-10",
    "name": "Ronald Eugene Young",
    "age": "37",
@@ -442,17 +453,6 @@
    "photo": "photos/VAN_GREENLEE_JEREMY_2026-12-09.jpg"
   },
   {
-   "key": "VAN_WILLIAMS_YUSEF_2026-12-09",
-   "name": "Yusef Abdul Williams",
-   "age": "55",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Parole Violation",
-   "more": 0,
-   "ts": 1796870046,
-   "photo": "photos/VAN_WILLIAMS_YUSEF_2026-12-09.jpg"
-  },
-  {
    "key": "POR_HERNANDEZ_LEE_2026-12-08",
    "name": "Lee Ann Hernandez",
    "age": "47",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_CALHOUN_TABITHA_2026-12-10",
+   "name": "Tabitha Jane Calhoun",
+   "age": "40",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1796938448,
+   "photo": null
+  },
+  {
+   "key": "ALL_HUDSON_MICHAEL_2026-12-10",
+   "name": "Michael Hudson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation with a Deadly Weapon",
+   "more": 3,
+   "ts": 1796938446,
+   "photo": null
+  },
+  {
+   "key": "ALL_ALLEN_MELISSA_2026-12-10",
+   "name": "Melissa Allen",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Parole Revocation",
+   "more": 0,
+   "ts": 1796938445,
+   "photo": "photos/ALL_ALLEN_MELISSA_2026-12-10.jpg"
+  },
   {
    "key": "MAD_BONGE_GARY_2026-12-10",
    "name": "Gary Patrick Bonge",
@@ -2367,28 +2400,6 @@
    "more": 1,
    "ts": 1796679271,
    "photo": "photos/POR_STEINER_BENJAMIN_2026-12-06.jpg"
-  },
-  {
-   "key": "VAN_RODRIGUEZ_LEILA_2026-12-07",
-   "name": "Leila Rose Rodriguez",
-   "age": "40",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796679262,
-   "photo": "photos/VAN_RODRIGUEZ_LEILA_2026-12-07.jpg"
-  },
-  {
-   "key": "ALL_HANCOCK_DALLAS_2026-12-07",
-   "name": "Dallas Hancock",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796679255,
-   "photo": "photos/ALL_HANCOCK_DALLAS_2026-12-07.jpg"
   },
   {
    "key": "VAN_STOKES_GREGORY_2026-12-07",
