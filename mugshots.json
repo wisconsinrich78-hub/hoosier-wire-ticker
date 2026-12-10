@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-10T03:34:33+00:00",
+ "updated": "2026-12-10T04:34:33+00:00",
  "items": [
+  {
+   "key": "VAN_SPRINGS_RICHARD_2026-12-09",
+   "name": "Richard Newton Springs",
+   "age": "66",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Health- Possess Hypodermic Syringe or Needle",
+   "more": 3,
+   "ts": 1796877251,
+   "photo": "photos/VAN_SPRINGS_RICHARD_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_PIERCE_EDDIE_2026-12-09",
+   "name": "Eddie Pierce",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation with a Deadly Weapon",
+   "more": 1,
+   "ts": 1796877249,
+   "photo": "photos/ALL_PIERCE_EDDIE_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_HERNANDEZVEGA_GABRIEL_2026-12-09",
+   "name": "Gabriel Hernandezvega",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > or = to .15%",
+   "more": 3,
+   "ts": 1796877247,
+   "photo": null
+  },
   {
    "key": "MAD_REEL_JEFFREY_2026-12-09",
    "name": "Jeffrey V Reel",
@@ -495,42 +528,42 @@
    "more": 0,
    "ts": 1796801655,
    "photo": "photos/VAN_WILSON_JAVIER_2026-12-08.jpg"
-  },
-  {
-   "key": "ALL_ZELMER_ANTHONY_2026-12-09",
-   "name": "Anthony Zelmer",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Cocaine or Narcotic Drug",
-   "more": 2,
-   "ts": 1796801650,
-   "photo": "photos/ALL_ZELMER_ANTHONY_2026-12-09.jpg"
-  },
-  {
-   "key": "ALL_BIP_SWA_2026-12-09",
-   "name": "Swa Bip",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Unauthorized Entry/Vehicle",
-   "more": 1,
-   "ts": 1796801649,
-   "photo": "photos/ALL_BIP_SWA_2026-12-09.jpg"
-  },
-  {
-   "key": "MAD_MURPHY_TANIA_2026-12-08",
-   "name": "Tania Murphy",
-   "age": "41",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796790860,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_SPRINGS_RICHARD_2026-12-09",
+   "name": "Richard Newton Springs",
+   "age": "66",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Health- Possess Hypodermic Syringe or Needle",
+   "more": 3,
+   "ts": 1796877251,
+   "photo": "photos/VAN_SPRINGS_RICHARD_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_PIERCE_EDDIE_2026-12-09",
+   "name": "Eddie Pierce",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation with a Deadly Weapon",
+   "more": 1,
+   "ts": 1796877249,
+   "photo": "photos/ALL_PIERCE_EDDIE_2026-12-09.jpg"
+  },
+  {
+   "key": "ALL_HERNANDEZVEGA_GABRIEL_2026-12-09",
+   "name": "Gabriel Hernandezvega",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > or = to .15%",
+   "more": 3,
+   "ts": 1796877247,
+   "photo": null
+  },
   {
    "key": "MAD_REEL_JEFFREY_2026-12-09",
    "name": "Jeffrey V Reel",
