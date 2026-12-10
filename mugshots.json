@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-09T23:34:39+00:00",
+ "updated": "2026-12-10T00:34:40+00:00",
  "items": [
+  {
+   "key": "POR_HERNANDEZ_LEE_2026-12-08",
+   "name": "Lee Ann Hernandez",
+   "age": "47",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1796862856,
+   "photo": "photos/POR_HERNANDEZ_LEE_2026-12-08.jpg"
+  },
+  {
+   "key": "ALL_KERSEY_JULIUS_2026-12-09",
+   "name": "Julius Kersey",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug",
+   "more": 0,
+   "ts": 1796862848,
+   "photo": "photos/ALL_KERSEY_JULIUS_2026-12-09.jpg"
+  },
   {
    "key": "MAD_ANDERSON_EMANUEL_2026-12-09",
    "name": "Emanuel Lee Anderson",
@@ -409,17 +431,6 @@
    "photo": "photos/ALL_MORNINGSTAR_SAGE_2026-12-09.jpg"
   },
   {
-   "key": "ALL_NEMEROFF_JEREMY_2026-12-09",
-   "name": "Jeremy Nemeroff",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Residential Entry",
-   "more": 3,
-   "ts": 1796798047,
-   "photo": "photos/ALL_NEMEROFF_JEREMY_2026-12-09.jpg"
-  },
-  {
    "key": "MAD_MURPHY_TANIA_2026-12-08",
    "name": "Tania Murphy",
    "age": "41",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1796769260,
    "photo": "photos/MAD_STURGILL_GLENDON_2026-12-08.jpg"
-  },
-  {
-   "key": "VAN_SUTTON_DENNIS_2026-12-08",
-   "name": "Dennis Lee Sutton",
-   "age": "65",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796769247,
-   "photo": "photos/VAN_SUTTON_DENNIS_2026-12-08.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_HERNANDEZ_LEE_2026-12-08",
+   "name": "Lee Ann Hernandez",
+   "age": "47",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1796862856,
+   "photo": "photos/POR_HERNANDEZ_LEE_2026-12-08.jpg"
+  },
+  {
+   "key": "ALL_KERSEY_JULIUS_2026-12-09",
+   "name": "Julius Kersey",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug",
+   "more": 0,
+   "ts": 1796862848,
+   "photo": "photos/ALL_KERSEY_JULIUS_2026-12-09.jpg"
+  },
   {
    "key": "MAD_ANDERSON_EMANUEL_2026-12-09",
    "name": "Emanuel Lee Anderson",
@@ -2193,39 +2215,6 @@
    "photo": "photos/VAN_FIELDS_MARIO_2026-12-06.jpg"
   },
   {
-   "key": "ALL_MILLER_NATHANIEL_2026-12-06",
-   "name": "Nathaniel Miller",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery - Moderate Bodily Injury",
-   "more": 1,
-   "ts": 1796621650,
-   "photo": "photos/ALL_MILLER_NATHANIEL_2026-12-06.jpg"
-  },
-  {
-   "key": "ALL_CARTER_DAVARION_2026-12-06",
-   "name": "Davarion Carter",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Aggravated Battery",
-   "more": 0,
-   "ts": 1796621648,
-   "photo": "photos/ALL_CARTER_DAVARION_2026-12-06.jpg"
-  },
-  {
-   "key": "VAN_ESCRIBANOCATEMAXCA_SILVESTRE_2026-12-06",
-   "name": "Silvestre Nmn Escribano Catemaxca",
-   "age": "36",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Operating Without Ever Obtaining License",
-   "more": 0,
-   "ts": 1796618059,
-   "photo": "photos/VAN_ESCRIBANOCATEMAXCA_SILVESTRE_2026-12-06.jpg"
-  },
-  {
    "key": "POR_ECKSTROM_CATHERINE_2026-12-06",
    "name": "Catherine Ella Eckstrom",
    "age": "37",
@@ -2237,37 +2226,15 @@
    "photo": "photos/POR_ECKSTROM_CATHERINE_2026-12-06.jpg"
   },
   {
-   "key": "VAN_DOWNS_CHARLIE_2026-12-06",
-   "name": "Charlie Wayne Downs",
-   "age": "51",
+   "key": "VAN_ESCRIBANOCATEMAXCA_SILVESTRE_2026-12-06",
+   "name": "Silvestre Nmn Escribano Catemaxca",
+   "age": "36",
    "county": "Vanderburgh County",
    "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1796618058,
-   "photo": "photos/VAN_DOWNS_CHARLIE_2026-12-06.jpg"
-  },
-  {
-   "key": "ALL_PERRY_TRINITY_2026-12-06",
-   "name": "Trinity Perry",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
+   "charge": "Motor Vehicle- Operating Without Ever Obtaining License",
    "more": 0,
-   "ts": 1796618051,
-   "photo": "photos/ALL_PERRY_TRINITY_2026-12-06.jpg"
-  },
-  {
-   "key": "ALL_BAKER_CLARENCE_2026-12-06",
-   "name": "Clarence Baker",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1796618049,
-   "photo": "photos/ALL_BAKER_CLARENCE_2026-12-06.jpg"
+   "ts": 1796618059,
+   "photo": "photos/VAN_ESCRIBANOCATEMAXCA_SILVESTRE_2026-12-06.jpg"
   },
   {
    "key": "VAN_FLICK_DOLORES_2026-12-06",
@@ -2292,28 +2259,6 @@
    "photo": "photos/POR_EVANS_GARRY_2026-12-06.jpg"
   },
   {
-   "key": "ALL_HARRIS_BILLY_2026-12-06",
-   "name": "Billy Harris",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1796610851,
-   "photo": "photos/ALL_HARRIS_BILLY_2026-12-06.jpg"
-  },
-  {
-   "key": "ALL_PATTERSON_BRANDON_2026-12-06",
-   "name": "Brandon Patterson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796610849,
-   "photo": "photos/ALL_PATTERSON_BRANDON_2026-12-06.jpg"
-  },
-  {
    "key": "VAN_FULKERSON_JENNIFER_2026-12-06",
    "name": "Jennifer Leann Fulkerson",
    "age": "39",
@@ -2323,28 +2268,6 @@
    "more": 2,
    "ts": 1796607250,
    "photo": "photos/VAN_FULKERSON_JENNIFER_2026-12-06.jpg"
-  },
-  {
-   "key": "ALL_SANTANA_ALAN_2026-12-06",
-   "name": "Alan Santana",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1796607248,
-   "photo": "photos/ALL_SANTANA_ALAN_2026-12-06.jpg"
-  },
-  {
-   "key": "VAN_HAMILTON_LORI_2026-12-06",
-   "name": "Lori Ann Hamilton",
-   "age": "53",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796603650,
-   "photo": null
   },
   {
    "key": "VAN_MILLS_MICHAEL_2026-12-06",
