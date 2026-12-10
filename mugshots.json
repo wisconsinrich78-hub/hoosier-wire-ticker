@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-10T19:34:39+00:00",
+ "updated": "2026-12-10T20:34:32+00:00",
  "items": [
+  {
+   "key": "MAD_BONGE_GARY_2026-12-10",
+   "name": "Gary Patrick Bonge",
+   "age": "46",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Court Commitment",
+   "more": 0,
+   "ts": 1796934861,
+   "photo": "photos/MAD_BONGE_GARY_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_HOLMAN_JUMIL_2026-12-10",
+   "name": "Jumil Holman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Sex / Violent Offender - Fail to Register - Prior",
+   "more": 0,
+   "ts": 1796934850,
+   "photo": "photos/ALL_HOLMAN_JUMIL_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_DODDS_GEORGE_2026-12-10",
+   "name": "George Dodds",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Fraud on a Financial Institution",
+   "more": 1,
+   "ts": 1796934848,
+   "photo": "photos/ALL_DODDS_GEORGE_2026-12-10.jpg"
+  },
   {
    "key": "MAD_EARLYWINE_BRANDON_2026-12-10",
    "name": "Brandon Scott Earlywine",
@@ -255,28 +288,6 @@
    "photo": "photos/ALL_FOXWORTH_HUSSAIN_2026-12-10.jpg"
   },
   {
-   "key": "ALL_HARTMAN_CHRISTOPHER_2026-12-10",
-   "name": "Christopher Hartman",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Methamphetamine",
-   "more": 2,
-   "ts": 1796920445,
-   "photo": "photos/ALL_HARTMAN_CHRISTOPHER_2026-12-10.jpg"
-  },
-  {
-   "key": "ALL_KOHN_NICOLAS_2026-12-10",
-   "name": "Nicolas Kohn",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1796895248,
-   "photo": "photos/ALL_KOHN_NICOLAS_2026-12-10.jpg"
-  },
-  {
    "key": "VAN_YOUNG_RONALD_2026-12-10",
    "name": "Ronald Eugene Young",
    "age": "37",
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1796841261,
    "photo": "photos/MAD_MAYNARD_HUNTER_2026-12-09.jpg"
-  },
-  {
-   "key": "MAD_DIXSON_BRENDEN_2026-12-09",
-   "name": "Brenden Dixson",
-   "age": "23",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Trafficking with an inmate",
-   "more": 0,
-   "ts": 1796841255,
-   "photo": "photos/MAD_DIXSON_BRENDEN_2026-12-09.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_BONGE_GARY_2026-12-10",
+   "name": "Gary Patrick Bonge",
+   "age": "46",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Court Commitment",
+   "more": 0,
+   "ts": 1796934861,
+   "photo": "photos/MAD_BONGE_GARY_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_HOLMAN_JUMIL_2026-12-10",
+   "name": "Jumil Holman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Sex / Violent Offender - Fail to Register - Prior",
+   "more": 0,
+   "ts": 1796934850,
+   "photo": "photos/ALL_HOLMAN_JUMIL_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_DODDS_GEORGE_2026-12-10",
+   "name": "George Dodds",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Fraud on a Financial Institution",
+   "more": 1,
+   "ts": 1796934848,
+   "photo": "photos/ALL_DODDS_GEORGE_2026-12-10.jpg"
+  },
   {
    "key": "MAD_EARLYWINE_BRANDON_2026-12-10",
    "name": "Brandon Scott Earlywine",
@@ -2369,17 +2402,6 @@
    "photo": null
   },
   {
-   "key": "ALL_RAY_DOUGLAS_2026-12-07",
-   "name": "Douglas Ray",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796675670,
-   "photo": "photos/ALL_RAY_DOUGLAS_2026-12-07.jpg"
-  },
-  {
    "key": "ALL_DAVIS_PAUL_2026-12-07",
    "name": "Paul Davis",
    "age": "",
@@ -2389,17 +2411,6 @@
    "more": 0,
    "ts": 1796675666,
    "photo": "photos/ALL_DAVIS_PAUL_2026-12-07.jpg"
-  },
-  {
-   "key": "ALL_SMITH_BRIANNA_2026-12-07",
-   "name": "Brianna Smith",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796675663,
-   "photo": "photos/ALL_SMITH_BRIANNA_2026-12-07.jpg"
   },
   {
    "key": "ALL_JAYNE_ALETHEA_2026-12-07",
