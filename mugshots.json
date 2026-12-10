@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-10T09:34:27+00:00",
+ "updated": "2026-12-10T16:34:44+00:00",
  "items": [
+  {
+   "key": "MAD_LOKEY_AUSTIN_2026-12-10",
+   "name": "Austin Lee Lokey",
+   "age": "26",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Rle",
+   "more": 1,
+   "ts": 1796920478,
+   "photo": "photos/MAD_LOKEY_AUSTIN_2026-12-10.jpg"
+  },
+  {
+   "key": "VAN_STEEN_RICHARD_2026-12-10",
+   "name": "Richard Darnell Steen",
+   "age": "53",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Dealing Cocaine or Narcotic Drug",
+   "more": 2,
+   "ts": 1796920464,
+   "photo": "photos/VAN_STEEN_RICHARD_2026-12-10.jpg"
+  },
+  {
+   "key": "VAN_STOUT_JOHN_2026-12-10",
+   "name": "John Earl Stout",
+   "age": "53",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1796920463,
+   "photo": "photos/VAN_STOUT_JOHN_2026-12-10.jpg"
+  },
+  {
+   "key": "VAN_DONNAN_BRIANNA_2026-12-10",
+   "name": "Brianna Jolee Donnan",
+   "age": "22",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 1,
+   "ts": 1796920462,
+   "photo": "photos/VAN_DONNAN_BRIANNA_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_BOGAR_CARRIANN_2026-12-10",
+   "name": "Carriann Bogar",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 4,
+   "ts": 1796920458,
+   "photo": "photos/ALL_BOGAR_CARRIANN_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_ARRINGTON_DEONTE_2026-12-10",
+   "name": "Deonte Arrington",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
+   "more": 1,
+   "ts": 1796920457,
+   "photo": "photos/ALL_ARRINGTON_DEONTE_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_ARNOLD_JACOB_2026-12-10",
+   "name": "Jacob Arnold",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Abandonment or Neglect of Vertebrate Animal",
+   "more": 0,
+   "ts": 1796920454,
+   "photo": "photos/ALL_ARNOLD_JACOB_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_BOGGS_TAYLOR_2026-12-10",
+   "name": "Taylor Boggs",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > or = to .15%",
+   "more": 2,
+   "ts": 1796920453,
+   "photo": "photos/ALL_BOGGS_TAYLOR_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_CRAGO_ABBIGAIL_2026-12-10",
+   "name": "Abbigail Crago",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Abandonment or Neglect of Vertebrate Animal",
+   "more": 0,
+   "ts": 1796920451,
+   "photo": "photos/ALL_CRAGO_ABBIGAIL_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_WAN_DIN_2026-12-10",
+   "name": "Din Wan",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1796920449,
+   "photo": "photos/ALL_WAN_DIN_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_FOXWORTH_HUSSAIN_2026-12-10",
+   "name": "Hussain Foxworth",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Public Indecency",
+   "more": 1,
+   "ts": 1796920447,
+   "photo": "photos/ALL_FOXWORTH_HUSSAIN_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_HARTMAN_CHRISTOPHER_2026-12-10",
+   "name": "Christopher Hartman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Methamphetamine",
+   "more": 2,
+   "ts": 1796920445,
+   "photo": "photos/ALL_HARTMAN_CHRISTOPHER_2026-12-10.jpg"
+  },
   {
    "key": "ALL_KOHN_NICOLAS_2026-12-10",
    "name": "Nicolas Kohn",
@@ -189,17 +321,6 @@
    "photo": "photos/ALL_PIERCE_EDDIE_2026-12-09.jpg"
   },
   {
-   "key": "ALL_HERNANDEZVEGA_GABRIEL_2026-12-09",
-   "name": "Gabriel Hernandezvega",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated > or = to .15%",
-   "more": 3,
-   "ts": 1796877247,
-   "photo": null
-  },
-  {
    "key": "MAD_REEL_JEFFREY_2026-12-09",
    "name": "Jeffrey V Reel",
    "age": "63",
@@ -288,17 +409,6 @@
    "photo": "photos/VAN_HARRIS_DARLENE_2026-12-09.jpg"
   },
   {
-   "key": "ALL_RODENBECK_MOLLY_2026-12-09",
-   "name": "Molly Rodenbeck",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
-   "more": 6,
-   "ts": 1796866449,
-   "photo": null
-  },
-  {
    "key": "POR_HERNANDEZ_LEE_2026-12-08",
    "name": "Lee Ann Hernandez",
    "age": "47",
@@ -308,17 +418,6 @@
    "more": 0,
    "ts": 1796862856,
    "photo": "photos/POR_HERNANDEZ_LEE_2026-12-08.jpg"
-  },
-  {
-   "key": "ALL_KERSEY_JULIUS_2026-12-09",
-   "name": "Julius Kersey",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Cocaine or Narcotic Drug",
-   "more": 0,
-   "ts": 1796862848,
-   "photo": "photos/ALL_KERSEY_JULIUS_2026-12-09.jpg"
   },
   {
    "key": "MAD_ANDERSON_EMANUEL_2026-12-09",
@@ -343,28 +442,6 @@
    "photo": "photos/POR_TESSENEER_NICOLE_2026-12-08.jpg"
   },
   {
-   "key": "ALL_BILLINGSLEY_BOBBY_2026-12-09",
-   "name": "Bobby Billingsley",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 1,
-   "ts": 1796859249,
-   "photo": "photos/ALL_BILLINGSLEY_BOBBY_2026-12-09.jpg"
-  },
-  {
-   "key": "ALL_WAIKIKI_BARBARA_2026-12-09",
-   "name": "Barbara Waikiki",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Conversion",
-   "more": 0,
-   "ts": 1796859247,
-   "photo": "photos/ALL_WAIKIKI_BARBARA_2026-12-09.jpg"
-  },
-  {
    "key": "MAD_PETERS_ANDREW_2026-12-09",
    "name": "Andrew Lee Peters",
    "age": "23",
@@ -374,17 +451,6 @@
    "more": 0,
    "ts": 1796855662,
    "photo": "photos/MAD_PETERS_ANDREW_2026-12-09.jpg"
-  },
-  {
-   "key": "ALL_RUSHING_ALAYJAUH_2026-12-09",
-   "name": "Alayjauh Rushing",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1796855648,
-   "photo": null
   },
   {
    "key": "POR_SMITH_MICHELLE_2026-12-08",
@@ -431,39 +497,6 @@
    "photo": "photos/VAN_KELL_MARK_2026-12-09.jpg"
   },
   {
-   "key": "ALL_JOHNSON_BRENT_2026-12-09",
-   "name": "Brent Johnson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796848447,
-   "photo": null
-  },
-  {
-   "key": "ALL_HORN_JOHN_2026-12-09",
-   "name": "John Horn",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 0,
-   "ts": 1796848446,
-   "photo": null
-  },
-  {
-   "key": "VAN_HENNINGER_LAURA_2026-12-09",
-   "name": "Laura Lee Henninger",
-   "age": "55",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796844862,
-   "photo": "photos/VAN_HENNINGER_LAURA_2026-12-09.jpg"
-  },
-  {
    "key": "MAD_MAYNARD_HUNTER_2026-12-09",
    "name": "Hunter Charles Maynard",
    "age": "28",
@@ -495,42 +528,141 @@
    "more": 0,
    "ts": 1796837665,
    "photo": "photos/MAD_DELAWTER_CURTIS_2026-12-09.jpg"
-  },
-  {
-   "key": "VAN_HEROY_LOGAN_2026-12-09",
-   "name": "Logan Matthew Heroy",
-   "age": "20",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 1,
-   "ts": 1796837655,
-   "photo": "photos/VAN_HEROY_LOGAN_2026-12-09.jpg"
-  },
-  {
-   "key": "POR_SHANNON_BLAINE_2026-12-08",
-   "name": "Blaine Edward Shannon",
-   "age": "20",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Theft Firearm",
-   "more": 0,
-   "ts": 1796834066,
-   "photo": "photos/POR_SHANNON_BLAINE_2026-12-08.jpg"
-  },
-  {
-   "key": "POR_DAVIDSON_AARON_2026-12-08",
-   "name": "Aaron Daniel Davidson",
-   "age": "46",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1796834064,
-   "photo": "photos/POR_DAVIDSON_AARON_2026-12-08.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_LOKEY_AUSTIN_2026-12-10",
+   "name": "Austin Lee Lokey",
+   "age": "26",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Rle",
+   "more": 1,
+   "ts": 1796920478,
+   "photo": "photos/MAD_LOKEY_AUSTIN_2026-12-10.jpg"
+  },
+  {
+   "key": "VAN_STEEN_RICHARD_2026-12-10",
+   "name": "Richard Darnell Steen",
+   "age": "53",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Dealing Cocaine or Narcotic Drug",
+   "more": 2,
+   "ts": 1796920464,
+   "photo": "photos/VAN_STEEN_RICHARD_2026-12-10.jpg"
+  },
+  {
+   "key": "VAN_STOUT_JOHN_2026-12-10",
+   "name": "John Earl Stout",
+   "age": "53",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1796920463,
+   "photo": "photos/VAN_STOUT_JOHN_2026-12-10.jpg"
+  },
+  {
+   "key": "VAN_DONNAN_BRIANNA_2026-12-10",
+   "name": "Brianna Jolee Donnan",
+   "age": "22",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 1,
+   "ts": 1796920462,
+   "photo": "photos/VAN_DONNAN_BRIANNA_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_BOGAR_CARRIANN_2026-12-10",
+   "name": "Carriann Bogar",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 4,
+   "ts": 1796920458,
+   "photo": "photos/ALL_BOGAR_CARRIANN_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_ARRINGTON_DEONTE_2026-12-10",
+   "name": "Deonte Arrington",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
+   "more": 1,
+   "ts": 1796920457,
+   "photo": "photos/ALL_ARRINGTON_DEONTE_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_ARNOLD_JACOB_2026-12-10",
+   "name": "Jacob Arnold",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Abandonment or Neglect of Vertebrate Animal",
+   "more": 0,
+   "ts": 1796920454,
+   "photo": "photos/ALL_ARNOLD_JACOB_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_BOGGS_TAYLOR_2026-12-10",
+   "name": "Taylor Boggs",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > or = to .15%",
+   "more": 2,
+   "ts": 1796920453,
+   "photo": "photos/ALL_BOGGS_TAYLOR_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_CRAGO_ABBIGAIL_2026-12-10",
+   "name": "Abbigail Crago",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Abandonment or Neglect of Vertebrate Animal",
+   "more": 0,
+   "ts": 1796920451,
+   "photo": "photos/ALL_CRAGO_ABBIGAIL_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_WAN_DIN_2026-12-10",
+   "name": "Din Wan",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1796920449,
+   "photo": "photos/ALL_WAN_DIN_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_FOXWORTH_HUSSAIN_2026-12-10",
+   "name": "Hussain Foxworth",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Public Indecency",
+   "more": 1,
+   "ts": 1796920447,
+   "photo": "photos/ALL_FOXWORTH_HUSSAIN_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_HARTMAN_CHRISTOPHER_2026-12-10",
+   "name": "Christopher Hartman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Methamphetamine",
+   "more": 2,
+   "ts": 1796920445,
+   "photo": "photos/ALL_HARTMAN_CHRISTOPHER_2026-12-10.jpg"
+  },
   {
    "key": "ALL_KOHN_NICOLAS_2026-12-10",
    "name": "Nicolas Kohn",
@@ -2312,17 +2444,6 @@
    "more": 0,
    "ts": 1796661282,
    "photo": "photos/VAN_AUGUSTE_TIANNA_2026-12-07.jpg"
-  },
-  {
-   "key": "VAN_OAKLEY_TAMMY_2026-12-07",
-   "name": "Tammy Renee Oakley",
-   "age": "55",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1796661279,
-   "photo": null
   },
   {
    "key": "VAN_ROBB_JEREMY_2026-12-07",
