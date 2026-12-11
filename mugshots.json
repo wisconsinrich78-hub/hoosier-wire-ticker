@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-11T05:34:18+00:00",
+ "updated": "2026-12-11T06:34:19+00:00",
  "items": [
+  {
+   "key": "POR_SULLIVAN_ROGER_2026-12-10",
+   "name": "Roger Douglas Sullivan",
+   "age": "54",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Strangulation",
+   "more": 1,
+   "ts": 1796970851,
+   "photo": "photos/POR_SULLIVAN_ROGER_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_PEREZ_CRISTIAN_2026-12-11",
+   "name": "Cristian Perez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Burglary - Resulting in Bodily Injury",
+   "more": 9,
+   "ts": 1796970847,
+   "photo": "photos/ALL_PEREZ_CRISTIAN_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_SAR_MOO_2026-12-11",
+   "name": "Moo Sar",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass Meeting Level 6 Felony Requirements",
+   "more": 0,
+   "ts": 1796970845,
+   "photo": "photos/ALL_SAR_MOO_2026-12-11.jpg"
+  },
   {
    "key": "ALL_WERT_JUSTIN_2026-12-10",
    "name": "Justin Wert",
@@ -354,17 +387,6 @@
    "photo": "photos/ALL_WELLS_KORY_2026-12-10.jpg"
   },
   {
-   "key": "ALL_ARNETT_KALAYSHA_2026-12-10",
-   "name": "Kalaysha Arnett",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Cocaine or Narcotic Drug",
-   "more": 1,
-   "ts": 1796927645,
-   "photo": "photos/ALL_ARNETT_KALAYSHA_2026-12-10.jpg"
-  },
-  {
    "key": "VAN_HARVEY_DAVID_2026-12-10",
    "name": "David Wayne Harvey",
    "age": "68",
@@ -374,17 +396,6 @@
    "more": 0,
    "ts": 1796924058,
    "photo": "photos/VAN_HARVEY_DAVID_2026-12-10.jpg"
-  },
-  {
-   "key": "ALL_MANNING_ERIC_2026-12-10",
-   "name": "Eric Manning",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Residential Entry",
-   "more": 0,
-   "ts": 1796924051,
-   "photo": "photos/ALL_MANNING_ERIC_2026-12-10.jpg"
   },
   {
    "key": "MAD_LOKEY_AUSTIN_2026-12-10",
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1796852069,
    "photo": "photos/POR_SMITH_MICHELLE_2026-12-08.jpg"
-  },
-  {
-   "key": "MAD_EDWARDS_BRANDAIS_2026-12-09",
-   "name": "Brandais Chanel Edwards",
-   "age": "30",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Criminal Vandalism (B/M)",
-   "more": 0,
-   "ts": 1796848459,
-   "photo": "photos/MAD_EDWARDS_BRANDAIS_2026-12-09.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_SULLIVAN_ROGER_2026-12-10",
+   "name": "Roger Douglas Sullivan",
+   "age": "54",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Strangulation",
+   "more": 1,
+   "ts": 1796970851,
+   "photo": "photos/POR_SULLIVAN_ROGER_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_PEREZ_CRISTIAN_2026-12-11",
+   "name": "Cristian Perez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Burglary - Resulting in Bodily Injury",
+   "more": 9,
+   "ts": 1796970847,
+   "photo": "photos/ALL_PEREZ_CRISTIAN_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_SAR_MOO_2026-12-11",
+   "name": "Moo Sar",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass Meeting Level 6 Felony Requirements",
+   "more": 0,
+   "ts": 1796970845,
+   "photo": "photos/ALL_SAR_MOO_2026-12-11.jpg"
+  },
   {
    "key": "ALL_WERT_JUSTIN_2026-12-10",
    "name": "Justin Wert",
