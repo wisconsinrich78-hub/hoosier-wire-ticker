@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-11T17:34:25+00:00",
+ "updated": "2026-12-11T18:34:23+00:00",
  "items": [
+  {
+   "key": "MAD_BEVERLY_MARTAES_2026-12-11",
+   "name": "Martaes Lewaun Senior Beverly",
+   "age": "33",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Return to County Jail Per Court Order - Jail Bookings",
+   "more": 0,
+   "ts": 1797014052,
+   "photo": "photos/MAD_BEVERLY_MARTAES_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_DAMRON_CHRISTOPHER_2026-12-11",
+   "name": "Christopher Damron",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797014046,
+   "photo": "photos/ALL_DAMRON_CHRISTOPHER_2026-12-11.jpg"
+  },
   {
    "key": "MAD_THOMPSON_DAKOTA_2026-12-11",
    "name": "Dakota Dowe Thompson",
@@ -431,17 +453,6 @@
    "photo": "photos/ALL_HELMKE_BRYCE_2026-12-10.jpg"
   },
   {
-   "key": "ALL_STEPHENS_ANDRE_2026-12-10",
-   "name": "Andre Stephens",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Contempt of Court-Civil",
-   "more": 1,
-   "ts": 1796942048,
-   "photo": "photos/ALL_STEPHENS_ANDRE_2026-12-10.jpg"
-  },
-  {
    "key": "MAD_BONGE_GARY_2026-12-10",
    "name": "Gary Patrick Bonge",
    "age": "46",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1796873663,
    "photo": "photos/MAD_REEL_JEFFREY_2026-12-09.jpg"
-  },
-  {
-   "key": "MAD_COPELAND_MICHELLE_2026-12-09",
-   "name": "Michelle Lynn Copeland",
-   "age": "44",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796873654,
-   "photo": "photos/MAD_COPELAND_MICHELLE_2026-12-09.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_BEVERLY_MARTAES_2026-12-11",
+   "name": "Martaes Lewaun Senior Beverly",
+   "age": "33",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Return to County Jail Per Court Order - Jail Bookings",
+   "more": 0,
+   "ts": 1797014052,
+   "photo": "photos/MAD_BEVERLY_MARTAES_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_DAMRON_CHRISTOPHER_2026-12-11",
+   "name": "Christopher Damron",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797014046,
+   "photo": "photos/ALL_DAMRON_CHRISTOPHER_2026-12-11.jpg"
+  },
   {
    "key": "MAD_THOMPSON_DAKOTA_2026-12-11",
    "name": "Dakota Dowe Thompson",
@@ -2345,17 +2367,6 @@
    "more": 2,
    "ts": 1796758444,
    "photo": "photos/VAN_FRANKLIN_MIAHREIGHN_2026-12-08.jpg"
-  },
-  {
-   "key": "MAD_MEADOWS_MANFORD_2026-12-08",
-   "name": "Manford Wayne Junior Meadows",
-   "age": "24",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Battery - Against Public Safety Official/Bodily Injury (L5)",
-   "more": 0,
-   "ts": 1796754863,
-   "photo": null
   },
   {
    "key": "POR_WARD_CHARLES_2026-12-07",
