@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-11T04:34:17+00:00",
+ "updated": "2026-12-11T05:34:18+00:00",
  "items": [
+  {
+   "key": "ALL_WERT_JUSTIN_2026-12-10",
+   "name": "Justin Wert",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Battery Result in Serious Bodily Injury",
+   "more": 3,
+   "ts": 1796967244,
+   "photo": "photos/ALL_WERT_JUSTIN_2026-12-10.jpg"
+  },
   {
    "key": "VAN_BLAIS_MICHAEL_2026-12-10",
    "name": "Michael James Blais",
@@ -376,17 +387,6 @@
    "photo": "photos/ALL_MANNING_ERIC_2026-12-10.jpg"
   },
   {
-   "key": "ALL_DENNIS_CAYDEN_2026-12-10",
-   "name": "Cayden Dennis",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Cocaine or Narcotic Drug",
-   "more": 0,
-   "ts": 1796924049,
-   "photo": "photos/ALL_DENNIS_CAYDEN_2026-12-10.jpg"
-  },
-  {
    "key": "MAD_LOKEY_AUSTIN_2026-12-10",
    "name": "Austin Lee Lokey",
    "age": "26",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_WERT_JUSTIN_2026-12-10",
+   "name": "Justin Wert",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Battery Result in Serious Bodily Injury",
+   "more": 3,
+   "ts": 1796967244,
+   "photo": "photos/ALL_WERT_JUSTIN_2026-12-10.jpg"
+  },
   {
    "key": "VAN_BLAIS_MICHAEL_2026-12-10",
    "name": "Michael James Blais",
