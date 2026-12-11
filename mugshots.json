@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-11T21:34:26+00:00",
+ "updated": "2026-12-11T22:34:20+00:00",
  "items": [
+  {
+   "key": "ALL_NATHAN_KEITH_2026-12-11",
+   "name": "Keith Nathan",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 1,
+   "ts": 1797028447,
+   "photo": "photos/ALL_NATHAN_KEITH_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_KAEMERER_JAMIE_2026-12-11",
+   "name": "Jamie Kaemerer",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1797028445,
+   "photo": null
+  },
   {
    "key": "MAD_MCFADDEN_CARL_2026-12-11",
    "name": "Carl Winfred Mcfadden",
@@ -387,17 +409,6 @@
    "photo": "photos/ALL_SAR_MOO_2026-12-11.jpg"
   },
   {
-   "key": "ALL_WERT_JUSTIN_2026-12-10",
-   "name": "Justin Wert",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Battery Result in Serious Bodily Injury",
-   "more": 3,
-   "ts": 1796967244,
-   "photo": "photos/ALL_WERT_JUSTIN_2026-12-10.jpg"
-  },
-  {
    "key": "VAN_BLAIS_MICHAEL_2026-12-10",
    "name": "Michael James Blais",
    "age": "41",
@@ -475,17 +486,6 @@
    "photo": "photos/VAN_WATSON_JAQUARIOUS_2026-12-10.jpg"
   },
   {
-   "key": "ALL_COYLE_MARCUS_2026-12-10",
-   "name": "Marcus Coyle",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Pointing Loaded Firearm at Another",
-   "more": 1,
-   "ts": 1796956444,
-   "photo": "photos/ALL_COYLE_MARCUS_2026-12-10.jpg"
-  },
-  {
    "key": "VAN_HERZER_CAMERON_2026-12-10",
    "name": "Cameron Wade Herzer",
    "age": "32",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_NATHAN_KEITH_2026-12-11",
+   "name": "Keith Nathan",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 1,
+   "ts": 1797028447,
+   "photo": "photos/ALL_NATHAN_KEITH_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_KAEMERER_JAMIE_2026-12-11",
+   "name": "Jamie Kaemerer",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1797028445,
+   "photo": null
+  },
   {
    "key": "MAD_MCFADDEN_CARL_2026-12-11",
    "name": "Carl Winfred Mcfadden",
@@ -2389,28 +2411,6 @@
    "more": 0,
    "ts": 1796772848,
    "photo": "photos/VAN_BARNETT_ANTHONY_2026-12-08.jpg"
-  },
-  {
-   "key": "MAD_STURGILL_GLENDON_2026-12-08",
-   "name": "Glendon Blaine Junior Sturgill",
-   "age": "55",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796769260,
-   "photo": "photos/MAD_STURGILL_GLENDON_2026-12-08.jpg"
-  },
-  {
-   "key": "VAN_SUTTON_DENNIS_2026-12-08",
-   "name": "Dennis Lee Sutton",
-   "age": "65",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796769247,
-   "photo": "photos/VAN_SUTTON_DENNIS_2026-12-08.jpg"
   },
   {
    "key": "POR_STEWART_CASSIDY_2026-12-07",
