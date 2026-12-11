@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-11T20:34:45+00:00",
+ "updated": "2026-12-11T21:34:26+00:00",
  "items": [
+  {
+   "key": "MAD_MCFADDEN_CARL_2026-12-11",
+   "name": "Carl Winfred Mcfadden",
+   "age": "48",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Court Commitment",
+   "more": 0,
+   "ts": 1797024862,
+   "photo": "photos/MAD_MCFADDEN_CARL_2026-12-11.jpg"
+  },
+  {
+   "key": "MAD_EDWARDS_ERIK_2026-12-11",
+   "name": "Erik Joseph Edwards",
+   "age": "41",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for Other Jurisdiction - Jail Booking",
+   "more": 0,
+   "ts": 1797024858,
+   "photo": null
+  },
+  {
+   "key": "POR_HENRY_ERIC_2026-12-10",
+   "name": "Eric Alan Henry",
+   "age": "37",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia-\u2026",
+   "more": 0,
+   "ts": 1797024853,
+   "photo": "photos/POR_HENRY_ERIC_2026-12-10.jpg"
+  },
+  {
+   "key": "VAN_MCEWAN_AMANDA_2026-12-11",
+   "name": "Amanda Marie Mcewan",
+   "age": "44",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797024850,
+   "photo": "photos/VAN_MCEWAN_AMANDA_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_WALLACE_TAYSHAUN_2026-12-11",
+   "name": "Tayshaun Wallace",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797024848,
+   "photo": "photos/ALL_WALLACE_TAYSHAUN_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_ELLERT_BRITTNEY_2026-12-11",
+   "name": "Brittney Ellert",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Arson",
+   "more": 1,
+   "ts": 1797024846,
+   "photo": "photos/ALL_ELLERT_BRITTNEY_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_KING_SIERRA_2026-12-11",
+   "name": "Sierra King",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797024845,
+   "photo": "photos/ALL_KING_SIERRA_2026-12-11.jpg"
+  },
   {
    "key": "ALL_CASE_JASON_2026-12-11",
    "name": "Jason Case",
@@ -420,50 +497,6 @@
    "photo": "photos/VAN_HERZER_CAMERON_2026-12-10.jpg"
   },
   {
-   "key": "VAN_MINOR_LEONTE_2026-12-10",
-   "name": "Leonte Rayshaun Minor",
-   "age": "39",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Ctp - Hold for Community Transition Program",
-   "more": 0,
-   "ts": 1796949248,
-   "photo": "photos/VAN_MINOR_LEONTE_2026-12-10.jpg"
-  },
-  {
-   "key": "ALL_SCOTT_DAION_2026-12-10",
-   "name": "Daion Scott",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796949247,
-   "photo": "photos/ALL_SCOTT_DAION_2026-12-10.jpg"
-  },
-  {
-   "key": "ALL_TIM_SHWE_2026-12-10",
-   "name": "Shwe Tim",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1796949246,
-   "photo": "photos/ALL_TIM_SHWE_2026-12-10.jpg"
-  },
-  {
-   "key": "ALL_MACKE_KIP_2026-12-10",
-   "name": "Kip Macke",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Parole Revocation",
-   "more": 0,
-   "ts": 1796945649,
-   "photo": "photos/ALL_MACKE_KIP_2026-12-10.jpg"
-  },
-  {
    "key": "MAD_BONGE_GARY_2026-12-10",
    "name": "Gary Patrick Bonge",
    "age": "46",
@@ -495,42 +528,86 @@
    "more": 1,
    "ts": 1796920478,
    "photo": "photos/MAD_LOKEY_AUSTIN_2026-12-10.jpg"
-  },
-  {
-   "key": "MAD_MEEKER_SARA_2026-12-10",
-   "name": "Sara Jane Meeker",
-   "age": "51",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle with BAC of .15 or more",
-   "more": 2,
-   "ts": 1796884459,
-   "photo": "photos/MAD_MEEKER_SARA_2026-12-10.jpg"
-  },
-  {
-   "key": "MAD_GROSE_SHARNEICE_2026-12-10",
-   "name": "Sharneice Nicole Grose",
-   "age": "31",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Dealing marijuana/hashish/salvia- misdemeanor",
-   "more": 0,
-   "ts": 1796884456,
-   "photo": "photos/MAD_GROSE_SHARNEICE_2026-12-10.jpg"
-  },
-  {
-   "key": "MAD_GROSE_ANTRON_2026-12-10",
-   "name": "Antron Grose",
-   "age": "33",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession marijuana/hash oil/hashish/salvia",
-   "more": 2,
-   "ts": 1796884454,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_MCFADDEN_CARL_2026-12-11",
+   "name": "Carl Winfred Mcfadden",
+   "age": "48",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Court Commitment",
+   "more": 0,
+   "ts": 1797024862,
+   "photo": "photos/MAD_MCFADDEN_CARL_2026-12-11.jpg"
+  },
+  {
+   "key": "MAD_EDWARDS_ERIK_2026-12-11",
+   "name": "Erik Joseph Edwards",
+   "age": "41",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for Other Jurisdiction - Jail Booking",
+   "more": 0,
+   "ts": 1797024858,
+   "photo": null
+  },
+  {
+   "key": "POR_HENRY_ERIC_2026-12-10",
+   "name": "Eric Alan Henry",
+   "age": "37",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia-\u2026",
+   "more": 0,
+   "ts": 1797024853,
+   "photo": "photos/POR_HENRY_ERIC_2026-12-10.jpg"
+  },
+  {
+   "key": "VAN_MCEWAN_AMANDA_2026-12-11",
+   "name": "Amanda Marie Mcewan",
+   "age": "44",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797024850,
+   "photo": "photos/VAN_MCEWAN_AMANDA_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_WALLACE_TAYSHAUN_2026-12-11",
+   "name": "Tayshaun Wallace",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797024848,
+   "photo": "photos/ALL_WALLACE_TAYSHAUN_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_ELLERT_BRITTNEY_2026-12-11",
+   "name": "Brittney Ellert",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Arson",
+   "more": 1,
+   "ts": 1797024846,
+   "photo": "photos/ALL_ELLERT_BRITTNEY_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_KING_SIERRA_2026-12-11",
+   "name": "Sierra King",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797024845,
+   "photo": "photos/ALL_KING_SIERRA_2026-12-11.jpg"
+  },
   {
    "key": "ALL_CASE_JASON_2026-12-11",
    "name": "Jason Case",
@@ -2334,28 +2411,6 @@
    "more": 0,
    "ts": 1796769247,
    "photo": "photos/VAN_SUTTON_DENNIS_2026-12-08.jpg"
-  },
-  {
-   "key": "MAD_COLE_KERWIN_2026-12-08",
-   "name": "Kerwin Jaowan Cole",
-   "age": "45",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796765660,
-   "photo": "photos/MAD_COLE_KERWIN_2026-12-08.jpg"
-  },
-  {
-   "key": "VAN_MCFARLAND_GENEAN_2026-12-08",
-   "name": "Genean Natrice Mcfarland",
-   "age": "53",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
-   "more": 0,
-   "ts": 1796765647,
-   "photo": "photos/VAN_MCFARLAND_GENEAN_2026-12-08.jpg"
   },
   {
    "key": "POR_STEWART_CASSIDY_2026-12-07",
