@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-11T07:34:40+00:00",
+ "updated": "2026-12-11T08:34:21+00:00",
  "items": [
+  {
+   "key": "VAN_CARPENTER_DEVIN_2026-12-11",
+   "name": "Devin Scott Carpenter",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
+   "more": 2,
+   "ts": 1796978047,
+   "photo": null
+  },
+  {
+   "key": "ALL_SMITH_AJA_2026-12-11",
+   "name": "Aja Smith",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1796978046,
+   "photo": "photos/ALL_SMITH_AJA_2026-12-11.jpg"
+  },
   {
    "key": "MAD_WESTERN_BRUCE_2026-12-11",
    "name": "Bruce Aaron Western",
@@ -354,17 +376,6 @@
    "photo": "photos/ALL_HOLMAN_JUMIL_2026-12-10.jpg"
   },
   {
-   "key": "ALL_DODDS_GEORGE_2026-12-10",
-   "name": "George Dodds",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Fraud on a Financial Institution",
-   "more": 1,
-   "ts": 1796934848,
-   "photo": "photos/ALL_DODDS_GEORGE_2026-12-10.jpg"
-  },
-  {
    "key": "MAD_EARLYWINE_BRANDON_2026-12-10",
    "name": "Brandon Scott Earlywine",
    "age": "33",
@@ -396,17 +407,6 @@
    "more": 0,
    "ts": 1796931254,
    "photo": "photos/VAN_RISSE_DENISE_2026-12-10.jpg"
-  },
-  {
-   "key": "VAN_TRAFFORD_BLAKE_2026-12-10",
-   "name": "Blake Lee Trafford",
-   "age": "18",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Communication- Interfere in the Reporting of a Crime",
-   "more": 1,
-   "ts": 1796927648,
-   "photo": "photos/VAN_TRAFFORD_BLAKE_2026-12-10.jpg"
   },
   {
    "key": "MAD_LOKEY_AUSTIN_2026-12-10",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_CARPENTER_DEVIN_2026-12-11",
+   "name": "Devin Scott Carpenter",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
+   "more": 2,
+   "ts": 1796978047,
+   "photo": null
+  },
+  {
+   "key": "ALL_SMITH_AJA_2026-12-11",
+   "name": "Aja Smith",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1796978046,
+   "photo": "photos/ALL_SMITH_AJA_2026-12-11.jpg"
+  },
   {
    "key": "MAD_WESTERN_BRUCE_2026-12-11",
    "name": "Bruce Aaron Western",
@@ -2358,17 +2380,6 @@
    "photo": "photos/MAD_MOORE_FRANCES_2026-12-08.jpg"
   },
   {
-   "key": "VAN_JOHNSON_ELIZAH_2026-12-08",
-   "name": "Elizah Jc Johnson",
-   "age": "25",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1796718852,
-   "photo": "photos/VAN_JOHNSON_ELIZAH_2026-12-08.jpg"
-  },
-  {
    "key": "VAN_STAALENBURG_RUTH_2026-12-08",
    "name": "Ruth Lillian Staalenburg",
    "age": "39",
@@ -2378,17 +2389,6 @@
    "more": 1,
    "ts": 1796718851,
    "photo": "photos/VAN_STAALENBURG_RUTH_2026-12-08.jpg"
-  },
-  {
-   "key": "ALL_FREDERICK_RYAN_2026-12-08",
-   "name": "Ryan Frederick",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 1,
-   "ts": 1796718847,
-   "photo": "photos/ALL_FREDERICK_RYAN_2026-12-08.jpg"
   },
   {
    "key": "VAN_BLYTHE_SABRINA_2026-12-08",
