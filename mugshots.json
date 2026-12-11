@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-11T06:52:45+00:00",
+ "updated": "2026-12-11T07:34:40+00:00",
  "items": [
+  {
+   "key": "MAD_WESTERN_BRUCE_2026-12-11",
+   "name": "Bruce Aaron Western",
+   "age": "36",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Public Intoxication (Alcohol)",
+   "more": 1,
+   "ts": 1796974474,
+   "photo": "photos/MAD_WESTERN_BRUCE_2026-12-11.jpg"
+  },
+  {
+   "key": "VAN_JOHNSON_GREGORY_2026-12-10",
+   "name": "Gregory Wayne Johnson",
+   "age": "68",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 0,
+   "ts": 1796974458,
+   "photo": null
+  },
+  {
+   "key": "ALL_GODBEY_MICHAEL_2026-12-11",
+   "name": "Michael Godbey",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 1,
+   "ts": 1796974455,
+   "photo": "photos/ALL_GODBEY_MICHAEL_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_SEBASTIAN_SAM_2026-12-11",
+   "name": "Sam Sebastian",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 0,
+   "ts": 1796974454,
+   "photo": "photos/ALL_SEBASTIAN_SAM_2026-12-11.jpg"
+  },
   {
    "key": "POR_SULLIVAN_ROGER_2026-12-10",
    "name": "Roger Douglas Sullivan",
@@ -354,17 +398,6 @@
    "photo": "photos/VAN_RISSE_DENISE_2026-12-10.jpg"
   },
   {
-   "key": "ALL_CONTRERAS_RICHARD_2026-12-10",
-   "name": "Richard Contreras",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Methamphetamine",
-   "more": 0,
-   "ts": 1796931250,
-   "photo": "photos/ALL_CONTRERAS_RICHARD_2026-12-10.jpg"
-  },
-  {
    "key": "VAN_TRAFFORD_BLAKE_2026-12-10",
    "name": "Blake Lee Trafford",
    "age": "18",
@@ -374,28 +407,6 @@
    "more": 1,
    "ts": 1796927648,
    "photo": "photos/VAN_TRAFFORD_BLAKE_2026-12-10.jpg"
-  },
-  {
-   "key": "ALL_WELLS_KORY_2026-12-10",
-   "name": "Kory Wells",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1796927646,
-   "photo": "photos/ALL_WELLS_KORY_2026-12-10.jpg"
-  },
-  {
-   "key": "VAN_HARVEY_DAVID_2026-12-10",
-   "name": "David Wayne Harvey",
-   "age": "68",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796924058,
-   "photo": "photos/VAN_HARVEY_DAVID_2026-12-10.jpg"
   },
   {
    "key": "MAD_LOKEY_AUSTIN_2026-12-10",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1796855662,
    "photo": "photos/MAD_PETERS_ANDREW_2026-12-09.jpg"
-  },
-  {
-   "key": "POR_SMITH_MICHELLE_2026-12-08",
-   "name": "Michelle Ann Smith",
-   "age": "57",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Theft- All Other Larceny -Nibrs",
-   "more": 0,
-   "ts": 1796852069,
-   "photo": "photos/POR_SMITH_MICHELLE_2026-12-08.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_WESTERN_BRUCE_2026-12-11",
+   "name": "Bruce Aaron Western",
+   "age": "36",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Public Intoxication (Alcohol)",
+   "more": 1,
+   "ts": 1796974474,
+   "photo": "photos/MAD_WESTERN_BRUCE_2026-12-11.jpg"
+  },
+  {
+   "key": "VAN_JOHNSON_GREGORY_2026-12-10",
+   "name": "Gregory Wayne Johnson",
+   "age": "68",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 0,
+   "ts": 1796974458,
+   "photo": null
+  },
+  {
+   "key": "ALL_GODBEY_MICHAEL_2026-12-11",
+   "name": "Michael Godbey",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 1,
+   "ts": 1796974455,
+   "photo": "photos/ALL_GODBEY_MICHAEL_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_SEBASTIAN_SAM_2026-12-11",
+   "name": "Sam Sebastian",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 0,
+   "ts": 1796974454,
+   "photo": "photos/ALL_SEBASTIAN_SAM_2026-12-11.jpg"
+  },
   {
    "key": "POR_SULLIVAN_ROGER_2026-12-10",
    "name": "Roger Douglas Sullivan",
@@ -2347,28 +2391,6 @@
    "photo": "photos/ALL_FREDERICK_RYAN_2026-12-08.jpg"
   },
   {
-   "key": "MAD_SIZELOVE_BRIAN_2026-12-08",
-   "name": "Brian John Sizelove",
-   "age": "63",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Disorderly conduct",
-   "more": 0,
-   "ts": 1796715263,
-   "photo": null
-  },
-  {
-   "key": "VAN_HILLS_JENNIFER_2026-12-07",
-   "name": "Jennifer Lynn Hills",
-   "age": "51",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796715254,
-   "photo": null
-  },
-  {
    "key": "VAN_BLYTHE_SABRINA_2026-12-08",
    "name": "Sabrina Nichael Blythe",
    "age": "33",
@@ -2378,17 +2400,6 @@
    "more": 1,
    "ts": 1796715253,
    "photo": "photos/VAN_BLYTHE_SABRINA_2026-12-08.jpg"
-  },
-  {
-   "key": "ALL_KIRBY_CAYDENCE_2026-12-08",
-   "name": "Caydence Kirby",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796715250,
-   "photo": "photos/ALL_KIRBY_CAYDENCE_2026-12-08.jpg"
   },
   {
    "key": "ALL_GREEN_KEMIYA_2026-12-08",
