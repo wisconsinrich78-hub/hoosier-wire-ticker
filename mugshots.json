@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-11T09:34:27+00:00",
+ "updated": "2026-12-11T16:35:24+00:00",
  "items": [
+  {
+   "key": "MAD_JUDAY_JAY_2026-12-11",
+   "name": "Jay Edward Juday",
+   "age": "57",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797006915,
+   "photo": "photos/MAD_JUDAY_JAY_2026-12-11.jpg"
+  },
+  {
+   "key": "MAD_HALL_JEFFREY_2026-12-11",
+   "name": "Jeffrey Lee Hall",
+   "age": "57",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Leaving the scene of a crash- property damage",
+   "more": 2,
+   "ts": 1797006914,
+   "photo": "photos/MAD_HALL_JEFFREY_2026-12-11.jpg"
+  },
+  {
+   "key": "POR_RICHARDSON_SHELBY_2026-12-10",
+   "name": "Shelby Eileen Richardson",
+   "age": "27",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Battery - Bodily Waste -Felony",
+   "more": 0,
+   "ts": 1797006904,
+   "photo": "photos/POR_RICHARDSON_SHELBY_2026-12-10.jpg"
+  },
+  {
+   "key": "VAN_BRADFORD_DEVIN_2026-12-11",
+   "name": "Devin Michael Bradford",
+   "age": "28",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Methamphetamine",
+   "more": 0,
+   "ts": 1797006891,
+   "photo": "photos/VAN_BRADFORD_DEVIN_2026-12-11.jpg"
+  },
+  {
+   "key": "VAN_COLLIER_ANTOINE_2026-12-11",
+   "name": "Antoine Lamar Collier",
+   "age": "25",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Leaving the Scene of a Crash- Property Damage",
+   "more": 2,
+   "ts": 1797006886,
+   "photo": "photos/VAN_COLLIER_ANTOINE_2026-12-11.jpg"
+  },
+  {
+   "key": "VAN_ANDERSON_TANYEL_2026-12-11",
+   "name": "Tanyel Chaye Anderson",
+   "age": "27",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Leaving the Scene of a Crash- Property Damage",
+   "more": 3,
+   "ts": 1797006883,
+   "photo": "photos/VAN_ANDERSON_TANYEL_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_HEFFLEY_DILLON_2026-12-11",
+   "name": "Dillon Heffley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Prior Conviction",
+   "more": 0,
+   "ts": 1797006870,
+   "photo": "photos/ALL_HEFFLEY_DILLON_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_BOX_CHAVIS_2026-12-11",
+   "name": "Chavis Box",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Confinement",
+   "more": 2,
+   "ts": 1797006862,
+   "photo": "photos/ALL_BOX_CHAVIS_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_CAPPS_SHAQUETTA_2026-12-11",
+   "name": "Shaquetta Capps",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Burglary",
+   "more": 0,
+   "ts": 1797006858,
+   "photo": "photos/ALL_CAPPS_SHAQUETTA_2026-12-11.jpg"
+  },
   {
    "key": "VAN_CARPENTER_DEVIN_2026-12-11",
    "name": "Devin Scott Carpenter",
@@ -321,39 +420,6 @@
    "photo": "photos/ALL_STEPHENS_ANDRE_2026-12-10.jpg"
   },
   {
-   "key": "VAN_CALHOUN_TABITHA_2026-12-10",
-   "name": "Tabitha Jane Calhoun",
-   "age": "40",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796938448,
-   "photo": null
-  },
-  {
-   "key": "ALL_HUDSON_MICHAEL_2026-12-10",
-   "name": "Michael Hudson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Intimidation with a Deadly Weapon",
-   "more": 3,
-   "ts": 1796938446,
-   "photo": null
-  },
-  {
-   "key": "ALL_ALLEN_MELISSA_2026-12-10",
-   "name": "Melissa Allen",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Parole Revocation",
-   "more": 0,
-   "ts": 1796938445,
-   "photo": "photos/ALL_ALLEN_MELISSA_2026-12-10.jpg"
-  },
-  {
    "key": "MAD_BONGE_GARY_2026-12-10",
    "name": "Gary Patrick Bonge",
    "age": "46",
@@ -365,17 +431,6 @@
    "photo": "photos/MAD_BONGE_GARY_2026-12-10.jpg"
   },
   {
-   "key": "ALL_HOLMAN_JUMIL_2026-12-10",
-   "name": "Jumil Holman",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Sex / Violent Offender - Fail to Register - Prior",
-   "more": 0,
-   "ts": 1796934850,
-   "photo": "photos/ALL_HOLMAN_JUMIL_2026-12-10.jpg"
-  },
-  {
    "key": "MAD_EARLYWINE_BRANDON_2026-12-10",
    "name": "Brandon Scott Earlywine",
    "age": "33",
@@ -385,28 +440,6 @@
    "more": 0,
    "ts": 1796931268,
    "photo": "photos/MAD_EARLYWINE_BRANDON_2026-12-10.jpg"
-  },
-  {
-   "key": "VAN_MAHONEY_KEVIN_2026-12-10",
-   "name": "Kevin Lawrence Mahoney",
-   "age": "48",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 1,
-   "ts": 1796931256,
-   "photo": "photos/VAN_MAHONEY_KEVIN_2026-12-10.jpg"
-  },
-  {
-   "key": "VAN_RISSE_DENISE_2026-12-10",
-   "name": "Denise Michelle Risse",
-   "age": "57",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796931254,
-   "photo": "photos/VAN_RISSE_DENISE_2026-12-10.jpg"
   },
   {
    "key": "MAD_LOKEY_AUSTIN_2026-12-10",
@@ -495,42 +528,108 @@
    "more": 0,
    "ts": 1796862856,
    "photo": "photos/POR_HERNANDEZ_LEE_2026-12-08.jpg"
-  },
-  {
-   "key": "MAD_ANDERSON_EMANUEL_2026-12-09",
-   "name": "Emanuel Lee Anderson",
-   "age": "44",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796859262,
-   "photo": "photos/MAD_ANDERSON_EMANUEL_2026-12-09.jpg"
-  },
-  {
-   "key": "POR_TESSENEER_NICOLE_2026-12-08",
-   "name": "Nicole Elizabeth Tesseneer",
-   "age": "42",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Controlled Substance- Possess Paraphernalia",
-   "more": 2,
-   "ts": 1796859255,
-   "photo": "photos/POR_TESSENEER_NICOLE_2026-12-08.jpg"
-  },
-  {
-   "key": "MAD_PETERS_ANDREW_2026-12-09",
-   "name": "Andrew Lee Peters",
-   "age": "23",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796855662,
-   "photo": "photos/MAD_PETERS_ANDREW_2026-12-09.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_JUDAY_JAY_2026-12-11",
+   "name": "Jay Edward Juday",
+   "age": "57",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797006915,
+   "photo": "photos/MAD_JUDAY_JAY_2026-12-11.jpg"
+  },
+  {
+   "key": "MAD_HALL_JEFFREY_2026-12-11",
+   "name": "Jeffrey Lee Hall",
+   "age": "57",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Leaving the scene of a crash- property damage",
+   "more": 2,
+   "ts": 1797006914,
+   "photo": "photos/MAD_HALL_JEFFREY_2026-12-11.jpg"
+  },
+  {
+   "key": "POR_RICHARDSON_SHELBY_2026-12-10",
+   "name": "Shelby Eileen Richardson",
+   "age": "27",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Battery - Bodily Waste -Felony",
+   "more": 0,
+   "ts": 1797006904,
+   "photo": "photos/POR_RICHARDSON_SHELBY_2026-12-10.jpg"
+  },
+  {
+   "key": "VAN_BRADFORD_DEVIN_2026-12-11",
+   "name": "Devin Michael Bradford",
+   "age": "28",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Methamphetamine",
+   "more": 0,
+   "ts": 1797006891,
+   "photo": "photos/VAN_BRADFORD_DEVIN_2026-12-11.jpg"
+  },
+  {
+   "key": "VAN_COLLIER_ANTOINE_2026-12-11",
+   "name": "Antoine Lamar Collier",
+   "age": "25",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Leaving the Scene of a Crash- Property Damage",
+   "more": 2,
+   "ts": 1797006886,
+   "photo": "photos/VAN_COLLIER_ANTOINE_2026-12-11.jpg"
+  },
+  {
+   "key": "VAN_ANDERSON_TANYEL_2026-12-11",
+   "name": "Tanyel Chaye Anderson",
+   "age": "27",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Leaving the Scene of a Crash- Property Damage",
+   "more": 3,
+   "ts": 1797006883,
+   "photo": "photos/VAN_ANDERSON_TANYEL_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_HEFFLEY_DILLON_2026-12-11",
+   "name": "Dillon Heffley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Prior Conviction",
+   "more": 0,
+   "ts": 1797006870,
+   "photo": "photos/ALL_HEFFLEY_DILLON_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_BOX_CHAVIS_2026-12-11",
+   "name": "Chavis Box",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Confinement",
+   "more": 2,
+   "ts": 1797006862,
+   "photo": "photos/ALL_BOX_CHAVIS_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_CAPPS_SHAQUETTA_2026-12-11",
+   "name": "Shaquetta Capps",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Burglary",
+   "more": 0,
+   "ts": 1797006858,
+   "photo": "photos/ALL_CAPPS_SHAQUETTA_2026-12-11.jpg"
+  },
   {
    "key": "VAN_CARPENTER_DEVIN_2026-12-11",
    "name": "Devin Scott Carpenter",
@@ -2237,39 +2336,6 @@
    "photo": "photos/MAD_SHEAR_KRISTEN_2026-12-08.jpg"
   },
   {
-   "key": "MAD_MCPHEARSON_JEREMY_2026-12-08",
-   "name": "Jeremy Charles Mcphearson",
-   "age": "36",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Failure To Appear - Jail Booking",
-   "more": 0,
-   "ts": 1796747672,
-   "photo": "photos/MAD_MCPHEARSON_JEREMY_2026-12-08.jpg"
-  },
-  {
-   "key": "POR_BELL_ROSHAUD_2026-12-07",
-   "name": "Roshaud Jay Bell",
-   "age": "25",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1796747668,
-   "photo": "photos/POR_BELL_ROSHAUD_2026-12-07.jpg"
-  },
-  {
-   "key": "POR_BACH_JESSICA_2026-12-07",
-   "name": "Jessica Ann Bach",
-   "age": "45",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1796747664,
-   "photo": "photos/POR_BACH_JESSICA_2026-12-07.jpg"
-  },
-  {
    "key": "POR_WARD_CHARLES_2026-12-07",
    "name": "Charles Louis Ward",
    "age": "35",
@@ -2290,17 +2356,6 @@
    "more": 1,
    "ts": 1796747656,
    "photo": "photos/POR_PUNIANI_MONICA_2026-12-07.jpg"
-  },
-  {
-   "key": "VAN_WUNDERLICH_DANIELLE_2026-12-08",
-   "name": "Danielle Nicole Wunderlich",
-   "age": "27",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Writ of Attachment",
-   "more": 1,
-   "ts": 1796747647,
-   "photo": "photos/VAN_WUNDERLICH_DANIELLE_2026-12-08.jpg"
   },
   {
    "key": "VAN_FAIRCHILD_AMBER_2026-12-08",
