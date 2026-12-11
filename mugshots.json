@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-11T00:34:25+00:00",
+ "updated": "2026-12-11T01:34:30+00:00",
  "items": [
+  {
+   "key": "VAN_HERZER_CAMERON_2026-12-10",
+   "name": "Cameron Wade Herzer",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Child Molesting",
+   "more": 0,
+   "ts": 1796952851,
+   "photo": "photos/VAN_HERZER_CAMERON_2026-12-10.jpg"
+  },
   {
    "key": "VAN_MINOR_LEONTE_2026-12-10",
    "name": "Leonte Rayshaun Minor",
@@ -409,17 +420,6 @@
    "photo": null
   },
   {
-   "key": "VAN_SMITH_SHAUN_2026-12-09",
-   "name": "Shaun Harris Smith",
-   "age": "47",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Communication- Intimidation",
-   "more": 1,
-   "ts": 1796884449,
-   "photo": "photos/VAN_SMITH_SHAUN_2026-12-09.jpg"
-  },
-  {
    "key": "MAD_REEL_JEFFREY_2026-12-09",
    "name": "Jeffrey V Reel",
    "age": "63",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_HERZER_CAMERON_2026-12-10",
+   "name": "Cameron Wade Herzer",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Child Molesting",
+   "more": 0,
+   "ts": 1796952851,
+   "photo": "photos/VAN_HERZER_CAMERON_2026-12-10.jpg"
+  },
   {
    "key": "VAN_MINOR_LEONTE_2026-12-10",
    "name": "Leonte Rayshaun Minor",
