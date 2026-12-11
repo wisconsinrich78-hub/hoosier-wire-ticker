@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-10T23:34:25+00:00",
+ "updated": "2026-12-11T00:34:25+00:00",
  "items": [
+  {
+   "key": "VAN_MINOR_LEONTE_2026-12-10",
+   "name": "Leonte Rayshaun Minor",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Ctp - Hold for Community Transition Program",
+   "more": 0,
+   "ts": 1796949248,
+   "photo": "photos/VAN_MINOR_LEONTE_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_SCOTT_DAION_2026-12-10",
+   "name": "Daion Scott",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796949247,
+   "photo": "photos/ALL_SCOTT_DAION_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_TIM_SHWE_2026-12-10",
+   "name": "Shwe Tim",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1796949246,
+   "photo": "photos/ALL_TIM_SHWE_2026-12-10.jpg"
+  },
   {
    "key": "VAN_CASSIDY_RICHARD_2026-12-10",
    "name": "Richard Allen Cassidy",
@@ -266,17 +299,6 @@
    "photo": "photos/ALL_ADAMS_DEVIN_2026-12-10.jpg"
   },
   {
-   "key": "ALL_PINKSTON_EVAN_2026-12-10",
-   "name": "Evan Pinkston",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Sexual Battery",
-   "more": 0,
-   "ts": 1796924046,
-   "photo": "photos/ALL_PINKSTON_EVAN_2026-12-10.jpg"
-  },
-  {
    "key": "MAD_LOKEY_AUSTIN_2026-12-10",
    "name": "Austin Lee Lokey",
    "age": "26",
@@ -319,17 +341,6 @@
    "more": 1,
    "ts": 1796920462,
    "photo": "photos/VAN_DONNAN_BRIANNA_2026-12-10.jpg"
-  },
-  {
-   "key": "ALL_BOGAR_CARRIANN_2026-12-10",
-   "name": "Carriann Bogar",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 4,
-   "ts": 1796920458,
-   "photo": "photos/ALL_BOGAR_CARRIANN_2026-12-10.jpg"
   },
   {
    "key": "VAN_YOUNG_RONALD_2026-12-10",
@@ -407,17 +418,6 @@
    "more": 1,
    "ts": 1796884449,
    "photo": "photos/VAN_SMITH_SHAUN_2026-12-09.jpg"
-  },
-  {
-   "key": "VAN_SHERIDAN_CHRISTOPHER_2026-12-09",
-   "name": "Christopher Adam Sheridan",
-   "age": "43",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft- Prior Unrelated Conviction for Theft or Conversion",
-   "more": 0,
-   "ts": 1796880849,
-   "photo": "photos/VAN_SHERIDAN_CHRISTOPHER_2026-12-09.jpg"
   },
   {
    "key": "MAD_REEL_JEFFREY_2026-12-09",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_MINOR_LEONTE_2026-12-10",
+   "name": "Leonte Rayshaun Minor",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Ctp - Hold for Community Transition Program",
+   "more": 0,
+   "ts": 1796949248,
+   "photo": "photos/VAN_MINOR_LEONTE_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_SCOTT_DAION_2026-12-10",
+   "name": "Daion Scott",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1796949247,
+   "photo": "photos/ALL_SCOTT_DAION_2026-12-10.jpg"
+  },
+  {
+   "key": "ALL_TIM_SHWE_2026-12-10",
+   "name": "Shwe Tim",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1796949246,
+   "photo": "photos/ALL_TIM_SHWE_2026-12-10.jpg"
+  },
   {
    "key": "VAN_CASSIDY_RICHARD_2026-12-10",
    "name": "Richard Allen Cassidy",
@@ -2281,28 +2314,6 @@
    "photo": null
   },
   {
-   "key": "MAD_ABBOTT_DOUGLAS_2026-12-07",
-   "name": "Douglas Allen Abbott",
-   "age": "54",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for 10 day Probation Violation - Jail Booking",
-   "more": 2,
-   "ts": 1796708056,
-   "photo": "photos/MAD_ABBOTT_DOUGLAS_2026-12-07.jpg"
-  },
-  {
-   "key": "VAN_HAWKINS_JOSEPH_2026-12-07",
-   "name": "Joseph Tucker Hawkins",
-   "age": "42",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796708049,
-   "photo": null
-  },
-  {
    "key": "ALL_DIAZ_CHRISTINA_2026-12-07",
    "name": "Christina Diaz",
    "age": "",
@@ -2312,17 +2323,6 @@
    "more": 0,
    "ts": 1796708047,
    "photo": "photos/ALL_DIAZ_CHRISTINA_2026-12-07.jpg"
-  },
-  {
-   "key": "MAD_PLAKE_GERALD_2026-12-07",
-   "name": "Gerald Albert Plake",
-   "age": "59",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Rle",
-   "more": 3,
-   "ts": 1796704477,
-   "photo": null
   },
   {
    "key": "ALL_HANKS_RONALD_2026-12-07",
@@ -2347,17 +2347,6 @@
    "photo": null
   },
   {
-   "key": "MAD_NEAL_MATTHEW_2026-12-07",
-   "name": "Matthew Daniel Neal",
-   "age": "36",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession methamphetamine",
-   "more": 3,
-   "ts": 1796697275,
-   "photo": null
-  },
-  {
    "key": "VAN_HAWTHORNE_JACKIE_2026-12-07",
    "name": "Jackie Lynn Hawthorne",
    "age": "61",
@@ -2367,17 +2356,6 @@
    "more": 0,
    "ts": 1796697259,
    "photo": "photos/VAN_HAWTHORNE_JACKIE_2026-12-07.jpg"
-  },
-  {
-   "key": "VAN_KUMAR_KEAGAN_2026-12-07",
-   "name": "Keagan Paul Kumar",
-   "age": "29",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796693660,
-   "photo": "photos/VAN_KUMAR_KEAGAN_2026-12-07.jpg"
   },
   {
    "key": "ALL_WOODBERRY_IESHIA_2026-12-07",
