@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-11T16:35:24+00:00",
+ "updated": "2026-12-11T17:34:25+00:00",
  "items": [
+  {
+   "key": "MAD_THOMPSON_DAKOTA_2026-12-11",
+   "name": "Dakota Dowe Thompson",
+   "age": "29",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797010462,
+   "photo": "photos/MAD_THOMPSON_DAKOTA_2026-12-11.jpg"
+  },
+  {
+   "key": "POR_GALLARDO_PAMELA_2026-12-10",
+   "name": "Pamela Maria Gallardo",
+   "age": "39",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Public Administration- Resisting Law Enforcement",
+   "more": 1,
+   "ts": 1797010453,
+   "photo": "photos/POR_GALLARDO_PAMELA_2026-12-10.jpg"
+  },
+  {
+   "key": "VAN_SPENCER_LEXXIE_2026-12-11",
+   "name": "Lexxie Brooke Spencer",
+   "age": "35",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797010449,
+   "photo": null
+  },
+  {
+   "key": "VAN_SANCHEZAVILA_LESTER_2026-12-11",
+   "name": "Lester Noe Sanchez-Avila",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Fraud on a Financial Institution",
+   "more": 5,
+   "ts": 1797010448,
+   "photo": null
+  },
   {
    "key": "MAD_JUDAY_JAY_2026-12-11",
    "name": "Jay Edward Juday",
@@ -354,17 +398,6 @@
    "photo": "photos/VAN_CASSIDY_RICHARD_2026-12-10.jpg"
   },
   {
-   "key": "VAN_PENNINGTON_CRAIG_2026-12-10",
-   "name": "Craig Allen Pennington",
-   "age": "43",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Ctp - Hold for Community Transition Program",
-   "more": 0,
-   "ts": 1796945651,
-   "photo": "photos/VAN_PENNINGTON_CRAIG_2026-12-10.jpg"
-  },
-  {
    "key": "ALL_MACKE_KIP_2026-12-10",
    "name": "Kip Macke",
    "age": "",
@@ -396,17 +429,6 @@
    "more": 0,
    "ts": 1796945646,
    "photo": "photos/ALL_HELMKE_BRYCE_2026-12-10.jpg"
-  },
-  {
-   "key": "VAN_HAWES_TIMOTHY_2026-12-10",
-   "name": "Timothy Wayne Hawes",
-   "age": "52",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796942052,
-   "photo": "photos/VAN_HAWES_TIMOTHY_2026-12-10.jpg"
   },
   {
    "key": "ALL_STEPHENS_ANDRE_2026-12-10",
@@ -506,31 +528,53 @@
    "more": 0,
    "ts": 1796873654,
    "photo": "photos/MAD_COPELAND_MICHELLE_2026-12-09.jpg"
-  },
-  {
-   "key": "MAD_AUSTIN_DOREENA_2026-12-09",
-   "name": "Doreena Marie Austin",
-   "age": "57",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle while intoxicated- endangerment",
-   "more": 1,
-   "ts": 1796873653,
-   "photo": "photos/MAD_AUSTIN_DOREENA_2026-12-09.jpg"
-  },
-  {
-   "key": "POR_HERNANDEZ_LEE_2026-12-08",
-   "name": "Lee Ann Hernandez",
-   "age": "47",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Domestic Battery-Simple Assault",
-   "more": 0,
-   "ts": 1796862856,
-   "photo": "photos/POR_HERNANDEZ_LEE_2026-12-08.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_THOMPSON_DAKOTA_2026-12-11",
+   "name": "Dakota Dowe Thompson",
+   "age": "29",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797010462,
+   "photo": "photos/MAD_THOMPSON_DAKOTA_2026-12-11.jpg"
+  },
+  {
+   "key": "POR_GALLARDO_PAMELA_2026-12-10",
+   "name": "Pamela Maria Gallardo",
+   "age": "39",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Public Administration- Resisting Law Enforcement",
+   "more": 1,
+   "ts": 1797010453,
+   "photo": "photos/POR_GALLARDO_PAMELA_2026-12-10.jpg"
+  },
+  {
+   "key": "VAN_SPENCER_LEXXIE_2026-12-11",
+   "name": "Lexxie Brooke Spencer",
+   "age": "35",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797010449,
+   "photo": null
+  },
+  {
+   "key": "VAN_SANCHEZAVILA_LESTER_2026-12-11",
+   "name": "Lester Noe Sanchez-Avila",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Fraud on a Financial Institution",
+   "more": 5,
+   "ts": 1797010448,
+   "photo": null
+  },
   {
    "key": "MAD_JUDAY_JAY_2026-12-11",
    "name": "Jay Edward Juday",
@@ -2312,28 +2356,6 @@
    "more": 0,
    "ts": 1796754863,
    "photo": null
-  },
-  {
-   "key": "MAD_SULLIVAN_JEHUD_2026-12-08",
-   "name": "Jehud David Sullivan",
-   "age": "37",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation of Probation - Jail Booking",
-   "more": 0,
-   "ts": 1796751263,
-   "photo": "photos/MAD_SULLIVAN_JEHUD_2026-12-08.jpg"
-  },
-  {
-   "key": "MAD_SHEAR_KRISTEN_2026-12-08",
-   "name": "Kristen Lindsay Shear",
-   "age": "39",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Contempt of Court - Jail Booking",
-   "more": 0,
-   "ts": 1796751262,
-   "photo": "photos/MAD_SHEAR_KRISTEN_2026-12-08.jpg"
   },
   {
    "key": "POR_WARD_CHARLES_2026-12-07",
