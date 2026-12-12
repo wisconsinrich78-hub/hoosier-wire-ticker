@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-12T01:34:25+00:00",
+ "updated": "2026-12-12T02:34:21+00:00",
  "items": [
+  {
+   "key": "VAN_ENGELBRECHT_PAYTON_2026-12-11",
+   "name": "Payton Lee Engelbrecht",
+   "age": "21",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 0,
+   "ts": 1797042846,
+   "photo": "photos/VAN_ENGELBRECHT_PAYTON_2026-12-11.jpg"
+  },
   {
    "key": "MAD_ROBERTS_KELLY_2026-12-11",
    "name": "Kelly Lee Roberts",
@@ -497,17 +508,6 @@
    "photo": null
   },
   {
-   "key": "VAN_TEJEDAGONZALEZ_ELIZABETH_2026-12-10",
-   "name": "Elizabeth Nmn Tejeda Gonzalez",
-   "age": "51",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-Adult Against Family or Member Less Than 14",
-   "more": 0,
-   "ts": 1796963645,
-   "photo": null
-  },
-  {
    "key": "MAD_CLARK_STEPHEN_2026-12-10",
    "name": "Stephen E Junior Clark",
    "age": "61",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_ENGELBRECHT_PAYTON_2026-12-11",
+   "name": "Payton Lee Engelbrecht",
+   "age": "21",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 0,
+   "ts": 1797042846,
+   "photo": "photos/VAN_ENGELBRECHT_PAYTON_2026-12-11.jpg"
+  },
   {
    "key": "MAD_ROBERTS_KELLY_2026-12-11",
    "name": "Kelly Lee Roberts",
