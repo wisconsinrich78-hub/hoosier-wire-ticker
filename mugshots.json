@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-12T04:34:27+00:00",
+ "updated": "2026-12-12T05:34:18+00:00",
  "items": [
+  {
+   "key": "MAD_MOLES_ARIANA_2026-12-11",
+   "name": "Aria'Na Taylor Moles",
+   "age": "23",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery (A/M) Simple",
+   "more": 0,
+   "ts": 1797053653,
+   "photo": "photos/MAD_MOLES_ARIANA_2026-12-11.jpg"
+  },
   {
    "key": "MAD_GOODING_MICHAEL_2026-12-11",
    "name": "Michael Alfonzo Gooding",
@@ -517,20 +528,20 @@
    "more": 1,
    "ts": 1796970851,
    "photo": "photos/POR_SULLIVAN_ROGER_2026-12-10.jpg"
-  },
-  {
-   "key": "MAD_CLARK_STEPHEN_2026-12-10",
-   "name": "Stephen E Junior Clark",
-   "age": "61",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796960051,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_MOLES_ARIANA_2026-12-11",
+   "name": "Aria'Na Taylor Moles",
+   "age": "23",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery (A/M) Simple",
+   "more": 0,
+   "ts": 1797053653,
+   "photo": "photos/MAD_MOLES_ARIANA_2026-12-11.jpg"
+  },
   {
    "key": "MAD_GOODING_MICHAEL_2026-12-11",
    "name": "Michael Alfonzo Gooding",
