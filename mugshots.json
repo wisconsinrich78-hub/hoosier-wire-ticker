@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-12T05:34:18+00:00",
+ "updated": "2026-12-12T06:34:20+00:00",
  "items": [
+  {
+   "key": "MAD_GRINSTONHUDDLESTON_TERRENZO_2026-12-12",
+   "name": "Terrenzo Lamont Grinston-Huddleston",
+   "age": "34",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Possession paraphernalia",
+   "more": 4,
+   "ts": 1797057253,
+   "photo": "photos/MAD_GRINSTONHUDDLESTON_TERRENZO_2026-12-12.jpg"
+  },
+  {
+   "key": "VAN_HEUSER_CHELSEY_2026-12-11",
+   "name": "Chelsey Junita Heuser",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797057246,
+   "photo": null
+  },
   {
    "key": "MAD_MOLES_ARIANA_2026-12-11",
    "name": "Aria'Na Taylor Moles",
@@ -464,17 +486,6 @@
    "photo": "photos/VAN_COLLIER_ANTOINE_2026-12-11.jpg"
   },
   {
-   "key": "VAN_ANDERSON_TANYEL_2026-12-11",
-   "name": "Tanyel Chaye Anderson",
-   "age": "27",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Leaving the Scene of a Crash- Property Damage",
-   "more": 3,
-   "ts": 1797006883,
-   "photo": "photos/VAN_ANDERSON_TANYEL_2026-12-11.jpg"
-  },
-  {
    "key": "ALL_HEFFLEY_DILLON_2026-12-11",
    "name": "Dillon Heffley",
    "age": "",
@@ -517,20 +528,31 @@
    "more": 1,
    "ts": 1796974474,
    "photo": "photos/MAD_WESTERN_BRUCE_2026-12-11.jpg"
-  },
-  {
-   "key": "POR_SULLIVAN_ROGER_2026-12-10",
-   "name": "Roger Douglas Sullivan",
-   "age": "54",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Strangulation",
-   "more": 1,
-   "ts": 1796970851,
-   "photo": "photos/POR_SULLIVAN_ROGER_2026-12-10.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_GRINSTONHUDDLESTON_TERRENZO_2026-12-12",
+   "name": "Terrenzo Lamont Grinston-Huddleston",
+   "age": "34",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Possession paraphernalia",
+   "more": 4,
+   "ts": 1797057253,
+   "photo": "photos/MAD_GRINSTONHUDDLESTON_TERRENZO_2026-12-12.jpg"
+  },
+  {
+   "key": "VAN_HEUSER_CHELSEY_2026-12-11",
+   "name": "Chelsey Junita Heuser",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797057246,
+   "photo": null
+  },
   {
    "key": "MAD_MOLES_ARIANA_2026-12-11",
    "name": "Aria'Na Taylor Moles",
