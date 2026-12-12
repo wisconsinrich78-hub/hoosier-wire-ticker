@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-12T00:10:47+00:00",
+ "updated": "2026-12-12T00:34:27+00:00",
  "items": [
+  {
+   "key": "VAN_VAUGHN_JESSICA_2026-12-11",
+   "name": "Jessica Lynn Vaughn",
+   "age": "34",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797035657,
+   "photo": "photos/VAN_VAUGHN_JESSICA_2026-12-11.jpg"
+  },
+  {
+   "key": "VAN_ALLEGA_DAVID_2026-12-11",
+   "name": "David Bryan Allega",
+   "age": "59",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Court Ordered Confinement",
+   "more": 0,
+   "ts": 1797035656,
+   "photo": null
+  },
+  {
+   "key": "VAN_HOUSTON_GEORGE_2026-12-11",
+   "name": "George Joseph Houston",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Fraud",
+   "more": 0,
+   "ts": 1797035656,
+   "photo": "photos/VAN_HOUSTON_GEORGE_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_GARMAN_MICHAEL_2026-12-11",
+   "name": "Michael Garman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1797035654,
+   "photo": "photos/ALL_GARMAN_MICHAEL_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_HELVIE_ANN_2026-12-11",
+   "name": "Ann Helvie",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797035650,
+   "photo": "photos/ALL_HELVIE_ANN_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_JEROME_MICHAEL_2026-12-11",
+   "name": "Michael Jerome",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1797035648,
+   "photo": "photos/ALL_JEROME_MICHAEL_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_DANIELS_PHILLIP_2026-12-11",
+   "name": "Phillip Daniels",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1797035646,
+   "photo": "photos/ALL_DANIELS_PHILLIP_2026-12-11.jpg"
+  },
   {
    "key": "VAN_MATHEWS_SARA_2026-12-11",
    "name": "Sara Brenda Mathews",
@@ -376,28 +453,6 @@
    "photo": null
   },
   {
-   "key": "ALL_GODBEY_MICHAEL_2026-12-11",
-   "name": "Michael Godbey",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Driving While Suspended - Prior",
-   "more": 1,
-   "ts": 1796974455,
-   "photo": "photos/ALL_GODBEY_MICHAEL_2026-12-11.jpg"
-  },
-  {
-   "key": "ALL_SEBASTIAN_SAM_2026-12-11",
-   "name": "Sam Sebastian",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 0,
-   "ts": 1796974454,
-   "photo": "photos/ALL_SEBASTIAN_SAM_2026-12-11.jpg"
-  },
-  {
    "key": "POR_SULLIVAN_ROGER_2026-12-10",
    "name": "Roger Douglas Sullivan",
    "age": "54",
@@ -407,28 +462,6 @@
    "more": 1,
    "ts": 1796970851,
    "photo": "photos/POR_SULLIVAN_ROGER_2026-12-10.jpg"
-  },
-  {
-   "key": "ALL_PEREZ_CRISTIAN_2026-12-11",
-   "name": "Cristian Perez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Burglary - Resulting in Bodily Injury",
-   "more": 9,
-   "ts": 1796970847,
-   "photo": "photos/ALL_PEREZ_CRISTIAN_2026-12-11.jpg"
-  },
-  {
-   "key": "ALL_SAR_MOO_2026-12-11",
-   "name": "Moo Sar",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass Meeting Level 6 Felony Requirements",
-   "more": 0,
-   "ts": 1796970845,
-   "photo": "photos/ALL_SAR_MOO_2026-12-11.jpg"
   },
   {
    "key": "VAN_BLAIS_MICHAEL_2026-12-10",
@@ -462,39 +495,6 @@
    "more": 0,
    "ts": 1796960051,
    "photo": null
-  },
-  {
-   "key": "VAN_BLACKMON_ROY_2026-12-10",
-   "name": "Roy Allen Blackmon",
-   "age": "66",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1796960047,
-   "photo": "photos/VAN_BLACKMON_ROY_2026-12-10.jpg"
-  },
-  {
-   "key": "VAN_MORELL_ZACHARY_2026-12-10",
-   "name": "Zachary Michael Allen Morell",
-   "age": "28",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796960046,
-   "photo": "photos/VAN_MORELL_ZACHARY_2026-12-10.jpg"
-  },
-  {
-   "key": "VAN_STARKS_TASHMOND_2026-12-10",
-   "name": "Tashmond Jajuon Starks",
-   "age": "24",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
-   "more": 0,
-   "ts": 1796956447,
-   "photo": "photos/VAN_STARKS_TASHMOND_2026-12-10.jpg"
   },
   {
    "key": "MAD_BONGE_GARY_2026-12-10",
@@ -531,6 +531,83 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_VAUGHN_JESSICA_2026-12-11",
+   "name": "Jessica Lynn Vaughn",
+   "age": "34",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797035657,
+   "photo": "photos/VAN_VAUGHN_JESSICA_2026-12-11.jpg"
+  },
+  {
+   "key": "VAN_ALLEGA_DAVID_2026-12-11",
+   "name": "David Bryan Allega",
+   "age": "59",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Court Ordered Confinement",
+   "more": 0,
+   "ts": 1797035656,
+   "photo": null
+  },
+  {
+   "key": "VAN_HOUSTON_GEORGE_2026-12-11",
+   "name": "George Joseph Houston",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Fraud",
+   "more": 0,
+   "ts": 1797035656,
+   "photo": "photos/VAN_HOUSTON_GEORGE_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_GARMAN_MICHAEL_2026-12-11",
+   "name": "Michael Garman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1797035654,
+   "photo": "photos/ALL_GARMAN_MICHAEL_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_HELVIE_ANN_2026-12-11",
+   "name": "Ann Helvie",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797035650,
+   "photo": "photos/ALL_HELVIE_ANN_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_JEROME_MICHAEL_2026-12-11",
+   "name": "Michael Jerome",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1797035648,
+   "photo": "photos/ALL_JEROME_MICHAEL_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_DANIELS_PHILLIP_2026-12-11",
+   "name": "Phillip Daniels",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1797035646,
+   "photo": "photos/ALL_DANIELS_PHILLIP_2026-12-11.jpg"
+  },
   {
    "key": "VAN_MATHEWS_SARA_2026-12-11",
    "name": "Sara Brenda Mathews",
