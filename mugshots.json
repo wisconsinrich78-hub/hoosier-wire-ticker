@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-12T19:34:20+00:00",
+ "updated": "2026-12-12T20:34:25+00:00",
  "items": [
+  {
+   "key": "MAD_CLOSE_ZACHARY_2026-12-12",
+   "name": "Zachary Michael Close",
+   "age": "37",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797107653,
+   "photo": "photos/MAD_CLOSE_ZACHARY_2026-12-12.jpg"
+  },
+  {
+   "key": "POR_SELIGER_RYAN_2026-12-11",
+   "name": "Ryan Keith Seliger",
+   "age": "40",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Weekender",
+   "more": 1,
+   "ts": 1797107650,
+   "photo": "photos/POR_SELIGER_RYAN_2026-12-11.jpg"
+  },
+  {
+   "key": "VAN_TOLBERT_NATHAN_2026-12-12",
+   "name": "Nathan Shea Tolbert",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 2,
+   "ts": 1797107645,
+   "photo": "photos/VAN_TOLBERT_NATHAN_2026-12-12.jpg"
+  },
   {
    "key": "MAD_RHOTON_ANGELA_2026-12-12",
    "name": "Angela Jo Rhoton",
@@ -475,17 +508,6 @@
    "photo": "photos/VAN_VAUGHN_JESSICA_2026-12-11.jpg"
   },
   {
-   "key": "VAN_ALLEGA_DAVID_2026-12-11",
-   "name": "David Bryan Allega",
-   "age": "59",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 0,
-   "ts": 1797035656,
-   "photo": null
-  },
-  {
    "key": "ALL_GARMAN_MICHAEL_2026-12-11",
    "name": "Michael Garman",
    "age": "",
@@ -506,31 +528,42 @@
    "more": 0,
    "ts": 1797035650,
    "photo": "photos/ALL_HELVIE_ANN_2026-12-11.jpg"
-  },
-  {
-   "key": "ALL_JEROME_MICHAEL_2026-12-11",
-   "name": "Michael Jerome",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Home Detention Placement Violation",
-   "more": 0,
-   "ts": 1797035648,
-   "photo": "photos/ALL_JEROME_MICHAEL_2026-12-11.jpg"
-  },
-  {
-   "key": "ALL_DANIELS_PHILLIP_2026-12-11",
-   "name": "Phillip Daniels",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Home Detention Placement Violation",
-   "more": 0,
-   "ts": 1797035646,
-   "photo": "photos/ALL_DANIELS_PHILLIP_2026-12-11.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_CLOSE_ZACHARY_2026-12-12",
+   "name": "Zachary Michael Close",
+   "age": "37",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797107653,
+   "photo": "photos/MAD_CLOSE_ZACHARY_2026-12-12.jpg"
+  },
+  {
+   "key": "POR_SELIGER_RYAN_2026-12-11",
+   "name": "Ryan Keith Seliger",
+   "age": "40",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Weekender",
+   "more": 1,
+   "ts": 1797107650,
+   "photo": "photos/POR_SELIGER_RYAN_2026-12-11.jpg"
+  },
+  {
+   "key": "VAN_TOLBERT_NATHAN_2026-12-12",
+   "name": "Nathan Shea Tolbert",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 2,
+   "ts": 1797107645,
+   "photo": "photos/VAN_TOLBERT_NATHAN_2026-12-12.jpg"
+  },
   {
    "key": "MAD_RHOTON_ANGELA_2026-12-12",
    "name": "Angela Jo Rhoton",
@@ -2446,17 +2479,6 @@
    "photo": "photos/POR_SMITH_MICHELLE_2026-12-08.jpg"
   },
   {
-   "key": "MAD_EDWARDS_BRANDAIS_2026-12-09",
-   "name": "Brandais Chanel Edwards",
-   "age": "30",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Criminal Vandalism (B/M)",
-   "more": 0,
-   "ts": 1796848459,
-   "photo": "photos/MAD_EDWARDS_BRANDAIS_2026-12-09.jpg"
-  },
-  {
    "key": "VAN_WILL_JAMES_2026-12-09",
    "name": "James Richard Will",
    "age": "45",
@@ -2479,17 +2501,6 @@
    "photo": "photos/VAN_KELL_MARK_2026-12-09.jpg"
   },
   {
-   "key": "ALL_JOHNSON_BRENT_2026-12-09",
-   "name": "Brent Johnson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1796848447,
-   "photo": null
-  },
-  {
    "key": "ALL_HORN_JOHN_2026-12-09",
    "name": "John Horn",
    "age": "",
@@ -2499,17 +2510,6 @@
    "more": 0,
    "ts": 1796848446,
    "photo": null
-  },
-  {
-   "key": "VAN_HENNINGER_LAURA_2026-12-09",
-   "name": "Laura Lee Henninger",
-   "age": "55",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796844862,
-   "photo": "photos/VAN_HENNINGER_LAURA_2026-12-09.jpg"
   },
   {
    "key": "ALL_CASTILLO_YASMINE_2026-12-09",
