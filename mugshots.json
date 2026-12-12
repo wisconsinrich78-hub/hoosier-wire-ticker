@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-12T02:34:21+00:00",
+ "updated": "2026-12-12T03:34:21+00:00",
  "items": [
+  {
+   "key": "VAN_CARDWELL_RODNEY_2026-12-11",
+   "name": "Rodney Alan Cardwell",
+   "age": "58",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Residential Entry",
+   "more": 0,
+   "ts": 1797046446,
+   "photo": "photos/VAN_CARDWELL_RODNEY_2026-12-11.jpg"
+  },
   {
    "key": "VAN_ENGELBRECHT_PAYTON_2026-12-11",
    "name": "Payton Lee Engelbrecht",
@@ -497,17 +508,6 @@
    "photo": "photos/POR_SULLIVAN_ROGER_2026-12-10.jpg"
   },
   {
-   "key": "VAN_BLAIS_MICHAEL_2026-12-10",
-   "name": "Michael James Blais",
-   "age": "41",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Burglary",
-   "more": 2,
-   "ts": 1796963645,
-   "photo": null
-  },
-  {
    "key": "MAD_CLARK_STEPHEN_2026-12-10",
    "name": "Stephen E Junior Clark",
    "age": "61",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_CARDWELL_RODNEY_2026-12-11",
+   "name": "Rodney Alan Cardwell",
+   "age": "58",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Residential Entry",
+   "more": 0,
+   "ts": 1797046446,
+   "photo": "photos/VAN_CARDWELL_RODNEY_2026-12-11.jpg"
+  },
   {
    "key": "VAN_ENGELBRECHT_PAYTON_2026-12-11",
    "name": "Payton Lee Engelbrecht",
