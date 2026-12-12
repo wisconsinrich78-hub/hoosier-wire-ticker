@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-12T03:34:21+00:00",
+ "updated": "2026-12-12T04:34:27+00:00",
  "items": [
+  {
+   "key": "MAD_GOODING_MICHAEL_2026-12-11",
+   "name": "Michael Alfonzo Gooding",
+   "age": "47",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Theft- all other larceny - value of property at least $750 and less\u2026",
+   "more": 2,
+   "ts": 1797050058,
+   "photo": "photos/MAD_GOODING_MICHAEL_2026-12-11.jpg"
+  },
+  {
+   "key": "VAN_DILLON_SYDNEYSYMONE_2026-12-11",
+   "name": "Sydney Symone Dillon",
+   "age": "28",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 0,
+   "ts": 1797050051,
+   "photo": "photos/VAN_DILLON_SYDNEYSYMONE_2026-12-11.jpg"
+  },
+  {
+   "key": "VAN_WILSON_BAILEY_2026-12-11",
+   "name": "Bailey Bree Wilson",
+   "age": "41",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 2,
+   "ts": 1797050051,
+   "photo": "photos/VAN_WILSON_BAILEY_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_HALL_ALEXANDER_2026-12-11",
+   "name": "Alexander Hall",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation with a Deadly Weapon",
+   "more": 0,
+   "ts": 1797050049,
+   "photo": "photos/ALL_HALL_ALEXANDER_2026-12-11.jpg"
+  },
   {
    "key": "VAN_CARDWELL_RODNEY_2026-12-11",
    "name": "Rodney Alan Cardwell",
@@ -453,28 +497,6 @@
    "photo": "photos/ALL_CAPPS_SHAQUETTA_2026-12-11.jpg"
   },
   {
-   "key": "VAN_CARPENTER_DEVIN_2026-12-11",
-   "name": "Devin Scott Carpenter",
-   "age": "39",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
-   "more": 2,
-   "ts": 1796978047,
-   "photo": null
-  },
-  {
-   "key": "ALL_SMITH_AJA_2026-12-11",
-   "name": "Aja Smith",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 1,
-   "ts": 1796978046,
-   "photo": "photos/ALL_SMITH_AJA_2026-12-11.jpg"
-  },
-  {
    "key": "MAD_WESTERN_BRUCE_2026-12-11",
    "name": "Bruce Aaron Western",
    "age": "36",
@@ -484,17 +506,6 @@
    "more": 1,
    "ts": 1796974474,
    "photo": "photos/MAD_WESTERN_BRUCE_2026-12-11.jpg"
-  },
-  {
-   "key": "VAN_JOHNSON_GREGORY_2026-12-10",
-   "name": "Gregory Wayne Johnson",
-   "age": "68",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
-   "more": 0,
-   "ts": 1796974458,
-   "photo": null
   },
   {
    "key": "POR_SULLIVAN_ROGER_2026-12-10",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1796960051,
    "photo": null
-  },
-  {
-   "key": "MAD_BONGE_GARY_2026-12-10",
-   "name": "Gary Patrick Bonge",
-   "age": "46",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Court Commitment",
-   "more": 0,
-   "ts": 1796934861,
-   "photo": "photos/MAD_BONGE_GARY_2026-12-10.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_GOODING_MICHAEL_2026-12-11",
+   "name": "Michael Alfonzo Gooding",
+   "age": "47",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Theft- all other larceny - value of property at least $750 and less\u2026",
+   "more": 2,
+   "ts": 1797050058,
+   "photo": "photos/MAD_GOODING_MICHAEL_2026-12-11.jpg"
+  },
+  {
+   "key": "VAN_DILLON_SYDNEYSYMONE_2026-12-11",
+   "name": "Sydney Symone Dillon",
+   "age": "28",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 0,
+   "ts": 1797050051,
+   "photo": "photos/VAN_DILLON_SYDNEYSYMONE_2026-12-11.jpg"
+  },
+  {
+   "key": "VAN_WILSON_BAILEY_2026-12-11",
+   "name": "Bailey Bree Wilson",
+   "age": "41",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 2,
+   "ts": 1797050051,
+   "photo": "photos/VAN_WILSON_BAILEY_2026-12-11.jpg"
+  },
+  {
+   "key": "ALL_HALL_ALEXANDER_2026-12-11",
+   "name": "Alexander Hall",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation with a Deadly Weapon",
+   "more": 0,
+   "ts": 1797050049,
+   "photo": "photos/ALL_HALL_ALEXANDER_2026-12-11.jpg"
+  },
   {
    "key": "VAN_CARDWELL_RODNEY_2026-12-11",
    "name": "Rodney Alan Cardwell",
