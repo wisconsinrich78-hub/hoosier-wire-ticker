@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-12T08:34:23+00:00",
+ "updated": "2026-12-12T09:34:26+00:00",
  "items": [
+  {
+   "key": "MAD_SPEARMAN_CHARLES_2026-12-12",
+   "name": "Charles Stevenson Spearman",
+   "age": "49",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797068062,
+   "photo": "photos/MAD_SPEARMAN_CHARLES_2026-12-12.jpg"
+  },
+  {
+   "key": "VAN_PREMPEH_LOUIS_2026-12-12",
+   "name": "Louis Agyemang Prempeh",
+   "age": "51",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Neglect of Dependant/Child Violations",
+   "more": 0,
+   "ts": 1797068049,
+   "photo": "photos/VAN_PREMPEH_LOUIS_2026-12-12.jpg"
+  },
+  {
+   "key": "ALL_JIMENEZMARTINEZ_SUARLIN_2026-12-12",
+   "name": "Suarlin Jimenezmartinez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1797068047,
+   "photo": "photos/ALL_JIMENEZMARTINEZ_SUARLIN_2026-12-12.jpg"
+  },
+  {
+   "key": "ALL_HUSER_CHASON_2026-12-12",
+   "name": "Chason Huser",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Inhaling Toxic Vapors",
+   "more": 0,
+   "ts": 1797068046,
+   "photo": "photos/ALL_HUSER_CHASON_2026-12-12.jpg"
+  },
   {
    "key": "VAN_HUDDLESTON_CLIFFORD_2026-12-12",
    "name": "Clifford Melvin Huddleston",
@@ -464,17 +508,6 @@
    "photo": "photos/POR_GALLARDO_PAMELA_2026-12-10.jpg"
   },
   {
-   "key": "VAN_SPENCER_LEXXIE_2026-12-11",
-   "name": "Lexxie Brooke Spencer",
-   "age": "35",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797010449,
-   "photo": null
-  },
-  {
    "key": "MAD_JUDAY_JAY_2026-12-11",
    "name": "Jay Edward Juday",
    "age": "57",
@@ -495,42 +528,53 @@
    "more": 2,
    "ts": 1797006914,
    "photo": "photos/MAD_HALL_JEFFREY_2026-12-11.jpg"
-  },
-  {
-   "key": "POR_RICHARDSON_SHELBY_2026-12-10",
-   "name": "Shelby Eileen Richardson",
-   "age": "27",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Battery - Bodily Waste -Felony",
-   "more": 0,
-   "ts": 1797006904,
-   "photo": "photos/POR_RICHARDSON_SHELBY_2026-12-10.jpg"
-  },
-  {
-   "key": "ALL_HEFFLEY_DILLON_2026-12-11",
-   "name": "Dillon Heffley",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Prior Conviction",
-   "more": 0,
-   "ts": 1797006870,
-   "photo": "photos/ALL_HEFFLEY_DILLON_2026-12-11.jpg"
-  },
-  {
-   "key": "ALL_BOX_CHAVIS_2026-12-11",
-   "name": "Chavis Box",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Confinement",
-   "more": 2,
-   "ts": 1797006862,
-   "photo": "photos/ALL_BOX_CHAVIS_2026-12-11.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_SPEARMAN_CHARLES_2026-12-12",
+   "name": "Charles Stevenson Spearman",
+   "age": "49",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797068062,
+   "photo": "photos/MAD_SPEARMAN_CHARLES_2026-12-12.jpg"
+  },
+  {
+   "key": "VAN_PREMPEH_LOUIS_2026-12-12",
+   "name": "Louis Agyemang Prempeh",
+   "age": "51",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Neglect of Dependant/Child Violations",
+   "more": 0,
+   "ts": 1797068049,
+   "photo": "photos/VAN_PREMPEH_LOUIS_2026-12-12.jpg"
+  },
+  {
+   "key": "ALL_JIMENEZMARTINEZ_SUARLIN_2026-12-12",
+   "name": "Suarlin Jimenezmartinez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1797068047,
+   "photo": "photos/ALL_JIMENEZMARTINEZ_SUARLIN_2026-12-12.jpg"
+  },
+  {
+   "key": "ALL_HUSER_CHASON_2026-12-12",
+   "name": "Chason Huser",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Inhaling Toxic Vapors",
+   "more": 0,
+   "ts": 1797068046,
+   "photo": "photos/ALL_HUSER_CHASON_2026-12-12.jpg"
+  },
   {
    "key": "VAN_HUDDLESTON_CLIFFORD_2026-12-12",
    "name": "Clifford Melvin Huddleston",
