@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:34:27+00:00",
+ "updated": "2026-12-12T00:10:47+00:00",
  "items": [
   {
    "key": "VAN_MATHEWS_SARA_2026-12-11",
@@ -2303,28 +2303,6 @@
    "photo": "photos/ALL_KAI_MAR_2026-12-08.jpg"
   },
   {
-   "key": "MAD_MURPHY_TANIA_2026-12-08",
-   "name": "Tania Murphy",
-   "age": "41",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796790860,
-   "photo": null
-  },
-  {
-   "key": "VAN_TORRES_VINCENT_2026-12-08",
-   "name": "Vincent Gregory Torres",
-   "age": "57",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1796790845,
-   "photo": "photos/VAN_TORRES_VINCENT_2026-12-08.jpg"
-  },
-  {
    "key": "ALL_FITTS_PERCY_2026-12-08",
    "name": "Percy Fitts",
    "age": "",
@@ -2334,39 +2312,6 @@
    "more": 0,
    "ts": 1796790844,
    "photo": "photos/ALL_FITTS_PERCY_2026-12-08.jpg"
-  },
-  {
-   "key": "ALL_VEGA_DANIEL_2026-12-08",
-   "name": "Daniel Vega",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796783648,
-   "photo": "photos/ALL_VEGA_DANIEL_2026-12-08.jpg"
-  },
-  {
-   "key": "MAD_STUTZMAN_TAMMY_2026-12-08",
-   "name": "Tammy Marie Stutzman",
-   "age": "32",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for Parole Violation - Jail Booking",
-   "more": 2,
-   "ts": 1796780076,
-   "photo": "photos/MAD_STUTZMAN_TAMMY_2026-12-08.jpg"
-  },
-  {
-   "key": "POR_TOTH_NICHOLAS_2026-12-08",
-   "name": "Nicholas Richard Toth",
-   "age": "38",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Deception- Identity",
-   "more": 3,
-   "ts": 1796780058,
-   "photo": "photos/POR_TOTH_NICHOLAS_2026-12-08.jpg"
   },
   {
    "key": "VAN_HARVEY_LARRY_2026-12-08",
