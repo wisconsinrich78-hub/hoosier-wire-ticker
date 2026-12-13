@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:35:41+00:00",
+ "updated": "2026-12-13T19:35:02+00:00",
  "items": [
   {
    "key": "ALL_BEASLEY_DARNELL_2026-12-13",
@@ -2279,39 +2279,6 @@
    "more": 1,
    "ts": 1796934848,
    "photo": "photos/ALL_DODDS_GEORGE_2026-12-10.jpg"
-  },
-  {
-   "key": "MAD_EARLYWINE_BRANDON_2026-12-10",
-   "name": "Brandon Scott Earlywine",
-   "age": "33",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1796931268,
-   "photo": "photos/MAD_EARLYWINE_BRANDON_2026-12-10.jpg"
-  },
-  {
-   "key": "VAN_MAHONEY_KEVIN_2026-12-10",
-   "name": "Kevin Lawrence Mahoney",
-   "age": "48",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 1,
-   "ts": 1796931256,
-   "photo": "photos/VAN_MAHONEY_KEVIN_2026-12-10.jpg"
-  },
-  {
-   "key": "VAN_RISSE_DENISE_2026-12-10",
-   "name": "Denise Michelle Risse",
-   "age": "57",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796931254,
-   "photo": "photos/VAN_RISSE_DENISE_2026-12-10.jpg"
   },
   {
    "key": "ALL_CONTRERAS_RICHARD_2026-12-10",
