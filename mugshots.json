@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-13T00:09:01+00:00",
+ "updated": "2026-12-13T00:34:36+00:00",
  "items": [
+  {
+   "key": "VAN_HARRELL_CORNELIUS_2026-12-12",
+   "name": "Cornelius James Harrell",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 4,
+   "ts": 1797122055,
+   "photo": null
+  },
   {
    "key": "VAN_GRAVES_KELSEY_2026-12-12",
    "name": "Kelsey Olivia Graves",
@@ -497,17 +508,6 @@
    "photo": "photos/VAN_DILLON_SYDNEYSYMONE_2026-12-11.jpg"
   },
   {
-   "key": "VAN_WILSON_BAILEY_2026-12-11",
-   "name": "Bailey Bree Wilson",
-   "age": "41",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 2,
-   "ts": 1797050051,
-   "photo": "photos/VAN_WILSON_BAILEY_2026-12-11.jpg"
-  },
-  {
    "key": "ALL_HALL_ALEXANDER_2026-12-11",
    "name": "Alexander Hall",
    "age": "",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_HARRELL_CORNELIUS_2026-12-12",
+   "name": "Cornelius James Harrell",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 4,
+   "ts": 1797122055,
+   "photo": null
+  },
   {
    "key": "VAN_GRAVES_KELSEY_2026-12-12",
    "name": "Kelsey Olivia Graves",
