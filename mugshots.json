@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-13T21:34:32+00:00",
+ "updated": "2026-12-13T22:34:46+00:00",
  "items": [
+  {
+   "key": "MAD_RIDGE_JOSEPH_2026-12-13",
+   "name": "Joseph Nathaniel Ridge",
+   "age": "42",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797201279,
+   "photo": "photos/MAD_RIDGE_JOSEPH_2026-12-13.jpg"
+  },
+  {
+   "key": "POR_SANCHEZERAZO_JORGE_2026-12-12",
+   "name": "Jorge O'Neil Sanchez Erazo",
+   "age": "26",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Public Administration- Resisting Law Enforcement",
+   "more": 1,
+   "ts": 1797201265,
+   "photo": "photos/POR_SANCHEZERAZO_JORGE_2026-12-12.jpg"
+  },
+  {
+   "key": "VAN_TRIBLE_KYLEA_2026-12-13",
+   "name": "Kylea Jade Trible",
+   "age": "22",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Burglary",
+   "more": 1,
+   "ts": 1797201255,
+   "photo": "photos/VAN_TRIBLE_KYLEA_2026-12-13.jpg"
+  },
+  {
+   "key": "ALL_REYESDIAZ_SHANNON_2026-12-13",
+   "name": "Shannon Reyes-Diaz",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797201253,
+   "photo": "photos/ALL_REYESDIAZ_SHANNON_2026-12-13.jpg"
+  },
   {
    "key": "MAD_NORRIS_GARRY_2026-12-13",
    "name": "Garry Lynn Norris",
@@ -484,53 +528,53 @@
    "more": 5,
    "ts": 1797114857,
    "photo": "photos/MAD_MITCHELL_JAMES_2026-12-12.jpg"
-  },
+  }
+ ],
+ "all_items": [
   {
-   "key": "VAN_WATSON_CARA_2026-12-12",
-   "name": "Cara Marie Watson",
-   "age": "28",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Battery-Moderate Bodily Injury - Felony",
-   "more": 0,
-   "ts": 1797114848,
-   "photo": "photos/VAN_WATSON_CARA_2026-12-12.jpg"
-  },
-  {
-   "key": "ALL_BONHAM_MICHAEL_2026-12-12",
-   "name": "Michael Bonham",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1797114846,
-   "photo": "photos/ALL_BONHAM_MICHAEL_2026-12-12.jpg"
-  },
-  {
-   "key": "ALL_BEE_SAHEDA_2026-12-12",
-   "name": "Saheda Bee",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 0,
-   "ts": 1797111260,
-   "photo": "photos/ALL_BEE_SAHEDA_2026-12-12.jpg"
-  },
-  {
-   "key": "MAD_CLOSE_ZACHARY_2026-12-12",
-   "name": "Zachary Michael Close",
-   "age": "37",
+   "key": "MAD_RIDGE_JOSEPH_2026-12-13",
+   "name": "Joseph Nathaniel Ridge",
+   "age": "42",
    "county": "Madison County",
    "region": "central",
    "charge": "",
    "more": 0,
-   "ts": 1797107653,
-   "photo": "photos/MAD_CLOSE_ZACHARY_2026-12-12.jpg"
-  }
- ],
- "all_items": [
+   "ts": 1797201279,
+   "photo": "photos/MAD_RIDGE_JOSEPH_2026-12-13.jpg"
+  },
+  {
+   "key": "POR_SANCHEZERAZO_JORGE_2026-12-12",
+   "name": "Jorge O'Neil Sanchez Erazo",
+   "age": "26",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Public Administration- Resisting Law Enforcement",
+   "more": 1,
+   "ts": 1797201265,
+   "photo": "photos/POR_SANCHEZERAZO_JORGE_2026-12-12.jpg"
+  },
+  {
+   "key": "VAN_TRIBLE_KYLEA_2026-12-13",
+   "name": "Kylea Jade Trible",
+   "age": "22",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Burglary",
+   "more": 1,
+   "ts": 1797201255,
+   "photo": "photos/VAN_TRIBLE_KYLEA_2026-12-13.jpg"
+  },
+  {
+   "key": "ALL_REYESDIAZ_SHANNON_2026-12-13",
+   "name": "Shannon Reyes-Diaz",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797201253,
+   "photo": "photos/ALL_REYESDIAZ_SHANNON_2026-12-13.jpg"
+  },
   {
    "key": "MAD_NORRIS_GARRY_2026-12-13",
    "name": "Garry Lynn Norris",
@@ -2246,28 +2290,6 @@
    "more": 0,
    "ts": 1796945646,
    "photo": "photos/ALL_HELMKE_BRYCE_2026-12-10.jpg"
-  },
-  {
-   "key": "VAN_HAWES_TIMOTHY_2026-12-10",
-   "name": "Timothy Wayne Hawes",
-   "age": "52",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796942052,
-   "photo": "photos/VAN_HAWES_TIMOTHY_2026-12-10.jpg"
-  },
-  {
-   "key": "ALL_STEPHENS_ANDRE_2026-12-10",
-   "name": "Andre Stephens",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Contempt of Court-Civil",
-   "more": 1,
-   "ts": 1796942048,
-   "photo": "photos/ALL_STEPHENS_ANDRE_2026-12-10.jpg"
   },
   {
    "key": "ALL_HUDSON_MICHAEL_2026-12-10",
