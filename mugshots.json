@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-13T01:34:21+00:00",
+ "updated": "2026-12-13T02:34:50+00:00",
  "items": [
+  {
+   "key": "MAD_FREDRICK_DANIELLE_2026-12-12",
+   "name": "Danielle Mariah Fredrick",
+   "age": "32",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797129274,
+   "photo": "photos/MAD_FREDRICK_DANIELLE_2026-12-12.jpg"
+  },
+  {
+   "key": "MAD_BERNITT_RYAN_2026-12-12",
+   "name": "Ryan Douglas Bernitt",
+   "age": "39",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Violation Community Corrections",
+   "more": 0,
+   "ts": 1797129269,
+   "photo": "photos/MAD_BERNITT_RYAN_2026-12-12.jpg"
+  },
+  {
+   "key": "VAN_MCNARY_DESMOND_2026-12-12",
+   "name": "Desmond Toraa Mcnary",
+   "age": "34",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Criminal Trespass",
+   "more": 1,
+   "ts": 1797129256,
+   "photo": null
+  },
+  {
+   "key": "ALL_VETTER_JUDE_2026-12-12",
+   "name": "Jude Vetter",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Reckless Driving / Unreasonable High or Low Speed",
+   "more": 0,
+   "ts": 1797129251,
+   "photo": null
+  },
   {
    "key": "MAD_STANSBERRY_JUSTIN_2026-12-12",
    "name": "Justin Lee Stansberry",
@@ -484,53 +528,53 @@
    "more": 1,
    "ts": 1797060847,
    "photo": "photos/ALL_MATTHEWS_MARLON_2026-12-12.jpg"
-  },
-  {
-   "key": "VAN_ROWE_JAMES_2026-12-11",
-   "name": "James Anthony Rowe",
-   "age": "44",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Resisting Law Enforcement (A Misd)",
-   "more": 3,
-   "ts": 1797060846,
-   "photo": "photos/VAN_ROWE_JAMES_2026-12-11.jpg"
-  },
-  {
-   "key": "MAD_GRINSTONHUDDLESTON_TERRENZO_2026-12-12",
-   "name": "Terrenzo Lamont Grinston-Huddleston",
-   "age": "34",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession paraphernalia",
-   "more": 4,
-   "ts": 1797057253,
-   "photo": "photos/MAD_GRINSTONHUDDLESTON_TERRENZO_2026-12-12.jpg"
-  },
-  {
-   "key": "VAN_HEUSER_CHELSEY_2026-12-11",
-   "name": "Chelsey Junita Heuser",
-   "age": "30",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797057246,
-   "photo": null
-  },
-  {
-   "key": "MAD_MOLES_ARIANA_2026-12-11",
-   "name": "Aria'Na Taylor Moles",
-   "age": "23",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Domestic battery (A/M) Simple",
-   "more": 0,
-   "ts": 1797053653,
-   "photo": "photos/MAD_MOLES_ARIANA_2026-12-11.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_FREDRICK_DANIELLE_2026-12-12",
+   "name": "Danielle Mariah Fredrick",
+   "age": "32",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797129274,
+   "photo": "photos/MAD_FREDRICK_DANIELLE_2026-12-12.jpg"
+  },
+  {
+   "key": "MAD_BERNITT_RYAN_2026-12-12",
+   "name": "Ryan Douglas Bernitt",
+   "age": "39",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Violation Community Corrections",
+   "more": 0,
+   "ts": 1797129269,
+   "photo": "photos/MAD_BERNITT_RYAN_2026-12-12.jpg"
+  },
+  {
+   "key": "VAN_MCNARY_DESMOND_2026-12-12",
+   "name": "Desmond Toraa Mcnary",
+   "age": "34",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Criminal Trespass",
+   "more": 1,
+   "ts": 1797129256,
+   "photo": null
+  },
+  {
+   "key": "ALL_VETTER_JUDE_2026-12-12",
+   "name": "Jude Vetter",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Reckless Driving / Unreasonable High or Low Speed",
+   "more": 0,
+   "ts": 1797129251,
+   "photo": null
+  },
   {
    "key": "MAD_STANSBERRY_JUSTIN_2026-12-12",
    "name": "Justin Lee Stansberry",
