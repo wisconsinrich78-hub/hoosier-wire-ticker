@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-13T22:34:46+00:00",
+ "updated": "2026-12-13T23:34:21+00:00",
  "items": [
+  {
+   "key": "VAN_JARMAN_JAMES_2026-12-13",
+   "name": "James Eric Jarman",
+   "age": "48",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Driving While Suspended- Prior Suspension Wit",
+   "more": 0,
+   "ts": 1797204847,
+   "photo": "photos/VAN_JARMAN_JAMES_2026-12-13.jpg"
+  },
   {
    "key": "MAD_RIDGE_JOSEPH_2026-12-13",
    "name": "Joseph Nathaniel Ridge",
@@ -517,20 +528,20 @@
    "more": 0,
    "ts": 1797118520,
    "photo": null
-  },
-  {
-   "key": "MAD_MITCHELL_JAMES_2026-12-12",
-   "name": "James Scott Mitchell",
-   "age": "56",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession paraphernalia",
-   "more": 5,
-   "ts": 1797114857,
-   "photo": "photos/MAD_MITCHELL_JAMES_2026-12-12.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_JARMAN_JAMES_2026-12-13",
+   "name": "James Eric Jarman",
+   "age": "48",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Driving While Suspended- Prior Suspension Wit",
+   "more": 0,
+   "ts": 1797204847,
+   "photo": "photos/VAN_JARMAN_JAMES_2026-12-13.jpg"
+  },
   {
    "key": "MAD_RIDGE_JOSEPH_2026-12-13",
    "name": "Joseph Nathaniel Ridge",
@@ -2237,17 +2248,6 @@
    "photo": "photos/ALL_TIM_SHWE_2026-12-10.jpg"
   },
   {
-   "key": "VAN_CASSIDY_RICHARD_2026-12-10",
-   "name": "Richard Allen Cassidy",
-   "age": "54",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1796945652,
-   "photo": "photos/VAN_CASSIDY_RICHARD_2026-12-10.jpg"
-  },
-  {
    "key": "VAN_PENNINGTON_CRAIG_2026-12-10",
    "name": "Craig Allen Pennington",
    "age": "43",
@@ -2257,39 +2257,6 @@
    "more": 0,
    "ts": 1796945651,
    "photo": "photos/VAN_PENNINGTON_CRAIG_2026-12-10.jpg"
-  },
-  {
-   "key": "ALL_MACKE_KIP_2026-12-10",
-   "name": "Kip Macke",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Parole Revocation",
-   "more": 0,
-   "ts": 1796945649,
-   "photo": "photos/ALL_MACKE_KIP_2026-12-10.jpg"
-  },
-  {
-   "key": "ALL_MCNEAL_JONERIK_2026-12-10",
-   "name": "Jonerik Mcneal",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1796945648,
-   "photo": "photos/ALL_MCNEAL_JONERIK_2026-12-10.jpg"
-  },
-  {
-   "key": "ALL_HELMKE_BRYCE_2026-12-10",
-   "name": "Bryce Helmke",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Parole Revocation",
-   "more": 0,
-   "ts": 1796945646,
-   "photo": "photos/ALL_HELMKE_BRYCE_2026-12-10.jpg"
   },
   {
    "key": "ALL_HUDSON_MICHAEL_2026-12-10",
