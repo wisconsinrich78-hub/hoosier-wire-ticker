@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-13T09:34:32+00:00",
+ "updated": "2026-12-13T16:36:40+00:00",
  "items": [
+  {
+   "key": "MAD_WILKINS_MALCOLM_2026-12-13",
+   "name": "Malcolm Antonio Wilkins",
+   "age": "34",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operating a vehicle while intoxicated",
+   "more": 1,
+   "ts": 1797179791,
+   "photo": "photos/MAD_WILKINS_MALCOLM_2026-12-13.jpg"
+  },
+  {
+   "key": "MAD_MCPHEARSON_MAKAYLA_2026-12-13",
+   "name": "Makayla Dawn Mcphearson",
+   "age": "22",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operating a vehicle with BAC of .15 or more",
+   "more": 1,
+   "ts": 1797179785,
+   "photo": "photos/MAD_MCPHEARSON_MAKAYLA_2026-12-13.jpg"
+  },
+  {
+   "key": "POR_KELLY_BRIAN_2026-12-12",
+   "name": "Brian James Kelly",
+   "age": "56",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Possession of Meth",
+   "more": 1,
+   "ts": 1797179751,
+   "photo": "photos/POR_KELLY_BRIAN_2026-12-12.jpg"
+  },
+  {
+   "key": "POR_DAWSON_TRISTAN_2026-12-12",
+   "name": "Tristan Lee Dawson",
+   "age": "39",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 1,
+   "ts": 1797179745,
+   "photo": "photos/POR_DAWSON_TRISTAN_2026-12-12.jpg"
+  },
+  {
+   "key": "POR_TATE_BRANDON_2026-12-12",
+   "name": "Brandon Jordan Tate",
+   "age": "30",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797179744,
+   "photo": "photos/POR_TATE_BRANDON_2026-12-12.jpg"
+  },
+  {
+   "key": "POR_BEAN_KYLIAH_2026-12-12",
+   "name": "Kyliah Renee Bean",
+   "age": "31",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Adult Knowing Presence of Child Less Than 16 Years\u2026",
+   "more": 0,
+   "ts": 1797179738,
+   "photo": "photos/POR_BEAN_KYLIAH_2026-12-12.jpg"
+  },
+  {
+   "key": "POR_HERNANDEZ_PAUL_2026-12-12",
+   "name": "Paul Francisco Hernandez",
+   "age": "49",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Commitment Prior Charge",
+   "more": 0,
+   "ts": 1797179733,
+   "photo": "photos/POR_HERNANDEZ_PAUL_2026-12-12.jpg"
+  },
+  {
+   "key": "VAN_ALATORRE_SAUL_2026-12-13",
+   "name": "Saul Ulises Alatorre",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endang",
+   "more": 1,
+   "ts": 1797179709,
+   "photo": "photos/VAN_ALATORRE_SAUL_2026-12-13.jpg"
+  },
+  {
+   "key": "VAN_HAYHURST_STEPHEN_2026-12-13",
+   "name": "Stephen Eugene Hayhurst",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Resisting Law Enforcement-Operates Vehicle L6",
+   "more": 1,
+   "ts": 1797179705,
+   "photo": "photos/VAN_HAYHURST_STEPHEN_2026-12-13.jpg"
+  },
+  {
+   "key": "VAN_BENITEZ_YORMAN_2026-12-13",
+   "name": "Yorman Aroldo Lara Benitez",
+   "age": "31",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endang",
+   "more": 1,
+   "ts": 1797179700,
+   "photo": "photos/VAN_BENITEZ_YORMAN_2026-12-13.jpg"
+  },
+  {
+   "key": "ALL_OSBORN_JACQUELYN_2026-12-13",
+   "name": "Jacquelyn Osborn",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Leaving the Scene of a Crash - Bodily Injury",
+   "more": 2,
+   "ts": 1797179682,
+   "photo": "photos/ALL_OSBORN_JACQUELYN_2026-12-13.jpg"
+  },
+  {
+   "key": "ALL_ADAMS_COREY_2026-12-13",
+   "name": "Corey Adams",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1797179671,
+   "photo": "photos/ALL_ADAMS_COREY_2026-12-13.jpg"
+  },
+  {
+   "key": "ALL_BERRY_JD_2026-12-13",
+   "name": "Jd Berry",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Conversion",
+   "more": 1,
+   "ts": 1797179666,
+   "photo": "photos/ALL_BERRY_JD_2026-12-13.jpg"
+  },
+  {
+   "key": "ALL_CELAYAVAZQUEZ_FERNANDO_2026-12-13",
+   "name": "Fernando Celaya-Vazquez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 2,
+   "ts": 1797179660,
+   "photo": "photos/ALL_CELAYAVAZQUEZ_FERNANDO_2026-12-13.jpg"
+  },
   {
    "key": "MAD_DAILEY_SHANNAN_2026-12-13",
    "name": "Shannan Kathleen Dailey",
@@ -374,163 +528,163 @@
    "more": 0,
    "ts": 1797093271,
    "photo": "photos/POR_RUBINO_RYAN_2026-12-11.jpg"
+  }
+ ],
+ "all_items": [
+  {
+   "key": "MAD_WILKINS_MALCOLM_2026-12-13",
+   "name": "Malcolm Antonio Wilkins",
+   "age": "34",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operating a vehicle while intoxicated",
+   "more": 1,
+   "ts": 1797179791,
+   "photo": "photos/MAD_WILKINS_MALCOLM_2026-12-13.jpg"
   },
   {
-   "key": "POR_CURRY_ADAM_2026-12-11",
-   "name": "Adam William Curry",
-   "age": "47",
+   "key": "MAD_MCPHEARSON_MAKAYLA_2026-12-13",
+   "name": "Makayla Dawn Mcphearson",
+   "age": "22",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operating a vehicle with BAC of .15 or more",
+   "more": 1,
+   "ts": 1797179785,
+   "photo": "photos/MAD_MCPHEARSON_MAKAYLA_2026-12-13.jpg"
+  },
+  {
+   "key": "POR_KELLY_BRIAN_2026-12-12",
+   "name": "Brian James Kelly",
+   "age": "56",
    "county": "Porter County",
    "region": "northwest",
-   "charge": "Invasion of Privacy",
-   "more": 3,
-   "ts": 1797093268,
-   "photo": "photos/POR_CURRY_ADAM_2026-12-11.jpg"
+   "charge": "Possession of Meth",
+   "more": 1,
+   "ts": 1797179751,
+   "photo": "photos/POR_KELLY_BRIAN_2026-12-12.jpg"
   },
   {
-   "key": "POR_SUYAK_CONNOR_2026-12-11",
-   "name": "Connor Michael Suyak",
+   "key": "POR_DAWSON_TRISTAN_2026-12-12",
+   "name": "Tristan Lee Dawson",
+   "age": "39",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 1,
+   "ts": 1797179745,
+   "photo": "photos/POR_DAWSON_TRISTAN_2026-12-12.jpg"
+  },
+  {
+   "key": "POR_TATE_BRANDON_2026-12-12",
+   "name": "Brandon Jordan Tate",
+   "age": "30",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "",
+   "more": 0,
+   "ts": 1797179744,
+   "photo": "photos/POR_TATE_BRANDON_2026-12-12.jpg"
+  },
+  {
+   "key": "POR_BEAN_KYLIAH_2026-12-12",
+   "name": "Kyliah Renee Bean",
    "age": "31",
    "county": "Porter County",
    "region": "northwest",
-   "charge": "",
+   "charge": "Domestic Battery-Adult Knowing Presence of Child Less Than 16 Years\u2026",
    "more": 0,
-   "ts": 1797093267,
-   "photo": "photos/POR_SUYAK_CONNOR_2026-12-11.jpg"
+   "ts": 1797179738,
+   "photo": "photos/POR_BEAN_KYLIAH_2026-12-12.jpg"
   },
   {
-   "key": "POR_JOHNSTON_PHILLIP_2026-12-11",
-   "name": "Phillip John Johnston",
-   "age": "45",
+   "key": "POR_HERNANDEZ_PAUL_2026-12-12",
+   "name": "Paul Francisco Hernandez",
+   "age": "49",
    "county": "Porter County",
    "region": "northwest",
-   "charge": "Probation Violation",
+   "charge": "Commitment Prior Charge",
    "more": 0,
-   "ts": 1797093263,
-   "photo": "photos/POR_JOHNSTON_PHILLIP_2026-12-11.jpg"
+   "ts": 1797179733,
+   "photo": "photos/POR_HERNANDEZ_PAUL_2026-12-12.jpg"
   },
   {
-   "key": "MAD_IDLEWINE_CYNTHIA_2026-12-12",
-   "name": "Cynthia Francis Idlewine",
-   "age": "67",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797093262,
-   "photo": "photos/MAD_IDLEWINE_CYNTHIA_2026-12-12.jpg"
-  },
-  {
-   "key": "POR_LIGHTFOOT_LEIF_2026-12-11",
-   "name": "Leif Thomas Lightfoot",
-   "age": "67",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797093262,
-   "photo": "photos/POR_LIGHTFOOT_LEIF_2026-12-11.jpg"
-  },
-  {
-   "key": "MAD_GALL_KAREN_2026-12-12",
-   "name": "Karen Colburn Gall",
-   "age": "58",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Court Commitment",
-   "more": 0,
-   "ts": 1797093260,
-   "photo": "photos/MAD_GALL_KAREN_2026-12-12.jpg"
-  },
-  {
-   "key": "POR_EASTON_CHRISTA_2026-12-11",
-   "name": "Christa Lee Easton",
-   "age": "47",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797093259,
-   "photo": "photos/POR_EASTON_CHRISTA_2026-12-11.jpg"
-  },
-  {
-   "key": "VAN_FAIRCHILD_KYLER_2026-12-12",
-   "name": "Kyler Jordan Fairchild",
-   "age": "23",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/",
-   "more": 2,
-   "ts": 1797093259,
-   "photo": "photos/VAN_FAIRCHILD_KYLER_2026-12-12.jpg"
-  },
-  {
-   "key": "VAN_THOMAS_JACQUELINE_2026-12-12",
-   "name": "Jacqueline Rose Thomas",
-   "age": "34",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Health- Possess Hypodermic Syringe or Needle",
-   "more": 2,
-   "ts": 1797093258,
-   "photo": "photos/VAN_THOMAS_JACQUELINE_2026-12-12.jpg"
-  },
-  {
-   "key": "MAD_BADGLEY_TYLER_2026-12-12",
-   "name": "Tyler Allen Badgley",
-   "age": "27",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Domestic Battery - Moderate Bodily Injury",
-   "more": 0,
-   "ts": 1797093258,
-   "photo": null
-  },
-  {
-   "key": "VAN_BURNS_JUSTIN_2026-12-12",
-   "name": "Justin Michael Burns",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 3,
-   "ts": 1797093258,
-   "photo": null
-  },
-  {
-   "key": "VAN_MCLAUGHLIN_JACOB_2026-12-12",
-   "name": "Jacob Collin Mclaughlin",
-   "age": "27",
+   "key": "VAN_ALATORRE_SAUL_2026-12-13",
+   "name": "Saul Ulises Alatorre",
+   "age": "26",
    "county": "Vanderburgh County",
    "region": "south",
    "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endang",
    "more": 1,
-   "ts": 1797093258,
-   "photo": "photos/VAN_MCLAUGHLIN_JACOB_2026-12-12.jpg"
+   "ts": 1797179709,
+   "photo": "photos/VAN_ALATORRE_SAUL_2026-12-13.jpg"
   },
   {
-   "key": "VAN_MOSELEY_ALEXANDRA_2026-12-12",
-   "name": "Alexandra Ann Moseley",
-   "age": "33",
+   "key": "VAN_HAYHURST_STEPHEN_2026-12-13",
+   "name": "Stephen Eugene Hayhurst",
+   "age": "30",
    "county": "Vanderburgh County",
    "region": "south",
-   "charge": "Controlled Substance- Possess Paraphernalia",
-   "more": 2,
-   "ts": 1797093257,
-   "photo": "photos/VAN_MOSELEY_ALEXANDRA_2026-12-12.jpg"
+   "charge": "Resisting Law Enforcement-Operates Vehicle L6",
+   "more": 1,
+   "ts": 1797179705,
+   "photo": "photos/VAN_HAYHURST_STEPHEN_2026-12-13.jpg"
   },
   {
-   "key": "ALL_MCCLINTON_DEJANEE_2026-12-12",
-   "name": "Dejanee Mcclinton",
+   "key": "VAN_BENITEZ_YORMAN_2026-12-13",
+   "name": "Yorman Aroldo Lara Benitez",
+   "age": "31",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endang",
+   "more": 1,
+   "ts": 1797179700,
+   "photo": "photos/VAN_BENITEZ_YORMAN_2026-12-13.jpg"
+  },
+  {
+   "key": "ALL_OSBORN_JACQUELYN_2026-12-13",
+   "name": "Jacquelyn Osborn",
    "age": "",
    "county": "Allen County",
    "region": "northeast",
-   "charge": "Resisting Law Enforcement - Physical",
-   "more": 4,
-   "ts": 1797093250,
-   "photo": "photos/ALL_MCCLINTON_DEJANEE_2026-12-12.jpg"
-  }
- ],
- "all_items": [
+   "charge": "Leaving the Scene of a Crash - Bodily Injury",
+   "more": 2,
+   "ts": 1797179682,
+   "photo": "photos/ALL_OSBORN_JACQUELYN_2026-12-13.jpg"
+  },
+  {
+   "key": "ALL_ADAMS_COREY_2026-12-13",
+   "name": "Corey Adams",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1797179671,
+   "photo": "photos/ALL_ADAMS_COREY_2026-12-13.jpg"
+  },
+  {
+   "key": "ALL_BERRY_JD_2026-12-13",
+   "name": "Jd Berry",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Conversion",
+   "more": 1,
+   "ts": 1797179666,
+   "photo": "photos/ALL_BERRY_JD_2026-12-13.jpg"
+  },
+  {
+   "key": "ALL_CELAYAVAZQUEZ_FERNANDO_2026-12-13",
+   "name": "Fernando Celaya-Vazquez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 2,
+   "ts": 1797179660,
+   "photo": "photos/ALL_CELAYAVAZQUEZ_FERNANDO_2026-12-13.jpg"
+  },
   {
    "key": "MAD_DAILEY_SHANNAN_2026-12-13",
    "name": "Shannan Kathleen Dailey",
@@ -2237,17 +2391,6 @@
    "photo": "photos/ALL_PINKSTON_EVAN_2026-12-10.jpg"
   },
   {
-   "key": "MAD_LOKEY_AUSTIN_2026-12-10",
-   "name": "Austin Lee Lokey",
-   "age": "26",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Rle",
-   "more": 1,
-   "ts": 1796920478,
-   "photo": "photos/MAD_LOKEY_AUSTIN_2026-12-10.jpg"
-  },
-  {
    "key": "VAN_STEEN_RICHARD_2026-12-10",
    "name": "Richard Darnell Steen",
    "age": "53",
@@ -2257,17 +2400,6 @@
    "more": 2,
    "ts": 1796920464,
    "photo": "photos/VAN_STEEN_RICHARD_2026-12-10.jpg"
-  },
-  {
-   "key": "VAN_STOUT_JOHN_2026-12-10",
-   "name": "John Earl Stout",
-   "age": "53",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1796920463,
-   "photo": "photos/VAN_STOUT_JOHN_2026-12-10.jpg"
   },
   {
    "key": "VAN_DONNAN_BRIANNA_2026-12-10",
