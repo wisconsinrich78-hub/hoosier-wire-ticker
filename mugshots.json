@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:34:45+00:00",
+ "updated": "2026-12-13T06:34:46+00:00",
  "items": [
   {
    "key": "MAD_WEBB_JASON_2026-12-12",
@@ -2356,39 +2356,6 @@
    "more": 0,
    "ts": 1796888048,
    "photo": "photos/VAN_EGAN_CHRISTIAN_2026-12-10.jpg"
-  },
-  {
-   "key": "MAD_MEEKER_SARA_2026-12-10",
-   "name": "Sara Jane Meeker",
-   "age": "51",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle with BAC of .15 or more",
-   "more": 2,
-   "ts": 1796884459,
-   "photo": "photos/MAD_MEEKER_SARA_2026-12-10.jpg"
-  },
-  {
-   "key": "MAD_GROSE_SHARNEICE_2026-12-10",
-   "name": "Sharneice Nicole Grose",
-   "age": "31",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Dealing marijuana/hashish/salvia- misdemeanor",
-   "more": 0,
-   "ts": 1796884456,
-   "photo": "photos/MAD_GROSE_SHARNEICE_2026-12-10.jpg"
-  },
-  {
-   "key": "MAD_GROSE_ANTRON_2026-12-10",
-   "name": "Antron Grose",
-   "age": "33",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession marijuana/hash oil/hashish/salvia",
-   "more": 2,
-   "ts": 1796884454,
-   "photo": null
   },
   {
    "key": "VAN_SMITH_SHAUN_2026-12-09",
