@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-13T16:36:40+00:00",
+ "updated": "2026-12-13T17:35:36+00:00",
  "items": [
+  {
+   "key": "MAD_MCGRADY_RICHARD_2026-12-13",
+   "name": "Richard Tyler Mcgrady",
+   "age": "32",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797183320,
+   "photo": "photos/MAD_MCGRADY_RICHARD_2026-12-13.jpg"
+  },
   {
    "key": "MAD_WILKINS_MALCOLM_2026-12-13",
    "name": "Malcolm Antonio Wilkins",
@@ -517,20 +528,20 @@
    "more": 0,
    "ts": 1797093272,
    "photo": "photos/POR_STRICKLIN_JOSEPH_2026-12-11.jpg"
-  },
-  {
-   "key": "POR_RUBINO_RYAN_2026-12-11",
-   "name": "Ryan Albert Rubino",
-   "age": "41",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797093271,
-   "photo": "photos/POR_RUBINO_RYAN_2026-12-11.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_MCGRADY_RICHARD_2026-12-13",
+   "name": "Richard Tyler Mcgrady",
+   "age": "32",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797183320,
+   "photo": "photos/MAD_MCGRADY_RICHARD_2026-12-13.jpg"
+  },
   {
    "key": "MAD_WILKINS_MALCOLM_2026-12-13",
    "name": "Malcolm Antonio Wilkins",
@@ -2334,17 +2345,6 @@
    "more": 1,
    "ts": 1796927645,
    "photo": "photos/ALL_ARNETT_KALAYSHA_2026-12-10.jpg"
-  },
-  {
-   "key": "VAN_HARVEY_DAVID_2026-12-10",
-   "name": "David Wayne Harvey",
-   "age": "68",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1796924058,
-   "photo": "photos/VAN_HARVEY_DAVID_2026-12-10.jpg"
   },
   {
    "key": "ALL_MANNING_ERIC_2026-12-10",
