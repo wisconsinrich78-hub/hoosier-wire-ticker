@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-13T02:34:50+00:00",
+ "updated": "2026-12-13T03:34:27+00:00",
  "items": [
+  {
+   "key": "POR_MARCONI_BRENNAN_2026-12-12",
+   "name": "Brennan Albert Marconi",
+   "age": "19",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia",
+   "more": 0,
+   "ts": 1797132852,
+   "photo": "photos/POR_MARCONI_BRENNAN_2026-12-12.jpg"
+  },
+  {
+   "key": "POR_COLLINS_VINCENT_2026-12-12",
+   "name": "Vincent Charles Wayne Collins",
+   "age": "19",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia",
+   "more": 0,
+   "ts": 1797132850,
+   "photo": "photos/POR_COLLINS_VINCENT_2026-12-12.jpg"
+  },
   {
    "key": "MAD_FREDRICK_DANIELLE_2026-12-12",
    "name": "Danielle Mariah Fredrick",
@@ -506,31 +528,31 @@
    "more": 0,
    "ts": 1797064448,
    "photo": "photos/VAN_STEVISON_MELVIN_2026-12-12.jpg"
-  },
-  {
-   "key": "POR_HYLER_MYKHAILA_2026-12-11",
-   "name": "Mykhaila Renee Hyler",
-   "age": "18",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1797060847,
-   "photo": null
-  },
-  {
-   "key": "ALL_MATTHEWS_MARLON_2026-12-12",
-   "name": "Marlon Matthews",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 1,
-   "ts": 1797060847,
-   "photo": "photos/ALL_MATTHEWS_MARLON_2026-12-12.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_MARCONI_BRENNAN_2026-12-12",
+   "name": "Brennan Albert Marconi",
+   "age": "19",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia",
+   "more": 0,
+   "ts": 1797132852,
+   "photo": "photos/POR_MARCONI_BRENNAN_2026-12-12.jpg"
+  },
+  {
+   "key": "POR_COLLINS_VINCENT_2026-12-12",
+   "name": "Vincent Charles Wayne Collins",
+   "age": "19",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia",
+   "more": 0,
+   "ts": 1797132850,
+   "photo": "photos/POR_COLLINS_VINCENT_2026-12-12.jpg"
+  },
   {
    "key": "MAD_FREDRICK_DANIELLE_2026-12-12",
    "name": "Danielle Mariah Fredrick",
