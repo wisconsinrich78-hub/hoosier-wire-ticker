@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-14T04:34:17+00:00",
+ "updated": "2026-12-14T05:34:54+00:00",
  "items": [
+  {
+   "key": "MAD_RODRIGUEZ_HENRY_2026-12-13",
+   "name": "Henry Rodriguez",
+   "age": "34",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for ICE - Jail Booking",
+   "more": 2,
+   "ts": 1797226491,
+   "photo": "photos/MAD_RODRIGUEZ_HENRY_2026-12-13.jpg"
+  },
+  {
+   "key": "ALL_KRYDER_CORY_2026-12-13",
+   "name": "Cory Kryder",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 0,
+   "ts": 1797226452,
+   "photo": "photos/ALL_KRYDER_CORY_2026-12-13.jpg"
+  },
+  {
+   "key": "ALL_GARMATER_PAUL_2026-12-13",
+   "name": "Paul Garmater",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Contempt of Court-Civil",
+   "more": 0,
+   "ts": 1797226451,
+   "photo": "photos/ALL_GARMATER_PAUL_2026-12-13.jpg"
+  },
+  {
+   "key": "ALL_WILLIAMS_SHAWN_2026-12-13",
+   "name": "Shawn Williams",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1797226450,
+   "photo": "photos/ALL_WILLIAMS_SHAWN_2026-12-13.jpg"
+  },
+  {
+   "key": "ALL_MILLER_CORAYONNA_2026-12-14",
+   "name": "Corayonna Miller",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1797226448,
+   "photo": "photos/ALL_MILLER_CORAYONNA_2026-12-14.jpg"
+  },
   {
    "key": "VAN_ENGLISH_LORI_2026-12-13",
    "name": "Lori Lynn English",
@@ -420,17 +475,6 @@
    "photo": "photos/ALL_BERRY_JD_2026-12-13.jpg"
   },
   {
-   "key": "ALL_CELAYAVAZQUEZ_FERNANDO_2026-12-13",
-   "name": "Fernando Celaya-Vazquez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 2,
-   "ts": 1797179660,
-   "photo": "photos/ALL_CELAYAVAZQUEZ_FERNANDO_2026-12-13.jpg"
-  },
-  {
    "key": "MAD_DAILEY_SHANNAN_2026-12-13",
    "name": "Shannan Kathleen Dailey",
    "age": "40",
@@ -464,17 +508,6 @@
    "photo": null
   },
   {
-   "key": "ALL_VICARIO_NIKKI_2026-12-13",
-   "name": "Nikki Vicario",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 1,
-   "ts": 1797154449,
-   "photo": "photos/ALL_VICARIO_NIKKI_2026-12-13.jpg"
-  },
-  {
    "key": "VAN_MANN_MARQUISE_2026-12-13",
    "name": "Marquise Ladonis Llamar Mann",
    "age": "20",
@@ -486,17 +519,6 @@
    "photo": "photos/VAN_MANN_MARQUISE_2026-12-13.jpg"
   },
   {
-   "key": "ALL_LOCHNER_KATHLEEN_2026-12-13",
-   "name": "Kathleen Lochner",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 0,
-   "ts": 1797147246,
-   "photo": "photos/ALL_LOCHNER_KATHLEEN_2026-12-13.jpg"
-  },
-  {
    "key": "MAD_WEBB_JASON_2026-12-12",
    "name": "Jason Edward Webb",
    "age": "51",
@@ -506,31 +528,64 @@
    "more": 0,
    "ts": 1797136481,
    "photo": "photos/MAD_WEBB_JASON_2026-12-12.jpg"
-  },
-  {
-   "key": "ALL_MOORE_JAMARCUS_2026-12-12",
-   "name": "Jamarcus Moore",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1797136457,
-   "photo": "photos/ALL_MOORE_JAMARCUS_2026-12-12.jpg"
-  },
-  {
-   "key": "POR_MARCONI_BRENNAN_2026-12-12",
-   "name": "Brennan Albert Marconi",
-   "age": "19",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia",
-   "more": 0,
-   "ts": 1797132852,
-   "photo": "photos/POR_MARCONI_BRENNAN_2026-12-12.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_RODRIGUEZ_HENRY_2026-12-13",
+   "name": "Henry Rodriguez",
+   "age": "34",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for ICE - Jail Booking",
+   "more": 2,
+   "ts": 1797226491,
+   "photo": "photos/MAD_RODRIGUEZ_HENRY_2026-12-13.jpg"
+  },
+  {
+   "key": "ALL_KRYDER_CORY_2026-12-13",
+   "name": "Cory Kryder",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 0,
+   "ts": 1797226452,
+   "photo": "photos/ALL_KRYDER_CORY_2026-12-13.jpg"
+  },
+  {
+   "key": "ALL_GARMATER_PAUL_2026-12-13",
+   "name": "Paul Garmater",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Contempt of Court-Civil",
+   "more": 0,
+   "ts": 1797226451,
+   "photo": "photos/ALL_GARMATER_PAUL_2026-12-13.jpg"
+  },
+  {
+   "key": "ALL_WILLIAMS_SHAWN_2026-12-13",
+   "name": "Shawn Williams",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1797226450,
+   "photo": "photos/ALL_WILLIAMS_SHAWN_2026-12-13.jpg"
+  },
+  {
+   "key": "ALL_MILLER_CORAYONNA_2026-12-14",
+   "name": "Corayonna Miller",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1797226448,
+   "photo": "photos/ALL_MILLER_CORAYONNA_2026-12-14.jpg"
+  },
   {
    "key": "VAN_ENGLISH_LORI_2026-12-13",
    "name": "Lori Lynn English",
