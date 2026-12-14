@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-14T17:34:29+00:00",
+ "updated": "2026-12-14T18:34:28+00:00",
  "items": [
+  {
+   "key": "MAD_HAGERMARCURE_JOSHUA_2026-12-14",
+   "name": "Joshua Shenan Hager-Marcure",
+   "age": "34",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Possession paraphernalia",
+   "more": 2,
+   "ts": 1797273258,
+   "photo": "photos/MAD_HAGERMARCURE_JOSHUA_2026-12-14.jpg"
+  },
+  {
+   "key": "MAD_CARMICHAEL_TIMOTHY_2026-12-14",
+   "name": "Timothy W Carmichael",
+   "age": "64",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797273254,
+   "photo": "photos/MAD_CARMICHAEL_TIMOTHY_2026-12-14.jpg"
+  },
+  {
+   "key": "POR_CASTILLO_AMY_2026-12-13",
+   "name": "Amy Marie Castillo",
+   "age": "46",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Controlled Substance- Possess Methamphetamine",
+   "more": 1,
+   "ts": 1797273250,
+   "photo": null
+  },
+  {
+   "key": "VAN_CATER_DAVID_2026-12-14",
+   "name": "David Wayne Cater",
+   "age": "49",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797273247,
+   "photo": "photos/VAN_CATER_DAVID_2026-12-14.jpg"
+  },
+  {
+   "key": "VAN_MOORE_GARY_2026-12-14",
+   "name": "Gary Michael Moore",
+   "age": "41",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797273246,
+   "photo": "photos/VAN_MOORE_GARY_2026-12-14.jpg"
+  },
+  {
+   "key": "ALL_ROCHA_TIMOTEO_2026-12-14",
+   "name": "Timoteo Rocha",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 0,
+   "ts": 1797273245,
+   "photo": "photos/ALL_ROCHA_TIMOTEO_2026-12-14.jpg"
+  },
   {
    "key": "MAD_SIMMS_BRIAN_2026-12-14",
    "name": "Brian Stephen Simms",
@@ -462,75 +528,75 @@
    "more": 1,
    "ts": 1797208463,
    "photo": "photos/POR_BIELECKI_ZACHARY_2026-12-12.jpg"
+  }
+ ],
+ "all_items": [
+  {
+   "key": "MAD_HAGERMARCURE_JOSHUA_2026-12-14",
+   "name": "Joshua Shenan Hager-Marcure",
+   "age": "34",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Possession paraphernalia",
+   "more": 2,
+   "ts": 1797273258,
+   "photo": "photos/MAD_HAGERMARCURE_JOSHUA_2026-12-14.jpg"
   },
   {
-   "key": "VAN_CARTER_JALEESA_2026-12-13",
-   "name": "Jaleesa Marie Carter",
-   "age": "35",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-W/Prior Unrelated Conviction (S)",
-   "more": 1,
-   "ts": 1797208458,
-   "photo": "photos/VAN_CARTER_JALEESA_2026-12-13.jpg"
-  },
-  {
-   "key": "ALL_COOPER_LAVONTE_2026-12-13",
-   "name": "Lavonte Cooper",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 3,
-   "ts": 1797208457,
-   "photo": "photos/ALL_COOPER_LAVONTE_2026-12-13.jpg"
-  },
-  {
-   "key": "VAN_JARMAN_JAMES_2026-12-13",
-   "name": "James Eric Jarman",
-   "age": "48",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Driving While Suspended- Prior Suspension Wit",
-   "more": 0,
-   "ts": 1797204847,
-   "photo": "photos/VAN_JARMAN_JAMES_2026-12-13.jpg"
-  },
-  {
-   "key": "MAD_RIDGE_JOSEPH_2026-12-13",
-   "name": "Joseph Nathaniel Ridge",
-   "age": "42",
+   "key": "MAD_CARMICHAEL_TIMOTHY_2026-12-14",
+   "name": "Timothy W Carmichael",
+   "age": "64",
    "county": "Madison County",
    "region": "central",
    "charge": "",
    "more": 0,
-   "ts": 1797201279,
-   "photo": "photos/MAD_RIDGE_JOSEPH_2026-12-13.jpg"
+   "ts": 1797273254,
+   "photo": "photos/MAD_CARMICHAEL_TIMOTHY_2026-12-14.jpg"
   },
   {
-   "key": "POR_SANCHEZERAZO_JORGE_2026-12-12",
-   "name": "Jorge O'Neil Sanchez Erazo",
-   "age": "26",
+   "key": "POR_CASTILLO_AMY_2026-12-13",
+   "name": "Amy Marie Castillo",
+   "age": "46",
    "county": "Porter County",
    "region": "northwest",
-   "charge": "Public Administration- Resisting Law Enforcement",
+   "charge": "Controlled Substance- Possess Methamphetamine",
    "more": 1,
-   "ts": 1797201265,
-   "photo": "photos/POR_SANCHEZERAZO_JORGE_2026-12-12.jpg"
+   "ts": 1797273250,
+   "photo": null
   },
   {
-   "key": "VAN_TRIBLE_KYLEA_2026-12-13",
-   "name": "Kylea Jade Trible",
-   "age": "22",
+   "key": "VAN_CATER_DAVID_2026-12-14",
+   "name": "David Wayne Cater",
+   "age": "49",
    "county": "Vanderburgh County",
    "region": "south",
-   "charge": "Burglary",
-   "more": 1,
-   "ts": 1797201255,
-   "photo": "photos/VAN_TRIBLE_KYLEA_2026-12-13.jpg"
-  }
- ],
- "all_items": [
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797273247,
+   "photo": "photos/VAN_CATER_DAVID_2026-12-14.jpg"
+  },
+  {
+   "key": "VAN_MOORE_GARY_2026-12-14",
+   "name": "Gary Michael Moore",
+   "age": "41",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797273246,
+   "photo": "photos/VAN_MOORE_GARY_2026-12-14.jpg"
+  },
+  {
+   "key": "ALL_ROCHA_TIMOTEO_2026-12-14",
+   "name": "Timoteo Rocha",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 0,
+   "ts": 1797273245,
+   "photo": "photos/ALL_ROCHA_TIMOTEO_2026-12-14.jpg"
+  },
   {
    "key": "MAD_SIMMS_BRIAN_2026-12-14",
    "name": "Brian Stephen Simms",
@@ -2334,28 +2400,6 @@
    "more": 1,
    "ts": 1797017655,
    "photo": null
-  },
-  {
-   "key": "MAD_BEVERLY_MARTAES_2026-12-11",
-   "name": "Martaes Lewaun Senior Beverly",
-   "age": "33",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Return to County Jail Per Court Order - Jail Bookings",
-   "more": 0,
-   "ts": 1797014052,
-   "photo": "photos/MAD_BEVERLY_MARTAES_2026-12-11.jpg"
-  },
-  {
-   "key": "ALL_DAMRON_CHRISTOPHER_2026-12-11",
-   "name": "Christopher Damron",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797014046,
-   "photo": "photos/ALL_DAMRON_CHRISTOPHER_2026-12-11.jpg"
   },
   {
    "key": "POR_GALLARDO_PAMELA_2026-12-10",
