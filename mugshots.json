@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-14T06:34:12+00:00",
+ "updated": "2026-12-14T07:34:19+00:00",
  "items": [
+  {
+   "key": "ALL_PERKINS_JOSHUA_2026-12-14",
+   "name": "Joshua Perkins",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1797233653,
+   "photo": "photos/ALL_PERKINS_JOSHUA_2026-12-14.jpg"
+  },
+  {
+   "key": "ALL_DUNHAM_SEAN_2026-12-14",
+   "name": "Sean Dunham",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Methamphetamine",
+   "more": 1,
+   "ts": 1797233652,
+   "photo": "photos/ALL_DUNHAM_SEAN_2026-12-14.jpg"
+  },
+  {
+   "key": "ALL_SMITH_MARTERIS_2026-12-14",
+   "name": "Marteris Smith",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1797233650,
+   "photo": "photos/ALL_SMITH_MARTERIS_2026-12-14.jpg"
+  },
   {
    "key": "ALL_HASKINS_ROBERT_2026-12-14",
    "name": "Robert Haskins",
@@ -343,28 +376,6 @@
    "photo": "photos/POR_MARTINEZ_MAGDALENA_2026-12-12.jpg"
   },
   {
-   "key": "ALL_STEPHENS_CASEY_2026-12-13",
-   "name": "Casey Stephens",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 0,
-   "ts": 1797194048,
-   "photo": "photos/ALL_STEPHENS_CASEY_2026-12-13.jpg"
-  },
-  {
-   "key": "ALL_BEASLEY_DARNELL_2026-12-13",
-   "name": "Darnell Beasley",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1797186864,
-   "photo": "photos/ALL_BEASLEY_DARNELL_2026-12-13.jpg"
-  },
-  {
    "key": "MAD_MCGRADY_RICHARD_2026-12-13",
    "name": "Richard Tyler Mcgrady",
    "age": "32",
@@ -486,17 +497,6 @@
    "photo": "photos/VAN_BENITEZ_YORMAN_2026-12-13.jpg"
   },
   {
-   "key": "ALL_OSBORN_JACQUELYN_2026-12-13",
-   "name": "Jacquelyn Osborn",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Leaving the Scene of a Crash - Bodily Injury",
-   "more": 2,
-   "ts": 1797179682,
-   "photo": "photos/ALL_OSBORN_JACQUELYN_2026-12-13.jpg"
-  },
-  {
    "key": "MAD_DAILEY_SHANNAN_2026-12-13",
    "name": "Shannan Kathleen Dailey",
    "age": "40",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_PERKINS_JOSHUA_2026-12-14",
+   "name": "Joshua Perkins",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1797233653,
+   "photo": "photos/ALL_PERKINS_JOSHUA_2026-12-14.jpg"
+  },
+  {
+   "key": "ALL_DUNHAM_SEAN_2026-12-14",
+   "name": "Sean Dunham",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Methamphetamine",
+   "more": 1,
+   "ts": 1797233652,
+   "photo": "photos/ALL_DUNHAM_SEAN_2026-12-14.jpg"
+  },
+  {
+   "key": "ALL_SMITH_MARTERIS_2026-12-14",
+   "name": "Marteris Smith",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1797233650,
+   "photo": "photos/ALL_SMITH_MARTERIS_2026-12-14.jpg"
+  },
   {
    "key": "ALL_HASKINS_ROBERT_2026-12-14",
    "name": "Robert Haskins",
@@ -2279,17 +2312,6 @@
    "more": 1,
    "ts": 1796974474,
    "photo": "photos/MAD_WESTERN_BRUCE_2026-12-11.jpg"
-  },
-  {
-   "key": "VAN_JOHNSON_GREGORY_2026-12-10",
-   "name": "Gregory Wayne Johnson",
-   "age": "68",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
-   "more": 0,
-   "ts": 1796974458,
-   "photo": null
   },
   {
    "key": "ALL_GODBEY_MICHAEL_2026-12-11",
