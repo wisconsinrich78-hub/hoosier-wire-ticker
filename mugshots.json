@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-15T16:34:47+00:00",
+ "updated": "2026-12-15T17:34:21+00:00",
  "items": [
+  {
+   "key": "MAD_JUNG_LOGAN_2026-12-15",
+   "name": "Logan Patrick Jung",
+   "age": "29",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797356055,
+   "photo": "photos/MAD_JUNG_LOGAN_2026-12-15.jpg"
+  },
+  {
+   "key": "MAD_BUTLER_AMY_2026-12-15",
+   "name": "Amy Lynn Butler",
+   "age": "39",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Invasion of privacy (A/M)",
+   "more": 0,
+   "ts": 1797356051,
+   "photo": "photos/MAD_BUTLER_AMY_2026-12-15.jpg"
+  },
   {
    "key": "MAD_POLLY_DAMARKCO_2026-12-15",
    "name": "Damarkco Martez Polly",
@@ -506,31 +528,31 @@
    "more": 0,
    "ts": 1797273254,
    "photo": "photos/MAD_CARMICHAEL_TIMOTHY_2026-12-14.jpg"
-  },
-  {
-   "key": "POR_CASTILLO_AMY_2026-12-13",
-   "name": "Amy Marie Castillo",
-   "age": "46",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Controlled Substance- Possess Methamphetamine",
-   "more": 1,
-   "ts": 1797273250,
-   "photo": null
-  },
-  {
-   "key": "VAN_CATER_DAVID_2026-12-14",
-   "name": "David Wayne Cater",
-   "age": "49",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797273247,
-   "photo": "photos/VAN_CATER_DAVID_2026-12-14.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_JUNG_LOGAN_2026-12-15",
+   "name": "Logan Patrick Jung",
+   "age": "29",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797356055,
+   "photo": "photos/MAD_JUNG_LOGAN_2026-12-15.jpg"
+  },
+  {
+   "key": "MAD_BUTLER_AMY_2026-12-15",
+   "name": "Amy Lynn Butler",
+   "age": "39",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Invasion of privacy (A/M)",
+   "more": 0,
+   "ts": 1797356051,
+   "photo": "photos/MAD_BUTLER_AMY_2026-12-15.jpg"
+  },
   {
    "key": "MAD_POLLY_DAMARKCO_2026-12-15",
    "name": "Damarkco Martez Polly",
