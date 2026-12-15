@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-15T17:34:21+00:00",
+ "updated": "2026-12-15T18:34:28+00:00",
  "items": [
+  {
+   "key": "VAN_POOLE_BRANDON_2026-12-15",
+   "name": "Brandon Stewart Poole",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Child Support - Writ of Attachment",
+   "more": 0,
+   "ts": 1797359650,
+   "photo": "photos/VAN_POOLE_BRANDON_2026-12-15.jpg"
+  },
+  {
+   "key": "VAN_DYER_JENNIFER_2026-12-15",
+   "name": "Jennifer Sue Dyer",
+   "age": "41",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797359650,
+   "photo": "photos/VAN_DYER_JENNIFER_2026-12-15.jpg"
+  },
+  {
+   "key": "VAN_OBRIAN_MELINDA_2026-12-15",
+   "name": "Melinda Sueann Obrian",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 2,
+   "ts": 1797359648,
+   "photo": "photos/VAN_OBRIAN_MELINDA_2026-12-15.jpg"
+  },
+  {
+   "key": "ALL_BRABSON_DEANDRE_2026-12-15",
+   "name": "Deandre Brabson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Gun Poss/Serious Violent Felon",
+   "more": 0,
+   "ts": 1797359647,
+   "photo": "photos/ALL_BRABSON_DEANDRE_2026-12-15.jpg"
+  },
+  {
+   "key": "ALL_COMBS_STEPHEN_2026-12-15",
+   "name": "Stephen Combs",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery - Adult Knowing Presence of Child Less Than 16\u2026",
+   "more": 3,
+   "ts": 1797359646,
+   "photo": "photos/ALL_COMBS_STEPHEN_2026-12-15.jpg"
+  },
+  {
+   "key": "ALL_REED_HANNAH_2026-12-15",
+   "name": "Hannah Reed",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 3,
+   "ts": 1797359645,
+   "photo": "photos/ALL_REED_HANNAH_2026-12-15.jpg"
+  },
+  {
+   "key": "ALL_BELL_DEVON_2026-12-15",
+   "name": "Devon Bell",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug - at Least 10 Grams, <28 Grams",
+   "more": 0,
+   "ts": 1797359644,
+   "photo": "photos/ALL_BELL_DEVON_2026-12-15.jpg"
+  },
   {
    "key": "MAD_JUNG_LOGAN_2026-12-15",
    "name": "Logan Patrick Jung",
@@ -343,17 +420,6 @@
    "photo": "photos/ALL_PORTER_BREALIN_2026-12-14.jpg"
   },
   {
-   "key": "ALL_GILLUM_JOSIAH_2026-12-14",
-   "name": "Josiah Gillum",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Mischief",
-   "more": 1,
-   "ts": 1797298448,
-   "photo": null
-  },
-  {
    "key": "MAD_WELLS_WILLIAM_2026-12-14",
    "name": "William Robert Wells",
    "age": "39",
@@ -396,39 +462,6 @@
    "more": 0,
    "ts": 1797291246,
    "photo": null
-  },
-  {
-   "key": "ALL_RUPERT_DUSTIN_2026-12-14",
-   "name": "Dustin Rupert",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797291245,
-   "photo": "photos/ALL_RUPERT_DUSTIN_2026-12-14.jpg"
-  },
-  {
-   "key": "ALL_DIT_SWA_2026-12-14",
-   "name": "Swa Dit",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Recklessness W/ Deadly Weapon",
-   "more": 1,
-   "ts": 1797291244,
-   "photo": "photos/ALL_DIT_SWA_2026-12-14.jpg"
-  },
-  {
-   "key": "ALL_MCFARLAND_MAKAYLAH_2026-12-14",
-   "name": "Makaylah Mcfarland",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 1,
-   "ts": 1797291244,
-   "photo": "photos/ALL_MCFARLAND_MAKAYLAH_2026-12-14.jpg"
   },
   {
    "key": "MAD_WORL_CHRISTOPHER_2026-12-14",
@@ -495,42 +528,86 @@
    "more": 0,
    "ts": 1797276851,
    "photo": "photos/POR_WILLIAMS_RAYJEAN_2026-12-13.jpg"
-  },
-  {
-   "key": "VAN_MOORE_SCOTT_2026-12-14",
-   "name": "Scott Michael Moore",
-   "age": "35",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Parole Violation",
-   "more": 0,
-   "ts": 1797276847,
-   "photo": "photos/VAN_MOORE_SCOTT_2026-12-14.jpg"
-  },
-  {
-   "key": "MAD_HAGERMARCURE_JOSHUA_2026-12-14",
-   "name": "Joshua Shenan Hager-Marcure",
-   "age": "34",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession paraphernalia",
-   "more": 2,
-   "ts": 1797273258,
-   "photo": "photos/MAD_HAGERMARCURE_JOSHUA_2026-12-14.jpg"
-  },
-  {
-   "key": "MAD_CARMICHAEL_TIMOTHY_2026-12-14",
-   "name": "Timothy W Carmichael",
-   "age": "64",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797273254,
-   "photo": "photos/MAD_CARMICHAEL_TIMOTHY_2026-12-14.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_POOLE_BRANDON_2026-12-15",
+   "name": "Brandon Stewart Poole",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Child Support - Writ of Attachment",
+   "more": 0,
+   "ts": 1797359650,
+   "photo": "photos/VAN_POOLE_BRANDON_2026-12-15.jpg"
+  },
+  {
+   "key": "VAN_DYER_JENNIFER_2026-12-15",
+   "name": "Jennifer Sue Dyer",
+   "age": "41",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797359650,
+   "photo": "photos/VAN_DYER_JENNIFER_2026-12-15.jpg"
+  },
+  {
+   "key": "VAN_OBRIAN_MELINDA_2026-12-15",
+   "name": "Melinda Sueann Obrian",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 2,
+   "ts": 1797359648,
+   "photo": "photos/VAN_OBRIAN_MELINDA_2026-12-15.jpg"
+  },
+  {
+   "key": "ALL_BRABSON_DEANDRE_2026-12-15",
+   "name": "Deandre Brabson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Gun Poss/Serious Violent Felon",
+   "more": 0,
+   "ts": 1797359647,
+   "photo": "photos/ALL_BRABSON_DEANDRE_2026-12-15.jpg"
+  },
+  {
+   "key": "ALL_COMBS_STEPHEN_2026-12-15",
+   "name": "Stephen Combs",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery - Adult Knowing Presence of Child Less Than 16\u2026",
+   "more": 3,
+   "ts": 1797359646,
+   "photo": "photos/ALL_COMBS_STEPHEN_2026-12-15.jpg"
+  },
+  {
+   "key": "ALL_REED_HANNAH_2026-12-15",
+   "name": "Hannah Reed",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 3,
+   "ts": 1797359645,
+   "photo": "photos/ALL_REED_HANNAH_2026-12-15.jpg"
+  },
+  {
+   "key": "ALL_BELL_DEVON_2026-12-15",
+   "name": "Devon Bell",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug - at Least 10 Grams, <28 Grams",
+   "more": 0,
+   "ts": 1797359644,
+   "photo": "photos/ALL_BELL_DEVON_2026-12-15.jpg"
+  },
   {
    "key": "MAD_JUNG_LOGAN_2026-12-15",
    "name": "Logan Patrick Jung",
@@ -2268,39 +2345,6 @@
    "more": 2,
    "ts": 1797107645,
    "photo": "photos/VAN_TOLBERT_NATHAN_2026-12-12.jpg"
-  },
-  {
-   "key": "MAD_RHOTON_ANGELA_2026-12-12",
-   "name": "Angela Jo Rhoton",
-   "age": "36",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Failure To Appear - Jail Booking",
-   "more": 0,
-   "ts": 1797100457,
-   "photo": "photos/MAD_RHOTON_ANGELA_2026-12-12.jpg"
-  },
-  {
-   "key": "MAD_BOYLEN_DAVID_2026-12-12",
-   "name": "David Lee Boylen",
-   "age": "42",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation Community Corrections",
-   "more": 1,
-   "ts": 1797100452,
-   "photo": "photos/MAD_BOYLEN_DAVID_2026-12-12.jpg"
-  },
-  {
-   "key": "ALL_TINKER_OMNI_2026-12-12",
-   "name": "Omni Tinker",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Home Detention Placement Violation",
-   "more": 0,
-   "ts": 1797100445,
-   "photo": "photos/ALL_TINKER_OMNI_2026-12-12.jpg"
   },
   {
    "key": "POR_CURRY_ADAM_2026-12-11",
