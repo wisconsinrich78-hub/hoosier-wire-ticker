@@ -1,6 +1,127 @@
 {
- "updated": "2026-12-15T09:34:21+00:00",
+ "updated": "2026-12-15T16:34:47+00:00",
  "items": [
+  {
+   "key": "MAD_POLLY_DAMARKCO_2026-12-15",
+   "name": "Damarkco Martez Polly",
+   "age": "25",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Violation of Probation - Jail Booking",
+   "more": 1,
+   "ts": 1797352482,
+   "photo": "photos/MAD_POLLY_DAMARKCO_2026-12-15.jpg"
+  },
+  {
+   "key": "POR_VERASREYES_MANUELA_2026-12-14",
+   "name": "Manuela Altagracia Veras Reyes",
+   "age": "39",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1797352471,
+   "photo": "photos/POR_VERASREYES_MANUELA_2026-12-14.jpg"
+  },
+  {
+   "key": "POR_SALDIVAR_NELSON_2026-12-14",
+   "name": "Nelson Saldivar",
+   "age": "42",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Theft- Value of Property at Least $750 and Less That $50,000",
+   "more": 0,
+   "ts": 1797352470,
+   "photo": "photos/POR_SALDIVAR_NELSON_2026-12-14.jpg"
+  },
+  {
+   "key": "POR_URENAMATIC_CARLOS_2026-12-14",
+   "name": "Carlos Manuel Urena-Matic",
+   "age": "19",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Theft with Prior Felony 6",
+   "more": 1,
+   "ts": 1797352469,
+   "photo": "photos/POR_URENAMATIC_CARLOS_2026-12-14.jpg"
+  },
+  {
+   "key": "POR_BRANCH_JASMINE_2026-12-14",
+   "name": "Jasmine Nishay Branch",
+   "age": "22",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1797352468,
+   "photo": "photos/POR_BRANCH_JASMINE_2026-12-14.jpg"
+  },
+  {
+   "key": "POR_DELAROSA_APRYL_2026-12-14",
+   "name": "Apryl Marie Delarosa",
+   "age": "48",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 1,
+   "ts": 1797352467,
+   "photo": "photos/POR_DELAROSA_APRYL_2026-12-14.jpg"
+  },
+  {
+   "key": "POR_STRAYN_ROBERT_2026-12-14",
+   "name": "Robert Kevin Strayn",
+   "age": "52",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Fraud F6 ($750 - $50,000)",
+   "more": 0,
+   "ts": 1797352466,
+   "photo": "photos/POR_STRAYN_ROBERT_2026-12-14.jpg"
+  },
+  {
+   "key": "VAN_BLAIR_JUSTIN_2026-12-15",
+   "name": "Justin Michael Blair",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Methamphetamine",
+   "more": 0,
+   "ts": 1797352460,
+   "photo": "photos/VAN_BLAIR_JUSTIN_2026-12-15.jpg"
+  },
+  {
+   "key": "VAN_WATERS_KENNETH_2026-12-15",
+   "name": "Kenneth Raymond Waters",
+   "age": "35",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
+   "more": 1,
+   "ts": 1797352459,
+   "photo": "photos/VAN_WATERS_KENNETH_2026-12-15.jpg"
+  },
+  {
+   "key": "ALL_MOWREY_FOSTER_2026-12-15",
+   "name": "Foster Mowrey",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation",
+   "more": 0,
+   "ts": 1797352457,
+   "photo": "photos/ALL_MOWREY_FOSTER_2026-12-15.jpg"
+  },
+  {
+   "key": "ALL_LOPEZSIQUE_RICARDO_2026-12-15",
+   "name": "Ricardo Lopezsique",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 0,
+   "ts": 1797352456,
+   "photo": "photos/ALL_LOPEZSIQUE_RICARDO_2026-12-15.jpg"
+  },
   {
    "key": "ALL_MORGAN_SHEMAR_2026-12-15",
    "name": "Shemar Morgan",
@@ -321,28 +442,6 @@
    "photo": "photos/VAN_HARRIS_BRITTANY_2026-12-14.jpg"
   },
   {
-   "key": "ALL_FOREHAND_SCOTT_2026-12-14",
-   "name": "Scott Forehand",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797287651,
-   "photo": "photos/ALL_FOREHAND_SCOTT_2026-12-14.jpg"
-  },
-  {
-   "key": "ALL_LOEW_CADEN_2026-12-14",
-   "name": "Caden Loew",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Paraphernalia",
-   "more": 2,
-   "ts": 1797287650,
-   "photo": "photos/ALL_LOEW_CADEN_2026-12-14.jpg"
-  },
-  {
    "key": "MAD_STEEN_ANDREW_2026-12-14",
    "name": "Andrew Brian Steen",
    "age": "60",
@@ -429,108 +528,130 @@
    "more": 0,
    "ts": 1797273247,
    "photo": "photos/VAN_CATER_DAVID_2026-12-14.jpg"
-  },
-  {
-   "key": "VAN_MOORE_GARY_2026-12-14",
-   "name": "Gary Michael Moore",
-   "age": "41",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797273246,
-   "photo": "photos/VAN_MOORE_GARY_2026-12-14.jpg"
-  },
-  {
-   "key": "MAD_SIMMS_BRIAN_2026-12-14",
-   "name": "Brian Stephen Simms",
-   "age": "49",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation of Probation - Jail Booking",
-   "more": 0,
-   "ts": 1797269663,
-   "photo": "photos/MAD_SIMMS_BRIAN_2026-12-14.jpg"
-  },
-  {
-   "key": "MAD_QUALLS_DOUGLAS_2026-12-14",
-   "name": "Douglas Wayne Qualls",
-   "age": "46",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Sex offender fail to possess Indiana drivers license or identification",
-   "more": 0,
-   "ts": 1797269662,
-   "photo": "photos/MAD_QUALLS_DOUGLAS_2026-12-14.jpg"
-  },
-  {
-   "key": "MAD_EDWARDS_BRANDAIS_2026-12-14",
-   "name": "Brandais Chanel Edwards",
-   "age": "30",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797269657,
-   "photo": "photos/MAD_EDWARDS_BRANDAIS_2026-12-14.jpg"
-  },
-  {
-   "key": "MAD_DULL_TIFFANY_2026-12-14",
-   "name": "Tiffany Monique Dull",
-   "age": "35",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797269656,
-   "photo": "photos/MAD_DULL_TIFFANY_2026-12-14.jpg"
-  },
-  {
-   "key": "MAD_BRANTLINGER_TONI_2026-12-14",
-   "name": "Toni Ann Brantlinger",
-   "age": "51",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797269655,
-   "photo": "photos/MAD_BRANTLINGER_TONI_2026-12-14.jpg"
-  },
-  {
-   "key": "POR_WHIPPLE_GEORGE_2026-12-13",
-   "name": "George Milton Whipple",
-   "age": "46",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Controlled Substance- Possess Methamphetamine",
-   "more": 1,
-   "ts": 1797269652,
-   "photo": "photos/POR_WHIPPLE_GEORGE_2026-12-13.jpg"
-  },
-  {
-   "key": "POR_KLINE_DAVID_2026-12-13",
-   "name": "David Michael Kline",
-   "age": "50",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Health- Possess Hypodermic Syringe or Needle",
-   "more": 2,
-   "ts": 1797269651,
-   "photo": "photos/POR_KLINE_DAVID_2026-12-13.jpg"
-  },
-  {
-   "key": "VAN_FIELD_DARRIN_2026-12-14",
-   "name": "Darrin Thomas Field",
-   "age": "56",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797269647,
-   "photo": "photos/VAN_FIELD_DARRIN_2026-12-14.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_POLLY_DAMARKCO_2026-12-15",
+   "name": "Damarkco Martez Polly",
+   "age": "25",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Violation of Probation - Jail Booking",
+   "more": 1,
+   "ts": 1797352482,
+   "photo": "photos/MAD_POLLY_DAMARKCO_2026-12-15.jpg"
+  },
+  {
+   "key": "POR_VERASREYES_MANUELA_2026-12-14",
+   "name": "Manuela Altagracia Veras Reyes",
+   "age": "39",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1797352471,
+   "photo": "photos/POR_VERASREYES_MANUELA_2026-12-14.jpg"
+  },
+  {
+   "key": "POR_SALDIVAR_NELSON_2026-12-14",
+   "name": "Nelson Saldivar",
+   "age": "42",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Theft- Value of Property at Least $750 and Less That $50,000",
+   "more": 0,
+   "ts": 1797352470,
+   "photo": "photos/POR_SALDIVAR_NELSON_2026-12-14.jpg"
+  },
+  {
+   "key": "POR_URENAMATIC_CARLOS_2026-12-14",
+   "name": "Carlos Manuel Urena-Matic",
+   "age": "19",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Theft with Prior Felony 6",
+   "more": 1,
+   "ts": 1797352469,
+   "photo": "photos/POR_URENAMATIC_CARLOS_2026-12-14.jpg"
+  },
+  {
+   "key": "POR_BRANCH_JASMINE_2026-12-14",
+   "name": "Jasmine Nishay Branch",
+   "age": "22",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1797352468,
+   "photo": "photos/POR_BRANCH_JASMINE_2026-12-14.jpg"
+  },
+  {
+   "key": "POR_DELAROSA_APRYL_2026-12-14",
+   "name": "Apryl Marie Delarosa",
+   "age": "48",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 1,
+   "ts": 1797352467,
+   "photo": "photos/POR_DELAROSA_APRYL_2026-12-14.jpg"
+  },
+  {
+   "key": "POR_STRAYN_ROBERT_2026-12-14",
+   "name": "Robert Kevin Strayn",
+   "age": "52",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Fraud F6 ($750 - $50,000)",
+   "more": 0,
+   "ts": 1797352466,
+   "photo": "photos/POR_STRAYN_ROBERT_2026-12-14.jpg"
+  },
+  {
+   "key": "VAN_BLAIR_JUSTIN_2026-12-15",
+   "name": "Justin Michael Blair",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Methamphetamine",
+   "more": 0,
+   "ts": 1797352460,
+   "photo": "photos/VAN_BLAIR_JUSTIN_2026-12-15.jpg"
+  },
+  {
+   "key": "VAN_WATERS_KENNETH_2026-12-15",
+   "name": "Kenneth Raymond Waters",
+   "age": "35",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
+   "more": 1,
+   "ts": 1797352459,
+   "photo": "photos/VAN_WATERS_KENNETH_2026-12-15.jpg"
+  },
+  {
+   "key": "ALL_MOWREY_FOSTER_2026-12-15",
+   "name": "Foster Mowrey",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation",
+   "more": 0,
+   "ts": 1797352457,
+   "photo": "photos/ALL_MOWREY_FOSTER_2026-12-15.jpg"
+  },
+  {
+   "key": "ALL_LOPEZSIQUE_RICARDO_2026-12-15",
+   "name": "Ricardo Lopezsique",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 0,
+   "ts": 1797352456,
+   "photo": "photos/ALL_LOPEZSIQUE_RICARDO_2026-12-15.jpg"
+  },
   {
    "key": "ALL_MORGAN_SHEMAR_2026-12-15",
    "name": "Shemar Morgan",
@@ -2160,28 +2281,6 @@
    "photo": "photos/ALL_TINKER_OMNI_2026-12-12.jpg"
   },
   {
-   "key": "POR_STRICKLIN_JOSEPH_2026-12-11",
-   "name": "Joseph Carl Stricklin",
-   "age": "25",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797093272,
-   "photo": "photos/POR_STRICKLIN_JOSEPH_2026-12-11.jpg"
-  },
-  {
-   "key": "POR_RUBINO_RYAN_2026-12-11",
-   "name": "Ryan Albert Rubino",
-   "age": "41",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797093271,
-   "photo": "photos/POR_RUBINO_RYAN_2026-12-11.jpg"
-  },
-  {
    "key": "POR_CURRY_ADAM_2026-12-11",
    "name": "Adam William Curry",
    "age": "47",
@@ -2193,72 +2292,6 @@
    "photo": "photos/POR_CURRY_ADAM_2026-12-11.jpg"
   },
   {
-   "key": "POR_SUYAK_CONNOR_2026-12-11",
-   "name": "Connor Michael Suyak",
-   "age": "31",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797093267,
-   "photo": "photos/POR_SUYAK_CONNOR_2026-12-11.jpg"
-  },
-  {
-   "key": "POR_JOHNSTON_PHILLIP_2026-12-11",
-   "name": "Phillip John Johnston",
-   "age": "45",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Probation Violation",
-   "more": 0,
-   "ts": 1797093263,
-   "photo": "photos/POR_JOHNSTON_PHILLIP_2026-12-11.jpg"
-  },
-  {
-   "key": "MAD_IDLEWINE_CYNTHIA_2026-12-12",
-   "name": "Cynthia Francis Idlewine",
-   "age": "67",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797093262,
-   "photo": "photos/MAD_IDLEWINE_CYNTHIA_2026-12-12.jpg"
-  },
-  {
-   "key": "POR_LIGHTFOOT_LEIF_2026-12-11",
-   "name": "Leif Thomas Lightfoot",
-   "age": "67",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797093262,
-   "photo": "photos/POR_LIGHTFOOT_LEIF_2026-12-11.jpg"
-  },
-  {
-   "key": "MAD_GALL_KAREN_2026-12-12",
-   "name": "Karen Colburn Gall",
-   "age": "58",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Court Commitment",
-   "more": 0,
-   "ts": 1797093260,
-   "photo": "photos/MAD_GALL_KAREN_2026-12-12.jpg"
-  },
-  {
-   "key": "POR_EASTON_CHRISTA_2026-12-11",
-   "name": "Christa Lee Easton",
-   "age": "47",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797093259,
-   "photo": "photos/POR_EASTON_CHRISTA_2026-12-11.jpg"
-  },
-  {
    "key": "VAN_FAIRCHILD_KYLER_2026-12-12",
    "name": "Kyler Jordan Fairchild",
    "age": "23",
@@ -2268,28 +2301,6 @@
    "more": 2,
    "ts": 1797093259,
    "photo": "photos/VAN_FAIRCHILD_KYLER_2026-12-12.jpg"
-  },
-  {
-   "key": "VAN_THOMAS_JACQUELINE_2026-12-12",
-   "name": "Jacqueline Rose Thomas",
-   "age": "34",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Health- Possess Hypodermic Syringe or Needle",
-   "more": 2,
-   "ts": 1797093258,
-   "photo": "photos/VAN_THOMAS_JACQUELINE_2026-12-12.jpg"
-  },
-  {
-   "key": "MAD_BADGLEY_TYLER_2026-12-12",
-   "name": "Tyler Allen Badgley",
-   "age": "27",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Domestic Battery - Moderate Bodily Injury",
-   "more": 0,
-   "ts": 1797093258,
-   "photo": null
   },
   {
    "key": "VAN_BURNS_JUSTIN_2026-12-12",
@@ -2312,6 +2323,17 @@
    "more": 1,
    "ts": 1797093258,
    "photo": "photos/VAN_MCLAUGHLIN_JACOB_2026-12-12.jpg"
+  },
+  {
+   "key": "VAN_THOMAS_JACQUELINE_2026-12-12",
+   "name": "Jacqueline Rose Thomas",
+   "age": "34",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Health- Possess Hypodermic Syringe or Needle",
+   "more": 2,
+   "ts": 1797093258,
+   "photo": "photos/VAN_THOMAS_JACQUELINE_2026-12-12.jpg"
   },
   {
    "key": "VAN_MOSELEY_ALEXANDRA_2026-12-12",
@@ -2367,17 +2389,6 @@
    "more": 1,
    "ts": 1797093246,
    "photo": "photos/ALL_TOLLIVER_CODY_2026-12-12.jpg"
-  },
-  {
-   "key": "MAD_SPEARMAN_CHARLES_2026-12-12",
-   "name": "Charles Stevenson Spearman",
-   "age": "49",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797068062,
-   "photo": "photos/MAD_SPEARMAN_CHARLES_2026-12-12.jpg"
   },
   {
    "key": "VAN_PREMPEH_LOUIS_2026-12-12",
