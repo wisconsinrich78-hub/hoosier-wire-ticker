@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-15T21:34:24+00:00",
+ "updated": "2026-12-15T22:34:23+00:00",
  "items": [
+  {
+   "key": "VAN_OMERSPAHIC_SALIH_2026-12-15",
+   "name": "Salih Omerspahic",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Vccc Filed Ptr",
+   "more": 0,
+   "ts": 1797374046,
+   "photo": "photos/VAN_OMERSPAHIC_SALIH_2026-12-15.jpg"
+  },
+  {
+   "key": "VAN_DUBOSE_RODTRELL_2026-12-15",
+   "name": "Rodtrell Javoni Dubose",
+   "age": "19",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1797374045,
+   "photo": "photos/VAN_DUBOSE_RODTRELL_2026-12-15.jpg"
+  },
   {
    "key": "MAD_OBRYANT_LARRY_2026-12-15",
    "name": "Larry Dwayne Second Obryant",
@@ -475,28 +497,6 @@
    "photo": "photos/VAN_GRAY_EVANNE_2026-12-14.jpg"
   },
   {
-   "key": "VAN_ROGERS_ROGER_2026-12-14",
-   "name": "Roger Dale Rogers",
-   "age": "54",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797291248,
-   "photo": "photos/VAN_ROGERS_ROGER_2026-12-14.jpg"
-  },
-  {
-   "key": "VAN_YOUNG_JEREMY_2026-12-14",
-   "name": "Jeremy Keith Young",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft- Shoplifting - Prior Unrelated Conviction for Theft or",
-   "more": 0,
-   "ts": 1797291246,
-   "photo": null
-  },
-  {
    "key": "MAD_WORL_CHRISTOPHER_2026-12-14",
    "name": "Christopher Lee Worl",
    "age": "36",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_OMERSPAHIC_SALIH_2026-12-15",
+   "name": "Salih Omerspahic",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Vccc Filed Ptr",
+   "more": 0,
+   "ts": 1797374046,
+   "photo": "photos/VAN_OMERSPAHIC_SALIH_2026-12-15.jpg"
+  },
+  {
+   "key": "VAN_DUBOSE_RODTRELL_2026-12-15",
+   "name": "Rodtrell Javoni Dubose",
+   "age": "19",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1797374045,
+   "photo": "photos/VAN_DUBOSE_RODTRELL_2026-12-15.jpg"
+  },
   {
    "key": "MAD_OBRYANT_LARRY_2026-12-15",
    "name": "Larry Dwayne Second Obryant",
@@ -2345,17 +2367,6 @@
    "more": 0,
    "ts": 1797118520,
    "photo": null
-  },
-  {
-   "key": "MAD_MITCHELL_JAMES_2026-12-12",
-   "name": "James Scott Mitchell",
-   "age": "56",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession paraphernalia",
-   "more": 5,
-   "ts": 1797114857,
-   "photo": "photos/MAD_MITCHELL_JAMES_2026-12-12.jpg"
   },
   {
    "key": "VAN_WATSON_CARA_2026-12-12",
