@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-15T08:34:19+00:00",
+ "updated": "2026-12-15T09:34:21+00:00",
  "items": [
+  {
+   "key": "ALL_MORGAN_SHEMAR_2026-12-15",
+   "name": "Shemar Morgan",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Invasion of Privacy",
+   "more": 0,
+   "ts": 1797327245,
+   "photo": "photos/ALL_MORGAN_SHEMAR_2026-12-15.jpg"
+  },
   {
    "key": "ALL_WILDER_LEAANNA_2026-12-15",
    "name": "Leaanna Wilder",
@@ -332,17 +343,6 @@
    "photo": "photos/ALL_LOEW_CADEN_2026-12-14.jpg"
   },
   {
-   "key": "ALL_MICHAEL_JOSEPH_2026-12-14",
-   "name": "Joseph Michael",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Home Detention Placement Violation",
-   "more": 0,
-   "ts": 1797287650,
-   "photo": "photos/ALL_MICHAEL_JOSEPH_2026-12-14.jpg"
-  },
-  {
    "key": "MAD_STEEN_ANDREW_2026-12-14",
    "name": "Andrew Brian Steen",
    "age": "60",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_MORGAN_SHEMAR_2026-12-15",
+   "name": "Shemar Morgan",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Invasion of Privacy",
+   "more": 0,
+   "ts": 1797327245,
+   "photo": "photos/ALL_MORGAN_SHEMAR_2026-12-15.jpg"
+  },
   {
    "key": "ALL_WILDER_LEAANNA_2026-12-15",
    "name": "Leaanna Wilder",
