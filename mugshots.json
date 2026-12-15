@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-14T23:34:27+00:00",
+ "updated": "2026-12-15T00:34:25+00:00",
  "items": [
+  {
+   "key": "MAD_WELLS_WILLIAM_2026-12-14",
+   "name": "William Robert Wells",
+   "age": "39",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797294861,
+   "photo": "photos/MAD_WELLS_WILLIAM_2026-12-14.jpg"
+  },
+  {
+   "key": "VAN_GRAY_EVANNE_2026-12-14",
+   "name": "Evanne De Gray",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797294848,
+   "photo": "photos/VAN_GRAY_EVANNE_2026-12-14.jpg"
+  },
   {
    "key": "VAN_ROGERS_ROGER_2026-12-14",
    "name": "Roger Dale Rogers",
@@ -506,31 +528,31 @@
    "more": 1,
    "ts": 1797233652,
    "photo": "photos/ALL_DUNHAM_SEAN_2026-12-14.jpg"
-  },
-  {
-   "key": "POR_FUENTES_LIVIA_2026-12-13",
-   "name": "Livia Shae Fuentes",
-   "age": "23",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Prior Conviction",
-   "more": 3,
-   "ts": 1797230048,
-   "photo": "photos/POR_FUENTES_LIVIA_2026-12-13.jpg"
-  },
-  {
-   "key": "POR_DELUNA_ADRIANA_2026-12-13",
-   "name": "Adriana Dominga Deluna",
-   "age": "23",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Resisting Law Enforcement Def. Uses a Vehicle.",
-   "more": 1,
-   "ts": 1797230047,
-   "photo": "photos/POR_DELUNA_ADRIANA_2026-12-13.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_WELLS_WILLIAM_2026-12-14",
+   "name": "William Robert Wells",
+   "age": "39",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797294861,
+   "photo": "photos/MAD_WELLS_WILLIAM_2026-12-14.jpg"
+  },
+  {
+   "key": "VAN_GRAY_EVANNE_2026-12-14",
+   "name": "Evanne De Gray",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797294848,
+   "photo": "photos/VAN_GRAY_EVANNE_2026-12-14.jpg"
+  },
   {
    "key": "VAN_ROGERS_ROGER_2026-12-14",
    "name": "Roger Dale Rogers",
@@ -2259,39 +2281,6 @@
    "photo": null
   },
   {
-   "key": "MAD_MOLES_ARIANA_2026-12-11",
-   "name": "Aria'Na Taylor Moles",
-   "age": "23",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Domestic battery (A/M) Simple",
-   "more": 0,
-   "ts": 1797053653,
-   "photo": "photos/MAD_MOLES_ARIANA_2026-12-11.jpg"
-  },
-  {
-   "key": "MAD_GOODING_MICHAEL_2026-12-11",
-   "name": "Michael Alfonzo Gooding",
-   "age": "47",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Theft- all other larceny - value of property at least $750 and less\u2026",
-   "more": 2,
-   "ts": 1797050058,
-   "photo": "photos/MAD_GOODING_MICHAEL_2026-12-11.jpg"
-  },
-  {
-   "key": "VAN_DILLON_SYDNEYSYMONE_2026-12-11",
-   "name": "Sydney Symone Dillon",
-   "age": "28",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
-   "more": 0,
-   "ts": 1797050051,
-   "photo": "photos/VAN_DILLON_SYDNEYSYMONE_2026-12-11.jpg"
-  },
-  {
    "key": "VAN_WILSON_BAILEY_2026-12-11",
    "name": "Bailey Bree Wilson",
    "age": "41",
@@ -2336,50 +2325,6 @@
    "photo": "photos/VAN_ENGELBRECHT_PAYTON_2026-12-11.jpg"
   },
   {
-   "key": "MAD_ROBERTS_KELLY_2026-12-11",
-   "name": "Kelly Lee Roberts",
-   "age": "38",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797039257,
-   "photo": "photos/MAD_ROBERTS_KELLY_2026-12-11.jpg"
-  },
-  {
-   "key": "MAD_CARTMEL_JENNIFER_2026-12-11",
-   "name": "Jennifer Kathleen Cartmel",
-   "age": "42",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Failure To Appear - Jail Booking",
-   "more": 0,
-   "ts": 1797039251,
-   "photo": "photos/MAD_CARTMEL_JENNIFER_2026-12-11.jpg"
-  },
-  {
-   "key": "VAN_VAUGHN_JESSICA_2026-12-11",
-   "name": "Jessica Lynn Vaughn",
-   "age": "34",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797035657,
-   "photo": "photos/VAN_VAUGHN_JESSICA_2026-12-11.jpg"
-  },
-  {
-   "key": "VAN_ALLEGA_DAVID_2026-12-11",
-   "name": "David Bryan Allega",
-   "age": "59",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 0,
-   "ts": 1797035656,
-   "photo": null
-  },
-  {
    "key": "VAN_HOUSTON_GEORGE_2026-12-11",
    "name": "George Joseph Houston",
    "age": "43",
@@ -2389,50 +2334,6 @@
    "more": 0,
    "ts": 1797035656,
    "photo": "photos/VAN_HOUSTON_GEORGE_2026-12-11.jpg"
-  },
-  {
-   "key": "ALL_GARMAN_MICHAEL_2026-12-11",
-   "name": "Michael Garman",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Home Detention Placement Violation",
-   "more": 0,
-   "ts": 1797035654,
-   "photo": "photos/ALL_GARMAN_MICHAEL_2026-12-11.jpg"
-  },
-  {
-   "key": "ALL_HELVIE_ANN_2026-12-11",
-   "name": "Ann Helvie",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797035650,
-   "photo": "photos/ALL_HELVIE_ANN_2026-12-11.jpg"
-  },
-  {
-   "key": "ALL_JEROME_MICHAEL_2026-12-11",
-   "name": "Michael Jerome",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Home Detention Placement Violation",
-   "more": 0,
-   "ts": 1797035648,
-   "photo": "photos/ALL_JEROME_MICHAEL_2026-12-11.jpg"
-  },
-  {
-   "key": "ALL_DANIELS_PHILLIP_2026-12-11",
-   "name": "Phillip Daniels",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Home Detention Placement Violation",
-   "more": 0,
-   "ts": 1797035646,
-   "photo": "photos/ALL_DANIELS_PHILLIP_2026-12-11.jpg"
   },
   {
    "key": "VAN_PLANTIER_JOSHUA_2026-12-11",
