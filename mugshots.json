@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-15T18:34:28+00:00",
+ "updated": "2026-12-15T20:34:24+00:00",
  "items": [
+  {
+   "key": "VAN_WILL_JAMES_2026-12-15",
+   "name": "James Richard Will",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797366847,
+   "photo": null
+  },
+  {
+   "key": "ALL_SALLEY_DENNIS_2026-12-15",
+   "name": "Dennis Salley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797366846,
+   "photo": "photos/ALL_SALLEY_DENNIS_2026-12-15.jpg"
+  },
   {
    "key": "VAN_POOLE_BRANDON_2026-12-15",
    "name": "Brandon Stewart Poole",
@@ -409,17 +431,6 @@
    "photo": "photos/VAN_POSTIN_DAVID_2026-12-14.jpg"
   },
   {
-   "key": "ALL_PORTER_BREALIN_2026-12-14",
-   "name": "Brealin Porter",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Provide False Statement in Purchase on Atf 4473",
-   "more": 0,
-   "ts": 1797298449,
-   "photo": "photos/ALL_PORTER_BREALIN_2026-12-14.jpg"
-  },
-  {
    "key": "MAD_WELLS_WILLIAM_2026-12-14",
    "name": "William Robert Wells",
    "age": "39",
@@ -508,17 +519,6 @@
    "photo": "photos/MAD_STEEN_ANDREW_2026-12-14.jpg"
   },
   {
-   "key": "VAN_PRICE_IRENE_2026-12-14",
-   "name": "Irene Arizona Price",
-   "age": "42",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797280446,
-   "photo": null
-  },
-  {
    "key": "POR_WILLIAMS_RAYJEAN_2026-12-13",
    "name": "Rayjean Jeanna Williams",
    "age": "31",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_WILL_JAMES_2026-12-15",
+   "name": "James Richard Will",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797366847,
+   "photo": null
+  },
+  {
+   "key": "ALL_SALLEY_DENNIS_2026-12-15",
+   "name": "Dennis Salley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797366846,
+   "photo": "photos/ALL_SALLEY_DENNIS_2026-12-15.jpg"
+  },
   {
    "key": "VAN_POOLE_BRANDON_2026-12-15",
    "name": "Brandon Stewart Poole",
@@ -2312,28 +2334,6 @@
    "more": 0,
    "ts": 1797111260,
    "photo": "photos/ALL_BEE_SAHEDA_2026-12-12.jpg"
-  },
-  {
-   "key": "MAD_CLOSE_ZACHARY_2026-12-12",
-   "name": "Zachary Michael Close",
-   "age": "37",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797107653,
-   "photo": "photos/MAD_CLOSE_ZACHARY_2026-12-12.jpg"
-  },
-  {
-   "key": "POR_SELIGER_RYAN_2026-12-11",
-   "name": "Ryan Keith Seliger",
-   "age": "40",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Weekender",
-   "more": 1,
-   "ts": 1797107650,
-   "photo": "photos/POR_SELIGER_RYAN_2026-12-11.jpg"
   },
   {
    "key": "VAN_TOLBERT_NATHAN_2026-12-12",
