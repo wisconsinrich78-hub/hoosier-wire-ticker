@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-16T17:28:44+00:00",
+ "updated": "2026-12-16T17:34:22+00:00",
  "items": [
+  {
+   "key": "VAN_BROKAW_PAMELA_2026-12-16",
+   "name": "Pamela Lynn Brokaw",
+   "age": "46",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 2,
+   "ts": 1797442448,
+   "photo": "photos/VAN_BROKAW_PAMELA_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_SPEAKMAN_DEVIN_2026-12-16",
+   "name": "Devin Speakman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797442447,
+   "photo": "photos/ALL_SPEAKMAN_DEVIN_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_RENFRO_STEVEN_2026-12-16",
+   "name": "Steven Renfro",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Pointing Loaded Firearm at Another",
+   "more": 2,
+   "ts": 1797442446,
+   "photo": "photos/ALL_RENFRO_STEVEN_2026-12-16.jpg"
+  },
   {
    "key": "MAD_RICE_PAUL_2026-12-16",
    "name": "Paul Leslie Third Rice",
@@ -387,17 +420,6 @@
    "photo": "photos/ALL_VANDORP_HELENE_2026-12-15.jpg"
   },
   {
-   "key": "ALL_FOSTER_ELLIOT_2026-12-15",
-   "name": "Elliot Foster",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797381244,
-   "photo": "photos/ALL_FOSTER_ELLIOT_2026-12-15.jpg"
-  },
-  {
    "key": "MAD_DEHART_DEREK_2026-12-15",
    "name": "Derek Daray Dehart",
    "age": "42",
@@ -420,17 +442,6 @@
    "photo": "photos/VAN_FOX_TARICE_2026-12-15.jpg"
   },
   {
-   "key": "ALL_BENNETT_TRAE_2026-12-15",
-   "name": "Trae Bennett",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797377644,
-   "photo": "photos/ALL_BENNETT_TRAE_2026-12-15.jpg"
-  },
-  {
    "key": "VAN_OMERSPAHIC_SALIH_2026-12-15",
    "name": "Salih Omerspahic",
    "age": "33",
@@ -440,17 +451,6 @@
    "more": 0,
    "ts": 1797374046,
    "photo": "photos/VAN_OMERSPAHIC_SALIH_2026-12-15.jpg"
-  },
-  {
-   "key": "VAN_DUBOSE_RODTRELL_2026-12-15",
-   "name": "Rodtrell Javoni Dubose",
-   "age": "19",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-Simple Assault",
-   "more": 0,
-   "ts": 1797374045,
-   "photo": "photos/VAN_DUBOSE_RODTRELL_2026-12-15.jpg"
   },
   {
    "key": "MAD_OBRYANT_LARRY_2026-12-15",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_BROKAW_PAMELA_2026-12-16",
+   "name": "Pamela Lynn Brokaw",
+   "age": "46",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 2,
+   "ts": 1797442448,
+   "photo": "photos/VAN_BROKAW_PAMELA_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_SPEAKMAN_DEVIN_2026-12-16",
+   "name": "Devin Speakman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797442447,
+   "photo": "photos/ALL_SPEAKMAN_DEVIN_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_RENFRO_STEVEN_2026-12-16",
+   "name": "Steven Renfro",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Pointing Loaded Firearm at Another",
+   "more": 2,
+   "ts": 1797442446,
+   "photo": "photos/ALL_RENFRO_STEVEN_2026-12-16.jpg"
+  },
   {
    "key": "MAD_RICE_PAUL_2026-12-16",
    "name": "Paul Leslie Third Rice",
