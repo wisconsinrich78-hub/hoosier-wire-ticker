@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-16T17:58:49+00:00",
+ "updated": "2026-12-16T18:34:34+00:00",
  "items": [
+  {
+   "key": "MAD_HENDERSON_STEVEN_2026-12-16",
+   "name": "Steven Tyler Henderson",
+   "age": "42",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Violation of Probation - Jail Booking",
+   "more": 1,
+   "ts": 1797446061,
+   "photo": "photos/MAD_HENDERSON_STEVEN_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_BENNINGFIELD_KRISTINA_2026-12-16",
+   "name": "Kristina Dawn Benningfield",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797446052,
+   "photo": "photos/VAN_BENNINGFIELD_KRISTINA_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_MULLINS_ALEXANDREA_2026-12-16",
+   "name": "Alexandrea Elizabeth Mullins",
+   "age": "19",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1797446052,
+   "photo": "photos/VAN_MULLINS_ALEXANDREA_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_COMBS_FELICIA_2026-12-16",
+   "name": "Felicia Ladonna Combs",
+   "age": "47",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Child Support - Writ of Attachment",
+   "more": 0,
+   "ts": 1797446051,
+   "photo": null
+  },
   {
    "key": "VAN_BROKAW_PAMELA_2026-12-16",
    "name": "Pamela Lynn Brokaw",
@@ -387,17 +431,6 @@
    "photo": "photos/MAD_ROWLAND_JAMES_2026-12-15.jpg"
   },
   {
-   "key": "VAN_GIBSON_PAUL_2026-12-15",
-   "name": "Paul Russell Gibson",
-   "age": "19",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797384846,
-   "photo": "photos/VAN_GIBSON_PAUL_2026-12-15.jpg"
-  },
-  {
    "key": "ALL_GREEN_KAMARI_2026-12-15",
    "name": "Kamari Green",
    "age": "",
@@ -429,28 +462,6 @@
    "more": 0,
    "ts": 1797377652,
    "photo": "photos/MAD_DEHART_DEREK_2026-12-15.jpg"
-  },
-  {
-   "key": "VAN_FOX_TARICE_2026-12-15",
-   "name": "Tarice Laurel Fox",
-   "age": "38",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possess Cocaine or Narcotic Drug",
-   "more": 0,
-   "ts": 1797377646,
-   "photo": "photos/VAN_FOX_TARICE_2026-12-15.jpg"
-  },
-  {
-   "key": "VAN_OMERSPAHIC_SALIH_2026-12-15",
-   "name": "Salih Omerspahic",
-   "age": "33",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Vccc Filed Ptr",
-   "more": 0,
-   "ts": 1797374046,
-   "photo": "photos/VAN_OMERSPAHIC_SALIH_2026-12-15.jpg"
   },
   {
    "key": "MAD_OBRYANT_LARRY_2026-12-15",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1797352470,
    "photo": "photos/POR_SALDIVAR_NELSON_2026-12-14.jpg"
-  },
-  {
-   "key": "POR_URENAMATIC_CARLOS_2026-12-14",
-   "name": "Carlos Manuel Urena-Matic",
-   "age": "19",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Theft with Prior Felony 6",
-   "more": 1,
-   "ts": 1797352469,
-   "photo": "photos/POR_URENAMATIC_CARLOS_2026-12-14.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_HENDERSON_STEVEN_2026-12-16",
+   "name": "Steven Tyler Henderson",
+   "age": "42",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Violation of Probation - Jail Booking",
+   "more": 1,
+   "ts": 1797446061,
+   "photo": "photos/MAD_HENDERSON_STEVEN_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_BENNINGFIELD_KRISTINA_2026-12-16",
+   "name": "Kristina Dawn Benningfield",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797446052,
+   "photo": "photos/VAN_BENNINGFIELD_KRISTINA_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_MULLINS_ALEXANDREA_2026-12-16",
+   "name": "Alexandrea Elizabeth Mullins",
+   "age": "19",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1797446052,
+   "photo": "photos/VAN_MULLINS_ALEXANDREA_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_COMBS_FELICIA_2026-12-16",
+   "name": "Felicia Ladonna Combs",
+   "age": "47",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Child Support - Writ of Attachment",
+   "more": 0,
+   "ts": 1797446051,
+   "photo": null
+  },
   {
    "key": "VAN_BROKAW_PAMELA_2026-12-16",
    "name": "Pamela Lynn Brokaw",
