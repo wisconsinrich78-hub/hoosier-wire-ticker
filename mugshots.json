@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-16T19:34:23+00:00",
+ "updated": "2026-12-16T20:34:28+00:00",
  "items": [
+  {
+   "key": "VAN_GOSSETT_MARYANN_2026-12-16",
+   "name": "Maryann Elizabeth Gossett",
+   "age": "38",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797453249,
+   "photo": "photos/VAN_GOSSETT_MARYANN_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_THAYER_AMBER_2026-12-16",
+   "name": "Amber Lynn Thayer",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Prior Unrelated Conviction for Theft or Conversion",
+   "more": 1,
+   "ts": 1797453248,
+   "photo": null
+  },
+  {
+   "key": "ALL_MENDOZA_JONQUIL_2026-12-16",
+   "name": "Jonquil Mendoza",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Battery",
+   "more": 1,
+   "ts": 1797453247,
+   "photo": "photos/ALL_MENDOZA_JONQUIL_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_FUQUA_DEMONTRE_2026-12-16",
+   "name": "Demontre Fuqua",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft All Other Larceny Prior Unrelated Conviction Theft or Conversion",
+   "more": 0,
+   "ts": 1797453246,
+   "photo": "photos/ALL_FUQUA_DEMONTRE_2026-12-16.jpg"
+  },
   {
    "key": "POR_HAMMOCK_AUTUMN_2026-12-15",
    "name": "Autumn Roxanne Hammock",
@@ -343,17 +387,6 @@
    "photo": "photos/ALL_WASHINGTON_MARKETHIA_2026-12-16.jpg"
   },
   {
-   "key": "VAN_BOSSE_JEREMY_2026-12-15",
-   "name": "Jeremy James Bosse",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Traffic-Driving W/Lic Susp Prior Inf [Am]",
-   "more": 3,
-   "ts": 1797399245,
-   "photo": null
-  },
-  {
    "key": "ALL_BUCHER_LAUREN_2026-12-15",
    "name": "Lauren Bucher",
    "age": "",
@@ -374,17 +407,6 @@
    "more": 0,
    "ts": 1797395654,
    "photo": "photos/MAD_DELGADO_JOSE_2026-12-15.jpg"
-  },
-  {
-   "key": "VAN_MONTGOMERY_BRITTANY_2026-12-15",
-   "name": "Brittany Lyn Montgomery",
-   "age": "37",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797395649,
-   "photo": null
   },
   {
    "key": "ALL_TROOP_JESSICA_2026-12-15",
@@ -440,28 +462,6 @@
    "more": 1,
    "ts": 1797384859,
    "photo": "photos/MAD_ROWLAND_JAMES_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_GREEN_KAMARI_2026-12-15",
-   "name": "Kamari Green",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 2,
-   "ts": 1797384845,
-   "photo": "photos/ALL_GREEN_KAMARI_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_VANDORP_HELENE_2026-12-15",
-   "name": "Helene Vandorp",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 1,
-   "ts": 1797381245,
-   "photo": "photos/ALL_VANDORP_HELENE_2026-12-15.jpg"
   },
   {
    "key": "MAD_DEHART_DEREK_2026-12-15",
@@ -531,6 +531,50 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_GOSSETT_MARYANN_2026-12-16",
+   "name": "Maryann Elizabeth Gossett",
+   "age": "38",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797453249,
+   "photo": "photos/VAN_GOSSETT_MARYANN_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_THAYER_AMBER_2026-12-16",
+   "name": "Amber Lynn Thayer",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Prior Unrelated Conviction for Theft or Conversion",
+   "more": 1,
+   "ts": 1797453248,
+   "photo": null
+  },
+  {
+   "key": "ALL_MENDOZA_JONQUIL_2026-12-16",
+   "name": "Jonquil Mendoza",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Battery",
+   "more": 1,
+   "ts": 1797453247,
+   "photo": "photos/ALL_MENDOZA_JONQUIL_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_FUQUA_DEMONTRE_2026-12-16",
+   "name": "Demontre Fuqua",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft All Other Larceny Prior Unrelated Conviction Theft or Conversion",
+   "more": 0,
+   "ts": 1797453246,
+   "photo": "photos/ALL_FUQUA_DEMONTRE_2026-12-16.jpg"
+  },
   {
    "key": "POR_HAMMOCK_AUTUMN_2026-12-15",
    "name": "Autumn Roxanne Hammock",
