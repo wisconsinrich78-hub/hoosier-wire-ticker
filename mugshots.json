@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-16T21:34:26+00:00",
+ "updated": "2026-12-16T22:34:26+00:00",
  "items": [
+  {
+   "key": "VAN_GOOCH_JOANNA_2026-12-16",
+   "name": "Joanna Jean Gooch",
+   "age": "41",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1797460452,
+   "photo": "photos/VAN_GOOCH_JOANNA_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_ROBINSON_EARNEST_2026-12-16",
+   "name": "Earnest Robinson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797460450,
+   "photo": "photos/ALL_ROBINSON_EARNEST_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_PINGRY_STACY_2026-12-16",
+   "name": "Stacy Pingry",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797460449,
+   "photo": "photos/ALL_PINGRY_STACY_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_BARNES_TERRI_2026-12-16",
+   "name": "Terri Barnes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft Shoplifting Prior Unrelated Conviction Theft or Conversion",
+   "more": 0,
+   "ts": 1797460448,
+   "photo": "photos/ALL_BARNES_TERRI_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_WOOD_ZANE_2026-12-16",
+   "name": "Zane Wood",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Dealing in Methamphetamine",
+   "more": 4,
+   "ts": 1797460447,
+   "photo": "photos/ALL_WOOD_ZANE_2026-12-16.jpg"
+  },
   {
    "key": "MAD_GARRETT_AUSTIN_2026-12-16",
    "name": "Austin Eric-Wayne Garrett",
@@ -354,17 +409,6 @@
    "photo": "photos/MAD_OLSON_CAMERON_2026-12-16.jpg"
   },
   {
-   "key": "VAN_HOLLEY_JOHN_2026-12-16",
-   "name": "John Samuel Holley",
-   "age": "43",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797410054,
-   "photo": null
-  },
-  {
    "key": "ALL_HARRIS_CHANE_2026-12-16",
    "name": "Chane Harris",
    "age": "",
@@ -409,28 +453,6 @@
    "photo": "photos/ALL_WHITE_DANIYJA_2026-12-16.jpg"
   },
   {
-   "key": "ALL_WASHINGTON_MARKETHIA_2026-12-16",
-   "name": "Markethia Washington",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement - Fleeing",
-   "more": 0,
-   "ts": 1797402844,
-   "photo": "photos/ALL_WASHINGTON_MARKETHIA_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_BUCHER_LAUREN_2026-12-15",
-   "name": "Lauren Bucher",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 3,
-   "ts": 1797399243,
-   "photo": null
-  },
-  {
    "key": "MAD_DELGADO_JOSE_2026-12-15",
    "name": "Jose Manual Junior Delgado",
    "age": "51",
@@ -440,28 +462,6 @@
    "more": 0,
    "ts": 1797395654,
    "photo": "photos/MAD_DELGADO_JOSE_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_TROOP_JESSICA_2026-12-15",
-   "name": "Jessica Troop",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Methamphetamine - at Least 10 but Less Than 28 Grams",
-   "more": 1,
-   "ts": 1797395647,
-   "photo": "photos/ALL_TROOP_JESSICA_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_VIRT_DILLON_2026-12-15",
-   "name": "Dillon Virt",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Public Nudity",
-   "more": 0,
-   "ts": 1797395646,
-   "photo": "photos/ALL_VIRT_DILLON_2026-12-15.jpg"
   },
   {
    "key": "MAD_GOMEZSTHOMAS_RENEE_2026-12-15",
@@ -531,6 +531,61 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_GOOCH_JOANNA_2026-12-16",
+   "name": "Joanna Jean Gooch",
+   "age": "41",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1797460452,
+   "photo": "photos/VAN_GOOCH_JOANNA_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_ROBINSON_EARNEST_2026-12-16",
+   "name": "Earnest Robinson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797460450,
+   "photo": "photos/ALL_ROBINSON_EARNEST_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_PINGRY_STACY_2026-12-16",
+   "name": "Stacy Pingry",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797460449,
+   "photo": "photos/ALL_PINGRY_STACY_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_BARNES_TERRI_2026-12-16",
+   "name": "Terri Barnes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft Shoplifting Prior Unrelated Conviction Theft or Conversion",
+   "more": 0,
+   "ts": 1797460448,
+   "photo": "photos/ALL_BARNES_TERRI_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_WOOD_ZANE_2026-12-16",
+   "name": "Zane Wood",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Dealing in Methamphetamine",
+   "more": 4,
+   "ts": 1797460447,
+   "photo": "photos/ALL_WOOD_ZANE_2026-12-16.jpg"
+  },
   {
    "key": "MAD_GARRETT_AUSTIN_2026-12-16",
    "name": "Austin Eric-Wayne Garrett",
@@ -2532,17 +2587,6 @@
    "more": 1,
    "ts": 1797201255,
    "photo": "photos/VAN_TRIBLE_KYLEA_2026-12-13.jpg"
-  },
-  {
-   "key": "ALL_REYESDIAZ_SHANNON_2026-12-13",
-   "name": "Shannon Reyes-Diaz",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797201253,
-   "photo": "photos/ALL_REYESDIAZ_SHANNON_2026-12-13.jpg"
   },
   {
    "key": "POR_MARTINEZ_MAGDALENA_2026-12-12",
