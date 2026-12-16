@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-16T06:34:22+00:00",
+ "updated": "2026-12-16T07:34:23+00:00",
  "items": [
+  {
+   "key": "VAN_RUSSELL_ANGELICA_2026-12-16",
+   "name": "Angelica Montoya Russell",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Criminal Trespass",
+   "more": 1,
+   "ts": 1797406450,
+   "photo": null
+  },
+  {
+   "key": "VAN_CLARK_NOAH_2026-12-16",
+   "name": "Noah Nmn Clark",
+   "age": "28",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Battery - Against Public Safety Official Engaged in Official",
+   "more": 1,
+   "ts": 1797406449,
+   "photo": null
+  },
+  {
+   "key": "ALL_SLIDER_HAILEY_2026-12-16",
+   "name": "Hailey Slider",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Unlicense Driver",
+   "more": 3,
+   "ts": 1797406447,
+   "photo": "photos/ALL_SLIDER_HAILEY_2026-12-16.jpg"
+  },
   {
    "key": "VAN_BYRD_JAZMINE_2026-12-15",
    "name": "Jazmine Rae Byrd",
@@ -376,17 +409,6 @@
    "photo": "photos/VAN_OBRIAN_MELINDA_2026-12-15.jpg"
   },
   {
-   "key": "ALL_BRABSON_DEANDRE_2026-12-15",
-   "name": "Deandre Brabson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Gun Poss/Serious Violent Felon",
-   "more": 0,
-   "ts": 1797359647,
-   "photo": "photos/ALL_BRABSON_DEANDRE_2026-12-15.jpg"
-  },
-  {
    "key": "MAD_JUNG_LOGAN_2026-12-15",
    "name": "Logan Patrick Jung",
    "age": "29",
@@ -486,28 +508,6 @@
    "photo": "photos/POR_STRAYN_ROBERT_2026-12-14.jpg"
   },
   {
-   "key": "VAN_BLAIR_JUSTIN_2026-12-15",
-   "name": "Justin Michael Blair",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possess Methamphetamine",
-   "more": 0,
-   "ts": 1797352460,
-   "photo": "photos/VAN_BLAIR_JUSTIN_2026-12-15.jpg"
-  },
-  {
-   "key": "VAN_WATERS_KENNETH_2026-12-15",
-   "name": "Kenneth Raymond Waters",
-   "age": "35",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
-   "more": 1,
-   "ts": 1797352459,
-   "photo": "photos/VAN_WATERS_KENNETH_2026-12-15.jpg"
-  },
-  {
    "key": "MAD_DRAKE_BLAKE_2026-12-15",
    "name": "Blake Braden Drake",
    "age": "22",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_RUSSELL_ANGELICA_2026-12-16",
+   "name": "Angelica Montoya Russell",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Criminal Trespass",
+   "more": 1,
+   "ts": 1797406450,
+   "photo": null
+  },
+  {
+   "key": "VAN_CLARK_NOAH_2026-12-16",
+   "name": "Noah Nmn Clark",
+   "age": "28",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Battery - Against Public Safety Official Engaged in Official",
+   "more": 1,
+   "ts": 1797406449,
+   "photo": null
+  },
+  {
+   "key": "ALL_SLIDER_HAILEY_2026-12-16",
+   "name": "Hailey Slider",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Unlicense Driver",
+   "more": 3,
+   "ts": 1797406447,
+   "photo": "photos/ALL_SLIDER_HAILEY_2026-12-16.jpg"
+  },
   {
    "key": "VAN_BYRD_JAZMINE_2026-12-15",
    "name": "Jazmine Rae Byrd",
