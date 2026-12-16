@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-16T18:34:34+00:00",
+ "updated": "2026-12-16T19:34:23+00:00",
  "items": [
+  {
+   "key": "POR_HAMMOCK_AUTUMN_2026-12-15",
+   "name": "Autumn Roxanne Hammock",
+   "age": "50",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Intimidation",
+   "more": 0,
+   "ts": 1797449649,
+   "photo": "photos/POR_HAMMOCK_AUTUMN_2026-12-15.jpg"
+  },
+  {
+   "key": "VAN_KHAN_CHASITY_2026-12-16",
+   "name": "Chasity Alyssa Khan",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 1,
+   "ts": 1797449646,
+   "photo": "photos/VAN_KHAN_CHASITY_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_PHILLIPS_DAVID_2026-12-16",
+   "name": "David Lamont Phillips",
+   "age": "50",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Court Ordered Confinement",
+   "more": 0,
+   "ts": 1797449645,
+   "photo": null
+  },
   {
    "key": "MAD_HENDERSON_STEVEN_2026-12-16",
    "name": "Steven Tyler Henderson",
@@ -354,17 +387,6 @@
    "photo": null
   },
   {
-   "key": "VAN_FISHER_JOSEPH_2026-12-15",
-   "name": "Joseph Martin Fisher",
-   "age": "44",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
-   "more": 0,
-   "ts": 1797395648,
-   "photo": null
-  },
-  {
    "key": "ALL_TROOP_JESSICA_2026-12-15",
    "name": "Jessica Troop",
    "age": "",
@@ -396,17 +418,6 @@
    "more": 2,
    "ts": 1797392053,
    "photo": "photos/MAD_GOMEZSTHOMAS_RENEE_2026-12-15.jpg"
-  },
-  {
-   "key": "VAN_WELLS_FRED_2026-12-15",
-   "name": "Fred Macarthur Wells",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Criminal Trespass",
-   "more": 2,
-   "ts": 1797392045,
-   "photo": "photos/VAN_WELLS_FRED_2026-12-15.jpg"
   },
   {
    "key": "ALL_BRUNSON_CHRISTOPHER_2026-12-15",
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1797352471,
    "photo": "photos/POR_VERASREYES_MANUELA_2026-12-14.jpg"
-  },
-  {
-   "key": "POR_SALDIVAR_NELSON_2026-12-14",
-   "name": "Nelson Saldivar",
-   "age": "42",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Theft- Value of Property at Least $750 and Less That $50,000",
-   "more": 0,
-   "ts": 1797352470,
-   "photo": "photos/POR_SALDIVAR_NELSON_2026-12-14.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_HAMMOCK_AUTUMN_2026-12-15",
+   "name": "Autumn Roxanne Hammock",
+   "age": "50",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Intimidation",
+   "more": 0,
+   "ts": 1797449649,
+   "photo": "photos/POR_HAMMOCK_AUTUMN_2026-12-15.jpg"
+  },
+  {
+   "key": "VAN_KHAN_CHASITY_2026-12-16",
+   "name": "Chasity Alyssa Khan",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 1,
+   "ts": 1797449646,
+   "photo": "photos/VAN_KHAN_CHASITY_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_PHILLIPS_DAVID_2026-12-16",
+   "name": "David Lamont Phillips",
+   "age": "50",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Court Ordered Confinement",
+   "more": 0,
+   "ts": 1797449645,
+   "photo": null
+  },
   {
    "key": "MAD_HENDERSON_STEVEN_2026-12-16",
    "name": "Steven Tyler Henderson",
