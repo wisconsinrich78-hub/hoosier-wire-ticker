@@ -1,6 +1,127 @@
 {
- "updated": "2026-12-16T09:34:31+00:00",
+ "updated": "2026-12-16T16:34:26+00:00",
  "items": [
+  {
+   "key": "MAD_RICE_PAUL_2026-12-16",
+   "name": "Paul Leslie Third Rice",
+   "age": "44",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Obstruction of justice",
+   "more": 1,
+   "ts": 1797438864,
+   "photo": "photos/MAD_RICE_PAUL_2026-12-16.jpg"
+  },
+  {
+   "key": "POR_COTILLIER_ANGIE_2026-12-15",
+   "name": "Angie Nicole Cotillier",
+   "age": "44",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1797438856,
+   "photo": "photos/POR_COTILLIER_ANGIE_2026-12-15.jpg"
+  },
+  {
+   "key": "POR_CARRERO_EDWIN_2026-12-15",
+   "name": "Edwin Carrero",
+   "age": "75",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1797438855,
+   "photo": "photos/POR_CARRERO_EDWIN_2026-12-15.jpg"
+  },
+  {
+   "key": "POR_LEWIS_ARTHUR_2026-12-15",
+   "name": "Arthur William Lewis",
+   "age": "49",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Intimidation",
+   "more": 2,
+   "ts": 1797438854,
+   "photo": "photos/POR_LEWIS_ARTHUR_2026-12-15.jpg"
+  },
+  {
+   "key": "VAN_BROWN_RICHARD_2026-12-16",
+   "name": "Richard Eugene Brown",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797438850,
+   "photo": "photos/VAN_BROWN_RICHARD_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_SHADE_ROSENDO_2026-12-16",
+   "name": "Rosendo Isaah Gregory Shade",
+   "age": "23",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 1,
+   "ts": 1797438850,
+   "photo": "photos/VAN_SHADE_ROSENDO_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_WRIGHT_RANDALL_2026-12-16",
+   "name": "Randall Allen Wright",
+   "age": "64",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 1,
+   "ts": 1797438849,
+   "photo": "photos/VAN_WRIGHT_RANDALL_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_STOKES_LEEAEIRA_2026-12-16",
+   "name": "Leeaeira Katiyanna Stokes",
+   "age": "25",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Invasion of Privacy",
+   "more": 0,
+   "ts": 1797438849,
+   "photo": "photos/VAN_STOKES_LEEAEIRA_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_BYRD_OLANDUS_2026-12-16",
+   "name": "Olandus Byrd",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft All Other Larceny",
+   "more": 3,
+   "ts": 1797438847,
+   "photo": "photos/ALL_BYRD_OLANDUS_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_COLEN_ANTHONY_2026-12-16",
+   "name": "Anthony Colen",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
+   "more": 0,
+   "ts": 1797438846,
+   "photo": "photos/ALL_COLEN_ANTHONY_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_ANDERSON_NYLA_2026-12-16",
+   "name": "Nyla Anderson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1797438845,
+   "photo": "photos/ALL_ANDERSON_NYLA_2026-12-16.jpg"
+  },
   {
    "key": "MAD_OLSON_CAMERON_2026-12-16",
    "name": "Cameron Brent Olson",
@@ -343,83 +464,6 @@
    "photo": "photos/MAD_OBRYANT_LARRY_2026-12-15.jpg"
   },
   {
-   "key": "VAN_WELLS_BENJAMIN_2026-12-15",
-   "name": "Benjamin Bradwick Wells",
-   "age": "69",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft- Prior Unrelated Conviction for Theft or Conversion",
-   "more": 1,
-   "ts": 1797370448,
-   "photo": "photos/VAN_WELLS_BENJAMIN_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_PARRISH_THOMAS_2026-12-15",
-   "name": "Thomas Parrish",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797370447,
-   "photo": "photos/ALL_PARRISH_THOMAS_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_JACKSON_CAMERON_2026-12-15",
-   "name": "Cameron Jackson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 1,
-   "ts": 1797370446,
-   "photo": "photos/ALL_JACKSON_CAMERON_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_WELLER_ALYSSA_2026-12-15",
-   "name": "Alyssa Weller",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797370445,
-   "photo": "photos/ALL_WELLER_ALYSSA_2026-12-15.jpg"
-  },
-  {
-   "key": "VAN_WILL_JAMES_2026-12-15",
-   "name": "James Richard Will",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797366847,
-   "photo": null
-  },
-  {
-   "key": "VAN_POOLE_BRANDON_2026-12-15",
-   "name": "Brandon Stewart Poole",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Child Support - Writ of Attachment",
-   "more": 0,
-   "ts": 1797359650,
-   "photo": "photos/VAN_POOLE_BRANDON_2026-12-15.jpg"
-  },
-  {
-   "key": "VAN_DYER_JENNIFER_2026-12-15",
-   "name": "Jennifer Sue Dyer",
-   "age": "41",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797359650,
-   "photo": "photos/VAN_DYER_JENNIFER_2026-12-15.jpg"
-  },
-  {
    "key": "MAD_JUNG_LOGAN_2026-12-15",
    "name": "Logan Patrick Jung",
    "age": "29",
@@ -484,53 +528,130 @@
    "more": 1,
    "ts": 1797352469,
    "photo": "photos/POR_URENAMATIC_CARLOS_2026-12-14.jpg"
-  },
-  {
-   "key": "POR_BRANCH_JASMINE_2026-12-14",
-   "name": "Jasmine Nishay Branch",
-   "age": "22",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1797352468,
-   "photo": "photos/POR_BRANCH_JASMINE_2026-12-14.jpg"
-  },
-  {
-   "key": "POR_DELAROSA_APRYL_2026-12-14",
-   "name": "Apryl Marie Delarosa",
-   "age": "48",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 1,
-   "ts": 1797352467,
-   "photo": "photos/POR_DELAROSA_APRYL_2026-12-14.jpg"
-  },
-  {
-   "key": "POR_STRAYN_ROBERT_2026-12-14",
-   "name": "Robert Kevin Strayn",
-   "age": "52",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Fraud F6 ($750 - $50,000)",
-   "more": 0,
-   "ts": 1797352466,
-   "photo": "photos/POR_STRAYN_ROBERT_2026-12-14.jpg"
-  },
-  {
-   "key": "MAD_DRAKE_BLAKE_2026-12-15",
-   "name": "Blake Braden Drake",
-   "age": "22",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Theft- pocket-picking - value of property at least $750 and less\u2026",
-   "more": 0,
-   "ts": 1797320052,
-   "photo": "photos/MAD_DRAKE_BLAKE_2026-12-15.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_RICE_PAUL_2026-12-16",
+   "name": "Paul Leslie Third Rice",
+   "age": "44",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Obstruction of justice",
+   "more": 1,
+   "ts": 1797438864,
+   "photo": "photos/MAD_RICE_PAUL_2026-12-16.jpg"
+  },
+  {
+   "key": "POR_COTILLIER_ANGIE_2026-12-15",
+   "name": "Angie Nicole Cotillier",
+   "age": "44",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1797438856,
+   "photo": "photos/POR_COTILLIER_ANGIE_2026-12-15.jpg"
+  },
+  {
+   "key": "POR_CARRERO_EDWIN_2026-12-15",
+   "name": "Edwin Carrero",
+   "age": "75",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1797438855,
+   "photo": "photos/POR_CARRERO_EDWIN_2026-12-15.jpg"
+  },
+  {
+   "key": "POR_LEWIS_ARTHUR_2026-12-15",
+   "name": "Arthur William Lewis",
+   "age": "49",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Intimidation",
+   "more": 2,
+   "ts": 1797438854,
+   "photo": "photos/POR_LEWIS_ARTHUR_2026-12-15.jpg"
+  },
+  {
+   "key": "VAN_BROWN_RICHARD_2026-12-16",
+   "name": "Richard Eugene Brown",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797438850,
+   "photo": "photos/VAN_BROWN_RICHARD_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_SHADE_ROSENDO_2026-12-16",
+   "name": "Rosendo Isaah Gregory Shade",
+   "age": "23",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 1,
+   "ts": 1797438850,
+   "photo": "photos/VAN_SHADE_ROSENDO_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_WRIGHT_RANDALL_2026-12-16",
+   "name": "Randall Allen Wright",
+   "age": "64",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 1,
+   "ts": 1797438849,
+   "photo": "photos/VAN_WRIGHT_RANDALL_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_STOKES_LEEAEIRA_2026-12-16",
+   "name": "Leeaeira Katiyanna Stokes",
+   "age": "25",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Invasion of Privacy",
+   "more": 0,
+   "ts": 1797438849,
+   "photo": "photos/VAN_STOKES_LEEAEIRA_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_BYRD_OLANDUS_2026-12-16",
+   "name": "Olandus Byrd",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft All Other Larceny",
+   "more": 3,
+   "ts": 1797438847,
+   "photo": "photos/ALL_BYRD_OLANDUS_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_COLEN_ANTHONY_2026-12-16",
+   "name": "Anthony Colen",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
+   "more": 0,
+   "ts": 1797438846,
+   "photo": "photos/ALL_COLEN_ANTHONY_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_ANDERSON_NYLA_2026-12-16",
+   "name": "Nyla Anderson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1797438845,
+   "photo": "photos/ALL_ANDERSON_NYLA_2026-12-16.jpg"
+  },
   {
    "key": "MAD_OLSON_CAMERON_2026-12-16",
    "name": "Cameron Brent Olson",
@@ -2422,17 +2543,6 @@
    "more": 1,
    "ts": 1797179666,
    "photo": "photos/ALL_BERRY_JD_2026-12-13.jpg"
-  },
-  {
-   "key": "ALL_CELAYAVAZQUEZ_FERNANDO_2026-12-13",
-   "name": "Fernando Celaya-Vazquez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 2,
-   "ts": 1797179660,
-   "photo": "photos/ALL_CELAYAVAZQUEZ_FERNANDO_2026-12-13.jpg"
   },
   {
    "key": "VAN_LAMAR_JACOB_2026-12-13",
