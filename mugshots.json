@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:34:26+00:00",
+ "updated": "2026-12-16T17:28:44+00:00",
  "items": [
   {
    "key": "MAD_RICE_PAUL_2026-12-16",
@@ -2402,28 +2402,6 @@
    "photo": "photos/MAD_MCGRADY_RICHARD_2026-12-13.jpg"
   },
   {
-   "key": "MAD_WILKINS_MALCOLM_2026-12-13",
-   "name": "Malcolm Antonio Wilkins",
-   "age": "34",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle while intoxicated",
-   "more": 1,
-   "ts": 1797179791,
-   "photo": "photos/MAD_WILKINS_MALCOLM_2026-12-13.jpg"
-  },
-  {
-   "key": "MAD_MCPHEARSON_MAKAYLA_2026-12-13",
-   "name": "Makayla Dawn Mcphearson",
-   "age": "22",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle with BAC of .15 or more",
-   "more": 1,
-   "ts": 1797179785,
-   "photo": "photos/MAD_MCPHEARSON_MAKAYLA_2026-12-13.jpg"
-  },
-  {
    "key": "POR_KELLY_BRIAN_2026-12-12",
    "name": "Brian James Kelly",
    "age": "56",
@@ -2435,28 +2413,6 @@
    "photo": "photos/POR_KELLY_BRIAN_2026-12-12.jpg"
   },
   {
-   "key": "POR_DAWSON_TRISTAN_2026-12-12",
-   "name": "Tristan Lee Dawson",
-   "age": "39",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 1,
-   "ts": 1797179745,
-   "photo": "photos/POR_DAWSON_TRISTAN_2026-12-12.jpg"
-  },
-  {
-   "key": "POR_TATE_BRANDON_2026-12-12",
-   "name": "Brandon Jordan Tate",
-   "age": "30",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797179744,
-   "photo": "photos/POR_TATE_BRANDON_2026-12-12.jpg"
-  },
-  {
    "key": "POR_BEAN_KYLIAH_2026-12-12",
    "name": "Kyliah Renee Bean",
    "age": "31",
@@ -2466,17 +2422,6 @@
    "more": 0,
    "ts": 1797179738,
    "photo": "photos/POR_BEAN_KYLIAH_2026-12-12.jpg"
-  },
-  {
-   "key": "POR_HERNANDEZ_PAUL_2026-12-12",
-   "name": "Paul Francisco Hernandez",
-   "age": "49",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Commitment Prior Charge",
-   "more": 0,
-   "ts": 1797179733,
-   "photo": "photos/POR_HERNANDEZ_PAUL_2026-12-12.jpg"
   },
   {
    "key": "VAN_ALATORRE_SAUL_2026-12-13",
