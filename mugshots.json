@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-15T23:34:22+00:00",
+ "updated": "2026-12-16T00:34:21+00:00",
  "items": [
+  {
+   "key": "ALL_VANDORP_HELENE_2026-12-15",
+   "name": "Helene Vandorp",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 1,
+   "ts": 1797381245,
+   "photo": "photos/ALL_VANDORP_HELENE_2026-12-15.jpg"
+  },
+  {
+   "key": "ALL_FOSTER_ELLIOT_2026-12-15",
+   "name": "Elliot Foster",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797381244,
+   "photo": "photos/ALL_FOSTER_ELLIOT_2026-12-15.jpg"
+  },
   {
    "key": "MAD_DEHART_DEREK_2026-12-15",
    "name": "Derek Daray Dehart",
@@ -409,17 +431,6 @@
    "photo": "photos/ALL_WALKER_ROBERT_2026-12-15.jpg"
   },
   {
-   "key": "ALL_CHAMORROMONTANEZ_SILVESTRE_2026-12-15",
-   "name": "Silvestre Chamorromontanez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 2,
-   "ts": 1797316448,
-   "photo": "photos/ALL_CHAMORROMONTANEZ_SILVESTRE_2026-12-15.jpg"
-  },
-  {
    "key": "VAN_MCKINLEY_DOMINIQUE_2026-12-14",
    "name": "Dominique Dauvon Mckinley",
    "age": "21",
@@ -429,17 +440,6 @@
    "more": 3,
    "ts": 1797316447,
    "photo": "photos/VAN_MCKINLEY_DOMINIQUE_2026-12-14.jpg"
-  },
-  {
-   "key": "ALL_WILSON_MARTY_2026-12-14",
-   "name": "Marty Wilson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement - Physical",
-   "more": 2,
-   "ts": 1797312849,
-   "photo": "photos/ALL_WILSON_MARTY_2026-12-14.jpg"
   },
   {
    "key": "VAN_CURRY_ERIC_2026-12-14",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_VANDORP_HELENE_2026-12-15",
+   "name": "Helene Vandorp",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 1,
+   "ts": 1797381245,
+   "photo": "photos/ALL_VANDORP_HELENE_2026-12-15.jpg"
+  },
+  {
+   "key": "ALL_FOSTER_ELLIOT_2026-12-15",
+   "name": "Elliot Foster",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797381244,
+   "photo": "photos/ALL_FOSTER_ELLIOT_2026-12-15.jpg"
+  },
   {
    "key": "MAD_DEHART_DEREK_2026-12-15",
    "name": "Derek Daray Dehart",
@@ -2226,28 +2248,6 @@
    "photo": "photos/ALL_LOCHNER_KATHLEEN_2026-12-13.jpg"
   },
   {
-   "key": "MAD_WEBB_JASON_2026-12-12",
-   "name": "Jason Edward Webb",
-   "age": "51",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Invasion of privacy (A/M)",
-   "more": 0,
-   "ts": 1797136481,
-   "photo": "photos/MAD_WEBB_JASON_2026-12-12.jpg"
-  },
-  {
-   "key": "ALL_MOORE_JAMARCUS_2026-12-12",
-   "name": "Jamarcus Moore",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1797136457,
-   "photo": "photos/ALL_MOORE_JAMARCUS_2026-12-12.jpg"
-  },
-  {
    "key": "ALL_JOHNSON_JASON_2026-12-12",
    "name": "Jason Johnson",
    "age": "",
@@ -2281,28 +2281,6 @@
    "photo": "photos/POR_COLLINS_VINCENT_2026-12-12.jpg"
   },
   {
-   "key": "MAD_FREDRICK_DANIELLE_2026-12-12",
-   "name": "Danielle Mariah Fredrick",
-   "age": "32",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797129274,
-   "photo": "photos/MAD_FREDRICK_DANIELLE_2026-12-12.jpg"
-  },
-  {
-   "key": "MAD_BERNITT_RYAN_2026-12-12",
-   "name": "Ryan Douglas Bernitt",
-   "age": "39",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation Community Corrections",
-   "more": 0,
-   "ts": 1797129269,
-   "photo": "photos/MAD_BERNITT_RYAN_2026-12-12.jpg"
-  },
-  {
    "key": "VAN_MCNARY_DESMOND_2026-12-12",
    "name": "Desmond Toraa Mcnary",
    "age": "34",
@@ -2322,39 +2300,6 @@
    "charge": "Reckless Driving / Unreasonable High or Low Speed",
    "more": 0,
    "ts": 1797129251,
-   "photo": null
-  },
-  {
-   "key": "MAD_STANSBERRY_JUSTIN_2026-12-12",
-   "name": "Justin Lee Stansberry",
-   "age": "44",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797125657,
-   "photo": "photos/MAD_STANSBERRY_JUSTIN_2026-12-12.jpg"
-  },
-  {
-   "key": "MAD_LIFFORD_BRIAR_2026-12-12",
-   "name": "Briar Austin Lifford",
-   "age": "26",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation of COS",
-   "more": 0,
-   "ts": 1797125654,
-   "photo": "photos/MAD_LIFFORD_BRIAR_2026-12-12.jpg"
-  },
-  {
-   "key": "MAD_ABSHER_BAILEY_2026-12-12",
-   "name": "Bailey David Absher",
-   "age": "29",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797125650,
    "photo": null
   },
   {
@@ -2389,17 +2334,6 @@
    "more": 1,
    "ts": 1797118533,
    "photo": "photos/VAN_GRAVES_KELSEY_2026-12-12.jpg"
-  },
-  {
-   "key": "VAN_REDDING_SERGIUS_2026-12-12",
-   "name": "Sergius Charles Redding",
-   "age": "31",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
-   "more": 0,
-   "ts": 1797118520,
-   "photo": null
   },
   {
    "key": "VAN_WATSON_CARA_2026-12-12",
