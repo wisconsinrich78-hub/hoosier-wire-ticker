@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-16T05:34:18+00:00",
+ "updated": "2026-12-16T06:34:22+00:00",
  "items": [
+  {
+   "key": "VAN_BYRD_JAZMINE_2026-12-15",
+   "name": "Jazmine Rae Byrd",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Battery - Against Public Safety Official Engaged in Official",
+   "more": 6,
+   "ts": 1797402847,
+   "photo": null
+  },
+  {
+   "key": "ALL_ZAN_RAM_2026-12-16",
+   "name": "Ram Zan",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Paraphernalia - Prior Judgement or Conviction",
+   "more": 1,
+   "ts": 1797402845,
+   "photo": "photos/ALL_ZAN_RAM_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_WHITE_DANIYJA_2026-12-16",
+   "name": "Daniyja White",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1797402845,
+   "photo": "photos/ALL_WHITE_DANIYJA_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_WASHINGTON_MARKETHIA_2026-12-16",
+   "name": "Markethia Washington",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement - Fleeing",
+   "more": 0,
+   "ts": 1797402844,
+   "photo": "photos/ALL_WASHINGTON_MARKETHIA_2026-12-16.jpg"
+  },
   {
    "key": "VAN_BOSSE_JEREMY_2026-12-15",
    "name": "Jeremy James Bosse",
@@ -343,39 +387,6 @@
    "photo": "photos/ALL_BRABSON_DEANDRE_2026-12-15.jpg"
   },
   {
-   "key": "ALL_COMBS_STEPHEN_2026-12-15",
-   "name": "Stephen Combs",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery - Adult Knowing Presence of Child Less Than 16\u2026",
-   "more": 3,
-   "ts": 1797359646,
-   "photo": "photos/ALL_COMBS_STEPHEN_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_REED_HANNAH_2026-12-15",
-   "name": "Hannah Reed",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 3,
-   "ts": 1797359645,
-   "photo": "photos/ALL_REED_HANNAH_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_BELL_DEVON_2026-12-15",
-   "name": "Devon Bell",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Cocaine or Narcotic Drug - at Least 10 Grams, <28 Grams",
-   "more": 0,
-   "ts": 1797359644,
-   "photo": "photos/ALL_BELL_DEVON_2026-12-15.jpg"
-  },
-  {
    "key": "MAD_JUNG_LOGAN_2026-12-15",
    "name": "Logan Patrick Jung",
    "age": "29",
@@ -508,17 +519,6 @@
    "photo": "photos/MAD_DRAKE_BLAKE_2026-12-15.jpg"
   },
   {
-   "key": "VAN_HILL_BRITTANY_2026-12-15",
-   "name": "Brittany Nicole Ann Hill",
-   "age": "32",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endang",
-   "more": 1,
-   "ts": 1797320046,
-   "photo": null
-  },
-  {
    "key": "POR_SMITH_DARNELL_2026-12-14",
    "name": "Darnell Matthew Smith",
    "age": "27",
@@ -531,6 +531,50 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_BYRD_JAZMINE_2026-12-15",
+   "name": "Jazmine Rae Byrd",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Battery - Against Public Safety Official Engaged in Official",
+   "more": 6,
+   "ts": 1797402847,
+   "photo": null
+  },
+  {
+   "key": "ALL_ZAN_RAM_2026-12-16",
+   "name": "Ram Zan",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Paraphernalia - Prior Judgement or Conviction",
+   "more": 1,
+   "ts": 1797402845,
+   "photo": "photos/ALL_ZAN_RAM_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_WHITE_DANIYJA_2026-12-16",
+   "name": "Daniyja White",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1797402845,
+   "photo": "photos/ALL_WHITE_DANIYJA_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_WASHINGTON_MARKETHIA_2026-12-16",
+   "name": "Markethia Washington",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement - Fleeing",
+   "more": 0,
+   "ts": 1797402844,
+   "photo": "photos/ALL_WASHINGTON_MARKETHIA_2026-12-16.jpg"
+  },
   {
    "key": "VAN_BOSSE_JEREMY_2026-12-15",
    "name": "Jeremy James Bosse",
