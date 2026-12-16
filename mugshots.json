@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-16T04:34:23+00:00",
+ "updated": "2026-12-16T05:34:18+00:00",
  "items": [
+  {
+   "key": "VAN_BOSSE_JEREMY_2026-12-15",
+   "name": "Jeremy James Bosse",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Traffic-Driving W/Lic Susp Prior Inf [Am]",
+   "more": 3,
+   "ts": 1797399245,
+   "photo": null
+  },
+  {
+   "key": "ALL_BUCHER_LAUREN_2026-12-15",
+   "name": "Lauren Bucher",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 3,
+   "ts": 1797399243,
+   "photo": null
+  },
   {
    "key": "MAD_DELGADO_JOSE_2026-12-15",
    "name": "Jose Manual Junior Delgado",
@@ -475,17 +497,6 @@
    "photo": "photos/VAN_WATERS_KENNETH_2026-12-15.jpg"
   },
   {
-   "key": "ALL_MOWREY_FOSTER_2026-12-15",
-   "name": "Foster Mowrey",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Intimidation",
-   "more": 0,
-   "ts": 1797352457,
-   "photo": "photos/ALL_MOWREY_FOSTER_2026-12-15.jpg"
-  },
-  {
    "key": "MAD_DRAKE_BLAKE_2026-12-15",
    "name": "Blake Braden Drake",
    "age": "22",
@@ -508,17 +519,6 @@
    "photo": null
   },
   {
-   "key": "VAN_MCKINLEY_DOMINIQUE_2026-12-14",
-   "name": "Dominique Dauvon Mckinley",
-   "age": "21",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
-   "more": 3,
-   "ts": 1797316447,
-   "photo": "photos/VAN_MCKINLEY_DOMINIQUE_2026-12-14.jpg"
-  },
-  {
    "key": "POR_SMITH_DARNELL_2026-12-14",
    "name": "Darnell Matthew Smith",
    "age": "27",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_BOSSE_JEREMY_2026-12-15",
+   "name": "Jeremy James Bosse",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Traffic-Driving W/Lic Susp Prior Inf [Am]",
+   "more": 3,
+   "ts": 1797399245,
+   "photo": null
+  },
+  {
+   "key": "ALL_BUCHER_LAUREN_2026-12-15",
+   "name": "Lauren Bucher",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 3,
+   "ts": 1797399243,
+   "photo": null
+  },
   {
    "key": "MAD_DELGADO_JOSE_2026-12-15",
    "name": "Jose Manual Junior Delgado",
