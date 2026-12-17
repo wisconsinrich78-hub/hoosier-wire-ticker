@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-17T05:34:22+00:00",
+ "updated": "2026-12-17T06:34:22+00:00",
  "items": [
+  {
+   "key": "MAD_PEREZ_LATONYA_2026-12-17",
+   "name": "Latonya Ann Perez",
+   "age": "36",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Possession firearm by domestic batterer",
+   "more": 0,
+   "ts": 1797489256,
+   "photo": "photos/MAD_PEREZ_LATONYA_2026-12-17.jpg"
+  },
+  {
+   "key": "VAN_WASHINGTON_JOVOCSE_2026-12-16",
+   "name": "Jovocse Alize Washington",
+   "age": "24",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 2,
+   "ts": 1797489248,
+   "photo": "photos/VAN_WASHINGTON_JOVOCSE_2026-12-16.jpg"
+  },
   {
    "key": "VAN_GREENE_ADRIAN_2026-12-16",
    "name": "Adrian Marcellous Greene",
@@ -420,17 +442,6 @@
    "photo": "photos/VAN_MULLINS_ALEXANDREA_2026-12-16.jpg"
   },
   {
-   "key": "VAN_COMBS_FELICIA_2026-12-16",
-   "name": "Felicia Ladonna Combs",
-   "age": "47",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Child Support - Writ of Attachment",
-   "more": 0,
-   "ts": 1797446051,
-   "photo": null
-  },
-  {
    "key": "ALL_SPEAKMAN_DEVIN_2026-12-16",
    "name": "Devin Speakman",
    "age": "",
@@ -517,20 +528,31 @@
    "more": 2,
    "ts": 1797392053,
    "photo": "photos/MAD_GOMEZSTHOMAS_RENEE_2026-12-15.jpg"
-  },
-  {
-   "key": "MAD_ROWLAND_JAMES_2026-12-15",
-   "name": "James Andrew Third Rowland",
-   "age": "43",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for Parole Violation - Jail Booking",
-   "more": 1,
-   "ts": 1797384859,
-   "photo": "photos/MAD_ROWLAND_JAMES_2026-12-15.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_PEREZ_LATONYA_2026-12-17",
+   "name": "Latonya Ann Perez",
+   "age": "36",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Possession firearm by domestic batterer",
+   "more": 0,
+   "ts": 1797489256,
+   "photo": "photos/MAD_PEREZ_LATONYA_2026-12-17.jpg"
+  },
+  {
+   "key": "VAN_WASHINGTON_JOVOCSE_2026-12-16",
+   "name": "Jovocse Alize Washington",
+   "age": "24",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 2,
+   "ts": 1797489248,
+   "photo": "photos/VAN_WASHINGTON_JOVOCSE_2026-12-16.jpg"
+  },
   {
    "key": "VAN_GREENE_ADRIAN_2026-12-16",
    "name": "Adrian Marcellous Greene",
@@ -2490,17 +2512,6 @@
    "photo": "photos/ALL_SMITH_MARTERIS_2026-12-14.jpg"
   },
   {
-   "key": "ALL_HASKINS_ROBERT_2026-12-14",
-   "name": "Robert Haskins",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1797230049,
-   "photo": "photos/ALL_HASKINS_ROBERT_2026-12-14.jpg"
-  },
-  {
    "key": "POR_FUENTES_LIVIA_2026-12-13",
    "name": "Livia Shae Fuentes",
    "age": "23",
@@ -2521,17 +2532,6 @@
    "more": 1,
    "ts": 1797230047,
    "photo": "photos/POR_DELUNA_ADRIANA_2026-12-13.jpg"
-  },
-  {
-   "key": "ALL_PERKINS_BRANDALYNE_2026-12-14",
-   "name": "Brandalyne Perkins",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 3,
-   "ts": 1797230047,
-   "photo": "photos/ALL_PERKINS_BRANDALYNE_2026-12-14.jpg"
   },
   {
    "key": "VAN_ENGLISH_LORI_2026-12-13",
