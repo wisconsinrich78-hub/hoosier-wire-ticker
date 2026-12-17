@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-17T16:34:37+00:00",
+ "updated": "2026-12-17T17:34:22+00:00",
  "items": [
+  {
+   "key": "MAD_ROGERS_JEREMY_2026-12-17",
+   "name": "Jeremy Wayne Rogers",
+   "age": "50",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797528856,
+   "photo": "photos/MAD_ROGERS_JEREMY_2026-12-17.jpg"
+  },
+  {
+   "key": "ALL_CURRY_ALEXANDER_2026-12-17",
+   "name": "Alexander Curry",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Child Molesting - Perp at Least 21 Years",
+   "more": 1,
+   "ts": 1797528846,
+   "photo": "photos/ALL_CURRY_ALEXANDER_2026-12-17.jpg"
+  },
   {
    "key": "MAD_SUMMERS_DUSTIN_2026-12-16",
    "name": "Dustin Allen Summers",
@@ -486,17 +508,6 @@
    "photo": "photos/VAN_LITTLEJOHN_BRANDON_2026-12-16.jpg"
   },
   {
-   "key": "ALL_MILLER_DAVIS_2026-12-16",
-   "name": "Davis Miller",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 5,
-   "ts": 1797464046,
-   "photo": "photos/ALL_MILLER_DAVIS_2026-12-16.jpg"
-  },
-  {
    "key": "VAN_GOOCH_JOANNA_2026-12-16",
    "name": "Joanna Jean Gooch",
    "age": "41",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1797456858,
    "photo": null
-  },
-  {
-   "key": "POR_WOLAK_JAYANA_2026-12-15",
-   "name": "Jayana Brooklyn Wolak",
-   "age": "29",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Domestic Battery Felony 6",
-   "more": 0,
-   "ts": 1797456853,
-   "photo": "photos/POR_WOLAK_JAYANA_2026-12-15.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_ROGERS_JEREMY_2026-12-17",
+   "name": "Jeremy Wayne Rogers",
+   "age": "50",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797528856,
+   "photo": "photos/MAD_ROGERS_JEREMY_2026-12-17.jpg"
+  },
+  {
+   "key": "ALL_CURRY_ALEXANDER_2026-12-17",
+   "name": "Alexander Curry",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Child Molesting - Perp at Least 21 Years",
+   "more": 1,
+   "ts": 1797528846,
+   "photo": "photos/ALL_CURRY_ALEXANDER_2026-12-17.jpg"
+  },
   {
    "key": "MAD_SUMMERS_DUSTIN_2026-12-16",
    "name": "Dustin Allen Summers",
@@ -2556,50 +2578,6 @@
    "photo": "photos/MAD_SIMMS_BRIAN_2026-12-14.jpg"
   },
   {
-   "key": "MAD_QUALLS_DOUGLAS_2026-12-14",
-   "name": "Douglas Wayne Qualls",
-   "age": "46",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Sex offender fail to possess Indiana drivers license or identification",
-   "more": 0,
-   "ts": 1797269662,
-   "photo": "photos/MAD_QUALLS_DOUGLAS_2026-12-14.jpg"
-  },
-  {
-   "key": "MAD_EDWARDS_BRANDAIS_2026-12-14",
-   "name": "Brandais Chanel Edwards",
-   "age": "30",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797269657,
-   "photo": "photos/MAD_EDWARDS_BRANDAIS_2026-12-14.jpg"
-  },
-  {
-   "key": "MAD_DULL_TIFFANY_2026-12-14",
-   "name": "Tiffany Monique Dull",
-   "age": "35",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797269656,
-   "photo": "photos/MAD_DULL_TIFFANY_2026-12-14.jpg"
-  },
-  {
-   "key": "MAD_BRANTLINGER_TONI_2026-12-14",
-   "name": "Toni Ann Brantlinger",
-   "age": "51",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797269655,
-   "photo": "photos/MAD_BRANTLINGER_TONI_2026-12-14.jpg"
-  },
-  {
    "key": "POR_WHIPPLE_GEORGE_2026-12-13",
    "name": "George Milton Whipple",
    "age": "46",
@@ -2620,39 +2598,6 @@
    "more": 2,
    "ts": 1797269651,
    "photo": "photos/POR_KLINE_DAVID_2026-12-13.jpg"
-  },
-  {
-   "key": "VAN_FIELD_DARRIN_2026-12-14",
-   "name": "Darrin Thomas Field",
-   "age": "56",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797269647,
-   "photo": "photos/VAN_FIELD_DARRIN_2026-12-14.jpg"
-  },
-  {
-   "key": "ALL_MILLER_ELIZABETH_2026-12-14",
-   "name": "Elizabeth Miller",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797269645,
-   "photo": "photos/ALL_MILLER_ELIZABETH_2026-12-14.jpg"
-  },
-  {
-   "key": "ALL_WANJIKU_CHARLES_2026-12-14",
-   "name": "Charles Wanjiku",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Prior Conviction",
-   "more": 0,
-   "ts": 1797269644,
-   "photo": "photos/ALL_WANJIKU_CHARLES_2026-12-14.jpg"
   },
   {
    "key": "VAN_DANGELO_JAS_2026-12-14",
