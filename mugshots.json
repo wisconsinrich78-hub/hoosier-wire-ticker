@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-16T23:34:25+00:00",
+ "updated": "2026-12-17T00:34:32+00:00",
  "items": [
+  {
+   "key": "VAN_KELLEMS_JOSHUA_2026-12-16",
+   "name": "Joshua William Kellems",
+   "age": "29",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 2,
+   "ts": 1797467652,
+   "photo": null
+  },
+  {
+   "key": "VAN_OBRIEN_KEVIN_2026-12-16",
+   "name": "Kevin Padraic Obrien",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797467651,
+   "photo": null
+  },
+  {
+   "key": "ALL_SIMPSON_DONALD_2026-12-16",
+   "name": "Donald Simpson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Murder",
+   "more": 1,
+   "ts": 1797467650,
+   "photo": "photos/ALL_SIMPSON_DONALD_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_LICHTENSTIGERJONES_TYLAN_2026-12-16",
+   "name": "Tylan Lichtenstiger-Jones",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 4,
+   "ts": 1797467648,
+   "photo": "photos/ALL_LICHTENSTIGERJONES_TYLAN_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_WADDLES_BRYON_2026-12-16",
+   "name": "Bryon Waddles",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797467647,
+   "photo": "photos/ALL_WADDLES_BRYON_2026-12-16.jpg"
+  },
   {
    "key": "MAD_PITTS_JASON_2026-12-16",
    "name": "Jason Daniel Pitts",
@@ -387,28 +442,6 @@
    "photo": "photos/VAN_BROWN_RICHARD_2026-12-16.jpg"
   },
   {
-   "key": "VAN_SHADE_ROSENDO_2026-12-16",
-   "name": "Rosendo Isaah Gregory Shade",
-   "age": "23",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1797438850,
-   "photo": "photos/VAN_SHADE_ROSENDO_2026-12-16.jpg"
-  },
-  {
-   "key": "VAN_WRIGHT_RANDALL_2026-12-16",
-   "name": "Randall Allen Wright",
-   "age": "64",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 1,
-   "ts": 1797438849,
-   "photo": "photos/VAN_WRIGHT_RANDALL_2026-12-16.jpg"
-  },
-  {
    "key": "ALL_BYRD_OLANDUS_2026-12-16",
    "name": "Olandus Byrd",
    "age": "",
@@ -451,39 +484,6 @@
    "more": 0,
    "ts": 1797413665,
    "photo": "photos/MAD_OLSON_CAMERON_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_HARRIS_CHANE_2026-12-16",
-   "name": "Chane Harris",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Prior Conviction",
-   "more": 0,
-   "ts": 1797410052,
-   "photo": "photos/ALL_HARRIS_CHANE_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_SLIDER_HAILEY_2026-12-16",
-   "name": "Hailey Slider",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Unlicense Driver",
-   "more": 3,
-   "ts": 1797406447,
-   "photo": "photos/ALL_SLIDER_HAILEY_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_ZAN_RAM_2026-12-16",
-   "name": "Ram Zan",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Paraphernalia - Prior Judgement or Conviction",
-   "more": 1,
-   "ts": 1797402845,
-   "photo": "photos/ALL_ZAN_RAM_2026-12-16.jpg"
   },
   {
    "key": "MAD_DELGADO_JOSE_2026-12-15",
@@ -531,6 +531,61 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_KELLEMS_JOSHUA_2026-12-16",
+   "name": "Joshua William Kellems",
+   "age": "29",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 2,
+   "ts": 1797467652,
+   "photo": null
+  },
+  {
+   "key": "VAN_OBRIEN_KEVIN_2026-12-16",
+   "name": "Kevin Padraic Obrien",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797467651,
+   "photo": null
+  },
+  {
+   "key": "ALL_SIMPSON_DONALD_2026-12-16",
+   "name": "Donald Simpson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Murder",
+   "more": 1,
+   "ts": 1797467650,
+   "photo": "photos/ALL_SIMPSON_DONALD_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_LICHTENSTIGERJONES_TYLAN_2026-12-16",
+   "name": "Tylan Lichtenstiger-Jones",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 4,
+   "ts": 1797467648,
+   "photo": "photos/ALL_LICHTENSTIGERJONES_TYLAN_2026-12-16.jpg"
+  },
+  {
+   "key": "ALL_WADDLES_BRYON_2026-12-16",
+   "name": "Bryon Waddles",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797467647,
+   "photo": "photos/ALL_WADDLES_BRYON_2026-12-16.jpg"
+  },
   {
    "key": "MAD_PITTS_JASON_2026-12-16",
    "name": "Jason Daniel Pitts",
@@ -2402,61 +2457,6 @@
    "photo": "photos/ALL_PERKINS_BRANDALYNE_2026-12-14.jpg"
   },
   {
-   "key": "MAD_RODRIGUEZ_HENRY_2026-12-13",
-   "name": "Henry Rodriguez",
-   "age": "34",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for ICE - Jail Booking",
-   "more": 2,
-   "ts": 1797226491,
-   "photo": "photos/MAD_RODRIGUEZ_HENRY_2026-12-13.jpg"
-  },
-  {
-   "key": "ALL_KRYDER_CORY_2026-12-13",
-   "name": "Cory Kryder",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 0,
-   "ts": 1797226452,
-   "photo": "photos/ALL_KRYDER_CORY_2026-12-13.jpg"
-  },
-  {
-   "key": "ALL_GARMATER_PAUL_2026-12-13",
-   "name": "Paul Garmater",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Contempt of Court-Civil",
-   "more": 0,
-   "ts": 1797226451,
-   "photo": "photos/ALL_GARMATER_PAUL_2026-12-13.jpg"
-  },
-  {
-   "key": "ALL_WILLIAMS_SHAWN_2026-12-13",
-   "name": "Shawn Williams",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1797226450,
-   "photo": "photos/ALL_WILLIAMS_SHAWN_2026-12-13.jpg"
-  },
-  {
-   "key": "ALL_MILLER_CORAYONNA_2026-12-14",
-   "name": "Corayonna Miller",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1797226448,
-   "photo": "photos/ALL_MILLER_CORAYONNA_2026-12-14.jpg"
-  },
-  {
    "key": "VAN_ENGLISH_LORI_2026-12-13",
    "name": "Lori Lynn English",
    "age": "54",
@@ -2534,28 +2534,6 @@
    "photo": "photos/POR_BURNETT_CAMERON_2026-12-13.jpg"
   },
   {
-   "key": "ALL_LOCKETT_JOSIAH_2026-12-13",
-   "name": "Josiah Lockett",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Rape Intercourse / Force or Serious Bodily Injury or Drugs",
-   "more": 1,
-   "ts": 1797212048,
-   "photo": "photos/ALL_LOCKETT_JOSIAH_2026-12-13.jpg"
-  },
-  {
-   "key": "ALL_JACOBOSIL_EMERSON_2026-12-13",
-   "name": "Emerson Jacobo-Sil",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797212047,
-   "photo": "photos/ALL_JACOBOSIL_EMERSON_2026-12-13.jpg"
-  },
-  {
    "key": "POR_BIELECKI_ZACHARY_2026-12-12",
    "name": "Zachary Scott Bielecki",
    "age": "35",
@@ -2576,28 +2554,6 @@
    "more": 1,
    "ts": 1797208458,
    "photo": "photos/VAN_CARTER_JALEESA_2026-12-13.jpg"
-  },
-  {
-   "key": "ALL_COOPER_LAVONTE_2026-12-13",
-   "name": "Lavonte Cooper",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 3,
-   "ts": 1797208457,
-   "photo": "photos/ALL_COOPER_LAVONTE_2026-12-13.jpg"
-  },
-  {
-   "key": "ALL_RAMIREZ_CARLOS_2026-12-13",
-   "name": "Carlos Ramirez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Unlawful Carrying of a Handgun",
-   "more": 1,
-   "ts": 1797208455,
-   "photo": "photos/ALL_RAMIREZ_CARLOS_2026-12-13.jpg"
   },
   {
    "key": "VAN_JARMAN_JAMES_2026-12-13",
