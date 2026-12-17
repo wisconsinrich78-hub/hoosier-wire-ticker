@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-17T20:34:37+00:00",
+ "updated": "2026-12-17T21:34:21+00:00",
  "items": [
+  {
+   "key": "MAD_DOWELL_LINDSAY_2026-12-17",
+   "name": "Lindsay Kristin Dowell",
+   "age": "40",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797543251,
+   "photo": "photos/MAD_DOWELL_LINDSAY_2026-12-17.jpg"
+  },
   {
    "key": "MAD_SUTTON_HAILEY_2026-12-17",
    "name": "Hailey Ryan Sutton",
@@ -517,20 +528,20 @@
    "more": 0,
    "ts": 1797467651,
    "photo": null
-  },
-  {
-   "key": "MAD_PITTS_JASON_2026-12-16",
-   "name": "Jason Daniel Pitts",
-   "age": "45",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for 10 day Probation Violation - Jail Booking",
-   "more": 2,
-   "ts": 1797464059,
-   "photo": "photos/MAD_PITTS_JASON_2026-12-16.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_DOWELL_LINDSAY_2026-12-17",
+   "name": "Lindsay Kristin Dowell",
+   "age": "40",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797543251,
+   "photo": "photos/MAD_DOWELL_LINDSAY_2026-12-17.jpg"
+  },
   {
    "key": "MAD_SUTTON_HAILEY_2026-12-17",
    "name": "Hailey Ryan Sutton",
@@ -2510,28 +2521,6 @@
    "more": 0,
    "ts": 1797287650,
    "photo": "photos/ALL_MICHAEL_JOSEPH_2026-12-14.jpg"
-  },
-  {
-   "key": "MAD_STEEN_ANDREW_2026-12-14",
-   "name": "Andrew Brian Steen",
-   "age": "60",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Theft- pocket-picking - value of property at least $750 and less\u2026",
-   "more": 0,
-   "ts": 1797284059,
-   "photo": "photos/MAD_STEEN_ANDREW_2026-12-14.jpg"
-  },
-  {
-   "key": "ALL_MCDONALD_RYAN_2026-12-14",
-   "name": "Ryan Mcdonald",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 4,
-   "ts": 1797284045,
-   "photo": "photos/ALL_MCDONALD_RYAN_2026-12-14.jpg"
   },
   {
    "key": "POR_WILLIAMS_RAYJEAN_2026-12-13",
