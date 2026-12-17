@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-17T22:34:27+00:00",
+ "updated": "2026-12-17T23:34:42+00:00",
  "items": [
+  {
+   "key": "POR_RICHARDSON_DAVID_2026-12-16",
+   "name": "David Witherspoon Richardson",
+   "age": "23",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Invasion of Privacy",
+   "more": 0,
+   "ts": 1797550470,
+   "photo": "photos/POR_RICHARDSON_DAVID_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_COLEMAN_MICKEY_2026-12-17",
+   "name": "Mickey Skyler Coleman",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797550461,
+   "photo": "photos/VAN_COLEMAN_MICKEY_2026-12-17.jpg"
+  },
+  {
+   "key": "VAN_THOMAS_WILLIAM_2026-12-17",
+   "name": "William Leroy Thomas",
+   "age": "57",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Criminal Trespass",
+   "more": 1,
+   "ts": 1797550460,
+   "photo": "photos/VAN_THOMAS_WILLIAM_2026-12-17.jpg"
+  },
   {
    "key": "MAD_WILLIAMS_LEANDRE_2026-12-17",
    "name": "Leandre Marquise Williams",
@@ -495,42 +528,42 @@
    "more": 1,
    "ts": 1797474856,
    "photo": "photos/MAD_MCGANN_JOS_2026-12-16.jpg"
+  }
+ ],
+ "all_items": [
+  {
+   "key": "POR_RICHARDSON_DAVID_2026-12-16",
+   "name": "David Witherspoon Richardson",
+   "age": "23",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Invasion of Privacy",
+   "more": 0,
+   "ts": 1797550470,
+   "photo": "photos/POR_RICHARDSON_DAVID_2026-12-16.jpg"
   },
   {
-   "key": "ALL_FLORES_AARON_2026-12-16",
-   "name": "Aaron Flores",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement - Physical",
-   "more": 3,
-   "ts": 1797474846,
-   "photo": "photos/ALL_FLORES_AARON_2026-12-16.jpg"
-  },
-  {
-   "key": "VAN_GYDEN_HASANI_2026-12-16",
-   "name": "Hasani Alexandria Gyden",
-   "age": "29",
+   "key": "VAN_COLEMAN_MICKEY_2026-12-17",
+   "name": "Mickey Skyler Coleman",
+   "age": "36",
    "county": "Vanderburgh County",
    "region": "south",
    "charge": "Petition to Revoke Probation",
    "more": 0,
-   "ts": 1797471254,
-   "photo": "photos/VAN_GYDEN_HASANI_2026-12-16.jpg"
+   "ts": 1797550461,
+   "photo": "photos/VAN_COLEMAN_MICKEY_2026-12-17.jpg"
   },
   {
-   "key": "VAN_KELLEMS_JOSHUA_2026-12-16",
-   "name": "Joshua William Kellems",
-   "age": "29",
+   "key": "VAN_THOMAS_WILLIAM_2026-12-17",
+   "name": "William Leroy Thomas",
+   "age": "57",
    "county": "Vanderburgh County",
    "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 2,
-   "ts": 1797467652,
-   "photo": null
-  }
- ],
- "all_items": [
+   "charge": "Criminal Trespass",
+   "more": 1,
+   "ts": 1797550460,
+   "photo": "photos/VAN_THOMAS_WILLIAM_2026-12-17.jpg"
+  },
   {
    "key": "MAD_WILLIAMS_LEANDRE_2026-12-17",
    "name": "Leandre Marquise Williams",
@@ -2444,61 +2477,6 @@
    "more": 0,
    "ts": 1797294848,
    "photo": "photos/VAN_GRAY_EVANNE_2026-12-14.jpg"
-  },
-  {
-   "key": "VAN_ROGERS_ROGER_2026-12-14",
-   "name": "Roger Dale Rogers",
-   "age": "54",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797291248,
-   "photo": "photos/VAN_ROGERS_ROGER_2026-12-14.jpg"
-  },
-  {
-   "key": "VAN_YOUNG_JEREMY_2026-12-14",
-   "name": "Jeremy Keith Young",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft- Shoplifting - Prior Unrelated Conviction for Theft or",
-   "more": 0,
-   "ts": 1797291246,
-   "photo": null
-  },
-  {
-   "key": "ALL_RUPERT_DUSTIN_2026-12-14",
-   "name": "Dustin Rupert",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797291245,
-   "photo": "photos/ALL_RUPERT_DUSTIN_2026-12-14.jpg"
-  },
-  {
-   "key": "ALL_DIT_SWA_2026-12-14",
-   "name": "Swa Dit",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Recklessness W/ Deadly Weapon",
-   "more": 1,
-   "ts": 1797291244,
-   "photo": "photos/ALL_DIT_SWA_2026-12-14.jpg"
-  },
-  {
-   "key": "ALL_MCFARLAND_MAKAYLAH_2026-12-14",
-   "name": "Makaylah Mcfarland",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 1,
-   "ts": 1797291244,
-   "photo": "photos/ALL_MCFARLAND_MAKAYLAH_2026-12-14.jpg"
   },
   {
    "key": "POR_MEADOWS_MICHELLE_2026-12-13",
