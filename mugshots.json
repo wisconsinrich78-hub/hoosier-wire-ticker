@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-17T17:34:22+00:00",
+ "updated": "2026-12-17T18:34:19+00:00",
  "items": [
+  {
+   "key": "VAN_REEDEAKINS_CHARITY_2026-12-17",
+   "name": "Charity Michelle Reed-Eakins",
+   "age": "54",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Obstructing Prescription Drug Delivery",
+   "more": 1,
+   "ts": 1797532446,
+   "photo": "photos/VAN_REEDEAKINS_CHARITY_2026-12-17.jpg"
+  },
   {
    "key": "MAD_ROGERS_JEREMY_2026-12-17",
    "name": "Jeremy Wayne Rogers",
@@ -517,20 +528,20 @@
    "more": 0,
    "ts": 1797460452,
    "photo": "photos/VAN_GOOCH_JOANNA_2026-12-16.jpg"
-  },
-  {
-   "key": "MAD_GARRETT_AUSTIN_2026-12-16",
-   "name": "Austin Eric-Wayne Garrett",
-   "age": "29",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Dealing cocaine or narcotic drug",
-   "more": 0,
-   "ts": 1797456858,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_REEDEAKINS_CHARITY_2026-12-17",
+   "name": "Charity Michelle Reed-Eakins",
+   "age": "54",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Obstructing Prescription Drug Delivery",
+   "more": 1,
+   "ts": 1797532446,
+   "photo": "photos/VAN_REEDEAKINS_CHARITY_2026-12-17.jpg"
+  },
   {
    "key": "MAD_ROGERS_JEREMY_2026-12-17",
    "name": "Jeremy Wayne Rogers",
@@ -2501,28 +2512,6 @@
    "photo": "photos/ALL_ANGELESPARZA_CRISTIAN_2026-12-14.jpg"
   },
   {
-   "key": "MAD_HAGERMARCURE_JOSHUA_2026-12-14",
-   "name": "Joshua Shenan Hager-Marcure",
-   "age": "34",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession paraphernalia",
-   "more": 2,
-   "ts": 1797273258,
-   "photo": "photos/MAD_HAGERMARCURE_JOSHUA_2026-12-14.jpg"
-  },
-  {
-   "key": "MAD_CARMICHAEL_TIMOTHY_2026-12-14",
-   "name": "Timothy W Carmichael",
-   "age": "64",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797273254,
-   "photo": "photos/MAD_CARMICHAEL_TIMOTHY_2026-12-14.jpg"
-  },
-  {
    "key": "POR_CASTILLO_AMY_2026-12-13",
    "name": "Amy Marie Castillo",
    "age": "46",
@@ -2532,50 +2521,6 @@
    "more": 1,
    "ts": 1797273250,
    "photo": null
-  },
-  {
-   "key": "VAN_CATER_DAVID_2026-12-14",
-   "name": "David Wayne Cater",
-   "age": "49",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797273247,
-   "photo": "photos/VAN_CATER_DAVID_2026-12-14.jpg"
-  },
-  {
-   "key": "VAN_MOORE_GARY_2026-12-14",
-   "name": "Gary Michael Moore",
-   "age": "41",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797273246,
-   "photo": "photos/VAN_MOORE_GARY_2026-12-14.jpg"
-  },
-  {
-   "key": "ALL_ROCHA_TIMOTEO_2026-12-14",
-   "name": "Timoteo Rocha",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Driving While Suspended - Prior",
-   "more": 0,
-   "ts": 1797273245,
-   "photo": "photos/ALL_ROCHA_TIMOTEO_2026-12-14.jpg"
-  },
-  {
-   "key": "MAD_SIMMS_BRIAN_2026-12-14",
-   "name": "Brian Stephen Simms",
-   "age": "49",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation of Probation - Jail Booking",
-   "more": 0,
-   "ts": 1797269663,
-   "photo": "photos/MAD_SIMMS_BRIAN_2026-12-14.jpg"
   },
   {
    "key": "POR_WHIPPLE_GEORGE_2026-12-13",
