@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-17T08:34:24+00:00",
+ "updated": "2026-12-17T09:34:26+00:00",
  "items": [
+  {
+   "key": "POR_CROM_CHRISTOPHER_2026-12-16",
+   "name": "Christopher Allen Crom",
+   "age": "24",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Theft- Shoplifting - Nibrs",
+   "more": 0,
+   "ts": 1797500052,
+   "photo": "photos/POR_CROM_CHRISTOPHER_2026-12-16.jpg"
+  },
+  {
+   "key": "POR_CROM_SAMANTHA_2026-12-16",
+   "name": "Samantha Christine Crom",
+   "age": "26",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Theft- Shoplifting - Valuable Metal - Nibrs",
+   "more": 0,
+   "ts": 1797500051,
+   "photo": "photos/POR_CROM_SAMANTHA_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_JOHNSON_JAYLEHN_2026-12-17",
+   "name": "Jaylehn Dayshar Johnson",
+   "age": "21",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Unlawful Carrying of a Handgun",
+   "more": 0,
+   "ts": 1797500047,
+   "photo": "photos/VAN_JOHNSON_JAYLEHN_2026-12-17.jpg"
+  },
+  {
+   "key": "ALL_MOORE_ANTHONY_2026-12-17",
+   "name": "Anthony Moore",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating Vehicle with Suspended or Revoked Registration",
+   "more": 4,
+   "ts": 1797500046,
+   "photo": "photos/ALL_MOORE_ANTHONY_2026-12-17.jpg"
+  },
+  {
+   "key": "ALL_FLOURE_IYANA_2026-12-17",
+   "name": "Iyana Floure",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Habitual Traffic Violator",
+   "more": 0,
+   "ts": 1797500045,
+   "photo": null
+  },
   {
    "key": "VAN_LANKFORD_CLYDE_2026-12-17",
    "name": "Clyde Dennis Lankford",
@@ -409,28 +464,6 @@
    "photo": null
   },
   {
-   "key": "ALL_MENDOZA_JONQUIL_2026-12-16",
-   "name": "Jonquil Mendoza",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Battery",
-   "more": 1,
-   "ts": 1797453247,
-   "photo": "photos/ALL_MENDOZA_JONQUIL_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_FUQUA_DEMONTRE_2026-12-16",
-   "name": "Demontre Fuqua",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Theft All Other Larceny Prior Unrelated Conviction Theft or Conversion",
-   "more": 0,
-   "ts": 1797453246,
-   "photo": "photos/ALL_FUQUA_DEMONTRE_2026-12-16.jpg"
-  },
-  {
    "key": "POR_HAMMOCK_AUTUMN_2026-12-15",
    "name": "Autumn Roxanne Hammock",
    "age": "50",
@@ -440,17 +473,6 @@
    "more": 0,
    "ts": 1797449649,
    "photo": "photos/POR_HAMMOCK_AUTUMN_2026-12-15.jpg"
-  },
-  {
-   "key": "VAN_KHAN_CHASITY_2026-12-16",
-   "name": "Chasity Alyssa Khan",
-   "age": "39",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1797449646,
-   "photo": "photos/VAN_KHAN_CHASITY_2026-12-16.jpg"
   },
   {
    "key": "MAD_HENDERSON_STEVEN_2026-12-16",
@@ -506,31 +528,64 @@
    "more": 2,
    "ts": 1797438854,
    "photo": "photos/POR_LEWIS_ARTHUR_2026-12-15.jpg"
-  },
-  {
-   "key": "MAD_OLSON_CAMERON_2026-12-16",
-   "name": "Cameron Brent Olson",
-   "age": "35",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Contempt of Court - Jail Booking",
-   "more": 0,
-   "ts": 1797413665,
-   "photo": "photos/MAD_OLSON_CAMERON_2026-12-16.jpg"
-  },
-  {
-   "key": "MAD_DELGADO_JOSE_2026-12-15",
-   "name": "Jose Manual Junior Delgado",
-   "age": "51",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Battery - B misdemeanor",
-   "more": 0,
-   "ts": 1797395654,
-   "photo": "photos/MAD_DELGADO_JOSE_2026-12-15.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_CROM_CHRISTOPHER_2026-12-16",
+   "name": "Christopher Allen Crom",
+   "age": "24",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Theft- Shoplifting - Nibrs",
+   "more": 0,
+   "ts": 1797500052,
+   "photo": "photos/POR_CROM_CHRISTOPHER_2026-12-16.jpg"
+  },
+  {
+   "key": "POR_CROM_SAMANTHA_2026-12-16",
+   "name": "Samantha Christine Crom",
+   "age": "26",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Theft- Shoplifting - Valuable Metal - Nibrs",
+   "more": 0,
+   "ts": 1797500051,
+   "photo": "photos/POR_CROM_SAMANTHA_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_JOHNSON_JAYLEHN_2026-12-17",
+   "name": "Jaylehn Dayshar Johnson",
+   "age": "21",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Unlawful Carrying of a Handgun",
+   "more": 0,
+   "ts": 1797500047,
+   "photo": "photos/VAN_JOHNSON_JAYLEHN_2026-12-17.jpg"
+  },
+  {
+   "key": "ALL_MOORE_ANTHONY_2026-12-17",
+   "name": "Anthony Moore",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating Vehicle with Suspended or Revoked Registration",
+   "more": 4,
+   "ts": 1797500046,
+   "photo": "photos/ALL_MOORE_ANTHONY_2026-12-17.jpg"
+  },
+  {
+   "key": "ALL_FLOURE_IYANA_2026-12-17",
+   "name": "Iyana Floure",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Habitual Traffic Violator",
+   "more": 0,
+   "ts": 1797500045,
+   "photo": null
+  },
   {
    "key": "VAN_LANKFORD_CLYDE_2026-12-17",
    "name": "Clyde Dennis Lankford",
