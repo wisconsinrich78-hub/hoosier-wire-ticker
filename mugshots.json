@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-18T05:34:30+00:00",
+ "updated": "2026-12-18T06:34:22+00:00",
  "items": [
+  {
+   "key": "ALL_RANSOM_KAMIA_2026-12-18",
+   "name": "Kamia Ransom",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 1,
+   "ts": 1797575647,
+   "photo": "photos/ALL_RANSOM_KAMIA_2026-12-18.jpg"
+  },
   {
    "key": "POR_DELEON_CAIN_2026-12-17",
    "name": "Cain Anthony Deleon",
@@ -517,20 +528,20 @@
    "more": 1,
    "ts": 1797525256,
    "photo": "photos/VAN_ADCOCK_AIREL_2026-12-17.jpg"
-  },
-  {
-   "key": "ALL_ATKISON_MARK_2026-12-17",
-   "name": "Mark Atkison",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Cocaine or Narcotic Drug",
-   "more": 2,
-   "ts": 1797525254,
-   "photo": "photos/ALL_ATKISON_MARK_2026-12-17.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_RANSOM_KAMIA_2026-12-18",
+   "name": "Kamia Ransom",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 1,
+   "ts": 1797575647,
+   "photo": "photos/ALL_RANSOM_KAMIA_2026-12-18.jpg"
+  },
   {
    "key": "POR_DELEON_CAIN_2026-12-17",
    "name": "Cain Anthony Deleon",
@@ -2499,28 +2510,6 @@
    "more": 1,
    "ts": 1797320045,
    "photo": "photos/ALL_WALKER_ROBERT_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_CHAMORROMONTANEZ_SILVESTRE_2026-12-15",
-   "name": "Silvestre Chamorromontanez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 2,
-   "ts": 1797316448,
-   "photo": "photos/ALL_CHAMORROMONTANEZ_SILVESTRE_2026-12-15.jpg"
-  },
-  {
-   "key": "VAN_MCKINLEY_DOMINIQUE_2026-12-14",
-   "name": "Dominique Dauvon Mckinley",
-   "age": "21",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
-   "more": 3,
-   "ts": 1797316447,
-   "photo": "photos/VAN_MCKINLEY_DOMINIQUE_2026-12-14.jpg"
   },
   {
    "key": "POR_MEADOWS_MICHELLE_2026-12-13",
