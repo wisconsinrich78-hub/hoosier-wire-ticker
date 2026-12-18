@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:34:22+00:00",
+ "updated": "2026-12-18T07:34:23+00:00",
  "items": [
   {
    "key": "ALL_RANSOM_KAMIA_2026-12-18",
@@ -2479,17 +2479,6 @@
    "photo": "photos/ALL_WILDER_LEAANNA_2026-12-15.jpg"
   },
   {
-   "key": "MAD_DRAKE_BLAKE_2026-12-15",
-   "name": "Blake Braden Drake",
-   "age": "22",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Theft- pocket-picking - value of property at least $750 and less\u2026",
-   "more": 0,
-   "ts": 1797320052,
-   "photo": "photos/MAD_DRAKE_BLAKE_2026-12-15.jpg"
-  },
-  {
    "key": "VAN_HILL_BRITTANY_2026-12-15",
    "name": "Brittany Nicole Ann Hill",
    "age": "32",
@@ -2499,17 +2488,6 @@
    "more": 1,
    "ts": 1797320046,
    "photo": null
-  },
-  {
-   "key": "ALL_WALKER_ROBERT_2026-12-15",
-   "name": "Robert Walker",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 1,
-   "ts": 1797320045,
-   "photo": "photos/ALL_WALKER_ROBERT_2026-12-15.jpg"
   },
   {
    "key": "POR_MEADOWS_MICHELLE_2026-12-13",
