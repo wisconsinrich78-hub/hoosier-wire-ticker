@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-18T09:34:23+00:00",
+ "updated": "2026-12-18T16:34:41+00:00",
  "items": [
+  {
+   "key": "MAD_SCAIFE_DONALD_2026-12-18",
+   "name": "Donald B Junior Scaife",
+   "age": "31",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Driving while suspended- prior suspension within 10 years",
+   "more": 1,
+   "ts": 1797611668,
+   "photo": null
+  },
+  {
+   "key": "MAD_MOUNTAIN_DUANE_2026-12-18",
+   "name": "Duane Michael Mountain",
+   "age": "55",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Violation of Suspended Sentence - Jail Booking",
+   "more": 0,
+   "ts": 1797611666,
+   "photo": "photos/MAD_MOUNTAIN_DUANE_2026-12-18.jpg"
+  },
+  {
+   "key": "MAD_FLATT_ROBERT_2026-12-18",
+   "name": "Robert Jay Flatt",
+   "age": "60",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Court Commitment",
+   "more": 0,
+   "ts": 1797611664,
+   "photo": "photos/MAD_FLATT_ROBERT_2026-12-18.jpg"
+  },
+  {
+   "key": "POR_BARNETT_MARCELLUS_2026-12-17",
+   "name": "Marcellus Dijohn Barnett",
+   "age": "45",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1797611660,
+   "photo": "photos/POR_BARNETT_MARCELLUS_2026-12-17.jpg"
+  },
+  {
+   "key": "POR_CAMPBELL_GEORGINE_2026-12-17",
+   "name": "Georgine Marie Campbell",
+   "age": "37",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1797611659,
+   "photo": "photos/POR_CAMPBELL_GEORGINE_2026-12-17.jpg"
+  },
+  {
+   "key": "POR_HOWARD_JAMES_2026-12-17",
+   "name": "James Terrell Howard",
+   "age": "43",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Theft- Shoplifting - Nibrs",
+   "more": 0,
+   "ts": 1797611658,
+   "photo": "photos/POR_HOWARD_JAMES_2026-12-17.jpg"
+  },
+  {
+   "key": "VAN_ARCHIBALD_BRYAN_2026-12-18",
+   "name": "Bryan James Archibald",
+   "age": "37",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
+   "more": 2,
+   "ts": 1797611654,
+   "photo": "photos/VAN_ARCHIBALD_BRYAN_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_PRUETT_CODY_2026-12-18",
+   "name": "Cody Lee Pruett",
+   "age": "27",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Resisting Law Enforcement (A Misd)",
+   "more": 2,
+   "ts": 1797611654,
+   "photo": "photos/VAN_PRUETT_CODY_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_WOOLFOLK_JAMES_2026-12-18",
+   "name": "James Douglas Woolfolk",
+   "age": "58",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1797611652,
+   "photo": "photos/VAN_WOOLFOLK_JAMES_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_PHLIPOT_TRAVIS_2026-12-18",
+   "name": "Travis Phlipot",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug",
+   "more": 2,
+   "ts": 1797611651,
+   "photo": "photos/ALL_PHLIPOT_TRAVIS_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_CROWDER_REGINALD_2026-12-18",
+   "name": "Reginald Crowder",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797611650,
+   "photo": "photos/ALL_CROWDER_REGINALD_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_UBALDO_ERICK_2026-12-18",
+   "name": "Erick Ubaldo",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Vehicle Theft",
+   "more": 0,
+   "ts": 1797611649,
+   "photo": "photos/ALL_UBALDO_ERICK_2026-12-18.jpg"
+  },
   {
    "key": "POR_KIFER_GABRIELLE_2026-12-17",
    "name": "Gabrielle Ann Kifer",
@@ -396,141 +528,141 @@
    "more": 0,
    "ts": 1797536051,
    "photo": "photos/VAN_GEORGES_MALACHI_2026-12-17.jpg"
-  },
-  {
-   "key": "VAN_POODRY_RANDY_2026-12-17",
-   "name": "Randy Earl Poodry",
-   "age": "42",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797536050,
-   "photo": "photos/VAN_POODRY_RANDY_2026-12-17.jpg"
-  },
-  {
-   "key": "ALL_BLACK_RICKY_2026-12-17",
-   "name": "Ricky Black",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Habitual Traffic Violator - Lifetime",
-   "more": 0,
-   "ts": 1797536044,
-   "photo": "photos/ALL_BLACK_RICKY_2026-12-17.jpg"
-  },
-  {
-   "key": "VAN_REEDEAKINS_CHARITY_2026-12-17",
-   "name": "Charity Michelle Reed-Eakins",
-   "age": "54",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Obstructing Prescription Drug Delivery",
-   "more": 1,
-   "ts": 1797532446,
-   "photo": "photos/VAN_REEDEAKINS_CHARITY_2026-12-17.jpg"
-  },
-  {
-   "key": "MAD_ROGERS_JEREMY_2026-12-17",
-   "name": "Jeremy Wayne Rogers",
-   "age": "50",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797528856,
-   "photo": "photos/MAD_ROGERS_JEREMY_2026-12-17.jpg"
-  },
-  {
-   "key": "ALL_CURRY_ALEXANDER_2026-12-17",
-   "name": "Alexander Curry",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Child Molesting - Perp at Least 21 Years",
-   "more": 1,
-   "ts": 1797528846,
-   "photo": "photos/ALL_CURRY_ALEXANDER_2026-12-17.jpg"
-  },
-  {
-   "key": "MAD_SUMMERS_DUSTIN_2026-12-16",
-   "name": "Dustin Allen Summers",
-   "age": "40",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Serious violent felon in possession of firearm",
-   "more": 0,
-   "ts": 1797525276,
-   "photo": "photos/MAD_SUMMERS_DUSTIN_2026-12-16.jpg"
-  },
-  {
-   "key": "MAD_SEED_CORNELIUS_2026-12-17",
-   "name": "Cornelius Jarmal Seed",
-   "age": "32",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Contempt of Court (Child Support) - Jail Booking",
-   "more": 0,
-   "ts": 1797525275,
-   "photo": "photos/MAD_SEED_CORNELIUS_2026-12-17.jpg"
-  },
-  {
-   "key": "MAD_SHALITA_JUDAH_2026-12-17",
-   "name": "Judah Rukundo Shalita",
-   "age": "29",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Failure To Appear - Jail Booking",
-   "more": 0,
-   "ts": 1797525275,
-   "photo": "photos/MAD_SHALITA_JUDAH_2026-12-17.jpg"
-  },
-  {
-   "key": "MAD_RUSHING_ALAYJAUH_2026-12-17",
-   "name": "Alayjauh Nichole Desaree Rushing",
-   "age": "22",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Failure To Appear - Jail Booking",
-   "more": 0,
-   "ts": 1797525274,
-   "photo": "photos/MAD_RUSHING_ALAYJAUH_2026-12-17.jpg"
-  },
-  {
-   "key": "MAD_COWART_JOSHUA_2026-12-17",
-   "name": "Joshua Lee Cowart",
-   "age": "37",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Contempt of Court (Child Support) - Jail Booking",
-   "more": 0,
-   "ts": 1797525267,
-   "photo": "photos/MAD_COWART_JOSHUA_2026-12-17.jpg"
-  },
-  {
-   "key": "POR_MILBY_LAUREN_2026-12-16",
-   "name": "Lauren Marie Milby",
-   "age": "28",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Comply",
-   "more": 0,
-   "ts": 1797525264,
-   "photo": "photos/POR_MILBY_LAUREN_2026-12-16.jpg"
-  },
-  {
-   "key": "POR_ZICHTERMANPALMA_DUSTIN_2026-12-16",
-   "name": "Dustin Ryan Zichterman Palma",
-   "age": "20",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "",
-   "more": 0,
-   "ts": 1797525263,
-   "photo": "photos/POR_ZICHTERMANPALMA_DUSTIN_2026-12-16.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_SCAIFE_DONALD_2026-12-18",
+   "name": "Donald B Junior Scaife",
+   "age": "31",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Driving while suspended- prior suspension within 10 years",
+   "more": 1,
+   "ts": 1797611668,
+   "photo": null
+  },
+  {
+   "key": "MAD_MOUNTAIN_DUANE_2026-12-18",
+   "name": "Duane Michael Mountain",
+   "age": "55",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Violation of Suspended Sentence - Jail Booking",
+   "more": 0,
+   "ts": 1797611666,
+   "photo": "photos/MAD_MOUNTAIN_DUANE_2026-12-18.jpg"
+  },
+  {
+   "key": "MAD_FLATT_ROBERT_2026-12-18",
+   "name": "Robert Jay Flatt",
+   "age": "60",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Court Commitment",
+   "more": 0,
+   "ts": 1797611664,
+   "photo": "photos/MAD_FLATT_ROBERT_2026-12-18.jpg"
+  },
+  {
+   "key": "POR_BARNETT_MARCELLUS_2026-12-17",
+   "name": "Marcellus Dijohn Barnett",
+   "age": "45",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1797611660,
+   "photo": "photos/POR_BARNETT_MARCELLUS_2026-12-17.jpg"
+  },
+  {
+   "key": "POR_CAMPBELL_GEORGINE_2026-12-17",
+   "name": "Georgine Marie Campbell",
+   "age": "37",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1797611659,
+   "photo": "photos/POR_CAMPBELL_GEORGINE_2026-12-17.jpg"
+  },
+  {
+   "key": "POR_HOWARD_JAMES_2026-12-17",
+   "name": "James Terrell Howard",
+   "age": "43",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Theft- Shoplifting - Nibrs",
+   "more": 0,
+   "ts": 1797611658,
+   "photo": "photos/POR_HOWARD_JAMES_2026-12-17.jpg"
+  },
+  {
+   "key": "VAN_ARCHIBALD_BRYAN_2026-12-18",
+   "name": "Bryan James Archibald",
+   "age": "37",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
+   "more": 2,
+   "ts": 1797611654,
+   "photo": "photos/VAN_ARCHIBALD_BRYAN_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_PRUETT_CODY_2026-12-18",
+   "name": "Cody Lee Pruett",
+   "age": "27",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Resisting Law Enforcement (A Misd)",
+   "more": 2,
+   "ts": 1797611654,
+   "photo": "photos/VAN_PRUETT_CODY_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_WOOLFOLK_JAMES_2026-12-18",
+   "name": "James Douglas Woolfolk",
+   "age": "58",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1797611652,
+   "photo": "photos/VAN_WOOLFOLK_JAMES_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_PHLIPOT_TRAVIS_2026-12-18",
+   "name": "Travis Phlipot",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug",
+   "more": 2,
+   "ts": 1797611651,
+   "photo": "photos/ALL_PHLIPOT_TRAVIS_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_CROWDER_REGINALD_2026-12-18",
+   "name": "Reginald Crowder",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797611650,
+   "photo": "photos/ALL_CROWDER_REGINALD_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_UBALDO_ERICK_2026-12-18",
+   "name": "Erick Ubaldo",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Vehicle Theft",
+   "more": 0,
+   "ts": 1797611649,
+   "photo": "photos/ALL_UBALDO_ERICK_2026-12-18.jpg"
+  },
   {
    "key": "POR_KIFER_GABRIELLE_2026-12-17",
    "name": "Gabrielle Ann Kifer",
@@ -2424,28 +2556,6 @@
    "photo": "photos/POR_URENAMATIC_CARLOS_2026-12-14.jpg"
   },
   {
-   "key": "POR_BRANCH_JASMINE_2026-12-14",
-   "name": "Jasmine Nishay Branch",
-   "age": "22",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1797352468,
-   "photo": "photos/POR_BRANCH_JASMINE_2026-12-14.jpg"
-  },
-  {
-   "key": "POR_DELAROSA_APRYL_2026-12-14",
-   "name": "Apryl Marie Delarosa",
-   "age": "48",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 1,
-   "ts": 1797352467,
-   "photo": "photos/POR_DELAROSA_APRYL_2026-12-14.jpg"
-  },
-  {
    "key": "POR_STRAYN_ROBERT_2026-12-14",
    "name": "Robert Kevin Strayn",
    "age": "52",
@@ -2477,28 +2587,6 @@
    "more": 1,
    "ts": 1797352459,
    "photo": "photos/VAN_WATERS_KENNETH_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_MOWREY_FOSTER_2026-12-15",
-   "name": "Foster Mowrey",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Intimidation",
-   "more": 0,
-   "ts": 1797352457,
-   "photo": "photos/ALL_MOWREY_FOSTER_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_LOPEZSIQUE_RICARDO_2026-12-15",
-   "name": "Ricardo Lopezsique",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 0,
-   "ts": 1797352456,
-   "photo": "photos/ALL_LOPEZSIQUE_RICARDO_2026-12-15.jpg"
   },
   {
    "key": "VAN_HILL_BRITTANY_2026-12-15",
