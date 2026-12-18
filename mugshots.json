@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-18T19:34:23+00:00",
+ "updated": "2026-12-18T20:34:27+00:00",
  "items": [
+  {
+   "key": "MAD_YATESBUIE_DARSHANE_2026-12-18",
+   "name": "Darshane Lardale Yates-Buie",
+   "age": "30",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Return to County Jail Per Court Order - Jail Bookings",
+   "more": 0,
+   "ts": 1797626064,
+   "photo": "photos/MAD_YATESBUIE_DARSHANE_2026-12-18.jpg"
+  },
+  {
+   "key": "MAD_LYONS_JYKOBE_2026-12-18",
+   "name": "Jy'Kobe Jeremiah Lyons",
+   "age": "19",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Violation of Probation - Jail Booking",
+   "more": 0,
+   "ts": 1797626059,
+   "photo": null
+  },
+  {
+   "key": "POR_WALSTRA_DOUGLAS_2026-12-17",
+   "name": "Douglas Ray Walstra",
+   "age": "48",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endangerment",
+   "more": 2,
+   "ts": 1797626052,
+   "photo": "photos/POR_WALSTRA_DOUGLAS_2026-12-17.jpg"
+  },
+  {
+   "key": "VAN_CLAVIN_MICHAEL_2026-12-18",
+   "name": "Michael Edward Clavin",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1797626048,
+   "photo": "photos/VAN_CLAVIN_MICHAEL_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_VILLAFANA_JOHANNA_2026-12-18",
+   "name": "Johanna Villafana",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797626046,
+   "photo": "photos/ALL_VILLAFANA_JOHANNA_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_GOFF_WOLFSION_2026-12-18",
+   "name": "Wolfsion Goff",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Prior Conviction",
+   "more": 2,
+   "ts": 1797626045,
+   "photo": "photos/ALL_GOFF_WOLFSION_2026-12-18.jpg"
+  },
   {
    "key": "MAD_RUTH_JESSICA_2026-12-18",
    "name": "Jessica Renee Ruth",
@@ -462,75 +528,75 @@
    "more": 1,
    "ts": 1797561246,
    "photo": "photos/VAN_OHNING_ROBERT_2026-12-17.jpg"
-  },
-  {
-   "key": "MAD_STOHLER_TAYLOR_2026-12-17_2026-00004543",
-   "name": "Taylor Paige Stohler",
-   "age": "29",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797557724,
-   "photo": "photos/MAD_STOHLER_TAYLOR_2026-12-17_2026-00004543.jpg"
-  },
-  {
-   "key": "MAD_MOORE_FRANCES_2026-12-17_2026-00004541",
-   "name": "Frances Lanelle Moore",
-   "age": "49",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Criminal trespass",
-   "more": 0,
-   "ts": 1797557719,
-   "photo": "photos/MAD_MOORE_FRANCES_2026-12-17_2026-00004541.jpg"
-  },
-  {
-   "key": "MAD_HARRIS_DEBBIE_2026-12-17_2026-00004542",
-   "name": "Debbie Kaye Harris",
-   "age": "55",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797557718,
-   "photo": null
-  },
-  {
-   "key": "MAD_STOHLER_TAYLOR_2026-12-17",
-   "name": "Taylor Paige Stohler",
-   "age": "29",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797557662,
-   "photo": "photos/MAD_STOHLER_TAYLOR_2026-12-17.jpg"
-  },
-  {
-   "key": "MAD_MOORE_FRANCES_2026-12-17",
-   "name": "Frances Lanelle Moore",
-   "age": "49",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Criminal trespass",
-   "more": 0,
-   "ts": 1797557658,
-   "photo": "photos/MAD_MOORE_FRANCES_2026-12-17.jpg"
-  },
-  {
-   "key": "MAD_HARRIS_DEBBIE_2026-12-17",
-   "name": "Debbie Kaye Harris",
-   "age": "55",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797557656,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_YATESBUIE_DARSHANE_2026-12-18",
+   "name": "Darshane Lardale Yates-Buie",
+   "age": "30",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Return to County Jail Per Court Order - Jail Bookings",
+   "more": 0,
+   "ts": 1797626064,
+   "photo": "photos/MAD_YATESBUIE_DARSHANE_2026-12-18.jpg"
+  },
+  {
+   "key": "MAD_LYONS_JYKOBE_2026-12-18",
+   "name": "Jy'Kobe Jeremiah Lyons",
+   "age": "19",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Violation of Probation - Jail Booking",
+   "more": 0,
+   "ts": 1797626059,
+   "photo": null
+  },
+  {
+   "key": "POR_WALSTRA_DOUGLAS_2026-12-17",
+   "name": "Douglas Ray Walstra",
+   "age": "48",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endangerment",
+   "more": 2,
+   "ts": 1797626052,
+   "photo": "photos/POR_WALSTRA_DOUGLAS_2026-12-17.jpg"
+  },
+  {
+   "key": "VAN_CLAVIN_MICHAEL_2026-12-18",
+   "name": "Michael Edward Clavin",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1797626048,
+   "photo": "photos/VAN_CLAVIN_MICHAEL_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_VILLAFANA_JOHANNA_2026-12-18",
+   "name": "Johanna Villafana",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797626046,
+   "photo": "photos/ALL_VILLAFANA_JOHANNA_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_GOFF_WOLFSION_2026-12-18",
+   "name": "Wolfsion Goff",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Prior Conviction",
+   "more": 2,
+   "ts": 1797626045,
+   "photo": "photos/ALL_GOFF_WOLFSION_2026-12-18.jpg"
+  },
   {
    "key": "MAD_RUTH_JESSICA_2026-12-18",
    "name": "Jessica Renee Ruth",
@@ -2565,28 +2631,6 @@
    "more": 0,
    "ts": 1797370445,
    "photo": "photos/ALL_WELLER_ALYSSA_2026-12-15.jpg"
-  },
-  {
-   "key": "VAN_WILL_JAMES_2026-12-15",
-   "name": "James Richard Will",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797366847,
-   "photo": null
-  },
-  {
-   "key": "ALL_SALLEY_DENNIS_2026-12-15",
-   "name": "Dennis Salley",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797366846,
-   "photo": "photos/ALL_SALLEY_DENNIS_2026-12-15.jpg"
   },
   {
    "key": "POR_VERASREYES_MANUELA_2026-12-14",
