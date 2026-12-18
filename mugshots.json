@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-18T20:34:27+00:00",
+ "updated": "2026-12-18T21:34:25+00:00",
  "items": [
+  {
+   "key": "MAD_HUSSEINI_MAKAMBA_2026-12-18",
+   "name": "Makamba Husseini",
+   "age": "18",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Criminal Vandalism- pecuniary loss of at least $750 but less than\u2026",
+   "more": 3,
+   "ts": 1797629656,
+   "photo": null
+  },
+  {
+   "key": "VAN_HOLMES_SAMUEL_2026-12-18",
+   "name": "Samuel Earl Holmes",
+   "age": "25",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Sex Crime- Child Molest",
+   "more": 2,
+   "ts": 1797629647,
+   "photo": "photos/VAN_HOLMES_SAMUEL_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_WILSON_DANNY_2026-12-18",
+   "name": "Danny Wilson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft Shoplifting Prior Unrelated Conviction Theft or Conversion",
+   "more": 1,
+   "ts": 1797629646,
+   "photo": "photos/ALL_WILSON_DANNY_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_SIFUENTES_FRANCISCO_2026-12-18",
+   "name": "Francisco Sifuentes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 0,
+   "ts": 1797629645,
+   "photo": null
+  },
   {
    "key": "MAD_YATESBUIE_DARSHANE_2026-12-18",
    "name": "Darshane Lardale Yates-Buie",
@@ -484,53 +528,53 @@
    "more": 1,
    "ts": 1797572045,
    "photo": "photos/ALL_MCBRIDE_MADISEN_2026-12-17.jpg"
-  },
-  {
-   "key": "ALL_RUTLEDGE_MICHAEL_2026-12-17",
-   "name": "Michael Rutledge",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 0,
-   "ts": 1797568445,
-   "photo": "photos/ALL_RUTLEDGE_MICHAEL_2026-12-17.jpg"
-  },
-  {
-   "key": "ALL_ANGULO_MARIO_2026-12-17",
-   "name": "Mario Angulo",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1797568444,
-   "photo": "photos/ALL_ANGULO_MARIO_2026-12-17.jpg"
-  },
-  {
-   "key": "VAN_JOHNSON_TIMOTHY_2026-12-17",
-   "name": "Timothy William Johnson",
-   "age": "37",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Child Support - Writ of Attachment",
-   "more": 0,
-   "ts": 1797564844,
-   "photo": null
-  },
-  {
-   "key": "VAN_OHNING_ROBERT_2026-12-17",
-   "name": "Robert Carl Ohning",
-   "age": "43",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1797561246,
-   "photo": "photos/VAN_OHNING_ROBERT_2026-12-17.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_HUSSEINI_MAKAMBA_2026-12-18",
+   "name": "Makamba Husseini",
+   "age": "18",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Criminal Vandalism- pecuniary loss of at least $750 but less than\u2026",
+   "more": 3,
+   "ts": 1797629656,
+   "photo": null
+  },
+  {
+   "key": "VAN_HOLMES_SAMUEL_2026-12-18",
+   "name": "Samuel Earl Holmes",
+   "age": "25",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Sex Crime- Child Molest",
+   "more": 2,
+   "ts": 1797629647,
+   "photo": "photos/VAN_HOLMES_SAMUEL_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_WILSON_DANNY_2026-12-18",
+   "name": "Danny Wilson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Theft Shoplifting Prior Unrelated Conviction Theft or Conversion",
+   "more": 1,
+   "ts": 1797629646,
+   "photo": "photos/ALL_WILSON_DANNY_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_SIFUENTES_FRANCISCO_2026-12-18",
+   "name": "Francisco Sifuentes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 0,
+   "ts": 1797629645,
+   "photo": null
+  },
   {
    "key": "MAD_YATESBUIE_DARSHANE_2026-12-18",
    "name": "Darshane Lardale Yates-Buie",
@@ -2578,17 +2622,6 @@
    "photo": "photos/VAN_DUBOSE_RODTRELL_2026-12-15.jpg"
   },
   {
-   "key": "MAD_OBRYANT_LARRY_2026-12-15",
-   "name": "Larry Dwayne Second Obryant",
-   "age": "43",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797370459,
-   "photo": "photos/MAD_OBRYANT_LARRY_2026-12-15.jpg"
-  },
-  {
    "key": "VAN_WELLS_BENJAMIN_2026-12-15",
    "name": "Benjamin Bradwick Wells",
    "age": "69",
@@ -2598,39 +2631,6 @@
    "more": 1,
    "ts": 1797370448,
    "photo": "photos/VAN_WELLS_BENJAMIN_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_PARRISH_THOMAS_2026-12-15",
-   "name": "Thomas Parrish",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797370447,
-   "photo": "photos/ALL_PARRISH_THOMAS_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_JACKSON_CAMERON_2026-12-15",
-   "name": "Cameron Jackson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 1,
-   "ts": 1797370446,
-   "photo": "photos/ALL_JACKSON_CAMERON_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_WELLER_ALYSSA_2026-12-15",
-   "name": "Alyssa Weller",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797370445,
-   "photo": "photos/ALL_WELLER_ALYSSA_2026-12-15.jpg"
   },
   {
    "key": "POR_VERASREYES_MANUELA_2026-12-14",
