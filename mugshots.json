@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-18T17:34:23+00:00",
+ "updated": "2026-12-18T18:34:26+00:00",
  "items": [
+  {
+   "key": "POR_TAYLOR_DARRELL_2026-12-17",
+   "name": "Darrell Lavar Taylor",
+   "age": "25",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia",
+   "more": 0,
+   "ts": 1797618854,
+   "photo": "photos/POR_TAYLOR_DARRELL_2026-12-17.jpg"
+  },
+  {
+   "key": "POR_STROM_TIMOTHY_2026-12-17",
+   "name": "Timothy Edward Strom",
+   "age": "73",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Murder",
+   "more": 0,
+   "ts": 1797618852,
+   "photo": "photos/POR_STROM_TIMOTHY_2026-12-17.jpg"
+  },
+  {
+   "key": "VAN_SHUTT_GREGORY_2026-12-18",
+   "name": "Gregory Shawn Shutt",
+   "age": "63",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797618848,
+   "photo": "photos/VAN_SHUTT_GREGORY_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_SEWELL_AKIYAH_2026-12-18",
+   "name": "Akiyah Sewell",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1797618846,
+   "photo": "photos/ALL_SEWELL_AKIYAH_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_VELASCOMENDEZ_JONATHANEISEO_2026-12-18",
+   "name": "Jonathaneiseo Velascomendez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Speed Contest - Highway or Street",
+   "more": 2,
+   "ts": 1797618845,
+   "photo": "photos/ALL_VELASCOMENDEZ_JONATHANEISEO_2026-12-18.jpg"
+  },
   {
    "key": "MAD_REEL_MARION_2026-12-18",
    "name": "Marion Elwood Reel",
@@ -473,64 +528,64 @@
    "more": 1,
    "ts": 1797550460,
    "photo": "photos/VAN_THOMAS_WILLIAM_2026-12-17.jpg"
-  },
+  }
+ ],
+ "all_items": [
   {
-   "key": "MAD_WILLIAMS_LEANDRE_2026-12-17",
-   "name": "Leandre Marquise Williams",
-   "age": "26",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation of Probation - Jail Booking",
+   "key": "POR_TAYLOR_DARRELL_2026-12-17",
+   "name": "Darrell Lavar Taylor",
+   "age": "25",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia",
    "more": 0,
-   "ts": 1797546860,
-   "photo": "photos/MAD_WILLIAMS_LEANDRE_2026-12-17.jpg"
+   "ts": 1797618854,
+   "photo": "photos/POR_TAYLOR_DARRELL_2026-12-17.jpg"
   },
   {
-   "key": "ALL_LIKENS_JAMIE_2026-12-17",
-   "name": "Jamie Likens",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Methamphetamine",
-   "more": 1,
-   "ts": 1797546848,
-   "photo": "photos/ALL_LIKENS_JAMIE_2026-12-17.jpg"
+   "key": "POR_STROM_TIMOTHY_2026-12-17",
+   "name": "Timothy Edward Strom",
+   "age": "73",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Murder",
+   "more": 0,
+   "ts": 1797618852,
+   "photo": "photos/POR_STROM_TIMOTHY_2026-12-17.jpg"
   },
   {
-   "key": "ALL_DUNBAR_MICHAEL_2026-12-17",
-   "name": "Michael Dunbar",
+   "key": "VAN_SHUTT_GREGORY_2026-12-18",
+   "name": "Gregory Shawn Shutt",
+   "age": "63",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797618848,
+   "photo": "photos/VAN_SHUTT_GREGORY_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_SEWELL_AKIYAH_2026-12-18",
+   "name": "Akiyah Sewell",
    "age": "",
    "county": "Allen County",
    "region": "northeast",
    "charge": "Domestic Battery",
-   "more": 3,
-   "ts": 1797546847,
-   "photo": "photos/ALL_DUNBAR_MICHAEL_2026-12-17.jpg"
+   "more": 0,
+   "ts": 1797618846,
+   "photo": "photos/ALL_SEWELL_AKIYAH_2026-12-18.jpg"
   },
   {
-   "key": "ALL_ANDERSON_SHIREARRIA_2026-12-17",
-   "name": "Shirearria Anderson",
+   "key": "ALL_VELASCOMENDEZ_JONATHANEISEO_2026-12-18",
+   "name": "Jonathaneiseo Velascomendez",
    "age": "",
    "county": "Allen County",
    "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 0,
-   "ts": 1797546846,
-   "photo": "photos/ALL_ANDERSON_SHIREARRIA_2026-12-17.jpg"
+   "charge": "Speed Contest - Highway or Street",
+   "more": 2,
+   "ts": 1797618845,
+   "photo": "photos/ALL_VELASCOMENDEZ_JONATHANEISEO_2026-12-18.jpg"
   },
-  {
-   "key": "MAD_DOWELL_LINDSAY_2026-12-17",
-   "name": "Lindsay Kristin Dowell",
-   "age": "40",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797543251,
-   "photo": "photos/MAD_DOWELL_LINDSAY_2026-12-17.jpg"
-  }
- ],
- "all_items": [
   {
    "key": "MAD_REEL_MARION_2026-12-18",
    "name": "Marion Elwood Reel",
@@ -2466,83 +2521,6 @@
    "more": 0,
    "ts": 1797366846,
    "photo": "photos/ALL_SALLEY_DENNIS_2026-12-15.jpg"
-  },
-  {
-   "key": "VAN_POOLE_BRANDON_2026-12-15",
-   "name": "Brandon Stewart Poole",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Child Support - Writ of Attachment",
-   "more": 0,
-   "ts": 1797359650,
-   "photo": "photos/VAN_POOLE_BRANDON_2026-12-15.jpg"
-  },
-  {
-   "key": "VAN_DYER_JENNIFER_2026-12-15",
-   "name": "Jennifer Sue Dyer",
-   "age": "41",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797359650,
-   "photo": "photos/VAN_DYER_JENNIFER_2026-12-15.jpg"
-  },
-  {
-   "key": "VAN_OBRIAN_MELINDA_2026-12-15",
-   "name": "Melinda Sueann Obrian",
-   "age": "33",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 2,
-   "ts": 1797359648,
-   "photo": "photos/VAN_OBRIAN_MELINDA_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_BRABSON_DEANDRE_2026-12-15",
-   "name": "Deandre Brabson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Gun Poss/Serious Violent Felon",
-   "more": 0,
-   "ts": 1797359647,
-   "photo": "photos/ALL_BRABSON_DEANDRE_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_COMBS_STEPHEN_2026-12-15",
-   "name": "Stephen Combs",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery - Adult Knowing Presence of Child Less Than 16\u2026",
-   "more": 3,
-   "ts": 1797359646,
-   "photo": "photos/ALL_COMBS_STEPHEN_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_REED_HANNAH_2026-12-15",
-   "name": "Hannah Reed",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 3,
-   "ts": 1797359645,
-   "photo": "photos/ALL_REED_HANNAH_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_BELL_DEVON_2026-12-15",
-   "name": "Devon Bell",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Cocaine or Narcotic Drug - at Least 10 Grams, <28 Grams",
-   "more": 0,
-   "ts": 1797359644,
-   "photo": "photos/ALL_BELL_DEVON_2026-12-15.jpg"
   },
   {
    "key": "POR_VERASREYES_MANUELA_2026-12-14",
