@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:34:41+00:00",
+ "updated": "2026-12-18T17:15:46+00:00",
  "items": [
   {
    "key": "MAD_SCAIFE_DONALD_2026-12-18",
@@ -2510,17 +2510,6 @@
    "more": 0,
    "ts": 1797356051,
    "photo": "photos/MAD_BUTLER_AMY_2026-12-15.jpg"
-  },
-  {
-   "key": "MAD_POLLY_DAMARKCO_2026-12-15",
-   "name": "Damarkco Martez Polly",
-   "age": "25",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation of Probation - Jail Booking",
-   "more": 1,
-   "ts": 1797352482,
-   "photo": "photos/MAD_POLLY_DAMARKCO_2026-12-15.jpg"
   },
   {
    "key": "POR_VERASREYES_MANUELA_2026-12-14",
