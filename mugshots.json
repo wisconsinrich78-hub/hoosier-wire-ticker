@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-18T08:34:18+00:00",
+ "updated": "2026-12-18T09:34:23+00:00",
  "items": [
+  {
+   "key": "POR_KIFER_GABRIELLE_2026-12-17",
+   "name": "Gabrielle Ann Kifer",
+   "age": "38",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Adult Knowing Presence of Child Less Than 16 Years\u2026",
+   "more": 0,
+   "ts": 1797586450,
+   "photo": "photos/POR_KIFER_GABRIELLE_2026-12-17.jpg"
+  },
+  {
+   "key": "VAN_CARTER_ADRIAN_2026-12-18",
+   "name": "Adrian Deshay Carter",
+   "age": "41",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
+   "more": 1,
+   "ts": 1797586447,
+   "photo": "photos/VAN_CARTER_ADRIAN_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_KING_NATAEJA_2026-12-18",
+   "name": "Nataeja Xieara King",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
+   "more": 1,
+   "ts": 1797586446,
+   "photo": null
+  },
   {
    "key": "ALL_ROBINSON_CURT_2026-12-18",
    "name": "Curt Robinson",
@@ -495,42 +528,42 @@
    "more": 0,
    "ts": 1797525263,
    "photo": "photos/POR_ZICHTERMANPALMA_DUSTIN_2026-12-16.jpg"
-  },
-  {
-   "key": "POR_MOTEN_KEON_2026-12-16",
-   "name": "Keon Lamar Moten",
-   "age": "34",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Resisting Law Enforcement Use of a Vehicle and Causes Sbi.",
-   "more": 2,
-   "ts": 1797525262,
-   "photo": "photos/POR_MOTEN_KEON_2026-12-16.jpg"
-  },
-  {
-   "key": "VAN_BROWN_ERICA_2026-12-17",
-   "name": "Erica Keona Renae Brown",
-   "age": "26",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possess Cocaine or Narcotic Drug",
-   "more": 2,
-   "ts": 1797525257,
-   "photo": "photos/VAN_BROWN_ERICA_2026-12-17.jpg"
-  },
-  {
-   "key": "VAN_MOSHER_TRAYCE_2026-12-17",
-   "name": "Trayce Anthony Mosher",
-   "age": "19",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Unlawful Carrying of a Handgun",
-   "more": 1,
-   "ts": 1797525257,
-   "photo": "photos/VAN_MOSHER_TRAYCE_2026-12-17.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_KIFER_GABRIELLE_2026-12-17",
+   "name": "Gabrielle Ann Kifer",
+   "age": "38",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Adult Knowing Presence of Child Less Than 16 Years\u2026",
+   "more": 0,
+   "ts": 1797586450,
+   "photo": "photos/POR_KIFER_GABRIELLE_2026-12-17.jpg"
+  },
+  {
+   "key": "VAN_CARTER_ADRIAN_2026-12-18",
+   "name": "Adrian Deshay Carter",
+   "age": "41",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
+   "more": 1,
+   "ts": 1797586447,
+   "photo": "photos/VAN_CARTER_ADRIAN_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_KING_NATAEJA_2026-12-18",
+   "name": "Nataeja Xieara King",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
+   "more": 1,
+   "ts": 1797586446,
+   "photo": null
+  },
   {
    "key": "ALL_ROBINSON_CURT_2026-12-18",
    "name": "Curt Robinson",
@@ -2466,17 +2499,6 @@
    "more": 0,
    "ts": 1797352456,
    "photo": "photos/ALL_LOPEZSIQUE_RICARDO_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_MORGAN_SHEMAR_2026-12-15",
-   "name": "Shemar Morgan",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 0,
-   "ts": 1797327245,
-   "photo": "photos/ALL_MORGAN_SHEMAR_2026-12-15.jpg"
   },
   {
    "key": "VAN_HILL_BRITTANY_2026-12-15",
