@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-18T18:34:26+00:00",
+ "updated": "2026-12-18T19:34:23+00:00",
  "items": [
+  {
+   "key": "MAD_RUTH_JESSICA_2026-12-18",
+   "name": "Jessica Renee Ruth",
+   "age": "24",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797622458,
+   "photo": null
+  },
+  {
+   "key": "MAD_HILL_DEREK_2026-12-18",
+   "name": "Derek Ray Hill",
+   "age": "43",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797622455,
+   "photo": "photos/MAD_HILL_DEREK_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_RECTOR_JASON_2026-12-18",
+   "name": "Jason Eric Rector",
+   "age": "53",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Prior Unrelated Conviction for Theft or Conversion",
+   "more": 0,
+   "ts": 1797622448,
+   "photo": "photos/VAN_RECTOR_JASON_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_SPENCER_AMANDA_2026-12-18",
+   "name": "Amanda Lynn Spencer",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797622447,
+   "photo": "photos/VAN_SPENCER_AMANDA_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_EBLE_STEVEN_2026-12-18",
+   "name": "Steven Matthew Eble",
+   "age": "46",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1797622447,
+   "photo": "photos/VAN_EBLE_STEVEN_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_SIMMONS_HERSHEL_2026-12-18",
+   "name": "Hershel Lee Simmons",
+   "age": "52",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1797622445,
+   "photo": "photos/VAN_SIMMONS_HERSHEL_2026-12-18.jpg"
+  },
   {
    "key": "POR_TAYLOR_DARRELL_2026-12-17",
    "name": "Darrell Lavar Taylor",
@@ -462,75 +528,75 @@
    "more": 0,
    "ts": 1797557656,
    "photo": null
-  },
-  {
-   "key": "POR_SCHIESSER_JEREMY_2026-12-17",
-   "name": "Jeremy Robert Schiesser",
-   "age": "40",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
-   "more": 2,
-   "ts": 1797557651,
-   "photo": "photos/POR_SCHIESSER_JEREMY_2026-12-17.jpg"
-  },
-  {
-   "key": "VAN_PARKER_CHANTEL_2026-12-17",
-   "name": "Chantel Amber Parker",
-   "age": "36",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-W/Prior Unrelated Conviction (S)",
-   "more": 1,
-   "ts": 1797557647,
-   "photo": "photos/VAN_PARKER_CHANTEL_2026-12-17.jpg"
-  },
-  {
-   "key": "ALL_UNDERWOOD_KAMARI_2026-12-17",
-   "name": "Kamari Underwood",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Home Detention Placement Violation",
-   "more": 0,
-   "ts": 1797554045,
-   "photo": "photos/ALL_UNDERWOOD_KAMARI_2026-12-17.jpg"
-  },
-  {
-   "key": "POR_RICHARDSON_DAVID_2026-12-16",
-   "name": "David Witherspoon Richardson",
-   "age": "23",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Invasion of Privacy",
-   "more": 0,
-   "ts": 1797550470,
-   "photo": "photos/POR_RICHARDSON_DAVID_2026-12-16.jpg"
-  },
-  {
-   "key": "VAN_COLEMAN_MICKEY_2026-12-17",
-   "name": "Mickey Skyler Coleman",
-   "age": "36",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797550461,
-   "photo": "photos/VAN_COLEMAN_MICKEY_2026-12-17.jpg"
-  },
-  {
-   "key": "VAN_THOMAS_WILLIAM_2026-12-17",
-   "name": "William Leroy Thomas",
-   "age": "57",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Criminal Trespass",
-   "more": 1,
-   "ts": 1797550460,
-   "photo": "photos/VAN_THOMAS_WILLIAM_2026-12-17.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_RUTH_JESSICA_2026-12-18",
+   "name": "Jessica Renee Ruth",
+   "age": "24",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797622458,
+   "photo": null
+  },
+  {
+   "key": "MAD_HILL_DEREK_2026-12-18",
+   "name": "Derek Ray Hill",
+   "age": "43",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797622455,
+   "photo": "photos/MAD_HILL_DEREK_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_RECTOR_JASON_2026-12-18",
+   "name": "Jason Eric Rector",
+   "age": "53",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Prior Unrelated Conviction for Theft or Conversion",
+   "more": 0,
+   "ts": 1797622448,
+   "photo": "photos/VAN_RECTOR_JASON_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_SPENCER_AMANDA_2026-12-18",
+   "name": "Amanda Lynn Spencer",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797622447,
+   "photo": "photos/VAN_SPENCER_AMANDA_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_EBLE_STEVEN_2026-12-18",
+   "name": "Steven Matthew Eble",
+   "age": "46",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1797622447,
+   "photo": "photos/VAN_EBLE_STEVEN_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_SIMMONS_HERSHEL_2026-12-18",
+   "name": "Hershel Lee Simmons",
+   "age": "52",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1797622445,
+   "photo": "photos/VAN_SIMMONS_HERSHEL_2026-12-18.jpg"
+  },
   {
    "key": "POR_TAYLOR_DARRELL_2026-12-17",
    "name": "Darrell Lavar Taylor",
