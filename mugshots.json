@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-18T21:34:25+00:00",
+ "updated": "2026-12-18T22:34:19+00:00",
  "items": [
+  {
+   "key": "MAD_REEDER_KIRSTEN_2026-12-18",
+   "name": "Kirsten Sue Reeder",
+   "age": "34",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797633251,
+   "photo": "photos/MAD_REEDER_KIRSTEN_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_SPRINGER_MATTHEW_2026-12-18",
+   "name": "Matthew Springer",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 1,
+   "ts": 1797633247,
+   "photo": "photos/ALL_SPRINGER_MATTHEW_2026-12-18.jpg"
+  },
+  {
+   "key": "POR_BREAZIEL_DESMOND_2026-12-17",
+   "name": "Desmond Lamar Breaziel",
+   "age": "38",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Operating While Intoxicated Prior",
+   "more": 3,
+   "ts": 1797633246,
+   "photo": "photos/POR_BREAZIEL_DESMOND_2026-12-17.jpg"
+  },
+  {
+   "key": "ALL_SMITH_TERRELL_2026-12-18",
+   "name": "Terrell Smith",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "DEALING IN MARIJUANA - 30g TO <10LBS OR HASHISH - 5g to <300g",
+   "more": 0,
+   "ts": 1797633246,
+   "photo": null
+  },
+  {
+   "key": "VAN_OWSLEY_JODY_2026-12-18",
+   "name": "Jody Joseph Owsley",
+   "age": "47",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797633245,
+   "photo": "photos/VAN_OWSLEY_JODY_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_DEETER_JOSEPH_2026-12-18",
+   "name": "Joseph Deeter",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Parole Revocation",
+   "more": 0,
+   "ts": 1797633245,
+   "photo": null
+  },
   {
    "key": "MAD_HUSSEINI_MAKAMBA_2026-12-18",
    "name": "Makamba Husseini",
@@ -462,75 +528,75 @@
    "more": 2,
    "ts": 1797582845,
    "photo": "photos/ALL_ROBINSON_CURT_2026-12-18.jpg"
+  }
+ ],
+ "all_items": [
+  {
+   "key": "MAD_REEDER_KIRSTEN_2026-12-18",
+   "name": "Kirsten Sue Reeder",
+   "age": "34",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797633251,
+   "photo": "photos/MAD_REEDER_KIRSTEN_2026-12-18.jpg"
   },
   {
-   "key": "ALL_RANSOM_KAMIA_2026-12-18",
-   "name": "Kamia Ransom",
+   "key": "ALL_SPRINGER_MATTHEW_2026-12-18",
+   "name": "Matthew Springer",
    "age": "",
    "county": "Allen County",
    "region": "northeast",
    "charge": "Driving While Suspended - Prior",
    "more": 1,
-   "ts": 1797575647,
-   "photo": "photos/ALL_RANSOM_KAMIA_2026-12-18.jpg"
+   "ts": 1797633247,
+   "photo": "photos/ALL_SPRINGER_MATTHEW_2026-12-18.jpg"
   },
   {
-   "key": "POR_DELEON_CAIN_2026-12-17",
-   "name": "Cain Anthony Deleon",
-   "age": "18",
+   "key": "POR_BREAZIEL_DESMOND_2026-12-17",
+   "name": "Desmond Lamar Breaziel",
+   "age": "38",
    "county": "Porter County",
    "region": "northwest",
-   "charge": "Organized Theft",
-   "more": 0,
-   "ts": 1797572053,
-   "photo": "photos/POR_DELEON_CAIN_2026-12-17.jpg"
+   "charge": "Operating While Intoxicated Prior",
+   "more": 3,
+   "ts": 1797633246,
+   "photo": "photos/POR_BREAZIEL_DESMOND_2026-12-17.jpg"
   },
   {
-   "key": "POR_PETERS_ZANDER_2026-12-17",
-   "name": "Zander Jordan Peters",
-   "age": "20",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Organized Theft",
-   "more": 1,
-   "ts": 1797572052,
-   "photo": "photos/POR_PETERS_ZANDER_2026-12-17.jpg"
-  },
-  {
-   "key": "POR_DIAZNEGRON_YANDEL_2026-12-17",
-   "name": "Yandel Diaz Negron",
-   "age": "21",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Organized Theft",
-   "more": 0,
-   "ts": 1797572051,
-   "photo": "photos/POR_DIAZNEGRON_YANDEL_2026-12-17.jpg"
-  },
-  {
-   "key": "POR_THOMAS_DAMON_2026-12-17",
-   "name": "Damon Vernon Thomas",
-   "age": "22",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Organized Theft",
-   "more": 2,
-   "ts": 1797572050,
-   "photo": "photos/POR_THOMAS_DAMON_2026-12-17.jpg"
-  },
-  {
-   "key": "ALL_MCBRIDE_MADISEN_2026-12-17",
-   "name": "Madisen Mcbride",
+   "key": "ALL_SMITH_TERRELL_2026-12-18",
+   "name": "Terrell Smith",
    "age": "",
    "county": "Allen County",
    "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 1,
-   "ts": 1797572045,
-   "photo": "photos/ALL_MCBRIDE_MADISEN_2026-12-17.jpg"
-  }
- ],
- "all_items": [
+   "charge": "DEALING IN MARIJUANA - 30g TO <10LBS OR HASHISH - 5g to <300g",
+   "more": 0,
+   "ts": 1797633246,
+   "photo": null
+  },
+  {
+   "key": "VAN_OWSLEY_JODY_2026-12-18",
+   "name": "Jody Joseph Owsley",
+   "age": "47",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797633245,
+   "photo": "photos/VAN_OWSLEY_JODY_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_DEETER_JOSEPH_2026-12-18",
+   "name": "Joseph Deeter",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Parole Revocation",
+   "more": 0,
+   "ts": 1797633245,
+   "photo": null
+  },
   {
    "key": "MAD_HUSSEINI_MAKAMBA_2026-12-18",
    "name": "Makamba Husseini",
