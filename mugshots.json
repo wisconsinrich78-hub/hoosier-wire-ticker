@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-18T17:15:46+00:00",
+ "updated": "2026-12-18T17:34:23+00:00",
  "items": [
+  {
+   "key": "MAD_REEL_MARION_2026-12-18",
+   "name": "Marion Elwood Reel",
+   "age": "34",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Contempt of Court - Jail Booking",
+   "more": 1,
+   "ts": 1797615259,
+   "photo": "photos/MAD_REEL_MARION_2026-12-18.jpg"
+  },
+  {
+   "key": "POR_NELSON_CONNIE_2026-12-17",
+   "name": "Connie Sue Nelson",
+   "age": "45",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Comply",
+   "more": 0,
+   "ts": 1797615251,
+   "photo": "photos/POR_NELSON_CONNIE_2026-12-17.jpg"
+  },
+  {
+   "key": "VAN_BIGHAM_WILLIAM_2026-12-18",
+   "name": "William Lloyd Bigham",
+   "age": "62",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797615247,
+   "photo": "photos/VAN_BIGHAM_WILLIAM_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_WARE_TREVEON_2026-12-18",
+   "name": "Treveon Ware",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1797615245,
+   "photo": "photos/ALL_WARE_TREVEON_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_WILLIS_TY_2026-12-18",
+   "name": "Ty Willis",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Recklessness",
+   "more": 0,
+   "ts": 1797615244,
+   "photo": "photos/ALL_WILLIS_TY_2026-12-18.jpg"
+  },
   {
    "key": "MAD_SCAIFE_DONALD_2026-12-18",
    "name": "Donald B Junior Scaife",
@@ -473,64 +528,64 @@
    "more": 0,
    "ts": 1797543251,
    "photo": "photos/MAD_DOWELL_LINDSAY_2026-12-17.jpg"
-  },
+  }
+ ],
+ "all_items": [
   {
-   "key": "MAD_SUTTON_HAILEY_2026-12-17",
-   "name": "Hailey Ryan Sutton",
-   "age": "27",
+   "key": "MAD_REEL_MARION_2026-12-18",
+   "name": "Marion Elwood Reel",
+   "age": "34",
    "county": "Madison County",
    "region": "central",
-   "charge": "Neglect of Dependant/serious bodlily injury",
-   "more": 0,
-   "ts": 1797539668,
-   "photo": "photos/MAD_SUTTON_HAILEY_2026-12-17.jpg"
+   "charge": "Contempt of Court - Jail Booking",
+   "more": 1,
+   "ts": 1797615259,
+   "photo": "photos/MAD_REEL_MARION_2026-12-18.jpg"
   },
   {
-   "key": "VAN_NEIGHBORS_MARY_2026-12-17",
-   "name": "Mary Nell Neighbors",
-   "age": "26",
+   "key": "POR_NELSON_CONNIE_2026-12-17",
+   "name": "Connie Sue Nelson",
+   "age": "45",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Comply",
+   "more": 0,
+   "ts": 1797615251,
+   "photo": "photos/POR_NELSON_CONNIE_2026-12-17.jpg"
+  },
+  {
+   "key": "VAN_BIGHAM_WILLIAM_2026-12-18",
+   "name": "William Lloyd Bigham",
+   "age": "62",
    "county": "Vanderburgh County",
    "region": "south",
    "charge": "Petition to Revoke Probation",
    "more": 0,
-   "ts": 1797539654,
-   "photo": "photos/VAN_NEIGHBORS_MARY_2026-12-17.jpg"
+   "ts": 1797615247,
+   "photo": "photos/VAN_BIGHAM_WILLIAM_2026-12-18.jpg"
   },
   {
-   "key": "ALL_JONES_JEFFREY_2026-12-17",
-   "name": "Jeffrey Jones",
+   "key": "ALL_WARE_TREVEON_2026-12-18",
+   "name": "Treveon Ware",
    "age": "",
    "county": "Allen County",
    "region": "northeast",
-   "charge": "Probation Viol-Adult",
+   "charge": "Domestic Battery",
    "more": 0,
-   "ts": 1797539652,
-   "photo": "photos/ALL_JONES_JEFFREY_2026-12-17.jpg"
+   "ts": 1797615245,
+   "photo": "photos/ALL_WARE_TREVEON_2026-12-18.jpg"
   },
   {
-   "key": "ALL_SITES_TONYA_2026-12-17",
-   "name": "Tonya Sites",
+   "key": "ALL_WILLIS_TY_2026-12-18",
+   "name": "Ty Willis",
    "age": "",
    "county": "Allen County",
    "region": "northeast",
-   "charge": "Home Detention Placement Violation",
-   "more": 3,
-   "ts": 1797539651,
-   "photo": "photos/ALL_SITES_TONYA_2026-12-17.jpg"
-  },
-  {
-   "key": "VAN_GEORGES_MALACHI_2026-12-17",
-   "name": "Malachi Anthony Georges",
-   "age": "24",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
+   "charge": "Criminal Recklessness",
    "more": 0,
-   "ts": 1797536051,
-   "photo": "photos/VAN_GEORGES_MALACHI_2026-12-17.jpg"
-  }
- ],
- "all_items": [
+   "ts": 1797615244,
+   "photo": "photos/ALL_WILLIS_TY_2026-12-18.jpg"
+  },
   {
    "key": "MAD_SCAIFE_DONALD_2026-12-18",
    "name": "Donald B Junior Scaife",
@@ -2488,28 +2543,6 @@
    "more": 0,
    "ts": 1797359644,
    "photo": "photos/ALL_BELL_DEVON_2026-12-15.jpg"
-  },
-  {
-   "key": "MAD_JUNG_LOGAN_2026-12-15",
-   "name": "Logan Patrick Jung",
-   "age": "29",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797356055,
-   "photo": "photos/MAD_JUNG_LOGAN_2026-12-15.jpg"
-  },
-  {
-   "key": "MAD_BUTLER_AMY_2026-12-15",
-   "name": "Amy Lynn Butler",
-   "age": "39",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Invasion of privacy (A/M)",
-   "more": 0,
-   "ts": 1797356051,
-   "photo": "photos/MAD_BUTLER_AMY_2026-12-15.jpg"
   },
   {
    "key": "POR_VERASREYES_MANUELA_2026-12-14",
