@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-19T08:34:22+00:00",
+ "updated": "2026-12-19T09:34:23+00:00",
  "items": [
+  {
+   "key": "MAD_LOPEZ_TIBURCIO_2026-12-19",
+   "name": "Tiburcio Lopez",
+   "age": "47",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operating a vehicle while intoxicated",
+   "more": 1,
+   "ts": 1797672855,
+   "photo": "photos/MAD_LOPEZ_TIBURCIO_2026-12-19.jpg"
+  },
+  {
+   "key": "POR_SCOTT_ROBERT_2026-12-18",
+   "name": "Robert Lewis Scott",
+   "age": "58",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Habitual Traffic Violator- Lifetime",
+   "more": 0,
+   "ts": 1797672850,
+   "photo": "photos/POR_SCOTT_ROBERT_2026-12-18.jpg"
+  },
+  {
+   "key": "POR_VANN_JOSHUA_2026-12-18",
+   "name": "Joshua Robert Vann",
+   "age": "31",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Moderate Bodily Injury",
+   "more": 0,
+   "ts": 1797672849,
+   "photo": "photos/POR_VANN_JOSHUA_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_MERWIN_JONATHAN_2026-12-19",
+   "name": "Jonathan Michael Merwin",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Writ of Attachment",
+   "more": 4,
+   "ts": 1797672845,
+   "photo": "photos/VAN_MERWIN_JONATHAN_2026-12-19.jpg"
+  },
+  {
+   "key": "ALL_YOUNG_JAMIL_2026-12-19",
+   "name": "Jamil Young",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1797672844,
+   "photo": "photos/ALL_YOUNG_JAMIL_2026-12-19.jpg"
+  },
   {
    "key": "MAD_BROOKS_KEGEN_2026-12-19",
    "name": "Kegen Andrew Lee Brooks",
@@ -376,17 +431,6 @@
    "photo": "photos/ALL_WHITE_ALANIA_2026-12-18.jpg"
   },
   {
-   "key": "ALL_BINSHARIF_AMIR_2026-12-18",
-   "name": "Amir Binsharif",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Child Molesting - Statutory Rape, Perp at Least 21 Years",
-   "more": 1,
-   "ts": 1797636844,
-   "photo": "photos/ALL_BINSHARIF_AMIR_2026-12-18.jpg"
-  },
-  {
    "key": "MAD_REEDER_KIRSTEN_2026-12-18",
    "name": "Kirsten Sue Reeder",
    "age": "34",
@@ -484,53 +528,64 @@
    "more": 0,
    "ts": 1797626048,
    "photo": "photos/VAN_CLAVIN_MICHAEL_2026-12-18.jpg"
-  },
-  {
-   "key": "MAD_RUTH_JESSICA_2026-12-18",
-   "name": "Jessica Renee Ruth",
-   "age": "24",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797622458,
-   "photo": null
-  },
-  {
-   "key": "MAD_HILL_DEREK_2026-12-18",
-   "name": "Derek Ray Hill",
-   "age": "43",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797622455,
-   "photo": "photos/MAD_HILL_DEREK_2026-12-18.jpg"
-  },
-  {
-   "key": "VAN_RECTOR_JASON_2026-12-18",
-   "name": "Jason Eric Rector",
-   "age": "53",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft- Prior Unrelated Conviction for Theft or Conversion",
-   "more": 0,
-   "ts": 1797622448,
-   "photo": "photos/VAN_RECTOR_JASON_2026-12-18.jpg"
-  },
-  {
-   "key": "VAN_SPENCER_AMANDA_2026-12-18",
-   "name": "Amanda Lynn Spencer",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1797622447,
-   "photo": "photos/VAN_SPENCER_AMANDA_2026-12-18.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_LOPEZ_TIBURCIO_2026-12-19",
+   "name": "Tiburcio Lopez",
+   "age": "47",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operating a vehicle while intoxicated",
+   "more": 1,
+   "ts": 1797672855,
+   "photo": "photos/MAD_LOPEZ_TIBURCIO_2026-12-19.jpg"
+  },
+  {
+   "key": "POR_SCOTT_ROBERT_2026-12-18",
+   "name": "Robert Lewis Scott",
+   "age": "58",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Habitual Traffic Violator- Lifetime",
+   "more": 0,
+   "ts": 1797672850,
+   "photo": "photos/POR_SCOTT_ROBERT_2026-12-18.jpg"
+  },
+  {
+   "key": "POR_VANN_JOSHUA_2026-12-18",
+   "name": "Joshua Robert Vann",
+   "age": "31",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Moderate Bodily Injury",
+   "more": 0,
+   "ts": 1797672849,
+   "photo": "photos/POR_VANN_JOSHUA_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_MERWIN_JONATHAN_2026-12-19",
+   "name": "Jonathan Michael Merwin",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Writ of Attachment",
+   "more": 4,
+   "ts": 1797672845,
+   "photo": "photos/VAN_MERWIN_JONATHAN_2026-12-19.jpg"
+  },
+  {
+   "key": "ALL_YOUNG_JAMIL_2026-12-19",
+   "name": "Jamil Young",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1797672844,
+   "photo": "photos/ALL_YOUNG_JAMIL_2026-12-19.jpg"
+  },
   {
    "key": "MAD_BROOKS_KEGEN_2026-12-19",
    "name": "Kegen Andrew Lee Brooks",
