@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-19T16:34:31+00:00",
+ "updated": "2026-12-19T17:34:27+00:00",
  "items": [
+  {
+   "key": "ALL_DIAZ_SERGIO_2026-12-19",
+   "name": "Sergio Diaz",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possess Marijuana/Hashish",
+   "more": 0,
+   "ts": 1797701644,
+   "photo": "photos/ALL_DIAZ_SERGIO_2026-12-19.jpg"
+  },
   {
    "key": "MAD_RYAN_TASHA_2026-12-19",
    "name": "Tasha Nichole Ryan",
@@ -409,17 +420,6 @@
    "photo": "photos/ALL_ERDLY_JUSTIN_2026-12-18.jpg"
   },
   {
-   "key": "ALL_YOUNG_BREANNA_2026-12-18",
-   "name": "Breanna Young",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Home Detention Placement Violation",
-   "more": 0,
-   "ts": 1797644063,
-   "photo": "photos/ALL_YOUNG_BREANNA_2026-12-18.jpg"
-  },
-  {
    "key": "VAN_YOUNG_JENNIFER_2026-12-18",
    "name": "Jennifer Marie Young",
    "age": "58",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_DIAZ_SERGIO_2026-12-19",
+   "name": "Sergio Diaz",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possess Marijuana/Hashish",
+   "more": 0,
+   "ts": 1797701644,
+   "photo": "photos/ALL_DIAZ_SERGIO_2026-12-19.jpg"
+  },
   {
    "key": "MAD_RYAN_TASHA_2026-12-19",
    "name": "Tasha Nichole Ryan",
@@ -2774,28 +2785,6 @@
    "more": 2,
    "ts": 1797442448,
    "photo": "photos/VAN_BROKAW_PAMELA_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_SPEAKMAN_DEVIN_2026-12-16",
-   "name": "Devin Speakman",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797442447,
-   "photo": "photos/ALL_SPEAKMAN_DEVIN_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_RENFRO_STEVEN_2026-12-16",
-   "name": "Steven Renfro",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Pointing Loaded Firearm at Another",
-   "more": 2,
-   "ts": 1797442446,
-   "photo": "photos/ALL_RENFRO_STEVEN_2026-12-16.jpg"
   },
   {
    "key": "POR_COTILLIER_ANGIE_2026-12-15",
