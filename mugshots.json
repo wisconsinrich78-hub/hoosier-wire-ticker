@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-19T07:34:18+00:00",
+ "updated": "2026-12-19T08:34:22+00:00",
  "items": [
+  {
+   "key": "MAD_BROOKS_KEGEN_2026-12-19",
+   "name": "Kegen Andrew Lee Brooks",
+   "age": "22",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery (A/M) Simple",
+   "more": 2,
+   "ts": 1797669253,
+   "photo": "photos/MAD_BROOKS_KEGEN_2026-12-19.jpg"
+  },
+  {
+   "key": "VAN_LYNCH_EMILY_2026-12-19",
+   "name": "Emily Suzanne Lynch",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "False Reporting; False Informing",
+   "more": 1,
+   "ts": 1797669248,
+   "photo": "photos/VAN_LYNCH_EMILY_2026-12-19.jpg"
+  },
+  {
+   "key": "ALL_LEE_ROBERT_2026-12-19",
+   "name": "Robert Lee",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 0,
+   "ts": 1797669247,
+   "photo": "photos/ALL_LEE_ROBERT_2026-12-19.jpg"
+  },
+  {
+   "key": "ALL_ALLEN_DYLON_2026-12-19",
+   "name": "Dylon Allen",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Residential Entry",
+   "more": 0,
+   "ts": 1797669246,
+   "photo": "photos/ALL_ALLEN_DYLON_2026-12-19.jpg"
+  },
+  {
+   "key": "ALL_PACHECORAMIREZ_JOSE_2026-12-19",
+   "name": "Jose Pachecoramirez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 4,
+   "ts": 1797669245,
+   "photo": "photos/ALL_PACHECORAMIREZ_JOSE_2026-12-19.jpg"
+  },
   {
    "key": "MAD_LILLY_JUSTIN_2026-12-19",
    "name": "Justin Dale Lilly",
@@ -343,17 +398,6 @@
    "photo": "photos/MAD_REEDER_KIRSTEN_2026-12-18.jpg"
   },
   {
-   "key": "ALL_SPRINGER_MATTHEW_2026-12-18",
-   "name": "Matthew Springer",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Driving While Suspended - Prior",
-   "more": 1,
-   "ts": 1797633247,
-   "photo": "photos/ALL_SPRINGER_MATTHEW_2026-12-18.jpg"
-  },
-  {
    "key": "POR_BREAZIEL_DESMOND_2026-12-17",
    "name": "Desmond Lamar Breaziel",
    "age": "38",
@@ -365,17 +409,6 @@
    "photo": "photos/POR_BREAZIEL_DESMOND_2026-12-17.jpg"
   },
   {
-   "key": "ALL_SMITH_TERRELL_2026-12-18",
-   "name": "Terrell Smith",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "DEALING IN MARIJUANA - 30g TO <10LBS OR HASHISH - 5g to <300g",
-   "more": 0,
-   "ts": 1797633246,
-   "photo": null
-  },
-  {
    "key": "VAN_OWSLEY_JODY_2026-12-18",
    "name": "Jody Joseph Owsley",
    "age": "47",
@@ -385,17 +418,6 @@
    "more": 0,
    "ts": 1797633245,
    "photo": "photos/VAN_OWSLEY_JODY_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_DEETER_JOSEPH_2026-12-18",
-   "name": "Joseph Deeter",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Parole Revocation",
-   "more": 0,
-   "ts": 1797633245,
-   "photo": null
   },
   {
    "key": "MAD_HUSSEINI_MAKAMBA_2026-12-18",
@@ -506,31 +528,64 @@
    "more": 0,
    "ts": 1797622447,
    "photo": "photos/VAN_SPENCER_AMANDA_2026-12-18.jpg"
-  },
-  {
-   "key": "VAN_EBLE_STEVEN_2026-12-18",
-   "name": "Steven Matthew Eble",
-   "age": "46",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Parole Violation",
-   "more": 0,
-   "ts": 1797622447,
-   "photo": "photos/VAN_EBLE_STEVEN_2026-12-18.jpg"
-  },
-  {
-   "key": "POR_TAYLOR_DARRELL_2026-12-17",
-   "name": "Darrell Lavar Taylor",
-   "age": "25",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia",
-   "more": 0,
-   "ts": 1797618854,
-   "photo": "photos/POR_TAYLOR_DARRELL_2026-12-17.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_BROOKS_KEGEN_2026-12-19",
+   "name": "Kegen Andrew Lee Brooks",
+   "age": "22",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery (A/M) Simple",
+   "more": 2,
+   "ts": 1797669253,
+   "photo": "photos/MAD_BROOKS_KEGEN_2026-12-19.jpg"
+  },
+  {
+   "key": "VAN_LYNCH_EMILY_2026-12-19",
+   "name": "Emily Suzanne Lynch",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "False Reporting; False Informing",
+   "more": 1,
+   "ts": 1797669248,
+   "photo": "photos/VAN_LYNCH_EMILY_2026-12-19.jpg"
+  },
+  {
+   "key": "ALL_LEE_ROBERT_2026-12-19",
+   "name": "Robert Lee",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 0,
+   "ts": 1797669247,
+   "photo": "photos/ALL_LEE_ROBERT_2026-12-19.jpg"
+  },
+  {
+   "key": "ALL_ALLEN_DYLON_2026-12-19",
+   "name": "Dylon Allen",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Residential Entry",
+   "more": 0,
+   "ts": 1797669246,
+   "photo": "photos/ALL_ALLEN_DYLON_2026-12-19.jpg"
+  },
+  {
+   "key": "ALL_PACHECORAMIREZ_JOSE_2026-12-19",
+   "name": "Jose Pachecoramirez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 4,
+   "ts": 1797669245,
+   "photo": "photos/ALL_PACHECORAMIREZ_JOSE_2026-12-19.jpg"
+  },
   {
    "key": "MAD_LILLY_JUSTIN_2026-12-19",
    "name": "Justin Dale Lilly",
@@ -2697,28 +2752,6 @@
    "more": 0,
    "ts": 1797413665,
    "photo": "photos/MAD_OLSON_CAMERON_2026-12-16.jpg"
-  },
-  {
-   "key": "VAN_HOLLEY_JOHN_2026-12-16",
-   "name": "John Samuel Holley",
-   "age": "43",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797410054,
-   "photo": null
-  },
-  {
-   "key": "ALL_HARRIS_CHANE_2026-12-16",
-   "name": "Chane Harris",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Prior Conviction",
-   "more": 0,
-   "ts": 1797410052,
-   "photo": "photos/ALL_HARRIS_CHANE_2026-12-16.jpg"
   },
   {
    "key": "VAN_CLARK_NOAH_2026-12-16",
