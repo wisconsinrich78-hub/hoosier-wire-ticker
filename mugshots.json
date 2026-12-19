@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-19T05:34:25+00:00",
+ "updated": "2026-12-19T06:34:20+00:00",
  "items": [
+  {
+   "key": "MAD_SMITH_DENNIS_2026-12-19",
+   "name": "Dennis Daverne Junior Smith",
+   "age": "26",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Driving while suspended- prior suspension within 10 years",
+   "more": 4,
+   "ts": 1797662056,
+   "photo": "photos/MAD_SMITH_DENNIS_2026-12-19.jpg"
+  },
+  {
+   "key": "MAD_HUDSON_ELIZABETH_2026-12-19",
+   "name": "Elizabeth Anne Hudson",
+   "age": "27",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery (A/M) Simple",
+   "more": 0,
+   "ts": 1797662052,
+   "photo": "photos/MAD_HUDSON_ELIZABETH_2026-12-19.jpg"
+  },
+  {
+   "key": "ALL_HAIRSTON_TAKIA_2026-12-19",
+   "name": "Takia Hairston",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 0,
+   "ts": 1797662045,
+   "photo": "photos/ALL_HAIRSTON_TAKIA_2026-12-19.jpg"
+  },
+  {
+   "key": "ALL_HIT_SA_2026-12-19",
+   "name": "Sa Hit",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Residential Entry",
+   "more": 0,
+   "ts": 1797662044,
+   "photo": "photos/ALL_HIT_SA_2026-12-19.jpg"
+  },
   {
    "key": "ALL_KELLEY_SHERRYL_2026-12-18",
    "name": "Sherryl Kelley",
@@ -365,17 +409,6 @@
    "photo": "photos/ALL_WILSON_DANNY_2026-12-18.jpg"
   },
   {
-   "key": "ALL_SIFUENTES_FRANCISCO_2026-12-18",
-   "name": "Francisco Sifuentes",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Driving While Suspended - Prior",
-   "more": 0,
-   "ts": 1797629645,
-   "photo": null
-  },
-  {
    "key": "MAD_YATESBUIE_DARSHANE_2026-12-18",
    "name": "Darshane Lardale Yates-Buie",
    "age": "30",
@@ -418,17 +451,6 @@
    "more": 0,
    "ts": 1797626048,
    "photo": "photos/VAN_CLAVIN_MICHAEL_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_VILLAFANA_JOHANNA_2026-12-18",
-   "name": "Johanna Villafana",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797626046,
-   "photo": "photos/ALL_VILLAFANA_JOHANNA_2026-12-18.jpg"
   },
   {
    "key": "MAD_RUTH_JESSICA_2026-12-18",
@@ -506,31 +528,53 @@
    "more": 0,
    "ts": 1797618852,
    "photo": "photos/POR_STROM_TIMOTHY_2026-12-17.jpg"
-  },
-  {
-   "key": "MAD_REEL_MARION_2026-12-18",
-   "name": "Marion Elwood Reel",
-   "age": "34",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Contempt of Court - Jail Booking",
-   "more": 1,
-   "ts": 1797615259,
-   "photo": "photos/MAD_REEL_MARION_2026-12-18.jpg"
-  },
-  {
-   "key": "POR_NELSON_CONNIE_2026-12-17",
-   "name": "Connie Sue Nelson",
-   "age": "45",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Comply",
-   "more": 0,
-   "ts": 1797615251,
-   "photo": "photos/POR_NELSON_CONNIE_2026-12-17.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_SMITH_DENNIS_2026-12-19",
+   "name": "Dennis Daverne Junior Smith",
+   "age": "26",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Driving while suspended- prior suspension within 10 years",
+   "more": 4,
+   "ts": 1797662056,
+   "photo": "photos/MAD_SMITH_DENNIS_2026-12-19.jpg"
+  },
+  {
+   "key": "MAD_HUDSON_ELIZABETH_2026-12-19",
+   "name": "Elizabeth Anne Hudson",
+   "age": "27",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery (A/M) Simple",
+   "more": 0,
+   "ts": 1797662052,
+   "photo": "photos/MAD_HUDSON_ELIZABETH_2026-12-19.jpg"
+  },
+  {
+   "key": "ALL_HAIRSTON_TAKIA_2026-12-19",
+   "name": "Takia Hairston",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 0,
+   "ts": 1797662045,
+   "photo": "photos/ALL_HAIRSTON_TAKIA_2026-12-19.jpg"
+  },
+  {
+   "key": "ALL_HIT_SA_2026-12-19",
+   "name": "Sa Hit",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Residential Entry",
+   "more": 0,
+   "ts": 1797662044,
+   "photo": "photos/ALL_HIT_SA_2026-12-19.jpg"
+  },
   {
    "key": "ALL_KELLEY_SHERRYL_2026-12-18",
    "name": "Sherryl Kelley",
@@ -2697,39 +2741,6 @@
    "more": 6,
    "ts": 1797402847,
    "photo": null
-  },
-  {
-   "key": "ALL_ZAN_RAM_2026-12-16",
-   "name": "Ram Zan",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Paraphernalia - Prior Judgement or Conviction",
-   "more": 1,
-   "ts": 1797402845,
-   "photo": "photos/ALL_ZAN_RAM_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_WHITE_DANIYJA_2026-12-16",
-   "name": "Daniyja White",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1797402845,
-   "photo": "photos/ALL_WHITE_DANIYJA_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_WASHINGTON_MARKETHIA_2026-12-16",
-   "name": "Markethia Washington",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement - Fleeing",
-   "more": 0,
-   "ts": 1797402844,
-   "photo": "photos/ALL_WASHINGTON_MARKETHIA_2026-12-16.jpg"
   },
   {
    "key": "VAN_BOSSE_JEREMY_2026-12-15",
