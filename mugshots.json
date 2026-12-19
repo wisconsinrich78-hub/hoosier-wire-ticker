@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-19T21:34:22+00:00",
+ "updated": "2026-12-19T22:34:16+00:00",
  "items": [
+  {
+   "key": "POR_JONES_ASHLEY_2026-12-18",
+   "name": "Ashley Marie Jones",
+   "age": "31",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1797719652,
+   "photo": "photos/POR_JONES_ASHLEY_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_SAMO_JULIAN_2026-12-19",
+   "name": "Julian Barris Samo",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
+   "more": 0,
+   "ts": 1797719648,
+   "photo": null
+  },
+  {
+   "key": "ALL_COOPER_GIOVANNI_2026-12-19",
+   "name": "Giovanni Cooper",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement - Physical",
+   "more": 1,
+   "ts": 1797719646,
+   "photo": "photos/ALL_COOPER_GIOVANNI_2026-12-19.jpg"
+  },
   {
    "key": "POR_SELIGER_RYAN_2026-12-18",
    "name": "Ryan Keith Seliger",
@@ -453,17 +486,6 @@
    "photo": "photos/VAN_LYNN_EMILY_2026-12-18.jpg"
   },
   {
-   "key": "ALL_MANCO_DONALD_2026-12-18",
-   "name": "Donald Manco",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated W/ Sched I or II Cont Substance",
-   "more": 2,
-   "ts": 1797647645,
-   "photo": null
-  },
-  {
    "key": "MAD_ROBINSON_TIANA_2026-12-18",
    "name": "Tiana Iesha Robinson",
    "age": "32",
@@ -506,31 +528,42 @@
    "more": 0,
    "ts": 1797640463,
    "photo": "photos/MAD_YANEZ_CAESAR_2026-12-18.jpg"
-  },
-  {
-   "key": "MAD_RITENOUR_DANNIE_2026-12-18",
-   "name": "Dannie Lee Junior Ritenour",
-   "age": "69",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Court Commitment",
-   "more": 0,
-   "ts": 1797640461,
-   "photo": "photos/MAD_RITENOUR_DANNIE_2026-12-18.jpg"
-  },
-  {
-   "key": "VAN_CRAIG_JONATHAN_2026-12-18",
-   "name": "Jonathan Allan Craig",
-   "age": "36",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft- Shoplifting - Nibrs",
-   "more": 0,
-   "ts": 1797640451,
-   "photo": "photos/VAN_CRAIG_JONATHAN_2026-12-18.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_JONES_ASHLEY_2026-12-18",
+   "name": "Ashley Marie Jones",
+   "age": "31",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1797719652,
+   "photo": "photos/POR_JONES_ASHLEY_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_SAMO_JULIAN_2026-12-19",
+   "name": "Julian Barris Samo",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
+   "more": 0,
+   "ts": 1797719648,
+   "photo": null
+  },
+  {
+   "key": "ALL_COOPER_GIOVANNI_2026-12-19",
+   "name": "Giovanni Cooper",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement - Physical",
+   "more": 1,
+   "ts": 1797719646,
+   "photo": "photos/ALL_COOPER_GIOVANNI_2026-12-19.jpg"
+  },
   {
    "key": "POR_SELIGER_RYAN_2026-12-18",
    "name": "Ryan Keith Seliger",
@@ -2609,61 +2642,6 @@
    "more": 5,
    "ts": 1797464046,
    "photo": "photos/ALL_MILLER_DAVIS_2026-12-16.jpg"
-  },
-  {
-   "key": "VAN_GOOCH_JOANNA_2026-12-16",
-   "name": "Joanna Jean Gooch",
-   "age": "41",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Parole Violation",
-   "more": 0,
-   "ts": 1797460452,
-   "photo": "photos/VAN_GOOCH_JOANNA_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_ROBINSON_EARNEST_2026-12-16",
-   "name": "Earnest Robinson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797460450,
-   "photo": "photos/ALL_ROBINSON_EARNEST_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_PINGRY_STACY_2026-12-16",
-   "name": "Stacy Pingry",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797460449,
-   "photo": "photos/ALL_PINGRY_STACY_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_BARNES_TERRI_2026-12-16",
-   "name": "Terri Barnes",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Theft Shoplifting Prior Unrelated Conviction Theft or Conversion",
-   "more": 0,
-   "ts": 1797460448,
-   "photo": "photos/ALL_BARNES_TERRI_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_WOOD_ZANE_2026-12-16",
-   "name": "Zane Wood",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Dealing in Methamphetamine",
-   "more": 4,
-   "ts": 1797460447,
-   "photo": "photos/ALL_WOOD_ZANE_2026-12-16.jpg"
   },
   {
    "key": "POR_WOLAK_JAYANA_2026-12-15",
