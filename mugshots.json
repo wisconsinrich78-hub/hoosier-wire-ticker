@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-19T05:00:51+00:00",
+ "updated": "2026-12-19T05:34:25+00:00",
  "items": [
+  {
+   "key": "ALL_KELLEY_SHERRYL_2026-12-18",
+   "name": "Sherryl Kelley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1797658450,
+   "photo": "photos/ALL_KELLEY_SHERRYL_2026-12-18.jpg"
+  },
   {
    "key": "VAN_RODRIGUEZ_MINDY_2026-12-18",
    "name": "Mindy Sue Rodriguez",
@@ -420,17 +431,6 @@
    "photo": "photos/ALL_VILLAFANA_JOHANNA_2026-12-18.jpg"
   },
   {
-   "key": "ALL_GOFF_WOLFSION_2026-12-18",
-   "name": "Wolfsion Goff",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Prior Conviction",
-   "more": 2,
-   "ts": 1797626045,
-   "photo": "photos/ALL_GOFF_WOLFSION_2026-12-18.jpg"
-  },
-  {
    "key": "MAD_RUTH_JESSICA_2026-12-18",
    "name": "Jessica Renee Ruth",
    "age": "24",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_KELLEY_SHERRYL_2026-12-18",
+   "name": "Sherryl Kelley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1797658450,
+   "photo": "photos/ALL_KELLEY_SHERRYL_2026-12-18.jpg"
+  },
   {
    "key": "VAN_RODRIGUEZ_MINDY_2026-12-18",
    "name": "Mindy Sue Rodriguez",
