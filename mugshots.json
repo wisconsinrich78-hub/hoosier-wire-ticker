@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:34:23+00:00",
+ "updated": "2026-12-19T20:34:22+00:00",
  "items": [
   {
    "key": "POR_SELIGER_RYAN_2026-12-18",
@@ -2730,50 +2730,6 @@
    "more": 2,
    "ts": 1797456845,
    "photo": "photos/ALL_HOUR_ALEXANDER_2026-12-16.jpg"
-  },
-  {
-   "key": "VAN_GOSSETT_MARYANN_2026-12-16",
-   "name": "Maryann Elizabeth Gossett",
-   "age": "38",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797453249,
-   "photo": "photos/VAN_GOSSETT_MARYANN_2026-12-16.jpg"
-  },
-  {
-   "key": "VAN_THAYER_AMBER_2026-12-16",
-   "name": "Amber Lynn Thayer",
-   "age": "39",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft- Prior Unrelated Conviction for Theft or Conversion",
-   "more": 1,
-   "ts": 1797453248,
-   "photo": null
-  },
-  {
-   "key": "ALL_MENDOZA_JONQUIL_2026-12-16",
-   "name": "Jonquil Mendoza",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Battery",
-   "more": 1,
-   "ts": 1797453247,
-   "photo": "photos/ALL_MENDOZA_JONQUIL_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_FUQUA_DEMONTRE_2026-12-16",
-   "name": "Demontre Fuqua",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Theft All Other Larceny Prior Unrelated Conviction Theft or Conversion",
-   "more": 0,
-   "ts": 1797453246,
-   "photo": "photos/ALL_FUQUA_DEMONTRE_2026-12-16.jpg"
   },
   {
    "key": "POR_HAMMOCK_AUTUMN_2026-12-15",
