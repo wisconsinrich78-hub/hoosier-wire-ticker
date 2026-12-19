@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-19T02:34:27+00:00",
+ "updated": "2026-12-19T03:34:23+00:00",
  "items": [
+  {
+   "key": "VAN_PUTNAM_ANTHONY_2026-12-18",
+   "name": "Anthony Michael Putnam",
+   "age": "41",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 0,
+   "ts": 1797651248,
+   "photo": "photos/VAN_PUTNAM_ANTHONY_2026-12-18.jpg"
+  },
   {
    "key": "MAD_WHITAKER_WENDY_2026-12-18",
    "name": "Wendy Elaine Whitaker",
@@ -486,17 +497,6 @@
    "photo": "photos/POR_STROM_TIMOTHY_2026-12-17.jpg"
   },
   {
-   "key": "VAN_SHUTT_GREGORY_2026-12-18",
-   "name": "Gregory Shawn Shutt",
-   "age": "63",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797618848,
-   "photo": "photos/VAN_SHUTT_GREGORY_2026-12-18.jpg"
-  },
-  {
    "key": "ALL_SEWELL_AKIYAH_2026-12-18",
    "name": "Akiyah Sewell",
    "age": "",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_PUTNAM_ANTHONY_2026-12-18",
+   "name": "Anthony Michael Putnam",
+   "age": "41",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 0,
+   "ts": 1797651248,
+   "photo": "photos/VAN_PUTNAM_ANTHONY_2026-12-18.jpg"
+  },
   {
    "key": "MAD_WHITAKER_WENDY_2026-12-18",
    "name": "Wendy Elaine Whitaker",
