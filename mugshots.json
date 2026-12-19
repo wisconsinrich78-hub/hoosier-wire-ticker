@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-19T01:34:37+00:00",
+ "updated": "2026-12-19T02:34:27+00:00",
  "items": [
+  {
+   "key": "MAD_WHITAKER_WENDY_2026-12-18",
+   "name": "Wendy Elaine Whitaker",
+   "age": "49",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Failure To Appear - Jail Booking",
+   "more": 0,
+   "ts": 1797647663,
+   "photo": "photos/MAD_WHITAKER_WENDY_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_LYNN_EMILY_2026-12-18",
+   "name": "Emily Smith Lynn",
+   "age": "46",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797647647,
+   "photo": "photos/VAN_LYNN_EMILY_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_MANCO_DONALD_2026-12-18",
+   "name": "Donald Manco",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated W/ Sched I or II Cont Substance",
+   "more": 2,
+   "ts": 1797647645,
+   "photo": null
+  },
+  {
+   "key": "ALL_BENNETT_JAMES_2026-12-18",
+   "name": "James Bennett",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 0,
+   "ts": 1797647644,
+   "photo": "photos/ALL_BENNETT_JAMES_2026-12-18.jpg"
+  },
   {
    "key": "MAD_ROBINSON_TIANA_2026-12-18",
    "name": "Tiana Iesha Robinson",
@@ -464,17 +508,6 @@
    "photo": "photos/ALL_SEWELL_AKIYAH_2026-12-18.jpg"
   },
   {
-   "key": "ALL_VELASCOMENDEZ_JONATHANEISEO_2026-12-18",
-   "name": "Jonathaneiseo Velascomendez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Speed Contest - Highway or Street",
-   "more": 2,
-   "ts": 1797618845,
-   "photo": "photos/ALL_VELASCOMENDEZ_JONATHANEISEO_2026-12-18.jpg"
-  },
-  {
    "key": "MAD_REEL_MARION_2026-12-18",
    "name": "Marion Elwood Reel",
    "age": "34",
@@ -495,42 +528,53 @@
    "more": 0,
    "ts": 1797615251,
    "photo": "photos/POR_NELSON_CONNIE_2026-12-17.jpg"
-  },
-  {
-   "key": "VAN_BIGHAM_WILLIAM_2026-12-18",
-   "name": "William Lloyd Bigham",
-   "age": "62",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797615247,
-   "photo": "photos/VAN_BIGHAM_WILLIAM_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_WARE_TREVEON_2026-12-18",
-   "name": "Treveon Ware",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1797615245,
-   "photo": "photos/ALL_WARE_TREVEON_2026-12-18.jpg"
-  },
-  {
-   "key": "MAD_SCAIFE_DONALD_2026-12-18",
-   "name": "Donald B Junior Scaife",
-   "age": "31",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Driving while suspended- prior suspension within 10 years",
-   "more": 1,
-   "ts": 1797611668,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_WHITAKER_WENDY_2026-12-18",
+   "name": "Wendy Elaine Whitaker",
+   "age": "49",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Failure To Appear - Jail Booking",
+   "more": 0,
+   "ts": 1797647663,
+   "photo": "photos/MAD_WHITAKER_WENDY_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_LYNN_EMILY_2026-12-18",
+   "name": "Emily Smith Lynn",
+   "age": "46",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797647647,
+   "photo": "photos/VAN_LYNN_EMILY_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_MANCO_DONALD_2026-12-18",
+   "name": "Donald Manco",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated W/ Sched I or II Cont Substance",
+   "more": 2,
+   "ts": 1797647645,
+   "photo": null
+  },
+  {
+   "key": "ALL_BENNETT_JAMES_2026-12-18",
+   "name": "James Bennett",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 0,
+   "ts": 1797647644,
+   "photo": "photos/ALL_BENNETT_JAMES_2026-12-18.jpg"
+  },
   {
    "key": "MAD_ROBINSON_TIANA_2026-12-18",
    "name": "Tiana Iesha Robinson",
