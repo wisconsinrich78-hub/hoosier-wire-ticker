@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-19T03:34:23+00:00",
+ "updated": "2026-12-19T04:34:31+00:00",
  "items": [
+  {
+   "key": "VAN_RODRIGUEZ_MINDY_2026-12-18",
+   "name": "Mindy Sue Rodriguez",
+   "age": "46",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797654849,
+   "photo": null
+  },
+  {
+   "key": "ALL_HARRIS_GEORON_2026-12-18",
+   "name": "Georon Harris",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1797654848,
+   "photo": "photos/ALL_HARRIS_GEORON_2026-12-18.jpg"
+  },
   {
    "key": "VAN_PUTNAM_ANTHONY_2026-12-18",
    "name": "Anthony Michael Putnam",
@@ -464,17 +486,6 @@
    "photo": "photos/VAN_EBLE_STEVEN_2026-12-18.jpg"
   },
   {
-   "key": "VAN_SIMMONS_HERSHEL_2026-12-18",
-   "name": "Hershel Lee Simmons",
-   "age": "52",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Parole Violation",
-   "more": 0,
-   "ts": 1797622445,
-   "photo": "photos/VAN_SIMMONS_HERSHEL_2026-12-18.jpg"
-  },
-  {
    "key": "POR_TAYLOR_DARRELL_2026-12-17",
    "name": "Darrell Lavar Taylor",
    "age": "25",
@@ -495,17 +506,6 @@
    "more": 0,
    "ts": 1797618852,
    "photo": "photos/POR_STROM_TIMOTHY_2026-12-17.jpg"
-  },
-  {
-   "key": "ALL_SEWELL_AKIYAH_2026-12-18",
-   "name": "Akiyah Sewell",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1797618846,
-   "photo": "photos/ALL_SEWELL_AKIYAH_2026-12-18.jpg"
   },
   {
    "key": "MAD_REEL_MARION_2026-12-18",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_RODRIGUEZ_MINDY_2026-12-18",
+   "name": "Mindy Sue Rodriguez",
+   "age": "46",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797654849,
+   "photo": null
+  },
+  {
+   "key": "ALL_HARRIS_GEORON_2026-12-18",
+   "name": "Georon Harris",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1797654848,
+   "photo": "photos/ALL_HARRIS_GEORON_2026-12-18.jpg"
+  },
   {
    "key": "VAN_PUTNAM_ANTHONY_2026-12-18",
    "name": "Anthony Michael Putnam",
