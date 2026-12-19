@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:34:22+00:00",
+ "updated": "2026-12-19T21:34:22+00:00",
  "items": [
   {
    "key": "POR_SELIGER_RYAN_2026-12-18",
@@ -2666,17 +2666,6 @@
    "photo": "photos/ALL_WOOD_ZANE_2026-12-16.jpg"
   },
   {
-   "key": "MAD_GARRETT_AUSTIN_2026-12-16",
-   "name": "Austin Eric-Wayne Garrett",
-   "age": "29",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Dealing cocaine or narcotic drug",
-   "more": 0,
-   "ts": 1797456858,
-   "photo": null
-  },
-  {
    "key": "POR_WOLAK_JAYANA_2026-12-15",
    "name": "Jayana Brooklyn Wolak",
    "age": "29",
@@ -2686,50 +2675,6 @@
    "more": 0,
    "ts": 1797456853,
    "photo": "photos/POR_WOLAK_JAYANA_2026-12-15.jpg"
-  },
-  {
-   "key": "VAN_CABELL_TREMAIN_2026-12-16",
-   "name": "Tremain Vanness Cabell",
-   "age": "52",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 1,
-   "ts": 1797456848,
-   "photo": "photos/VAN_CABELL_TREMAIN_2026-12-16.jpg"
-  },
-  {
-   "key": "VAN_GARRETT_JAMES_2026-12-16",
-   "name": "James Lee Mcqueen Garrett",
-   "age": "35",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 2,
-   "ts": 1797456848,
-   "photo": "photos/VAN_GARRETT_JAMES_2026-12-16.jpg"
-  },
-  {
-   "key": "VAN_WILKERSON_DARRELL_2026-12-16",
-   "name": "Darrell Ray Wilkerson",
-   "age": "39",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 0,
-   "ts": 1797456846,
-   "photo": null
-  },
-  {
-   "key": "ALL_HOUR_ALEXANDER_2026-12-16",
-   "name": "Alexander Hour",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 2,
-   "ts": 1797456845,
-   "photo": "photos/ALL_HOUR_ALEXANDER_2026-12-16.jpg"
   },
   {
    "key": "POR_HAMMOCK_AUTUMN_2026-12-15",
