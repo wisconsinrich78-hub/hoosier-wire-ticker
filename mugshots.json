@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-19T18:34:22+00:00",
+ "updated": "2026-12-19T19:34:23+00:00",
  "items": [
+  {
+   "key": "POR_SELIGER_RYAN_2026-12-18",
+   "name": "Ryan Keith Seliger",
+   "age": "40",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Weekender",
+   "more": 1,
+   "ts": 1797708852,
+   "photo": "photos/POR_SELIGER_RYAN_2026-12-18.jpg"
+  },
+  {
+   "key": "POR_DRZEWIECKI_WILLIAM_2026-12-18",
+   "name": "William Jay Drzewiecki",
+   "age": "37",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Weekender",
+   "more": 0,
+   "ts": 1797708851,
+   "photo": "photos/POR_DRZEWIECKI_WILLIAM_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_RODRIGUEZ_HARRY_2026-12-19",
+   "name": "Harry Steve Rodriguez",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 2,
+   "ts": 1797708847,
+   "photo": null
+  },
+  {
+   "key": "VAN_RISSE_DENISE_2026-12-19",
+   "name": "Denise Michelle Risse",
+   "age": "57",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797708847,
+   "photo": "photos/VAN_RISSE_DENISE_2026-12-19.jpg"
+  },
+  {
+   "key": "VAN_GIBSON_JASON_2026-12-19",
+   "name": "Jason Lee Gibson",
+   "age": "54",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797708846,
+   "photo": "photos/VAN_GIBSON_JASON_2026-12-19.jpg"
+  },
   {
    "key": "ALL_WARNER_MONTANA_2026-12-19",
    "name": "Montana Warner",
@@ -473,64 +528,64 @@
    "more": 0,
    "ts": 1797640451,
    "photo": "photos/VAN_CRAIG_JONATHAN_2026-12-18.jpg"
+  }
+ ],
+ "all_items": [
+  {
+   "key": "POR_SELIGER_RYAN_2026-12-18",
+   "name": "Ryan Keith Seliger",
+   "age": "40",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Weekender",
+   "more": 1,
+   "ts": 1797708852,
+   "photo": "photos/POR_SELIGER_RYAN_2026-12-18.jpg"
   },
   {
-   "key": "VAN_BOYER_DAVID_2026-12-18",
-   "name": "David Wesley Boyer",
-   "age": "29",
+   "key": "POR_DRZEWIECKI_WILLIAM_2026-12-18",
+   "name": "William Jay Drzewiecki",
+   "age": "37",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Weekender",
+   "more": 0,
+   "ts": 1797708851,
+   "photo": "photos/POR_DRZEWIECKI_WILLIAM_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_RODRIGUEZ_HARRY_2026-12-19",
+   "name": "Harry Steve Rodriguez",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 2,
+   "ts": 1797708847,
+   "photo": null
+  },
+  {
+   "key": "VAN_RISSE_DENISE_2026-12-19",
+   "name": "Denise Michelle Risse",
+   "age": "57",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797708847,
+   "photo": "photos/VAN_RISSE_DENISE_2026-12-19.jpg"
+  },
+  {
+   "key": "VAN_GIBSON_JASON_2026-12-19",
+   "name": "Jason Lee Gibson",
+   "age": "54",
    "county": "Vanderburgh County",
    "region": "south",
    "charge": "Petition to Revoke Probation",
    "more": 0,
-   "ts": 1797640450,
-   "photo": null
+   "ts": 1797708846,
+   "photo": "photos/VAN_GIBSON_JASON_2026-12-19.jpg"
   },
-  {
-   "key": "VAN_PALMER_KEITH_2026-12-18",
-   "name": "Keith Delano Palmer",
-   "age": "60",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Parole Violation",
-   "more": 0,
-   "ts": 1797640450,
-   "photo": null
-  },
-  {
-   "key": "VAN_WILLIAMS_JOHNNA_2026-12-18",
-   "name": "Johnna Denise Williams",
-   "age": "39",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "False Reporting; False Informing",
-   "more": 4,
-   "ts": 1797640449,
-   "photo": null
-  },
-  {
-   "key": "VAN_ARMSTEAD_TEANA_2026-12-18",
-   "name": "Teana Nykia Armstead",
-   "age": "30",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft- Prior Unrelated Conviction for Theft or Conversion",
-   "more": 0,
-   "ts": 1797636847,
-   "photo": "photos/VAN_ARMSTEAD_TEANA_2026-12-18.jpg"
-  },
-  {
-   "key": "MAD_REEDER_KIRSTEN_2026-12-18",
-   "name": "Kirsten Sue Reeder",
-   "age": "34",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797633251,
-   "photo": "photos/MAD_REEDER_KIRSTEN_2026-12-18.jpg"
-  }
- ],
- "all_items": [
   {
    "key": "ALL_WARNER_MONTANA_2026-12-19",
    "name": "Montana Warner",
@@ -2730,28 +2785,6 @@
    "more": 0,
    "ts": 1797449649,
    "photo": "photos/POR_HAMMOCK_AUTUMN_2026-12-15.jpg"
-  },
-  {
-   "key": "VAN_KHAN_CHASITY_2026-12-16",
-   "name": "Chasity Alyssa Khan",
-   "age": "39",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1797449646,
-   "photo": "photos/VAN_KHAN_CHASITY_2026-12-16.jpg"
-  },
-  {
-   "key": "VAN_PHILLIPS_DAVID_2026-12-16",
-   "name": "David Lamont Phillips",
-   "age": "50",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 0,
-   "ts": 1797449645,
-   "photo": null
   },
   {
    "key": "VAN_BROKAW_PAMELA_2026-12-16",
