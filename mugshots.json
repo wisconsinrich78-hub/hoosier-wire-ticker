@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-18T23:34:24+00:00",
+ "updated": "2026-12-19T00:34:26+00:00",
  "items": [
+  {
+   "key": "MAD_YANEZ_CAESAR_2026-12-18",
+   "name": "Caesar Harry Yanez",
+   "age": "57",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797640463,
+   "photo": "photos/MAD_YANEZ_CAESAR_2026-12-18.jpg"
+  },
+  {
+   "key": "MAD_RITENOUR_DANNIE_2026-12-18",
+   "name": "Dannie Lee Junior Ritenour",
+   "age": "69",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Court Commitment",
+   "more": 0,
+   "ts": 1797640461,
+   "photo": "photos/MAD_RITENOUR_DANNIE_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_CRAIG_JONATHAN_2026-12-18",
+   "name": "Jonathan Allan Craig",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Shoplifting - Nibrs",
+   "more": 0,
+   "ts": 1797640451,
+   "photo": "photos/VAN_CRAIG_JONATHAN_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_BOYER_DAVID_2026-12-18",
+   "name": "David Wesley Boyer",
+   "age": "29",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797640450,
+   "photo": null
+  },
+  {
+   "key": "VAN_PALMER_KEITH_2026-12-18",
+   "name": "Keith Delano Palmer",
+   "age": "60",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1797640450,
+   "photo": null
+  },
+  {
+   "key": "VAN_WILLIAMS_JOHNNA_2026-12-18",
+   "name": "Johnna Denise Williams",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "False Reporting; False Informing",
+   "more": 4,
+   "ts": 1797640449,
+   "photo": null
+  },
+  {
+   "key": "ALL_UNDERWOOD_KAMARI_2026-12-18",
+   "name": "Kamari Underwood",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1797640448,
+   "photo": "photos/ALL_UNDERWOOD_KAMARI_2026-12-18.jpg"
+  },
   {
    "key": "VAN_ARMSTEAD_TEANA_2026-12-18",
    "name": "Teana Nykia Armstead",
@@ -451,86 +528,86 @@
    "more": 0,
    "ts": 1797611659,
    "photo": "photos/POR_CAMPBELL_GEORGINE_2026-12-17.jpg"
+  }
+ ],
+ "all_items": [
+  {
+   "key": "MAD_YANEZ_CAESAR_2026-12-18",
+   "name": "Caesar Harry Yanez",
+   "age": "57",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797640463,
+   "photo": "photos/MAD_YANEZ_CAESAR_2026-12-18.jpg"
   },
   {
-   "key": "POR_HOWARD_JAMES_2026-12-17",
-   "name": "James Terrell Howard",
-   "age": "43",
-   "county": "Porter County",
-   "region": "northwest",
+   "key": "MAD_RITENOUR_DANNIE_2026-12-18",
+   "name": "Dannie Lee Junior Ritenour",
+   "age": "69",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Court Commitment",
+   "more": 0,
+   "ts": 1797640461,
+   "photo": "photos/MAD_RITENOUR_DANNIE_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_CRAIG_JONATHAN_2026-12-18",
+   "name": "Jonathan Allan Craig",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
    "charge": "Theft- Shoplifting - Nibrs",
    "more": 0,
-   "ts": 1797611658,
-   "photo": "photos/POR_HOWARD_JAMES_2026-12-17.jpg"
+   "ts": 1797640451,
+   "photo": "photos/VAN_CRAIG_JONATHAN_2026-12-18.jpg"
   },
   {
-   "key": "VAN_ARCHIBALD_BRYAN_2026-12-18",
-   "name": "Bryan James Archibald",
-   "age": "37",
+   "key": "VAN_BOYER_DAVID_2026-12-18",
+   "name": "David Wesley Boyer",
+   "age": "29",
    "county": "Vanderburgh County",
    "region": "south",
-   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
-   "more": 2,
-   "ts": 1797611654,
-   "photo": "photos/VAN_ARCHIBALD_BRYAN_2026-12-18.jpg"
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797640450,
+   "photo": null
   },
   {
-   "key": "VAN_PRUETT_CODY_2026-12-18",
-   "name": "Cody Lee Pruett",
-   "age": "27",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Resisting Law Enforcement (A Misd)",
-   "more": 2,
-   "ts": 1797611654,
-   "photo": "photos/VAN_PRUETT_CODY_2026-12-18.jpg"
-  },
-  {
-   "key": "VAN_WOOLFOLK_JAMES_2026-12-18",
-   "name": "James Douglas Woolfolk",
-   "age": "58",
+   "key": "VAN_PALMER_KEITH_2026-12-18",
+   "name": "Keith Delano Palmer",
+   "age": "60",
    "county": "Vanderburgh County",
    "region": "south",
    "charge": "Parole Violation",
    "more": 0,
-   "ts": 1797611652,
-   "photo": "photos/VAN_WOOLFOLK_JAMES_2026-12-18.jpg"
+   "ts": 1797640450,
+   "photo": null
   },
   {
-   "key": "ALL_PHLIPOT_TRAVIS_2026-12-18",
-   "name": "Travis Phlipot",
+   "key": "VAN_WILLIAMS_JOHNNA_2026-12-18",
+   "name": "Johnna Denise Williams",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "False Reporting; False Informing",
+   "more": 4,
+   "ts": 1797640449,
+   "photo": null
+  },
+  {
+   "key": "ALL_UNDERWOOD_KAMARI_2026-12-18",
+   "name": "Kamari Underwood",
    "age": "",
    "county": "Allen County",
    "region": "northeast",
-   "charge": "Possession of Cocaine or Narcotic Drug",
-   "more": 2,
-   "ts": 1797611651,
-   "photo": "photos/ALL_PHLIPOT_TRAVIS_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_CROWDER_REGINALD_2026-12-18",
-   "name": "Reginald Crowder",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
+   "charge": "Home Detention Placement Violation",
    "more": 0,
-   "ts": 1797611650,
-   "photo": "photos/ALL_CROWDER_REGINALD_2026-12-18.jpg"
+   "ts": 1797640448,
+   "photo": "photos/ALL_UNDERWOOD_KAMARI_2026-12-18.jpg"
   },
-  {
-   "key": "POR_KIFER_GABRIELLE_2026-12-17",
-   "name": "Gabrielle Ann Kifer",
-   "age": "38",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Domestic Battery-Adult Knowing Presence of Child Less Than 16 Years\u2026",
-   "more": 0,
-   "ts": 1797586450,
-   "photo": "photos/POR_KIFER_GABRIELLE_2026-12-17.jpg"
-  }
- ],
- "all_items": [
   {
    "key": "VAN_ARMSTEAD_TEANA_2026-12-18",
    "name": "Teana Nykia Armstead",
@@ -2512,94 +2589,6 @@
    "photo": "photos/ALL_WASHINGTON_MARKETHIA_2026-12-16.jpg"
   },
   {
-   "key": "VAN_BOSSE_JEREMY_2026-12-15",
-   "name": "Jeremy James Bosse",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Traffic-Driving W/Lic Susp Prior Inf [Am]",
-   "more": 3,
-   "ts": 1797399245,
-   "photo": null
-  },
-  {
-   "key": "ALL_BUCHER_LAUREN_2026-12-15",
-   "name": "Lauren Bucher",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 3,
-   "ts": 1797399243,
-   "photo": null
-  },
-  {
-   "key": "MAD_DELGADO_JOSE_2026-12-15",
-   "name": "Jose Manual Junior Delgado",
-   "age": "51",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Battery - B misdemeanor",
-   "more": 0,
-   "ts": 1797395654,
-   "photo": "photos/MAD_DELGADO_JOSE_2026-12-15.jpg"
-  },
-  {
-   "key": "VAN_MONTGOMERY_BRITTANY_2026-12-15",
-   "name": "Brittany Lyn Montgomery",
-   "age": "37",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797395649,
-   "photo": null
-  },
-  {
-   "key": "VAN_FISHER_JOSEPH_2026-12-15",
-   "name": "Joseph Martin Fisher",
-   "age": "44",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
-   "more": 0,
-   "ts": 1797395648,
-   "photo": null
-  },
-  {
-   "key": "ALL_TROOP_JESSICA_2026-12-15",
-   "name": "Jessica Troop",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Methamphetamine - at Least 10 but Less Than 28 Grams",
-   "more": 1,
-   "ts": 1797395647,
-   "photo": "photos/ALL_TROOP_JESSICA_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_VIRT_DILLON_2026-12-15",
-   "name": "Dillon Virt",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Public Nudity",
-   "more": 0,
-   "ts": 1797395646,
-   "photo": "photos/ALL_VIRT_DILLON_2026-12-15.jpg"
-  },
-  {
-   "key": "MAD_GOMEZSTHOMAS_RENEE_2026-12-15",
-   "name": "Renee Isaias Gomezsthomas",
-   "age": "40",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle while intoxicated- endangerment",
-   "more": 2,
-   "ts": 1797392053,
-   "photo": "photos/MAD_GOMEZSTHOMAS_RENEE_2026-12-15.jpg"
-  },
-  {
    "key": "VAN_WELLS_FRED_2026-12-15",
    "name": "Fred Macarthur Wells",
    "age": "45",
@@ -2609,72 +2598,6 @@
    "more": 2,
    "ts": 1797392045,
    "photo": "photos/VAN_WELLS_FRED_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_BRUNSON_CHRISTOPHER_2026-12-15",
-   "name": "Christopher Brunson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Theft Shoplifting",
-   "more": 0,
-   "ts": 1797388444,
-   "photo": "photos/ALL_BRUNSON_CHRISTOPHER_2026-12-15.jpg"
-  },
-  {
-   "key": "MAD_ROWLAND_JAMES_2026-12-15",
-   "name": "James Andrew Third Rowland",
-   "age": "43",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for Parole Violation - Jail Booking",
-   "more": 1,
-   "ts": 1797384859,
-   "photo": "photos/MAD_ROWLAND_JAMES_2026-12-15.jpg"
-  },
-  {
-   "key": "VAN_GIBSON_PAUL_2026-12-15",
-   "name": "Paul Russell Gibson",
-   "age": "19",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797384846,
-   "photo": "photos/VAN_GIBSON_PAUL_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_GREEN_KAMARI_2026-12-15",
-   "name": "Kamari Green",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 2,
-   "ts": 1797384845,
-   "photo": "photos/ALL_GREEN_KAMARI_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_VANDORP_HELENE_2026-12-15",
-   "name": "Helene Vandorp",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 1,
-   "ts": 1797381245,
-   "photo": "photos/ALL_VANDORP_HELENE_2026-12-15.jpg"
-  },
-  {
-   "key": "ALL_FOSTER_ELLIOT_2026-12-15",
-   "name": "Elliot Foster",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797381244,
-   "photo": "photos/ALL_FOSTER_ELLIOT_2026-12-15.jpg"
   },
   {
    "key": "VAN_FOX_TARICE_2026-12-15",
