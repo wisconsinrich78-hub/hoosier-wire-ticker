@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-19T00:34:26+00:00",
+ "updated": "2026-12-19T01:34:37+00:00",
  "items": [
+  {
+   "key": "MAD_ROBINSON_TIANA_2026-12-18",
+   "name": "Tiana Iesha Robinson",
+   "age": "32",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Contempt of Court - Jail Booking",
+   "more": 0,
+   "ts": 1797644069,
+   "photo": null
+  },
+  {
+   "key": "ALL_ERDLY_JUSTIN_2026-12-18",
+   "name": "Justin Erdly",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797644064,
+   "photo": "photos/ALL_ERDLY_JUSTIN_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_YOUNG_BREANNA_2026-12-18",
+   "name": "Breanna Young",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1797644063,
+   "photo": "photos/ALL_YOUNG_BREANNA_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_YOUNG_JENNIFER_2026-12-18",
+   "name": "Jennifer Marie Young",
+   "age": "58",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797644059,
+   "photo": "photos/VAN_YOUNG_JENNIFER_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_GAUER_MICHAEL_2026-12-18",
+   "name": "Michael David Gauer",
+   "age": "40",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Prior Unrelated Conviction for Theft or Conversion",
+   "more": 0,
+   "ts": 1797644057,
+   "photo": "photos/VAN_GAUER_MICHAEL_2026-12-18.jpg"
+  },
   {
    "key": "MAD_YANEZ_CAESAR_2026-12-18",
    "name": "Caesar Harry Yanez",
@@ -464,17 +519,6 @@
    "photo": "photos/ALL_WARE_TREVEON_2026-12-18.jpg"
   },
   {
-   "key": "ALL_WILLIS_TY_2026-12-18",
-   "name": "Ty Willis",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Recklessness",
-   "more": 0,
-   "ts": 1797615244,
-   "photo": "photos/ALL_WILLIS_TY_2026-12-18.jpg"
-  },
-  {
    "key": "MAD_SCAIFE_DONALD_2026-12-18",
    "name": "Donald B Junior Scaife",
    "age": "31",
@@ -484,53 +528,64 @@
    "more": 1,
    "ts": 1797611668,
    "photo": null
-  },
-  {
-   "key": "MAD_MOUNTAIN_DUANE_2026-12-18",
-   "name": "Duane Michael Mountain",
-   "age": "55",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation of Suspended Sentence - Jail Booking",
-   "more": 0,
-   "ts": 1797611666,
-   "photo": "photos/MAD_MOUNTAIN_DUANE_2026-12-18.jpg"
-  },
-  {
-   "key": "MAD_FLATT_ROBERT_2026-12-18",
-   "name": "Robert Jay Flatt",
-   "age": "60",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Court Commitment",
-   "more": 0,
-   "ts": 1797611664,
-   "photo": "photos/MAD_FLATT_ROBERT_2026-12-18.jpg"
-  },
-  {
-   "key": "POR_BARNETT_MARCELLUS_2026-12-17",
-   "name": "Marcellus Dijohn Barnett",
-   "age": "45",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1797611660,
-   "photo": "photos/POR_BARNETT_MARCELLUS_2026-12-17.jpg"
-  },
-  {
-   "key": "POR_CAMPBELL_GEORGINE_2026-12-17",
-   "name": "Georgine Marie Campbell",
-   "age": "37",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1797611659,
-   "photo": "photos/POR_CAMPBELL_GEORGINE_2026-12-17.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_ROBINSON_TIANA_2026-12-18",
+   "name": "Tiana Iesha Robinson",
+   "age": "32",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Contempt of Court - Jail Booking",
+   "more": 0,
+   "ts": 1797644069,
+   "photo": null
+  },
+  {
+   "key": "ALL_ERDLY_JUSTIN_2026-12-18",
+   "name": "Justin Erdly",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797644064,
+   "photo": "photos/ALL_ERDLY_JUSTIN_2026-12-18.jpg"
+  },
+  {
+   "key": "ALL_YOUNG_BREANNA_2026-12-18",
+   "name": "Breanna Young",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1797644063,
+   "photo": "photos/ALL_YOUNG_BREANNA_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_YOUNG_JENNIFER_2026-12-18",
+   "name": "Jennifer Marie Young",
+   "age": "58",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797644059,
+   "photo": "photos/VAN_YOUNG_JENNIFER_2026-12-18.jpg"
+  },
+  {
+   "key": "VAN_GAUER_MICHAEL_2026-12-18",
+   "name": "Michael David Gauer",
+   "age": "40",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Prior Unrelated Conviction for Theft or Conversion",
+   "more": 0,
+   "ts": 1797644057,
+   "photo": "photos/VAN_GAUER_MICHAEL_2026-12-18.jpg"
+  },
   {
    "key": "MAD_YANEZ_CAESAR_2026-12-18",
    "name": "Caesar Harry Yanez",
