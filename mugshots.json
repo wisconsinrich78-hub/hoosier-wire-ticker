@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:34:31+00:00",
+ "updated": "2026-12-19T05:00:51+00:00",
  "items": [
   {
    "key": "VAN_RODRIGUEZ_MINDY_2026-12-18",
@@ -2719,6 +2719,28 @@
    "more": 0,
    "ts": 1797402844,
    "photo": "photos/ALL_WASHINGTON_MARKETHIA_2026-12-16.jpg"
+  },
+  {
+   "key": "VAN_BOSSE_JEREMY_2026-12-15",
+   "name": "Jeremy James Bosse",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Traffic-Driving W/Lic Susp Prior Inf [Am]",
+   "more": 3,
+   "ts": 1797399245,
+   "photo": null
+  },
+  {
+   "key": "VAN_FISHER_JOSEPH_2026-12-15",
+   "name": "Joseph Martin Fisher",
+   "age": "44",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
+   "more": 0,
+   "ts": 1797395648,
+   "photo": null
   },
   {
    "key": "VAN_WELLS_FRED_2026-12-15",
