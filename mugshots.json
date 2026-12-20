@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-19T23:35:12+00:00",
+ "updated": "2026-12-20T00:34:43+00:00",
  "items": [
+  {
+   "key": "VAN_TEVAULT_ADAM_2026-12-19",
+   "name": "Adam John Tevault",
+   "age": "38",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Methamphetamine",
+   "more": 0,
+   "ts": 1797726861,
+   "photo": "photos/VAN_TEVAULT_ADAM_2026-12-19.jpg"
+  },
+  {
+   "key": "VAN_DITSWORTH_RICHARD_2026-12-19",
+   "name": "Richard Carl Ditsworth",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Correction- Sex Offender Fail to Possess Indiana Drivers Lic",
+   "more": 0,
+   "ts": 1797726860,
+   "photo": "photos/VAN_DITSWORTH_RICHARD_2026-12-19.jpg"
+  },
+  {
+   "key": "ALL_SAMARDZIC_ADALET_2026-12-19",
+   "name": "Adalet Samardzic",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Conversion",
+   "more": 0,
+   "ts": 1797726858,
+   "photo": "photos/ALL_SAMARDZIC_ADALET_2026-12-19.jpg"
+  },
   {
    "key": "ALL_KIDWELL_GAGE_2026-12-19",
    "name": "Gage Kidwell",
@@ -442,17 +475,6 @@
    "photo": "photos/ALL_HAIRSTON_TAKIA_2026-12-19.jpg"
   },
   {
-   "key": "ALL_HIT_SA_2026-12-19",
-   "name": "Sa Hit",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Residential Entry",
-   "more": 0,
-   "ts": 1797662044,
-   "photo": "photos/ALL_HIT_SA_2026-12-19.jpg"
-  },
-  {
    "key": "VAN_RODRIGUEZ_MINDY_2026-12-18",
    "name": "Mindy Sue Rodriguez",
    "age": "46",
@@ -506,31 +528,42 @@
    "more": 0,
    "ts": 1797644069,
    "photo": null
-  },
-  {
-   "key": "VAN_YOUNG_JENNIFER_2026-12-18",
-   "name": "Jennifer Marie Young",
-   "age": "58",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1797644059,
-   "photo": "photos/VAN_YOUNG_JENNIFER_2026-12-18.jpg"
-  },
-  {
-   "key": "VAN_GAUER_MICHAEL_2026-12-18",
-   "name": "Michael David Gauer",
-   "age": "40",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft- Prior Unrelated Conviction for Theft or Conversion",
-   "more": 0,
-   "ts": 1797644057,
-   "photo": "photos/VAN_GAUER_MICHAEL_2026-12-18.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_TEVAULT_ADAM_2026-12-19",
+   "name": "Adam John Tevault",
+   "age": "38",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Methamphetamine",
+   "more": 0,
+   "ts": 1797726861,
+   "photo": "photos/VAN_TEVAULT_ADAM_2026-12-19.jpg"
+  },
+  {
+   "key": "VAN_DITSWORTH_RICHARD_2026-12-19",
+   "name": "Richard Carl Ditsworth",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Correction- Sex Offender Fail to Possess Indiana Drivers Lic",
+   "more": 0,
+   "ts": 1797726860,
+   "photo": "photos/VAN_DITSWORTH_RICHARD_2026-12-19.jpg"
+  },
+  {
+   "key": "ALL_SAMARDZIC_ADALET_2026-12-19",
+   "name": "Adalet Samardzic",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Conversion",
+   "more": 0,
+   "ts": 1797726858,
+   "photo": "photos/ALL_SAMARDZIC_ADALET_2026-12-19.jpg"
+  },
   {
    "key": "ALL_KIDWELL_GAGE_2026-12-19",
    "name": "Gage Kidwell",
@@ -2499,127 +2532,6 @@
    "more": 0,
    "ts": 1797485647,
    "photo": null
-  },
-  {
-   "key": "MAD_MCGANN_JOS_2026-12-16",
-   "name": "Jos Andrew Mcgann",
-   "age": "37",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for 10 day Probation Violation - Jail Booking",
-   "more": 1,
-   "ts": 1797474856,
-   "photo": "photos/MAD_MCGANN_JOS_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_FLORES_AARON_2026-12-16",
-   "name": "Aaron Flores",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement - Physical",
-   "more": 3,
-   "ts": 1797474846,
-   "photo": "photos/ALL_FLORES_AARON_2026-12-16.jpg"
-  },
-  {
-   "key": "VAN_GYDEN_HASANI_2026-12-16",
-   "name": "Hasani Alexandria Gyden",
-   "age": "29",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797471254,
-   "photo": "photos/VAN_GYDEN_HASANI_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_THAN_YIN_2026-12-16",
-   "name": "Yin Than",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass Meeting Level 6 Felony Requirements",
-   "more": 0,
-   "ts": 1797471251,
-   "photo": "photos/ALL_THAN_YIN_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_COTTON_ROBERT_2026-12-16",
-   "name": "Robert Cotton",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1797471250,
-   "photo": "photos/ALL_COTTON_ROBERT_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_TILLMAN_JOE_2026-12-16",
-   "name": "Joe Tillman",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1797471249,
-   "photo": null
-  },
-  {
-   "key": "VAN_KELLEMS_JOSHUA_2026-12-16",
-   "name": "Joshua William Kellems",
-   "age": "29",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 2,
-   "ts": 1797467652,
-   "photo": null
-  },
-  {
-   "key": "VAN_OBRIEN_KEVIN_2026-12-16",
-   "name": "Kevin Padraic Obrien",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1797467651,
-   "photo": null
-  },
-  {
-   "key": "ALL_SIMPSON_DONALD_2026-12-16",
-   "name": "Donald Simpson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Murder",
-   "more": 1,
-   "ts": 1797467650,
-   "photo": "photos/ALL_SIMPSON_DONALD_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_LICHTENSTIGERJONES_TYLAN_2026-12-16",
-   "name": "Tylan Lichtenstiger-Jones",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 4,
-   "ts": 1797467648,
-   "photo": "photos/ALL_LICHTENSTIGERJONES_TYLAN_2026-12-16.jpg"
-  },
-  {
-   "key": "ALL_WADDLES_BRYON_2026-12-16",
-   "name": "Bryon Waddles",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797467647,
-   "photo": "photos/ALL_WADDLES_BRYON_2026-12-16.jpg"
   },
   {
    "key": "POR_SASSER_AUTUMN_2026-12-15",
