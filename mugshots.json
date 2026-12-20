@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T22:34:20+00:00",
+ "updated": "2026-12-20T23:34:23+00:00",
  "items": [
+  {
+   "key": "ALL_HANDLEY_LESLIE_2026-12-20",
+   "name": "Leslie Handley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Battery to Public Safety Official Causing Bodily Injury",
+   "more": 4,
+   "ts": 1797809647,
+   "photo": "photos/ALL_HANDLEY_LESLIE_2026-12-20.jpg"
+  },
   {
    "key": "POR_RICHARDSONWILLIS_BRENDAN_2026-12-19",
    "name": "Brendan Amir Richardson-Willis",
@@ -464,17 +475,6 @@
    "photo": null
   },
   {
-   "key": "ALL_WASHINGTON_ANTWONE_2026-12-19",
-   "name": "Antwone Washington",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy Prior Conviction",
-   "more": 1,
-   "ts": 1797734049,
-   "photo": "photos/ALL_WASHINGTON_ANTWONE_2026-12-19.jpg"
-  },
-  {
    "key": "MAD_WOLNER_MAXWELL_2026-12-19",
    "name": "Maxwell David Wolner",
    "age": "41",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_HANDLEY_LESLIE_2026-12-20",
+   "name": "Leslie Handley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Battery to Public Safety Official Causing Bodily Injury",
+   "more": 4,
+   "ts": 1797809647,
+   "photo": "photos/ALL_HANDLEY_LESLIE_2026-12-20.jpg"
+  },
   {
    "key": "POR_RICHARDSONWILLIS_BRENDAN_2026-12-19",
    "name": "Brendan Amir Richardson-Willis",
@@ -2554,17 +2565,6 @@
    "more": 0,
    "ts": 1797550470,
    "photo": "photos/POR_RICHARDSON_DAVID_2026-12-16.jpg"
-  },
-  {
-   "key": "VAN_COLEMAN_MICKEY_2026-12-17",
-   "name": "Mickey Skyler Coleman",
-   "age": "36",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797550461,
-   "photo": "photos/VAN_COLEMAN_MICKEY_2026-12-17.jpg"
   },
   {
    "key": "VAN_THOMAS_WILLIAM_2026-12-17",
