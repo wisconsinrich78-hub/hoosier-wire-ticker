@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-20T04:34:30+00:00",
+ "updated": "2026-12-20T05:34:26+00:00",
  "items": [
+  {
+   "key": "POR_CONN_KIRKLAND_2026-12-19",
+   "name": "Kirkland Gene Conn",
+   "age": "63",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endangerment",
+   "more": 3,
+   "ts": 1797744850,
+   "photo": "photos/POR_CONN_KIRKLAND_2026-12-19.jpg"
+  },
+  {
+   "key": "POR_PEREZ_TAMMY_2026-12-19",
+   "name": "Tammy Coralee Perez",
+   "age": "52",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 3,
+   "ts": 1797744849,
+   "photo": "photos/POR_PEREZ_TAMMY_2026-12-19.jpg"
+  },
+  {
+   "key": "VAN_DAVIS_CHRISTOPHER_2026-12-19",
+   "name": "Christopher Paul Davis",
+   "age": "22",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 1,
+   "ts": 1797744845,
+   "photo": "photos/VAN_DAVIS_CHRISTOPHER_2026-12-19.jpg"
+  },
   {
    "key": "MAD_BEEMAN_KYLE_2026-12-19",
    "name": "Kyle James Beeman",
@@ -495,42 +528,42 @@
    "more": 2,
    "ts": 1797669253,
    "photo": "photos/MAD_BROOKS_KEGEN_2026-12-19.jpg"
-  },
-  {
-   "key": "VAN_LYNCH_EMILY_2026-12-19",
-   "name": "Emily Suzanne Lynch",
-   "age": "30",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "False Reporting; False Informing",
-   "more": 1,
-   "ts": 1797669248,
-   "photo": "photos/VAN_LYNCH_EMILY_2026-12-19.jpg"
-  },
-  {
-   "key": "MAD_LILLY_JUSTIN_2026-12-19",
-   "name": "Justin Dale Lilly",
-   "age": "40",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797665651,
-   "photo": null
-  },
-  {
-   "key": "MAD_SMITH_DENNIS_2026-12-19",
-   "name": "Dennis Daverne Junior Smith",
-   "age": "26",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Driving while suspended- prior suspension within 10 years",
-   "more": 4,
-   "ts": 1797662056,
-   "photo": "photos/MAD_SMITH_DENNIS_2026-12-19.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_CONN_KIRKLAND_2026-12-19",
+   "name": "Kirkland Gene Conn",
+   "age": "63",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endangerment",
+   "more": 3,
+   "ts": 1797744850,
+   "photo": "photos/POR_CONN_KIRKLAND_2026-12-19.jpg"
+  },
+  {
+   "key": "POR_PEREZ_TAMMY_2026-12-19",
+   "name": "Tammy Coralee Perez",
+   "age": "52",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 3,
+   "ts": 1797744849,
+   "photo": "photos/POR_PEREZ_TAMMY_2026-12-19.jpg"
+  },
+  {
+   "key": "VAN_DAVIS_CHRISTOPHER_2026-12-19",
+   "name": "Christopher Paul Davis",
+   "age": "22",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 1,
+   "ts": 1797744845,
+   "photo": "photos/VAN_DAVIS_CHRISTOPHER_2026-12-19.jpg"
+  },
   {
    "key": "MAD_BEEMAN_KYLE_2026-12-19",
    "name": "Kyle James Beeman",
