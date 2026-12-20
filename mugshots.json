@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-20T06:34:29+00:00",
+ "updated": "2026-12-20T07:34:38+00:00",
  "items": [
+  {
+   "key": "ALL_STRACK_ADAM_2026-12-20",
+   "name": "Adam Strack",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1797752054,
+   "photo": "photos/ALL_STRACK_ADAM_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_SANFORD_WESLEY_2026-12-20",
+   "name": "Wesley Sanford",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Mischief",
+   "more": 1,
+   "ts": 1797752053,
+   "photo": "photos/ALL_SANFORD_WESLEY_2026-12-20.jpg"
+  },
   {
    "key": "MAD_GUSTIN_JEFFREY_2026-12-20",
    "name": "Jeffrey Forest Gustin",
@@ -398,28 +420,6 @@
    "photo": "photos/ALL_WARNER_MONTANA_2026-12-19.jpg"
   },
   {
-   "key": "ALL_POPE_NICKOLAS_2026-12-19",
-   "name": "Nickolas Pope",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Intimidation",
-   "more": 1,
-   "ts": 1797705245,
-   "photo": "photos/ALL_POPE_NICKOLAS_2026-12-19.jpg"
-  },
-  {
-   "key": "ALL_DIAZ_SERGIO_2026-12-19",
-   "name": "Sergio Diaz",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possess Marijuana/Hashish",
-   "more": 0,
-   "ts": 1797701644,
-   "photo": "photos/ALL_DIAZ_SERGIO_2026-12-19.jpg"
-  },
-  {
    "key": "MAD_RYAN_TASHA_2026-12-19",
    "name": "Tasha Nichole Ryan",
    "age": "37",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_STRACK_ADAM_2026-12-20",
+   "name": "Adam Strack",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1797752054,
+   "photo": "photos/ALL_STRACK_ADAM_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_SANFORD_WESLEY_2026-12-20",
+   "name": "Wesley Sanford",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Mischief",
+   "more": 1,
+   "ts": 1797752053,
+   "photo": "photos/ALL_SANFORD_WESLEY_2026-12-20.jpg"
+  },
   {
    "key": "MAD_GUSTIN_JEFFREY_2026-12-20",
    "name": "Jeffrey Forest Gustin",
@@ -2708,17 +2730,6 @@
    "more": 3,
    "ts": 1797496447,
    "photo": "photos/ALL_HARPER_CAMREE_2026-12-17.jpg"
-  },
-  {
-   "key": "MAD_DEAN_JEULIUS_2026-12-17",
-   "name": "Jeulius Donsha Dean",
-   "age": "20",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797492852,
-   "photo": "photos/MAD_DEAN_JEULIUS_2026-12-17.jpg"
   },
   {
    "key": "VAN_HERNANDEZRIOS_KALEB_2026-12-17",
