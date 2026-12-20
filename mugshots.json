@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T19:34:23+00:00",
+ "updated": "2026-12-20T20:34:35+00:00",
  "items": [
+  {
+   "key": "POR_RICHARDSONWILLIS_BRENDAN_2026-12-19",
+   "name": "Brendan Amir Richardson-Willis",
+   "age": "24",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Strangulation",
+   "more": 1,
+   "ts": 1797798855,
+   "photo": "photos/POR_RICHARDSONWILLIS_BRENDAN_2026-12-19.jpg"
+  },
   {
    "key": "ALL_ADKINS_JUSTIN_2026-12-20",
    "name": "Justin Adkins",
@@ -517,20 +528,20 @@
    "more": 0,
    "ts": 1797723252,
    "photo": "photos/VAN_DEWEESE_SKYLAR_2026-12-19.jpg"
-  },
-  {
-   "key": "POR_JONES_ASHLEY_2026-12-18",
-   "name": "Ashley Marie Jones",
-   "age": "31",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1797719652,
-   "photo": "photos/POR_JONES_ASHLEY_2026-12-18.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_RICHARDSONWILLIS_BRENDAN_2026-12-19",
+   "name": "Brendan Amir Richardson-Willis",
+   "age": "24",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Strangulation",
+   "more": 1,
+   "ts": 1797798855,
+   "photo": "photos/POR_RICHARDSONWILLIS_BRENDAN_2026-12-19.jpg"
+  },
   {
    "key": "ALL_ADKINS_JUSTIN_2026-12-20",
    "name": "Justin Adkins",
@@ -2620,50 +2631,6 @@
    "more": 0,
    "ts": 1797543251,
    "photo": "photos/MAD_DOWELL_LINDSAY_2026-12-17.jpg"
-  },
-  {
-   "key": "MAD_SUTTON_HAILEY_2026-12-17",
-   "name": "Hailey Ryan Sutton",
-   "age": "27",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Neglect of Dependant/serious bodlily injury",
-   "more": 0,
-   "ts": 1797539668,
-   "photo": "photos/MAD_SUTTON_HAILEY_2026-12-17.jpg"
-  },
-  {
-   "key": "VAN_NEIGHBORS_MARY_2026-12-17",
-   "name": "Mary Nell Neighbors",
-   "age": "26",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797539654,
-   "photo": "photos/VAN_NEIGHBORS_MARY_2026-12-17.jpg"
-  },
-  {
-   "key": "ALL_JONES_JEFFREY_2026-12-17",
-   "name": "Jeffrey Jones",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797539652,
-   "photo": "photos/ALL_JONES_JEFFREY_2026-12-17.jpg"
-  },
-  {
-   "key": "ALL_SITES_TONYA_2026-12-17",
-   "name": "Tonya Sites",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Home Detention Placement Violation",
-   "more": 3,
-   "ts": 1797539651,
-   "photo": "photos/ALL_SITES_TONYA_2026-12-17.jpg"
   },
   {
    "key": "VAN_REEDEAKINS_CHARITY_2026-12-17",
