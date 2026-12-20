@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T16:34:37+00:00",
+ "updated": "2026-12-20T17:34:20+00:00",
  "items": [
+  {
+   "key": "ALL_TOWNSEND_DASHA_2026-12-20",
+   "name": "Dasha Townsend",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1797788048,
+   "photo": "photos/ALL_TOWNSEND_DASHA_2026-12-20.jpg"
+  },
   {
    "key": "MAD_WEAVER_JORDAN_2026-12-20",
    "name": "Jordan Isaac Weaver",
@@ -442,17 +453,6 @@
    "photo": "photos/ALL_WILSON_TIAJHA_2026-12-19.jpg"
   },
   {
-   "key": "ALL_GAITER_ANTOINETTE_2026-12-19",
-   "name": "Antoinette Gaiter",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Conversion",
-   "more": 0,
-   "ts": 1797734047,
-   "photo": "photos/ALL_GAITER_ANTOINETTE_2026-12-19.jpg"
-  },
-  {
    "key": "MAD_WOLNER_MAXWELL_2026-12-19",
    "name": "Maxwell David Wolner",
    "age": "41",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_TOWNSEND_DASHA_2026-12-20",
+   "name": "Dasha Townsend",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1797788048,
+   "photo": "photos/ALL_TOWNSEND_DASHA_2026-12-20.jpg"
+  },
   {
    "key": "MAD_WEAVER_JORDAN_2026-12-20",
    "name": "Jordan Isaac Weaver",
@@ -2675,28 +2686,6 @@
    "more": 1,
    "ts": 1797532446,
    "photo": "photos/VAN_REEDEAKINS_CHARITY_2026-12-17.jpg"
-  },
-  {
-   "key": "MAD_ROGERS_JEREMY_2026-12-17",
-   "name": "Jeremy Wayne Rogers",
-   "age": "50",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797528856,
-   "photo": "photos/MAD_ROGERS_JEREMY_2026-12-17.jpg"
-  },
-  {
-   "key": "ALL_CURRY_ALEXANDER_2026-12-17",
-   "name": "Alexander Curry",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Child Molesting - Perp at Least 21 Years",
-   "more": 1,
-   "ts": 1797528846,
-   "photo": "photos/ALL_CURRY_ALEXANDER_2026-12-17.jpg"
   },
   {
    "key": "POR_MILBY_LAUREN_2026-12-16",
