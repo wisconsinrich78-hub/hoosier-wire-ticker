@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-20T07:34:38+00:00",
+ "updated": "2026-12-20T08:34:42+00:00",
  "items": [
+  {
+   "key": "VAN_HELFERT_BRAYDEN_2026-12-20",
+   "name": "Brayden Nicholas Helfert",
+   "age": "23",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Serious Bodily Injury",
+   "more": 0,
+   "ts": 1797755663,
+   "photo": "photos/VAN_HELFERT_BRAYDEN_2026-12-20.jpg"
+  },
+  {
+   "key": "VAN_WALL_HOLLY_2026-12-20",
+   "name": "Holly Ann Wall",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 1,
+   "ts": 1797755662,
+   "photo": "photos/VAN_WALL_HOLLY_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_RAMIREZREYES_ROLANDO_2026-12-20",
+   "name": "Rolando Ramirezreyes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Reckless Driving / Unreasonable High or Low Speed",
+   "more": 0,
+   "ts": 1797755661,
+   "photo": "photos/ALL_RAMIREZREYES_ROLANDO_2026-12-20.jpg"
+  },
   {
    "key": "ALL_STRACK_ADAM_2026-12-20",
    "name": "Adam Strack",
@@ -409,17 +442,6 @@
    "photo": "photos/VAN_GIBSON_JASON_2026-12-19.jpg"
   },
   {
-   "key": "ALL_WARNER_MONTANA_2026-12-19",
-   "name": "Montana Warner",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Intimidation",
-   "more": 0,
-   "ts": 1797705246,
-   "photo": "photos/ALL_WARNER_MONTANA_2026-12-19.jpg"
-  },
-  {
    "key": "MAD_RYAN_TASHA_2026-12-19",
    "name": "Tasha Nichole Ryan",
    "age": "37",
@@ -506,31 +528,42 @@
    "more": 1,
    "ts": 1797698050,
    "photo": "photos/VAN_BRANDT_ADAM_2026-12-19.jpg"
-  },
-  {
-   "key": "MAD_LOPEZ_TIBURCIO_2026-12-19",
-   "name": "Tiburcio Lopez",
-   "age": "47",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle while intoxicated",
-   "more": 1,
-   "ts": 1797672855,
-   "photo": "photos/MAD_LOPEZ_TIBURCIO_2026-12-19.jpg"
-  },
-  {
-   "key": "POR_SCOTT_ROBERT_2026-12-18",
-   "name": "Robert Lewis Scott",
-   "age": "58",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Motor Vehicle- Habitual Traffic Violator- Lifetime",
-   "more": 0,
-   "ts": 1797672850,
-   "photo": "photos/POR_SCOTT_ROBERT_2026-12-18.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_HELFERT_BRAYDEN_2026-12-20",
+   "name": "Brayden Nicholas Helfert",
+   "age": "23",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Serious Bodily Injury",
+   "more": 0,
+   "ts": 1797755663,
+   "photo": "photos/VAN_HELFERT_BRAYDEN_2026-12-20.jpg"
+  },
+  {
+   "key": "VAN_WALL_HOLLY_2026-12-20",
+   "name": "Holly Ann Wall",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 1,
+   "ts": 1797755662,
+   "photo": "photos/VAN_WALL_HOLLY_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_RAMIREZREYES_ROLANDO_2026-12-20",
+   "name": "Rolando Ramirezreyes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Reckless Driving / Unreasonable High or Low Speed",
+   "more": 0,
+   "ts": 1797755661,
+   "photo": "photos/ALL_RAMIREZREYES_ROLANDO_2026-12-20.jpg"
+  },
   {
    "key": "ALL_STRACK_ADAM_2026-12-20",
    "name": "Adam Strack",
@@ -2719,17 +2752,6 @@
    "more": 3,
    "ts": 1797496448,
    "photo": "photos/VAN_FIKE_JEFFREY_2026-12-17.jpg"
-  },
-  {
-   "key": "ALL_HARPER_CAMREE_2026-12-17",
-   "name": "Camree Harper",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 3,
-   "ts": 1797496447,
-   "photo": "photos/ALL_HARPER_CAMREE_2026-12-17.jpg"
   },
   {
    "key": "VAN_HERNANDEZRIOS_KALEB_2026-12-17",
