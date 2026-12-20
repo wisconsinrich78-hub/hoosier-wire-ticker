@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:34:21+00:00",
+ "updated": "2026-12-20T22:34:20+00:00",
  "items": [
   {
    "key": "POR_RICHARDSONWILLIS_BRENDAN_2026-12-19",
@@ -2576,50 +2576,6 @@
    "more": 1,
    "ts": 1797550460,
    "photo": "photos/VAN_THOMAS_WILLIAM_2026-12-17.jpg"
-  },
-  {
-   "key": "MAD_WILLIAMS_LEANDRE_2026-12-17",
-   "name": "Leandre Marquise Williams",
-   "age": "26",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation of Probation - Jail Booking",
-   "more": 0,
-   "ts": 1797546860,
-   "photo": "photos/MAD_WILLIAMS_LEANDRE_2026-12-17.jpg"
-  },
-  {
-   "key": "ALL_LIKENS_JAMIE_2026-12-17",
-   "name": "Jamie Likens",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Methamphetamine",
-   "more": 1,
-   "ts": 1797546848,
-   "photo": "photos/ALL_LIKENS_JAMIE_2026-12-17.jpg"
-  },
-  {
-   "key": "ALL_DUNBAR_MICHAEL_2026-12-17",
-   "name": "Michael Dunbar",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 3,
-   "ts": 1797546847,
-   "photo": "photos/ALL_DUNBAR_MICHAEL_2026-12-17.jpg"
-  },
-  {
-   "key": "ALL_ANDERSON_SHIREARRIA_2026-12-17",
-   "name": "Shirearria Anderson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 0,
-   "ts": 1797546846,
-   "photo": "photos/ALL_ANDERSON_SHIREARRIA_2026-12-17.jpg"
   },
   {
    "key": "VAN_REEDEAKINS_CHARITY_2026-12-17",
