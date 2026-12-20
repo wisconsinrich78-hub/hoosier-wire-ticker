@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-20T05:34:26+00:00",
+ "updated": "2026-12-20T06:34:29+00:00",
  "items": [
+  {
+   "key": "MAD_GUSTIN_JEFFREY_2026-12-20",
+   "name": "Jeffrey Forest Gustin",
+   "age": "59",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797748459,
+   "photo": "photos/MAD_GUSTIN_JEFFREY_2026-12-20.jpg"
+  },
+  {
+   "key": "MAD_CLARK_RITA_2026-12-20",
+   "name": "Rita Clark",
+   "age": "27",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for Other Jurisdiction - Jail Booking",
+   "more": 0,
+   "ts": 1797748458,
+   "photo": "photos/MAD_CLARK_RITA_2026-12-20.jpg"
+  },
+  {
+   "key": "VAN_ADAMS_JERRYON_2026-12-19",
+   "name": "Jerryon Antonio Adams",
+   "age": "24",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 1,
+   "ts": 1797748450,
+   "photo": "photos/VAN_ADAMS_JERRYON_2026-12-19.jpg"
+  },
+  {
+   "key": "ALL_PHILLIPS_MONICA_2026-12-20",
+   "name": "Monica Phillips",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 1,
+   "ts": 1797748448,
+   "photo": "photos/ALL_PHILLIPS_MONICA_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_LA_ADUL_2026-12-20",
+   "name": "Adul La",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 0,
+   "ts": 1797748447,
+   "photo": "photos/ALL_LA_ADUL_2026-12-20.jpg"
+  },
   {
    "key": "POR_CONN_KIRKLAND_2026-12-19",
    "name": "Kirkland Gene Conn",
@@ -453,28 +508,6 @@
    "photo": "photos/VAN_BRANDT_ADAM_2026-12-19.jpg"
   },
   {
-   "key": "ALL_WOOD_CHARLES_2026-12-19",
-   "name": "Charles Wood",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Recklessness W/ Deadly Weapon",
-   "more": 5,
-   "ts": 1797698049,
-   "photo": "photos/ALL_WOOD_CHARLES_2026-12-19.jpg"
-  },
-  {
-   "key": "ALL_PAIGE_MICHAEL_2026-12-19",
-   "name": "Michael Paige",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Prior Conviction",
-   "more": 2,
-   "ts": 1797698048,
-   "photo": "photos/ALL_PAIGE_MICHAEL_2026-12-19.jpg"
-  },
-  {
    "key": "MAD_LOPEZ_TIBURCIO_2026-12-19",
    "name": "Tiburcio Lopez",
    "age": "47",
@@ -495,42 +528,64 @@
    "more": 0,
    "ts": 1797672850,
    "photo": "photos/POR_SCOTT_ROBERT_2026-12-18.jpg"
-  },
-  {
-   "key": "POR_VANN_JOSHUA_2026-12-18",
-   "name": "Joshua Robert Vann",
-   "age": "31",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Domestic Battery-Moderate Bodily Injury",
-   "more": 0,
-   "ts": 1797672849,
-   "photo": "photos/POR_VANN_JOSHUA_2026-12-18.jpg"
-  },
-  {
-   "key": "VAN_MERWIN_JONATHAN_2026-12-19",
-   "name": "Jonathan Michael Merwin",
-   "age": "32",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Writ of Attachment",
-   "more": 4,
-   "ts": 1797672845,
-   "photo": "photos/VAN_MERWIN_JONATHAN_2026-12-19.jpg"
-  },
-  {
-   "key": "MAD_BROOKS_KEGEN_2026-12-19",
-   "name": "Kegen Andrew Lee Brooks",
-   "age": "22",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Domestic battery (A/M) Simple",
-   "more": 2,
-   "ts": 1797669253,
-   "photo": "photos/MAD_BROOKS_KEGEN_2026-12-19.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_GUSTIN_JEFFREY_2026-12-20",
+   "name": "Jeffrey Forest Gustin",
+   "age": "59",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797748459,
+   "photo": "photos/MAD_GUSTIN_JEFFREY_2026-12-20.jpg"
+  },
+  {
+   "key": "MAD_CLARK_RITA_2026-12-20",
+   "name": "Rita Clark",
+   "age": "27",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for Other Jurisdiction - Jail Booking",
+   "more": 0,
+   "ts": 1797748458,
+   "photo": "photos/MAD_CLARK_RITA_2026-12-20.jpg"
+  },
+  {
+   "key": "VAN_ADAMS_JERRYON_2026-12-19",
+   "name": "Jerryon Antonio Adams",
+   "age": "24",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 1,
+   "ts": 1797748450,
+   "photo": "photos/VAN_ADAMS_JERRYON_2026-12-19.jpg"
+  },
+  {
+   "key": "ALL_PHILLIPS_MONICA_2026-12-20",
+   "name": "Monica Phillips",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 1,
+   "ts": 1797748448,
+   "photo": "photos/ALL_PHILLIPS_MONICA_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_LA_ADUL_2026-12-20",
+   "name": "Adul La",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 0,
+   "ts": 1797748447,
+   "photo": "photos/ALL_LA_ADUL_2026-12-20.jpg"
+  },
   {
    "key": "POR_CONN_KIRKLAND_2026-12-19",
    "name": "Kirkland Gene Conn",
@@ -2675,17 +2730,6 @@
    "more": 0,
    "ts": 1797492846,
    "photo": "photos/VAN_HERNANDEZRIOS_KALEB_2026-12-17.jpg"
-  },
-  {
-   "key": "MAD_PEREZ_LATONYA_2026-12-17",
-   "name": "Latonya Ann Perez",
-   "age": "36",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession firearm by domestic batterer",
-   "more": 0,
-   "ts": 1797489256,
-   "photo": "photos/MAD_PEREZ_LATONYA_2026-12-17.jpg"
   },
   {
    "key": "VAN_WASHINGTON_JOVOCSE_2026-12-16",
