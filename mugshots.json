@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T17:34:20+00:00",
+ "updated": "2026-12-20T18:35:29+00:00",
  "items": [
+  {
+   "key": "VAN_HURT_RONALD_2026-12-20",
+   "name": "Ronald Lee Hurt",
+   "age": "53",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797791650,
+   "photo": null
+  },
   {
    "key": "ALL_TOWNSEND_DASHA_2026-12-20",
    "name": "Dasha Townsend",
@@ -517,20 +528,20 @@
    "more": 0,
    "ts": 1797719652,
    "photo": "photos/POR_JONES_ASHLEY_2026-12-18.jpg"
-  },
-  {
-   "key": "VAN_SAMO_JULIAN_2026-12-19",
-   "name": "Julian Barris Samo",
-   "age": "26",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
-   "more": 0,
-   "ts": 1797719648,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_HURT_RONALD_2026-12-20",
+   "name": "Ronald Lee Hurt",
+   "age": "53",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797791650,
+   "photo": null
+  },
   {
    "key": "ALL_TOWNSEND_DASHA_2026-12-20",
    "name": "Dasha Townsend",
