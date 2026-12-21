@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-21T07:34:27+00:00",
+ "updated": "2026-12-21T08:34:32+00:00",
  "items": [
+  {
+   "key": "MAD_LEWIS_MARCUS_2026-12-21",
+   "name": "Marcus Eugene Lewis",
+   "age": "30",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797842058,
+   "photo": "photos/MAD_LEWIS_MARCUS_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_BYERS_ALISHA_2026-12-21",
+   "name": "Alisha Marie Byers",
+   "age": "34",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Paraphernalia",
+   "more": 0,
+   "ts": 1797842051,
+   "photo": "photos/VAN_BYERS_ALISHA_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_LANKFORD_CLYDE_2026-12-21",
+   "name": "Clyde Dennis Lankford",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Methamphetamine",
+   "more": 1,
+   "ts": 1797842050,
+   "photo": "photos/VAN_LANKFORD_CLYDE_2026-12-21.jpg"
+  },
   {
    "key": "ALL_GOBLE_AMY_2026-12-21",
    "name": "Amy Goble",
@@ -475,17 +508,6 @@
    "photo": "photos/VAN_HELFERT_BRAYDEN_2026-12-20.jpg"
   },
   {
-   "key": "VAN_WALL_HOLLY_2026-12-20",
-   "name": "Holly Ann Wall",
-   "age": "39",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
-   "more": 1,
-   "ts": 1797755662,
-   "photo": "photos/VAN_WALL_HOLLY_2026-12-20.jpg"
-  },
-  {
    "key": "MAD_GUSTIN_JEFFREY_2026-12-20",
    "name": "Jeffrey Forest Gustin",
    "age": "59",
@@ -506,31 +528,42 @@
    "more": 0,
    "ts": 1797748458,
    "photo": "photos/MAD_CLARK_RITA_2026-12-20.jpg"
-  },
-  {
-   "key": "VAN_ADAMS_JERRYON_2026-12-19",
-   "name": "Jerryon Antonio Adams",
-   "age": "24",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1797748450,
-   "photo": "photos/VAN_ADAMS_JERRYON_2026-12-19.jpg"
-  },
-  {
-   "key": "POR_CONN_KIRKLAND_2026-12-19",
-   "name": "Kirkland Gene Conn",
-   "age": "63",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endangerment",
-   "more": 3,
-   "ts": 1797744850,
-   "photo": "photos/POR_CONN_KIRKLAND_2026-12-19.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_LEWIS_MARCUS_2026-12-21",
+   "name": "Marcus Eugene Lewis",
+   "age": "30",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1797842058,
+   "photo": "photos/MAD_LEWIS_MARCUS_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_BYERS_ALISHA_2026-12-21",
+   "name": "Alisha Marie Byers",
+   "age": "34",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Paraphernalia",
+   "more": 0,
+   "ts": 1797842051,
+   "photo": "photos/VAN_BYERS_ALISHA_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_LANKFORD_CLYDE_2026-12-21",
+   "name": "Clyde Dennis Lankford",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Methamphetamine",
+   "more": 1,
+   "ts": 1797842050,
+   "photo": "photos/VAN_LANKFORD_CLYDE_2026-12-21.jpg"
+  },
   {
    "key": "ALL_GOBLE_AMY_2026-12-21",
    "name": "Amy Goble",
@@ -2587,17 +2620,6 @@
    "more": 1,
    "ts": 1797586446,
    "photo": null
-  },
-  {
-   "key": "ALL_ROBINSON_CURT_2026-12-18",
-   "name": "Curt Robinson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 2,
-   "ts": 1797582845,
-   "photo": "photos/ALL_ROBINSON_CURT_2026-12-18.jpg"
   },
   {
    "key": "POR_DELEON_CAIN_2026-12-17",
