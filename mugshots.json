@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-21T04:34:28+00:00",
+ "updated": "2026-12-21T05:34:43+00:00",
  "items": [
+  {
+   "key": "POR_VEGA_ANTHONY_2026-12-20",
+   "name": "Anthony Louis Vega",
+   "age": "31",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 1,
+   "ts": 1797831263,
+   "photo": "photos/POR_VEGA_ANTHONY_2026-12-20.jpg"
+  },
+  {
+   "key": "VAN_BROWN_TARYN_2026-12-20",
+   "name": "Taryn Rae Brown",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft",
+   "more": 1,
+   "ts": 1797831256,
+   "photo": "photos/VAN_BROWN_TARYN_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_FAUROTE_DARIN_2026-12-20",
+   "name": "Darin Faurote",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1797831253,
+   "photo": "photos/ALL_FAUROTE_DARIN_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_AVILA_JONNATHAN_2026-12-20",
+   "name": "Jonnathan Avila",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1797831252,
+   "photo": "photos/ALL_AVILA_JONNATHAN_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_CRUZGARCIA_SONYA_2026-12-20",
+   "name": "Sonya Cruzgarcia",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Speeding/IFC",
+   "more": 1,
+   "ts": 1797831251,
+   "photo": null
+  },
   {
    "key": "MAD_STEWART_ERIC_2026-12-20",
    "name": "Eric Lee Stewart",
@@ -409,39 +464,6 @@
    "photo": "photos/VAN_WALL_HOLLY_2026-12-20.jpg"
   },
   {
-   "key": "ALL_RAMIREZREYES_ROLANDO_2026-12-20",
-   "name": "Rolando Ramirezreyes",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Reckless Driving / Unreasonable High or Low Speed",
-   "more": 0,
-   "ts": 1797755661,
-   "photo": "photos/ALL_RAMIREZREYES_ROLANDO_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_STRACK_ADAM_2026-12-20",
-   "name": "Adam Strack",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 1,
-   "ts": 1797752054,
-   "photo": "photos/ALL_STRACK_ADAM_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_SANFORD_WESLEY_2026-12-20",
-   "name": "Wesley Sanford",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Mischief",
-   "more": 1,
-   "ts": 1797752053,
-   "photo": "photos/ALL_SANFORD_WESLEY_2026-12-20.jpg"
-  },
-  {
    "key": "MAD_GUSTIN_JEFFREY_2026-12-20",
    "name": "Jeffrey Forest Gustin",
    "age": "59",
@@ -506,31 +528,64 @@
    "more": 1,
    "ts": 1797744845,
    "photo": "photos/VAN_DAVIS_CHRISTOPHER_2026-12-19.jpg"
-  },
-  {
-   "key": "MAD_BEEMAN_KYLE_2026-12-19",
-   "name": "Kyle James Beeman",
-   "age": "42",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Contempt of Court - Jail Booking",
-   "more": 1,
-   "ts": 1797741259,
-   "photo": "photos/MAD_BEEMAN_KYLE_2026-12-19.jpg"
-  },
-  {
-   "key": "MAD_DAVIS_DESTINY_2026-12-19",
-   "name": "Destiny Ann Davis",
-   "age": "31",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797737657,
-   "photo": "photos/MAD_DAVIS_DESTINY_2026-12-19.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_VEGA_ANTHONY_2026-12-20",
+   "name": "Anthony Louis Vega",
+   "age": "31",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
+   "more": 1,
+   "ts": 1797831263,
+   "photo": "photos/POR_VEGA_ANTHONY_2026-12-20.jpg"
+  },
+  {
+   "key": "VAN_BROWN_TARYN_2026-12-20",
+   "name": "Taryn Rae Brown",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft",
+   "more": 1,
+   "ts": 1797831256,
+   "photo": "photos/VAN_BROWN_TARYN_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_FAUROTE_DARIN_2026-12-20",
+   "name": "Darin Faurote",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1797831253,
+   "photo": "photos/ALL_FAUROTE_DARIN_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_AVILA_JONNATHAN_2026-12-20",
+   "name": "Jonnathan Avila",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1797831252,
+   "photo": "photos/ALL_AVILA_JONNATHAN_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_CRUZGARCIA_SONYA_2026-12-20",
+   "name": "Sonya Cruzgarcia",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Speeding/IFC",
+   "more": 1,
+   "ts": 1797831251,
+   "photo": null
+  },
   {
    "key": "MAD_STEWART_ERIC_2026-12-20",
    "name": "Eric Lee Stewart",
