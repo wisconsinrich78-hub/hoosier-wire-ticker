@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-21T20:34:23+00:00",
+ "updated": "2026-12-21T21:34:19+00:00",
  "items": [
+  {
+   "key": "ALL_MILLER_JOAN_2026-12-21",
+   "name": "Joan Miller",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 1,
+   "ts": 1797888846,
+   "photo": "photos/ALL_MILLER_JOAN_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_MARCUM_CORBIN_2026-12-21",
+   "name": "Corbin Marcum",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1797888845,
+   "photo": "photos/ALL_MARCUM_CORBIN_2026-12-21.jpg"
+  },
   {
    "key": "VAN_MOORE_JAMES_2026-12-21",
    "name": "James Leo Moore",
@@ -409,17 +431,6 @@
    "photo": "photos/ALL_AVILA_JONNATHAN_2026-12-20.jpg"
   },
   {
-   "key": "ALL_CRUZGARCIA_SONYA_2026-12-20",
-   "name": "Sonya Cruzgarcia",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Speeding/IFC",
-   "more": 1,
-   "ts": 1797831251,
-   "photo": null
-  },
-  {
    "key": "MAD_STEWART_ERIC_2026-12-20",
    "name": "Eric Lee Stewart",
    "age": "55",
@@ -429,17 +440,6 @@
    "more": 5,
    "ts": 1797827662,
    "photo": null
-  },
-  {
-   "key": "ALL_HUGHES_MALIK_2026-12-20",
-   "name": "Malik Hughes",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Conversion",
-   "more": 2,
-   "ts": 1797827648,
-   "photo": "photos/ALL_HUGHES_MALIK_2026-12-20.jpg"
   },
   {
    "key": "MAD_STONEBARGER_DARRELL_2026-12-20",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_MILLER_JOAN_2026-12-21",
+   "name": "Joan Miller",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 1,
+   "ts": 1797888846,
+   "photo": "photos/ALL_MILLER_JOAN_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_MARCUM_CORBIN_2026-12-21",
+   "name": "Corbin Marcum",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1797888845,
+   "photo": "photos/ALL_MARCUM_CORBIN_2026-12-21.jpg"
+  },
   {
    "key": "VAN_MOORE_JAMES_2026-12-21",
    "name": "James Leo Moore",
@@ -2446,17 +2468,6 @@
    "photo": null
   },
   {
-   "key": "MAD_HUSSEINI_MAKAMBA_2026-12-18",
-   "name": "Makamba Husseini",
-   "age": "18",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Criminal Vandalism- pecuniary loss of at least $750 but less than\u2026",
-   "more": 3,
-   "ts": 1797629656,
-   "photo": null
-  },
-  {
    "key": "VAN_HOLMES_SAMUEL_2026-12-18",
    "name": "Samuel Earl Holmes",
    "age": "25",
@@ -2466,39 +2477,6 @@
    "more": 2,
    "ts": 1797629647,
    "photo": "photos/VAN_HOLMES_SAMUEL_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_WILSON_DANNY_2026-12-18",
-   "name": "Danny Wilson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Theft Shoplifting Prior Unrelated Conviction Theft or Conversion",
-   "more": 1,
-   "ts": 1797629646,
-   "photo": "photos/ALL_WILSON_DANNY_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_SIFUENTES_FRANCISCO_2026-12-18",
-   "name": "Francisco Sifuentes",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Driving While Suspended - Prior",
-   "more": 0,
-   "ts": 1797629645,
-   "photo": null
-  },
-  {
-   "key": "MAD_YATESBUIE_DARSHANE_2026-12-18",
-   "name": "Darshane Lardale Yates-Buie",
-   "age": "30",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Return to County Jail Per Court Order - Jail Bookings",
-   "more": 0,
-   "ts": 1797626064,
-   "photo": "photos/MAD_YATESBUIE_DARSHANE_2026-12-18.jpg"
   },
   {
    "key": "POR_WALSTRA_DOUGLAS_2026-12-17",
