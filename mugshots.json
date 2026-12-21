@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-21T09:34:27+00:00",
+ "updated": "2026-12-21T16:34:33+00:00",
  "items": [
+  {
+   "key": "POR_BODNAR_JOHN_2026-12-20",
+   "name": "John Charles Bodnar",
+   "age": "68",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia",
+   "more": 0,
+   "ts": 1797870857,
+   "photo": "photos/POR_BODNAR_JOHN_2026-12-20.jpg"
+  },
+  {
+   "key": "POR_CONKLIN_SHAWN_2026-12-20",
+   "name": "Shawn Randall Conklin",
+   "age": "29",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Deception- Identity",
+   "more": 2,
+   "ts": 1797870857,
+   "photo": "photos/POR_CONKLIN_SHAWN_2026-12-20.jpg"
+  },
+  {
+   "key": "VAN_WILLIAMS_BREA_2026-12-21",
+   "name": "Brea Charnae Williams",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1797870852,
+   "photo": "photos/VAN_WILLIAMS_BREA_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_ROSTRON_JAMES_2026-12-21",
+   "name": "James Edgar Rostron",
+   "age": "42",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Communication- Intimidation",
+   "more": 1,
+   "ts": 1797870852,
+   "photo": "photos/VAN_ROSTRON_JAMES_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_MCKINNEY_ZANDER_2026-12-21",
+   "name": "Zander Aaron Mckinney",
+   "age": "18",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1797870851,
+   "photo": "photos/VAN_MCKINNEY_ZANDER_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_CRUMP_NIKO_2026-12-21",
+   "name": "Niko Torrie Crump",
+   "age": "34",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Strangulation",
+   "more": 3,
+   "ts": 1797870850,
+   "photo": "photos/VAN_CRUMP_NIKO_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_MOLOCK_DEVIN_2026-12-21",
+   "name": "Devin Michael Molock",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Sex Crime- Sexual Battery",
+   "more": 3,
+   "ts": 1797870849,
+   "photo": "photos/VAN_MOLOCK_DEVIN_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_WATTLEY_LES_2026-12-21",
+   "name": "Les Wattley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 1,
+   "ts": 1797870848,
+   "photo": "photos/ALL_WATTLEY_LES_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_HALL_TACOY_2026-12-21",
+   "name": "Tacoy Hall",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1797870847,
+   "photo": "photos/ALL_HALL_TACOY_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_FRALEY_CONNOR_2026-12-21",
+   "name": "Connor Fraley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Public Intoxication",
+   "more": 3,
+   "ts": 1797870845,
+   "photo": "photos/ALL_FRALEY_CONNOR_2026-12-21.jpg"
+  },
   {
    "key": "POR_NELSON_KAILEE_2026-12-20",
    "name": "Kailee Marjorie Marie Nelson",
@@ -332,17 +442,6 @@
    "photo": "photos/POR_RICHARDSONWILLIS_BRENDAN_2026-12-19.jpg"
   },
   {
-   "key": "ALL_ADKINS_JUSTIN_2026-12-20",
-   "name": "Justin Adkins",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Residential Entry",
-   "more": 0,
-   "ts": 1797795246,
-   "photo": "photos/ALL_ADKINS_JUSTIN_2026-12-20.jpg"
-  },
-  {
    "key": "VAN_HURT_RONALD_2026-12-20",
    "name": "Ronald Lee Hurt",
    "age": "53",
@@ -352,17 +451,6 @@
    "more": 0,
    "ts": 1797791650,
    "photo": null
-  },
-  {
-   "key": "ALL_TOWNSEND_DASHA_2026-12-20",
-   "name": "Dasha Townsend",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 1,
-   "ts": 1797788048,
-   "photo": "photos/ALL_TOWNSEND_DASHA_2026-12-20.jpg"
   },
   {
    "key": "MAD_WEAVER_JORDAN_2026-12-20",
@@ -440,97 +528,119 @@
    "more": 0,
    "ts": 1797784453,
    "photo": "photos/VAN_CLEMENTS_NANCY_2026-12-20.jpg"
-  },
-  {
-   "key": "VAN_IDLEMAN_SKYLER_2026-12-20",
-   "name": "Skyler Nicholas Idleman",
-   "age": "23",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endang",
-   "more": 1,
-   "ts": 1797784453,
-   "photo": "photos/VAN_IDLEMAN_SKYLER_2026-12-20.jpg"
-  },
-  {
-   "key": "VAN_GORDON_MADISON_2026-12-20",
-   "name": "Madison Taylor Gordon",
-   "age": "21",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
-   "more": 2,
-   "ts": 1797784452,
-   "photo": "photos/VAN_GORDON_MADISON_2026-12-20.jpg"
-  },
-  {
-   "key": "VAN_ARVIN_HAIDYN_2026-12-20",
-   "name": "Haidyn Marie Arvin",
-   "age": "23",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-Simple Assault",
-   "more": 1,
-   "ts": 1797784452,
-   "photo": "photos/VAN_ARVIN_HAIDYN_2026-12-20.jpg"
-  },
-  {
-   "key": "VAN_HUFF_CRYSTAL_2026-12-20",
-   "name": "Crystal Lee Huff",
-   "age": "50",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Battery-Committed with a Deadly Weapon-Felony",
-   "more": 0,
-   "ts": 1797784451,
-   "photo": null
-  },
-  {
-   "key": "ALL_WIESEMANN_JOSHUA_2026-12-20",
-   "name": "Joshua Wiesemann",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery - Moderate Bodily Injury",
-   "more": 1,
-   "ts": 1797784450,
-   "photo": "photos/ALL_WIESEMANN_JOSHUA_2026-12-20.jpg"
-  },
-  {
-   "key": "MAD_PACE_LISA_2026-12-20",
-   "name": "Lisa M Pace",
-   "age": "31",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle while intoxicated",
-   "more": 1,
-   "ts": 1797759256,
-   "photo": "photos/MAD_PACE_LISA_2026-12-20.jpg"
-  },
-  {
-   "key": "VAN_NEESE_BLADEN_2026-12-20",
-   "name": "Bladen Michael Lee Neese",
-   "age": "18",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endang",
-   "more": 1,
-   "ts": 1797759247,
-   "photo": "photos/VAN_NEESE_BLADEN_2026-12-20.jpg"
-  },
-  {
-   "key": "VAN_HELFERT_BRAYDEN_2026-12-20",
-   "name": "Brayden Nicholas Helfert",
-   "age": "23",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-Serious Bodily Injury",
-   "more": 0,
-   "ts": 1797755663,
-   "photo": "photos/VAN_HELFERT_BRAYDEN_2026-12-20.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_BODNAR_JOHN_2026-12-20",
+   "name": "John Charles Bodnar",
+   "age": "68",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia",
+   "more": 0,
+   "ts": 1797870857,
+   "photo": "photos/POR_BODNAR_JOHN_2026-12-20.jpg"
+  },
+  {
+   "key": "POR_CONKLIN_SHAWN_2026-12-20",
+   "name": "Shawn Randall Conklin",
+   "age": "29",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Deception- Identity",
+   "more": 2,
+   "ts": 1797870857,
+   "photo": "photos/POR_CONKLIN_SHAWN_2026-12-20.jpg"
+  },
+  {
+   "key": "VAN_WILLIAMS_BREA_2026-12-21",
+   "name": "Brea Charnae Williams",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1797870852,
+   "photo": "photos/VAN_WILLIAMS_BREA_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_ROSTRON_JAMES_2026-12-21",
+   "name": "James Edgar Rostron",
+   "age": "42",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Communication- Intimidation",
+   "more": 1,
+   "ts": 1797870852,
+   "photo": "photos/VAN_ROSTRON_JAMES_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_MCKINNEY_ZANDER_2026-12-21",
+   "name": "Zander Aaron Mckinney",
+   "age": "18",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1797870851,
+   "photo": "photos/VAN_MCKINNEY_ZANDER_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_CRUMP_NIKO_2026-12-21",
+   "name": "Niko Torrie Crump",
+   "age": "34",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Strangulation",
+   "more": 3,
+   "ts": 1797870850,
+   "photo": "photos/VAN_CRUMP_NIKO_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_MOLOCK_DEVIN_2026-12-21",
+   "name": "Devin Michael Molock",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Sex Crime- Sexual Battery",
+   "more": 3,
+   "ts": 1797870849,
+   "photo": "photos/VAN_MOLOCK_DEVIN_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_WATTLEY_LES_2026-12-21",
+   "name": "Les Wattley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 1,
+   "ts": 1797870848,
+   "photo": "photos/ALL_WATTLEY_LES_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_HALL_TACOY_2026-12-21",
+   "name": "Tacoy Hall",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1797870847,
+   "photo": "photos/ALL_HALL_TACOY_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_FRALEY_CONNOR_2026-12-21",
+   "name": "Connor Fraley",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Public Intoxication",
+   "more": 3,
+   "ts": 1797870845,
+   "photo": "photos/ALL_FRALEY_CONNOR_2026-12-21.jpg"
+  },
   {
    "key": "POR_NELSON_KAILEE_2026-12-20",
    "name": "Kailee Marjorie Marie Nelson",
@@ -2479,61 +2589,6 @@
    "photo": "photos/ALL_WILLIS_TY_2026-12-18.jpg"
   },
   {
-   "key": "MAD_SCAIFE_DONALD_2026-12-18",
-   "name": "Donald B Junior Scaife",
-   "age": "31",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Driving while suspended- prior suspension within 10 years",
-   "more": 1,
-   "ts": 1797611668,
-   "photo": null
-  },
-  {
-   "key": "MAD_MOUNTAIN_DUANE_2026-12-18",
-   "name": "Duane Michael Mountain",
-   "age": "55",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation of Suspended Sentence - Jail Booking",
-   "more": 0,
-   "ts": 1797611666,
-   "photo": "photos/MAD_MOUNTAIN_DUANE_2026-12-18.jpg"
-  },
-  {
-   "key": "MAD_FLATT_ROBERT_2026-12-18",
-   "name": "Robert Jay Flatt",
-   "age": "60",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Court Commitment",
-   "more": 0,
-   "ts": 1797611664,
-   "photo": "photos/MAD_FLATT_ROBERT_2026-12-18.jpg"
-  },
-  {
-   "key": "POR_BARNETT_MARCELLUS_2026-12-17",
-   "name": "Marcellus Dijohn Barnett",
-   "age": "45",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1797611660,
-   "photo": "photos/POR_BARNETT_MARCELLUS_2026-12-17.jpg"
-  },
-  {
-   "key": "POR_CAMPBELL_GEORGINE_2026-12-17",
-   "name": "Georgine Marie Campbell",
-   "age": "37",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1797611659,
-   "photo": "photos/POR_CAMPBELL_GEORGINE_2026-12-17.jpg"
-  },
-  {
    "key": "POR_HOWARD_JAMES_2026-12-17",
    "name": "James Terrell Howard",
    "age": "43",
@@ -2565,50 +2620,6 @@
    "more": 2,
    "ts": 1797611654,
    "photo": "photos/VAN_PRUETT_CODY_2026-12-18.jpg"
-  },
-  {
-   "key": "VAN_WOOLFOLK_JAMES_2026-12-18",
-   "name": "James Douglas Woolfolk",
-   "age": "58",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Parole Violation",
-   "more": 0,
-   "ts": 1797611652,
-   "photo": "photos/VAN_WOOLFOLK_JAMES_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_PHLIPOT_TRAVIS_2026-12-18",
-   "name": "Travis Phlipot",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Cocaine or Narcotic Drug",
-   "more": 2,
-   "ts": 1797611651,
-   "photo": "photos/ALL_PHLIPOT_TRAVIS_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_CROWDER_REGINALD_2026-12-18",
-   "name": "Reginald Crowder",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797611650,
-   "photo": "photos/ALL_CROWDER_REGINALD_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_UBALDO_ERICK_2026-12-18",
-   "name": "Erick Ubaldo",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Vehicle Theft",
-   "more": 0,
-   "ts": 1797611649,
-   "photo": "photos/ALL_UBALDO_ERICK_2026-12-18.jpg"
   },
   {
    "key": "POR_KIFER_GABRIELLE_2026-12-17",
