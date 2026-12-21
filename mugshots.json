@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-21T21:34:19+00:00",
+ "updated": "2026-12-21T22:34:21+00:00",
  "items": [
+  {
+   "key": "MAD_SINCLAIR_ROGER_2026-12-21",
+   "name": "Roger Thomas Sinclair",
+   "age": "54",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Criminal Recklessness w/Deadly Weapon",
+   "more": 0,
+   "ts": 1797892455,
+   "photo": "photos/MAD_SINCLAIR_ROGER_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_STEGER_NAUTICA_2026-12-21",
+   "name": "Nautica Javonne Steger",
+   "age": "28",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
+   "more": 1,
+   "ts": 1797892446,
+   "photo": "photos/VAN_STEGER_NAUTICA_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_WILKINS_DERRICK_2026-12-21",
+   "name": "Derrick Wilkins",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug",
+   "more": 0,
+   "ts": 1797892444,
+   "photo": "photos/ALL_WILKINS_DERRICK_2026-12-21.jpg"
+  },
   {
    "key": "ALL_MILLER_JOAN_2026-12-21",
    "name": "Joan Miller",
@@ -376,17 +409,6 @@
    "photo": "photos/MAD_ANDERSON_ANDY_2026-12-21.jpg"
   },
   {
-   "key": "VAN_DART_CURTIS_2026-12-20",
-   "name": "Curtis Lavelle Dart",
-   "age": "65",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-Adult Against Family or Member Less Than 14",
-   "more": 1,
-   "ts": 1797834846,
-   "photo": "photos/VAN_DART_CURTIS_2026-12-20.jpg"
-  },
-  {
    "key": "ALL_RAMIREZ_TARA_2026-12-21",
    "name": "Tara Ramirez",
    "age": "",
@@ -418,17 +440,6 @@
    "more": 1,
    "ts": 1797831253,
    "photo": "photos/ALL_FAUROTE_DARIN_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_AVILA_JONNATHAN_2026-12-20",
-   "name": "Jonnathan Avila",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1797831252,
-   "photo": "photos/ALL_AVILA_JONNATHAN_2026-12-20.jpg"
   },
   {
    "key": "MAD_STEWART_ERIC_2026-12-20",
@@ -517,20 +528,42 @@
    "more": 1,
    "ts": 1797784467,
    "photo": "photos/MAD_PULLEY_PHILLIP_2026-12-20.jpg"
-  },
-  {
-   "key": "POR_PARISI_MICHAEL_2026-12-19",
-   "name": "Michael Dominick Parisi",
-   "age": "19",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Strangulation (Simple)- Def. Applies Pressure To Throat Or Neck Or\u2026",
-   "more": 2,
-   "ts": 1797784458,
-   "photo": "photos/POR_PARISI_MICHAEL_2026-12-19.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_SINCLAIR_ROGER_2026-12-21",
+   "name": "Roger Thomas Sinclair",
+   "age": "54",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Criminal Recklessness w/Deadly Weapon",
+   "more": 0,
+   "ts": 1797892455,
+   "photo": "photos/MAD_SINCLAIR_ROGER_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_STEGER_NAUTICA_2026-12-21",
+   "name": "Nautica Javonne Steger",
+   "age": "28",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
+   "more": 1,
+   "ts": 1797892446,
+   "photo": "photos/VAN_STEGER_NAUTICA_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_WILKINS_DERRICK_2026-12-21",
+   "name": "Derrick Wilkins",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug",
+   "more": 0,
+   "ts": 1797892444,
+   "photo": "photos/ALL_WILKINS_DERRICK_2026-12-21.jpg"
+  },
   {
    "key": "ALL_MILLER_JOAN_2026-12-21",
    "name": "Joan Miller",
@@ -2402,28 +2435,6 @@
    "photo": "photos/ALL_BINSHARIF_AMIR_2026-12-18.jpg"
   },
   {
-   "key": "MAD_REEDER_KIRSTEN_2026-12-18",
-   "name": "Kirsten Sue Reeder",
-   "age": "34",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797633251,
-   "photo": "photos/MAD_REEDER_KIRSTEN_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_SPRINGER_MATTHEW_2026-12-18",
-   "name": "Matthew Springer",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Driving While Suspended - Prior",
-   "more": 1,
-   "ts": 1797633247,
-   "photo": "photos/ALL_SPRINGER_MATTHEW_2026-12-18.jpg"
-  },
-  {
    "key": "POR_BREAZIEL_DESMOND_2026-12-17",
    "name": "Desmond Lamar Breaziel",
    "age": "38",
@@ -2433,39 +2444,6 @@
    "more": 3,
    "ts": 1797633246,
    "photo": "photos/POR_BREAZIEL_DESMOND_2026-12-17.jpg"
-  },
-  {
-   "key": "ALL_SMITH_TERRELL_2026-12-18",
-   "name": "Terrell Smith",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "DEALING IN MARIJUANA - 30g TO <10LBS OR HASHISH - 5g to <300g",
-   "more": 0,
-   "ts": 1797633246,
-   "photo": null
-  },
-  {
-   "key": "VAN_OWSLEY_JODY_2026-12-18",
-   "name": "Jody Joseph Owsley",
-   "age": "47",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1797633245,
-   "photo": "photos/VAN_OWSLEY_JODY_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_DEETER_JOSEPH_2026-12-18",
-   "name": "Joseph Deeter",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Parole Revocation",
-   "more": 0,
-   "ts": 1797633245,
-   "photo": null
   },
   {
    "key": "VAN_HOLMES_SAMUEL_2026-12-18",
