@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-21T19:34:26+00:00",
+ "updated": "2026-12-21T20:34:23+00:00",
  "items": [
+  {
+   "key": "VAN_MOORE_JAMES_2026-12-21",
+   "name": "James Leo Moore",
+   "age": "54",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797885247,
+   "photo": null
+  },
+  {
+   "key": "ALL_WALLEN_CHAD_2026-12-21",
+   "name": "Chad Wallen",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Residential Entry",
+   "more": 0,
+   "ts": 1797885245,
+   "photo": "photos/ALL_WALLEN_CHAD_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_PARKER_TYREEK_2026-12-21",
+   "name": "Tyreek Parker",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Fraud",
+   "more": 0,
+   "ts": 1797885244,
+   "photo": null
+  },
   {
    "key": "VAN_ADAM_BRIAN_2026-12-21",
    "name": "Brian Emaji Adam",
@@ -354,17 +387,6 @@
    "photo": "photos/POR_VEGA_ANTHONY_2026-12-20.jpg"
   },
   {
-   "key": "VAN_BROWN_TARYN_2026-12-20",
-   "name": "Taryn Rae Brown",
-   "age": "43",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft",
-   "more": 1,
-   "ts": 1797831256,
-   "photo": "photos/VAN_BROWN_TARYN_2026-12-20.jpg"
-  },
-  {
    "key": "ALL_FAUROTE_DARIN_2026-12-20",
    "name": "Darin Faurote",
    "age": "",
@@ -418,28 +440,6 @@
    "more": 2,
    "ts": 1797827648,
    "photo": "photos/ALL_HUGHES_MALIK_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_HASAN_MARMAS_2026-12-20",
-   "name": "Marmas Hasan",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 3,
-   "ts": 1797827647,
-   "photo": "photos/ALL_HASAN_MARMAS_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_OVERTON_DEMARCUS_2026-12-20",
-   "name": "Demarcus Overton",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 4,
-   "ts": 1797827646,
-   "photo": "photos/ALL_OVERTON_DEMARCUS_2026-12-20.jpg"
   },
   {
    "key": "MAD_STONEBARGER_DARRELL_2026-12-20",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_MOORE_JAMES_2026-12-21",
+   "name": "James Leo Moore",
+   "age": "54",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797885247,
+   "photo": null
+  },
+  {
+   "key": "ALL_WALLEN_CHAD_2026-12-21",
+   "name": "Chad Wallen",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Residential Entry",
+   "more": 0,
+   "ts": 1797885245,
+   "photo": "photos/ALL_WALLEN_CHAD_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_PARKER_TYREEK_2026-12-21",
+   "name": "Tyreek Parker",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Fraud",
+   "more": 0,
+   "ts": 1797885244,
+   "photo": null
+  },
   {
    "key": "VAN_ADAM_BRIAN_2026-12-21",
    "name": "Brian Emaji Adam",
@@ -2468,17 +2501,6 @@
    "photo": "photos/MAD_YATESBUIE_DARSHANE_2026-12-18.jpg"
   },
   {
-   "key": "MAD_LYONS_JYKOBE_2026-12-18",
-   "name": "Jy'Kobe Jeremiah Lyons",
-   "age": "19",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation of Probation - Jail Booking",
-   "more": 0,
-   "ts": 1797626059,
-   "photo": null
-  },
-  {
    "key": "POR_WALSTRA_DOUGLAS_2026-12-17",
    "name": "Douglas Ray Walstra",
    "age": "48",
@@ -2488,39 +2510,6 @@
    "more": 2,
    "ts": 1797626052,
    "photo": "photos/POR_WALSTRA_DOUGLAS_2026-12-17.jpg"
-  },
-  {
-   "key": "VAN_CLAVIN_MICHAEL_2026-12-18",
-   "name": "Michael Edward Clavin",
-   "age": "43",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Parole Violation",
-   "more": 0,
-   "ts": 1797626048,
-   "photo": "photos/VAN_CLAVIN_MICHAEL_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_VILLAFANA_JOHANNA_2026-12-18",
-   "name": "Johanna Villafana",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797626046,
-   "photo": "photos/ALL_VILLAFANA_JOHANNA_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_GOFF_WOLFSION_2026-12-18",
-   "name": "Wolfsion Goff",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Prior Conviction",
-   "more": 2,
-   "ts": 1797626045,
-   "photo": "photos/ALL_GOFF_WOLFSION_2026-12-18.jpg"
   },
   {
    "key": "VAN_RECTOR_JASON_2026-12-18",
