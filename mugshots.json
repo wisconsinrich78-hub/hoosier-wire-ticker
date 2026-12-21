@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-21T18:34:22+00:00",
+ "updated": "2026-12-21T19:34:26+00:00",
  "items": [
+  {
+   "key": "VAN_ADAM_BRIAN_2026-12-21",
+   "name": "Brian Emaji Adam",
+   "age": "25",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797881650,
+   "photo": "photos/VAN_ADAM_BRIAN_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_TRAMILL_MARVIN_2026-12-21",
+   "name": "Marvin Thomas Tramill",
+   "age": "46",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Court Ordered Confinement",
+   "more": 1,
+   "ts": 1797881650,
+   "photo": "photos/VAN_TRAMILL_MARVIN_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_YOUNG_ROBERT_2026-12-21",
+   "name": "Robert Luther Young",
+   "age": "71",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Failure to Appear-Original Charge Misd",
+   "more": 0,
+   "ts": 1797881649,
+   "photo": "photos/VAN_YOUNG_ROBERT_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_HILL_CHRISTOPHER_2026-12-21",
+   "name": "Christopher Alan Hill",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797881648,
+   "photo": "photos/VAN_HILL_CHRISTOPHER_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_TSETSE_CHRIST_2026-12-21",
+   "name": "Christ Tsetse",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1797881647,
+   "photo": "photos/ALL_TSETSE_CHRIST_2026-12-21.jpg"
+  },
   {
    "key": "VAN_SANDEFUR_DONNA_2026-12-21",
    "name": "Donna Jo Ann Sandefur",
@@ -354,17 +409,6 @@
    "photo": null
   },
   {
-   "key": "VAN_KORESSEL_BROCK_2026-12-20",
-   "name": "Brock Alan Koressel",
-   "age": "36",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Family Offense- Neglect of Dependant/Child Violations",
-   "more": 5,
-   "ts": 1797827650,
-   "photo": "photos/VAN_KORESSEL_BROCK_2026-12-20.jpg"
-  },
-  {
    "key": "ALL_HUGHES_MALIK_2026-12-20",
    "name": "Malik Hughes",
    "age": "",
@@ -398,17 +442,6 @@
    "photo": "photos/ALL_OVERTON_DEMARCUS_2026-12-20.jpg"
   },
   {
-   "key": "VAN_DESULME_JAMESLEY_2026-12-20",
-   "name": "Jamesley Nmn Desulme",
-   "age": "24",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Battery- Bodily Injury - Misdemeanor",
-   "more": 2,
-   "ts": 1797824045,
-   "photo": "photos/VAN_DESULME_JAMESLEY_2026-12-20.jpg"
-  },
-  {
    "key": "MAD_STONEBARGER_DARRELL_2026-12-20",
    "name": "Darrell Ray Junior Stonebarger",
    "age": "30",
@@ -429,39 +462,6 @@
    "more": 2,
    "ts": 1797820449,
    "photo": "photos/POR_CRUZ_ALEXIS_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_FITZPATRICK_MEREDITH_2026-12-20",
-   "name": "Meredith Fitzpatrick",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 0,
-   "ts": 1797820448,
-   "photo": "photos/ALL_FITZPATRICK_MEREDITH_2026-12-20.jpg"
-  },
-  {
-   "key": "VAN_OWENS_ROBERT_2026-12-20",
-   "name": "Robert William Owens",
-   "age": "42",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Auto Theft - Where Intent Is to Deprive Owner of Value or",
-   "more": 0,
-   "ts": 1797820447,
-   "photo": "photos/VAN_OWENS_ROBERT_2026-12-20.jpg"
-  },
-  {
-   "key": "VAN_HERNANDEZ_CHRISTOPHER_2026-12-20",
-   "name": "Christopher Leo Hernandez",
-   "age": "61",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Murder- Attempted",
-   "more": 1,
-   "ts": 1797816849,
-   "photo": "photos/VAN_HERNANDEZ_CHRISTOPHER_2026-12-20.jpg"
   },
   {
    "key": "POR_RICHARDSONWILLIS_BRENDAN_2026-12-19",
@@ -531,6 +531,61 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_ADAM_BRIAN_2026-12-21",
+   "name": "Brian Emaji Adam",
+   "age": "25",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797881650,
+   "photo": "photos/VAN_ADAM_BRIAN_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_TRAMILL_MARVIN_2026-12-21",
+   "name": "Marvin Thomas Tramill",
+   "age": "46",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Court Ordered Confinement",
+   "more": 1,
+   "ts": 1797881650,
+   "photo": "photos/VAN_TRAMILL_MARVIN_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_YOUNG_ROBERT_2026-12-21",
+   "name": "Robert Luther Young",
+   "age": "71",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Failure to Appear-Original Charge Misd",
+   "more": 0,
+   "ts": 1797881649,
+   "photo": "photos/VAN_YOUNG_ROBERT_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_HILL_CHRISTOPHER_2026-12-21",
+   "name": "Christopher Alan Hill",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797881648,
+   "photo": "photos/VAN_HILL_CHRISTOPHER_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_TSETSE_CHRIST_2026-12-21",
+   "name": "Christ Tsetse",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1797881647,
+   "photo": "photos/ALL_TSETSE_CHRIST_2026-12-21.jpg"
+  },
   {
    "key": "VAN_SANDEFUR_DONNA_2026-12-21",
    "name": "Donna Jo Ann Sandefur",
@@ -2468,28 +2523,6 @@
    "photo": "photos/ALL_GOFF_WOLFSION_2026-12-18.jpg"
   },
   {
-   "key": "MAD_RUTH_JESSICA_2026-12-18",
-   "name": "Jessica Renee Ruth",
-   "age": "24",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797622458,
-   "photo": null
-  },
-  {
-   "key": "MAD_HILL_DEREK_2026-12-18",
-   "name": "Derek Ray Hill",
-   "age": "43",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797622455,
-   "photo": "photos/MAD_HILL_DEREK_2026-12-18.jpg"
-  },
-  {
    "key": "VAN_RECTOR_JASON_2026-12-18",
    "name": "Jason Eric Rector",
    "age": "53",
@@ -2499,39 +2532,6 @@
    "more": 0,
    "ts": 1797622448,
    "photo": "photos/VAN_RECTOR_JASON_2026-12-18.jpg"
-  },
-  {
-   "key": "VAN_SPENCER_AMANDA_2026-12-18",
-   "name": "Amanda Lynn Spencer",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1797622447,
-   "photo": "photos/VAN_SPENCER_AMANDA_2026-12-18.jpg"
-  },
-  {
-   "key": "VAN_EBLE_STEVEN_2026-12-18",
-   "name": "Steven Matthew Eble",
-   "age": "46",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Parole Violation",
-   "more": 0,
-   "ts": 1797622447,
-   "photo": "photos/VAN_EBLE_STEVEN_2026-12-18.jpg"
-  },
-  {
-   "key": "VAN_SIMMONS_HERSHEL_2026-12-18",
-   "name": "Hershel Lee Simmons",
-   "age": "52",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Parole Violation",
-   "more": 0,
-   "ts": 1797622445,
-   "photo": "photos/VAN_SIMMONS_HERSHEL_2026-12-18.jpg"
   },
   {
    "key": "POR_TAYLOR_DARRELL_2026-12-17",
