@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-21T03:34:23+00:00",
+ "updated": "2026-12-21T04:34:28+00:00",
  "items": [
+  {
+   "key": "MAD_STEWART_ERIC_2026-12-20",
+   "name": "Eric Lee Stewart",
+   "age": "55",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operator Never Licensed",
+   "more": 5,
+   "ts": 1797827662,
+   "photo": null
+  },
+  {
+   "key": "VAN_KORESSEL_BROCK_2026-12-20",
+   "name": "Brock Alan Koressel",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Neglect of Dependant/Child Violations",
+   "more": 5,
+   "ts": 1797827650,
+   "photo": "photos/VAN_KORESSEL_BROCK_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_HUGHES_MALIK_2026-12-20",
+   "name": "Malik Hughes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Conversion",
+   "more": 2,
+   "ts": 1797827648,
+   "photo": "photos/ALL_HUGHES_MALIK_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_HASAN_MARMAS_2026-12-20",
+   "name": "Marmas Hasan",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 3,
+   "ts": 1797827647,
+   "photo": "photos/ALL_HASAN_MARMAS_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_OVERTON_DEMARCUS_2026-12-20",
+   "name": "Demarcus Overton",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 4,
+   "ts": 1797827646,
+   "photo": "photos/ALL_OVERTON_DEMARCUS_2026-12-20.jpg"
+  },
   {
    "key": "VAN_DESULME_JAMESLEY_2026-12-20",
    "name": "Jamesley Nmn Desulme",
@@ -420,28 +475,6 @@
    "photo": "photos/VAN_ADAMS_JERRYON_2026-12-19.jpg"
   },
   {
-   "key": "ALL_PHILLIPS_MONICA_2026-12-20",
-   "name": "Monica Phillips",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 1,
-   "ts": 1797748448,
-   "photo": "photos/ALL_PHILLIPS_MONICA_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_LA_ADUL_2026-12-20",
-   "name": "Adul La",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 0,
-   "ts": 1797748447,
-   "photo": "photos/ALL_LA_ADUL_2026-12-20.jpg"
-  },
-  {
    "key": "POR_CONN_KIRKLAND_2026-12-19",
    "name": "Kirkland Gene Conn",
    "age": "63",
@@ -486,17 +519,6 @@
    "photo": "photos/MAD_BEEMAN_KYLE_2026-12-19.jpg"
   },
   {
-   "key": "ALL_KNUCKLES_BRIANNA_2026-12-19",
-   "name": "Brianna Knuckles",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Battery",
-   "more": 1,
-   "ts": 1797741253,
-   "photo": "photos/ALL_KNUCKLES_BRIANNA_2026-12-19.jpg"
-  },
-  {
    "key": "MAD_DAVIS_DESTINY_2026-12-19",
    "name": "Destiny Ann Davis",
    "age": "31",
@@ -506,31 +528,64 @@
    "more": 0,
    "ts": 1797737657,
    "photo": "photos/MAD_DAVIS_DESTINY_2026-12-19.jpg"
-  },
-  {
-   "key": "POR_GIZYNSKI_MICHAEL_2026-12-19",
-   "name": "Michael George Gizynski",
-   "age": "20",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Sex Crime- Child Solicitation",
-   "more": 1,
-   "ts": 1797737653,
-   "photo": "photos/POR_GIZYNSKI_MICHAEL_2026-12-19.jpg"
-  },
-  {
-   "key": "VAN_STJUSTE_DEE_2026-12-19",
-   "name": "Dee St Juste",
-   "age": "40",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1797737649,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_STEWART_ERIC_2026-12-20",
+   "name": "Eric Lee Stewart",
+   "age": "55",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operator Never Licensed",
+   "more": 5,
+   "ts": 1797827662,
+   "photo": null
+  },
+  {
+   "key": "VAN_KORESSEL_BROCK_2026-12-20",
+   "name": "Brock Alan Koressel",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Neglect of Dependant/Child Violations",
+   "more": 5,
+   "ts": 1797827650,
+   "photo": "photos/VAN_KORESSEL_BROCK_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_HUGHES_MALIK_2026-12-20",
+   "name": "Malik Hughes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Conversion",
+   "more": 2,
+   "ts": 1797827648,
+   "photo": "photos/ALL_HUGHES_MALIK_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_HASAN_MARMAS_2026-12-20",
+   "name": "Marmas Hasan",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 3,
+   "ts": 1797827647,
+   "photo": "photos/ALL_HASAN_MARMAS_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_OVERTON_DEMARCUS_2026-12-20",
+   "name": "Demarcus Overton",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 4,
+   "ts": 1797827646,
+   "photo": "photos/ALL_OVERTON_DEMARCUS_2026-12-20.jpg"
+  },
   {
    "key": "VAN_DESULME_JAMESLEY_2026-12-20",
    "name": "Jamesley Nmn Desulme",
