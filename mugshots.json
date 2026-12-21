@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-21T16:34:33+00:00",
+ "updated": "2026-12-21T17:34:19+00:00",
  "items": [
+  {
+   "key": "VAN_MINTONPOHL_EMMA_2026-12-21",
+   "name": "Emma Lee Elizabeth Minton-Pohl",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 1,
+   "ts": 1797874448,
+   "photo": "photos/VAN_MINTONPOHL_EMMA_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_BARNES_AUSTIN_2026-12-21",
+   "name": "Austin Barnes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797874448,
+   "photo": "photos/ALL_BARNES_AUSTIN_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_SPIGHT_FRANKLIN_2026-12-21",
+   "name": "Franklin Eugene Spight",
+   "age": "61",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1797874447,
+   "photo": null
+  },
   {
    "key": "POR_BODNAR_JOHN_2026-12-20",
    "name": "John Charles Bodnar",
@@ -420,17 +453,6 @@
    "photo": "photos/ALL_NEAL_DAMIEN_2026-12-20.jpg"
   },
   {
-   "key": "ALL_HANDLEY_LESLIE_2026-12-20",
-   "name": "Leslie Handley",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Battery to Public Safety Official Causing Bodily Injury",
-   "more": 4,
-   "ts": 1797809647,
-   "photo": "photos/ALL_HANDLEY_LESLIE_2026-12-20.jpg"
-  },
-  {
    "key": "POR_RICHARDSONWILLIS_BRENDAN_2026-12-19",
    "name": "Brendan Amir Richardson-Willis",
    "age": "24",
@@ -506,31 +528,42 @@
    "more": 2,
    "ts": 1797784458,
    "photo": "photos/POR_PARISI_MICHAEL_2026-12-19.jpg"
-  },
-  {
-   "key": "POR_PORTER_SEAMUS_2026-12-19",
-   "name": "Seamus Dermot Kevin Porter",
-   "age": "36",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Controlled Substance- Possess Methamphetamine",
-   "more": 6,
-   "ts": 1797784457,
-   "photo": "photos/POR_PORTER_SEAMUS_2026-12-19.jpg"
-  },
-  {
-   "key": "VAN_CLEMENTS_NANCY_2026-12-20",
-   "name": "Nancy Suzanne Clements",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
-   "more": 0,
-   "ts": 1797784453,
-   "photo": "photos/VAN_CLEMENTS_NANCY_2026-12-20.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_MINTONPOHL_EMMA_2026-12-21",
+   "name": "Emma Lee Elizabeth Minton-Pohl",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 1,
+   "ts": 1797874448,
+   "photo": "photos/VAN_MINTONPOHL_EMMA_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_BARNES_AUSTIN_2026-12-21",
+   "name": "Austin Barnes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797874448,
+   "photo": "photos/ALL_BARNES_AUSTIN_2026-12-21.jpg"
+  },
+  {
+   "key": "VAN_SPIGHT_FRANKLIN_2026-12-21",
+   "name": "Franklin Eugene Spight",
+   "age": "61",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Parole Violation",
+   "more": 0,
+   "ts": 1797874447,
+   "photo": null
+  },
   {
    "key": "POR_BODNAR_JOHN_2026-12-20",
    "name": "John Charles Bodnar",
@@ -2534,17 +2567,6 @@
    "photo": "photos/ALL_VELASCOMENDEZ_JONATHANEISEO_2026-12-18.jpg"
   },
   {
-   "key": "MAD_REEL_MARION_2026-12-18",
-   "name": "Marion Elwood Reel",
-   "age": "34",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Contempt of Court - Jail Booking",
-   "more": 1,
-   "ts": 1797615259,
-   "photo": "photos/MAD_REEL_MARION_2026-12-18.jpg"
-  },
-  {
    "key": "POR_NELSON_CONNIE_2026-12-17",
    "name": "Connie Sue Nelson",
    "age": "45",
@@ -2554,39 +2576,6 @@
    "more": 0,
    "ts": 1797615251,
    "photo": "photos/POR_NELSON_CONNIE_2026-12-17.jpg"
-  },
-  {
-   "key": "VAN_BIGHAM_WILLIAM_2026-12-18",
-   "name": "William Lloyd Bigham",
-   "age": "62",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797615247,
-   "photo": "photos/VAN_BIGHAM_WILLIAM_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_WARE_TREVEON_2026-12-18",
-   "name": "Treveon Ware",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1797615245,
-   "photo": "photos/ALL_WARE_TREVEON_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_WILLIS_TY_2026-12-18",
-   "name": "Ty Willis",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Recklessness",
-   "more": 0,
-   "ts": 1797615244,
-   "photo": "photos/ALL_WILLIS_TY_2026-12-18.jpg"
   },
   {
    "key": "POR_HOWARD_JAMES_2026-12-17",
