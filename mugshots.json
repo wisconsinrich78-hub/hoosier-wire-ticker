@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-21T01:34:27+00:00",
+ "updated": "2026-12-21T02:34:18+00:00",
  "items": [
+  {
+   "key": "MAD_STONEBARGER_DARRELL_2026-12-20",
+   "name": "Darrell Ray Junior Stonebarger",
+   "age": "30",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for Other Jurisdiction - Jail Booking",
+   "more": 0,
+   "ts": 1797820454,
+   "photo": null
+  },
+  {
+   "key": "POR_CRUZ_ALEXIS_2026-12-20",
+   "name": "Alexis Nicole Cruz",
+   "age": "30",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endangerment",
+   "more": 2,
+   "ts": 1797820449,
+   "photo": "photos/POR_CRUZ_ALEXIS_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_FITZPATRICK_MEREDITH_2026-12-20",
+   "name": "Meredith Fitzpatrick",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 0,
+   "ts": 1797820448,
+   "photo": "photos/ALL_FITZPATRICK_MEREDITH_2026-12-20.jpg"
+  },
+  {
+   "key": "VAN_OWENS_ROBERT_2026-12-20",
+   "name": "Robert William Owens",
+   "age": "42",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Auto Theft - Where Intent Is to Deprive Owner of Value or",
+   "more": 0,
+   "ts": 1797820447,
+   "photo": "photos/VAN_OWENS_ROBERT_2026-12-20.jpg"
+  },
   {
    "key": "VAN_HERNANDEZ_CHRISTOPHER_2026-12-20",
    "name": "Christopher Leo Hernandez",
@@ -442,17 +486,6 @@
    "photo": "photos/ALL_KNUCKLES_BRIANNA_2026-12-19.jpg"
   },
   {
-   "key": "ALL_MARSAW_JERMAINE_2026-12-19",
-   "name": "Jermaine Marsaw",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Prior Conviction",
-   "more": 0,
-   "ts": 1797741253,
-   "photo": "photos/ALL_MARSAW_JERMAINE_2026-12-19.jpg"
-  },
-  {
    "key": "MAD_DAVIS_DESTINY_2026-12-19",
    "name": "Destiny Ann Davis",
    "age": "31",
@@ -495,42 +528,53 @@
    "more": 1,
    "ts": 1797730460,
    "photo": "photos/MAD_WOLNER_MAXWELL_2026-12-19.jpg"
-  },
-  {
-   "key": "MAD_ANAYA_ROBERTO_2026-12-19",
-   "name": "Roberto Anaya",
-   "age": "43",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Rle",
-   "more": 0,
-   "ts": 1797730451,
-   "photo": "photos/MAD_ANAYA_ROBERTO_2026-12-19.jpg"
-  },
-  {
-   "key": "VAN_TEVAULT_ADAM_2026-12-19",
-   "name": "Adam John Tevault",
-   "age": "38",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possess Methamphetamine",
-   "more": 0,
-   "ts": 1797726861,
-   "photo": "photos/VAN_TEVAULT_ADAM_2026-12-19.jpg"
-  },
-  {
-   "key": "VAN_DITSWORTH_RICHARD_2026-12-19",
-   "name": "Richard Carl Ditsworth",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Correction- Sex Offender Fail to Possess Indiana Drivers Lic",
-   "more": 0,
-   "ts": 1797726860,
-   "photo": "photos/VAN_DITSWORTH_RICHARD_2026-12-19.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_STONEBARGER_DARRELL_2026-12-20",
+   "name": "Darrell Ray Junior Stonebarger",
+   "age": "30",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for Other Jurisdiction - Jail Booking",
+   "more": 0,
+   "ts": 1797820454,
+   "photo": null
+  },
+  {
+   "key": "POR_CRUZ_ALEXIS_2026-12-20",
+   "name": "Alexis Nicole Cruz",
+   "age": "30",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endangerment",
+   "more": 2,
+   "ts": 1797820449,
+   "photo": "photos/POR_CRUZ_ALEXIS_2026-12-20.jpg"
+  },
+  {
+   "key": "ALL_FITZPATRICK_MEREDITH_2026-12-20",
+   "name": "Meredith Fitzpatrick",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 0,
+   "ts": 1797820448,
+   "photo": "photos/ALL_FITZPATRICK_MEREDITH_2026-12-20.jpg"
+  },
+  {
+   "key": "VAN_OWENS_ROBERT_2026-12-20",
+   "name": "Robert William Owens",
+   "age": "42",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Auto Theft - Where Intent Is to Deprive Owner of Value or",
+   "more": 0,
+   "ts": 1797820447,
+   "photo": "photos/VAN_OWENS_ROBERT_2026-12-20.jpg"
+  },
   {
    "key": "VAN_HERNANDEZ_CHRISTOPHER_2026-12-20",
    "name": "Christopher Leo Hernandez",
