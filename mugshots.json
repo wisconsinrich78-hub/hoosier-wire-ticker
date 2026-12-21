@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-21T17:34:19+00:00",
+ "updated": "2026-12-21T18:34:22+00:00",
  "items": [
+  {
+   "key": "VAN_SANDEFUR_DONNA_2026-12-21",
+   "name": "Donna Jo Ann Sandefur",
+   "age": "61",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Order- Disorderly Conduct",
+   "more": 3,
+   "ts": 1797878047,
+   "photo": null
+  },
+  {
+   "key": "ALL_THOMPSON_GAVIN_2026-12-21",
+   "name": "Gavin Thompson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1797878046,
+   "photo": "photos/ALL_THOMPSON_GAVIN_2026-12-21.jpg"
+  },
   {
    "key": "VAN_MINTONPOHL_EMMA_2026-12-21",
    "name": "Emma Lee Elizabeth Minton-Pohl",
@@ -442,17 +464,6 @@
    "photo": "photos/VAN_HERNANDEZ_CHRISTOPHER_2026-12-20.jpg"
   },
   {
-   "key": "ALL_NEAL_DAMIEN_2026-12-20",
-   "name": "Damien Neal",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Parole Revocation",
-   "more": 0,
-   "ts": 1797816847,
-   "photo": "photos/ALL_NEAL_DAMIEN_2026-12-20.jpg"
-  },
-  {
    "key": "POR_RICHARDSONWILLIS_BRENDAN_2026-12-19",
    "name": "Brendan Amir Richardson-Willis",
    "age": "24",
@@ -462,17 +473,6 @@
    "more": 1,
    "ts": 1797798855,
    "photo": "photos/POR_RICHARDSONWILLIS_BRENDAN_2026-12-19.jpg"
-  },
-  {
-   "key": "VAN_HURT_RONALD_2026-12-20",
-   "name": "Ronald Lee Hurt",
-   "age": "53",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797791650,
-   "photo": null
   },
   {
    "key": "MAD_WEAVER_JORDAN_2026-12-20",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_SANDEFUR_DONNA_2026-12-21",
+   "name": "Donna Jo Ann Sandefur",
+   "age": "61",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Order- Disorderly Conduct",
+   "more": 3,
+   "ts": 1797878047,
+   "photo": null
+  },
+  {
+   "key": "ALL_THOMPSON_GAVIN_2026-12-21",
+   "name": "Gavin Thompson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1797878046,
+   "photo": "photos/ALL_THOMPSON_GAVIN_2026-12-21.jpg"
+  },
   {
    "key": "VAN_MINTONPOHL_EMMA_2026-12-21",
    "name": "Emma Lee Elizabeth Minton-Pohl",
@@ -2532,39 +2554,6 @@
    "more": 0,
    "ts": 1797618852,
    "photo": "photos/POR_STROM_TIMOTHY_2026-12-17.jpg"
-  },
-  {
-   "key": "VAN_SHUTT_GREGORY_2026-12-18",
-   "name": "Gregory Shawn Shutt",
-   "age": "63",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797618848,
-   "photo": "photos/VAN_SHUTT_GREGORY_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_SEWELL_AKIYAH_2026-12-18",
-   "name": "Akiyah Sewell",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1797618846,
-   "photo": "photos/ALL_SEWELL_AKIYAH_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_VELASCOMENDEZ_JONATHANEISEO_2026-12-18",
-   "name": "Jonathaneiseo Velascomendez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Speed Contest - Highway or Street",
-   "more": 2,
-   "ts": 1797618845,
-   "photo": "photos/ALL_VELASCOMENDEZ_JONATHANEISEO_2026-12-18.jpg"
   },
   {
    "key": "POR_NELSON_CONNIE_2026-12-17",
