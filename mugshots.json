@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-21T22:34:21+00:00",
+ "updated": "2026-12-21T23:34:28+00:00",
  "items": [
+  {
+   "key": "VAN_OKEEFE_BRITTANY_2026-12-21",
+   "name": "Brittany Kay Okeefe",
+   "age": "35",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797896051,
+   "photo": "photos/VAN_OKEEFE_BRITTANY_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_MACON_BEN_2026-12-21",
+   "name": "Ben Macon",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797896049,
+   "photo": "photos/ALL_MACON_BEN_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_FORD_DEVIN_2026-12-21",
+   "name": "Devin Ford",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Prior Conviction",
+   "more": 0,
+   "ts": 1797896048,
+   "photo": "photos/ALL_FORD_DEVIN_2026-12-21.jpg"
+  },
   {
    "key": "MAD_SINCLAIR_ROGER_2026-12-21",
    "name": "Roger Thomas Sinclair",
@@ -354,17 +387,6 @@
    "photo": "photos/VAN_BYERS_ALISHA_2026-12-21.jpg"
   },
   {
-   "key": "VAN_LANKFORD_CLYDE_2026-12-21",
-   "name": "Clyde Dennis Lankford",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possess Methamphetamine",
-   "more": 1,
-   "ts": 1797842050,
-   "photo": "photos/VAN_LANKFORD_CLYDE_2026-12-21.jpg"
-  },
-  {
    "key": "ALL_GOBLE_AMY_2026-12-21",
    "name": "Amy Goble",
    "age": "",
@@ -409,17 +431,6 @@
    "photo": "photos/MAD_ANDERSON_ANDY_2026-12-21.jpg"
   },
   {
-   "key": "ALL_RAMIREZ_TARA_2026-12-21",
-   "name": "Tara Ramirez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Driving While Suspended - Prior",
-   "more": 1,
-   "ts": 1797834845,
-   "photo": "photos/ALL_RAMIREZ_TARA_2026-12-21.jpg"
-  },
-  {
    "key": "POR_VEGA_ANTHONY_2026-12-20",
    "name": "Anthony Louis Vega",
    "age": "31",
@@ -429,17 +440,6 @@
    "more": 1,
    "ts": 1797831263,
    "photo": "photos/POR_VEGA_ANTHONY_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_FAUROTE_DARIN_2026-12-20",
-   "name": "Darin Faurote",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1797831253,
-   "photo": "photos/ALL_FAUROTE_DARIN_2026-12-20.jpg"
   },
   {
    "key": "MAD_STEWART_ERIC_2026-12-20",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_OKEEFE_BRITTANY_2026-12-21",
+   "name": "Brittany Kay Okeefe",
+   "age": "35",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797896051,
+   "photo": "photos/VAN_OKEEFE_BRITTANY_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_MACON_BEN_2026-12-21",
+   "name": "Ben Macon",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1797896049,
+   "photo": "photos/ALL_MACON_BEN_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_FORD_DEVIN_2026-12-21",
+   "name": "Devin Ford",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Prior Conviction",
+   "more": 0,
+   "ts": 1797896048,
+   "photo": "photos/ALL_FORD_DEVIN_2026-12-21.jpg"
+  },
   {
    "key": "MAD_SINCLAIR_ROGER_2026-12-21",
    "name": "Roger Thomas Sinclair",
@@ -2400,39 +2433,6 @@
    "more": 0,
    "ts": 1797636847,
    "photo": "photos/VAN_ARMSTEAD_TEANA_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_GARMAN_MICHAEL_2026-12-18",
-   "name": "Michael Garman",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797636846,
-   "photo": "photos/ALL_GARMAN_MICHAEL_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_WHITE_ALANIA_2026-12-18",
-   "name": "Alania White",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 3,
-   "ts": 1797636845,
-   "photo": "photos/ALL_WHITE_ALANIA_2026-12-18.jpg"
-  },
-  {
-   "key": "ALL_BINSHARIF_AMIR_2026-12-18",
-   "name": "Amir Binsharif",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Child Molesting - Statutory Rape, Perp at Least 21 Years",
-   "more": 1,
-   "ts": 1797636844,
-   "photo": "photos/ALL_BINSHARIF_AMIR_2026-12-18.jpg"
   },
   {
    "key": "POR_BREAZIEL_DESMOND_2026-12-17",
