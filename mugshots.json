@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-21T08:34:32+00:00",
+ "updated": "2026-12-21T09:34:27+00:00",
  "items": [
+  {
+   "key": "POR_NELSON_KAILEE_2026-12-20",
+   "name": "Kailee Marjorie Marie Nelson",
+   "age": "27",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Unauthorized Entry of a Motor Vehicle",
+   "more": 0,
+   "ts": 1797845651,
+   "photo": "photos/POR_NELSON_KAILEE_2026-12-20.jpg"
+  },
+  {
+   "key": "POR_CARDWELL_DENNIS_2026-12-20",
+   "name": "Dennis Drake Cardwell",
+   "age": "47",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Theft - Vehicle : 6 : F",
+   "more": 0,
+   "ts": 1797845649,
+   "photo": "photos/POR_CARDWELL_DENNIS_2026-12-20.jpg"
+  },
   {
    "key": "MAD_LEWIS_MARCUS_2026-12-21",
    "name": "Marcus Eugene Lewis",
@@ -506,31 +528,31 @@
    "more": 0,
    "ts": 1797755663,
    "photo": "photos/VAN_HELFERT_BRAYDEN_2026-12-20.jpg"
-  },
-  {
-   "key": "MAD_GUSTIN_JEFFREY_2026-12-20",
-   "name": "Jeffrey Forest Gustin",
-   "age": "59",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797748459,
-   "photo": "photos/MAD_GUSTIN_JEFFREY_2026-12-20.jpg"
-  },
-  {
-   "key": "MAD_CLARK_RITA_2026-12-20",
-   "name": "Rita Clark",
-   "age": "27",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for Other Jurisdiction - Jail Booking",
-   "more": 0,
-   "ts": 1797748458,
-   "photo": "photos/MAD_CLARK_RITA_2026-12-20.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_NELSON_KAILEE_2026-12-20",
+   "name": "Kailee Marjorie Marie Nelson",
+   "age": "27",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Unauthorized Entry of a Motor Vehicle",
+   "more": 0,
+   "ts": 1797845651,
+   "photo": "photos/POR_NELSON_KAILEE_2026-12-20.jpg"
+  },
+  {
+   "key": "POR_CARDWELL_DENNIS_2026-12-20",
+   "name": "Dennis Drake Cardwell",
+   "age": "47",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Theft - Vehicle : 6 : F",
+   "more": 0,
+   "ts": 1797845649,
+   "photo": "photos/POR_CARDWELL_DENNIS_2026-12-20.jpg"
+  },
   {
    "key": "MAD_LEWIS_MARCUS_2026-12-21",
    "name": "Marcus Eugene Lewis",
