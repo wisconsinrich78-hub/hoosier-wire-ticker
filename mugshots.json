@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-22T00:34:26+00:00",
+ "updated": "2026-12-22T01:34:24+00:00",
  "items": [
+  {
+   "key": "VAN_MURPHY_TODD_2026-12-21",
+   "name": "Todd Philip Murphy",
+   "age": "56",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Indecency- Indecent Exposure",
+   "more": 2,
+   "ts": 1797903247,
+   "photo": "photos/VAN_MURPHY_TODD_2026-12-21.jpg"
+  },
   {
    "key": "VAN_HERRERAALCARAZ_ELMER_2026-12-21",
    "name": "Elmer Alejandro Herrera Alcaraz",
@@ -321,17 +332,6 @@
    "photo": "photos/VAN_CRUMP_NIKO_2026-12-21.jpg"
   },
   {
-   "key": "VAN_MOLOCK_DEVIN_2026-12-21",
-   "name": "Devin Michael Molock",
-   "age": "32",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Sex Crime- Sexual Battery",
-   "more": 3,
-   "ts": 1797870849,
-   "photo": "photos/VAN_MOLOCK_DEVIN_2026-12-21.jpg"
-  },
-  {
    "key": "ALL_WATTLEY_LES_2026-12-21",
    "name": "Les Wattley",
    "age": "",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_MURPHY_TODD_2026-12-21",
+   "name": "Todd Philip Murphy",
+   "age": "56",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Indecency- Indecent Exposure",
+   "more": 2,
+   "ts": 1797903247,
+   "photo": "photos/VAN_MURPHY_TODD_2026-12-21.jpg"
+  },
   {
    "key": "VAN_HERRERAALCARAZ_ELMER_2026-12-21",
    "name": "Elmer Alejandro Herrera Alcaraz",
