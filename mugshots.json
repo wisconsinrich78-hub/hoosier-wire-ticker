@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-22T09:34:22+00:00",
+ "updated": "2026-12-22T16:34:35+00:00",
  "items": [
+  {
+   "key": "MAD_RIVAS_CONNOR_2026-12-22",
+   "name": "Connor Gabriel Rivas",
+   "age": "33",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Invasion of Privacy- PRIOR conviction (F6)",
+   "more": 0,
+   "ts": 1797957268,
+   "photo": "photos/MAD_RIVAS_CONNOR_2026-12-22.jpg"
+  },
+  {
+   "key": "MAD_GREENE_NATHANIEL_2026-12-22",
+   "name": "Nathaniel Scott Greene",
+   "age": "47",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery (A/M) Simple",
+   "more": 0,
+   "ts": 1797957264,
+   "photo": "photos/MAD_GREENE_NATHANIEL_2026-12-22.jpg"
+  },
+  {
+   "key": "POR_FORD_JAQUARIUS_2026-12-21",
+   "name": "Jaquarius William Ford",
+   "age": "28",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Public Administration- Resisting Law Enforcement",
+   "more": 3,
+   "ts": 1797957261,
+   "photo": "photos/POR_FORD_JAQUARIUS_2026-12-21.jpg"
+  },
+  {
+   "key": "POR_CEBRA_BRIAN_2026-12-21",
+   "name": "Brian Paul Cebra",
+   "age": "53",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Comply",
+   "more": 0,
+   "ts": 1797957260,
+   "photo": "photos/POR_CEBRA_BRIAN_2026-12-21.jpg"
+  },
+  {
+   "key": "POR_RATCLIFF_DAVID_2026-12-21",
+   "name": "David Bradley Ratcliff",
+   "age": "48",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Operating While Intoxicated Endangers a Misd",
+   "more": 2,
+   "ts": 1797957259,
+   "photo": "photos/POR_RATCLIFF_DAVID_2026-12-21.jpg"
+  },
+  {
+   "key": "POR_WOZNIAK_JAMES_2026-12-21",
+   "name": "James Noah Wozniak",
+   "age": "22",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 2,
+   "ts": 1797957258,
+   "photo": "photos/POR_WOZNIAK_JAMES_2026-12-21.jpg"
+  },
+  {
+   "key": "POR_LACKEY_DAWN_2026-12-21",
+   "name": "Dawn Rachael Lackey",
+   "age": "61",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 2,
+   "ts": 1797957257,
+   "photo": "photos/POR_LACKEY_DAWN_2026-12-21.jpg"
+  },
+  {
+   "key": "POR_KOPACK_NATALIE_2026-12-21",
+   "name": "Natalie Lynn Kopack",
+   "age": "45",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1797957255,
+   "photo": "photos/POR_KOPACK_NATALIE_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_MEDINAORTIZ_PABLO_2026-12-22",
+   "name": "Pablo Medina-Ortiz",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > or = to .15%",
+   "more": 4,
+   "ts": 1797957249,
+   "photo": "photos/ALL_MEDINAORTIZ_PABLO_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_PIPPINS_XAVIER_2026-12-22",
+   "name": "Xavier Pippins",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
+   "more": 1,
+   "ts": 1797957248,
+   "photo": "photos/ALL_PIPPINS_XAVIER_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_FIELDS_CHANCARLO_2026-12-22",
+   "name": "Chancarlo Fields",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797957247,
+   "photo": "photos/ALL_FIELDS_CHANCARLO_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_STEWARD_JESSICA_2026-12-22",
+   "name": "Jessica Steward",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797957246,
+   "photo": "photos/ALL_STEWARD_JESSICA_2026-12-22.jpg"
+  },
   {
    "key": "VAN_SMITH_STEFAN_2026-12-22",
    "name": "Stefan Michael Smith",
@@ -396,141 +528,141 @@
    "more": 0,
    "ts": 1797881648,
    "photo": "photos/VAN_HILL_CHRISTOPHER_2026-12-21.jpg"
-  },
-  {
-   "key": "ALL_TSETSE_CHRIST_2026-12-21",
-   "name": "Christ Tsetse",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1797881647,
-   "photo": "photos/ALL_TSETSE_CHRIST_2026-12-21.jpg"
-  },
-  {
-   "key": "ALL_THOMPSON_GAVIN_2026-12-21",
-   "name": "Gavin Thompson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1797878046,
-   "photo": "photos/ALL_THOMPSON_GAVIN_2026-12-21.jpg"
-  },
-  {
-   "key": "ALL_BARNES_AUSTIN_2026-12-21",
-   "name": "Austin Barnes",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797874448,
-   "photo": "photos/ALL_BARNES_AUSTIN_2026-12-21.jpg"
-  },
-  {
-   "key": "POR_BODNAR_JOHN_2026-12-20",
-   "name": "John Charles Bodnar",
-   "age": "68",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia",
-   "more": 0,
-   "ts": 1797870857,
-   "photo": "photos/POR_BODNAR_JOHN_2026-12-20.jpg"
-  },
-  {
-   "key": "POR_CONKLIN_SHAWN_2026-12-20",
-   "name": "Shawn Randall Conklin",
-   "age": "29",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Deception- Identity",
-   "more": 2,
-   "ts": 1797870857,
-   "photo": "photos/POR_CONKLIN_SHAWN_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_WATTLEY_LES_2026-12-21",
-   "name": "Les Wattley",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 1,
-   "ts": 1797870848,
-   "photo": "photos/ALL_WATTLEY_LES_2026-12-21.jpg"
-  },
-  {
-   "key": "ALL_HALL_TACOY_2026-12-21",
-   "name": "Tacoy Hall",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1797870847,
-   "photo": "photos/ALL_HALL_TACOY_2026-12-21.jpg"
-  },
-  {
-   "key": "POR_NELSON_KAILEE_2026-12-20",
-   "name": "Kailee Marjorie Marie Nelson",
-   "age": "27",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Unauthorized Entry of a Motor Vehicle",
-   "more": 0,
-   "ts": 1797845651,
-   "photo": "photos/POR_NELSON_KAILEE_2026-12-20.jpg"
-  },
-  {
-   "key": "POR_CARDWELL_DENNIS_2026-12-20",
-   "name": "Dennis Drake Cardwell",
-   "age": "47",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Theft - Vehicle : 6 : F",
-   "more": 0,
-   "ts": 1797845649,
-   "photo": "photos/POR_CARDWELL_DENNIS_2026-12-20.jpg"
-  },
-  {
-   "key": "MAD_LEWIS_MARCUS_2026-12-21",
-   "name": "Marcus Eugene Lewis",
-   "age": "30",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797842058,
-   "photo": "photos/MAD_LEWIS_MARCUS_2026-12-21.jpg"
-  },
-  {
-   "key": "MAD_ANDERSON_ANDY_2026-12-21",
-   "name": "Andy Lee Anderson",
-   "age": "45",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797834851,
-   "photo": "photos/MAD_ANDERSON_ANDY_2026-12-21.jpg"
-  },
-  {
-   "key": "POR_VEGA_ANTHONY_2026-12-20",
-   "name": "Anthony Louis Vega",
-   "age": "31",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
-   "more": 1,
-   "ts": 1797831263,
-   "photo": "photos/POR_VEGA_ANTHONY_2026-12-20.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_RIVAS_CONNOR_2026-12-22",
+   "name": "Connor Gabriel Rivas",
+   "age": "33",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Invasion of Privacy- PRIOR conviction (F6)",
+   "more": 0,
+   "ts": 1797957268,
+   "photo": "photos/MAD_RIVAS_CONNOR_2026-12-22.jpg"
+  },
+  {
+   "key": "MAD_GREENE_NATHANIEL_2026-12-22",
+   "name": "Nathaniel Scott Greene",
+   "age": "47",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery (A/M) Simple",
+   "more": 0,
+   "ts": 1797957264,
+   "photo": "photos/MAD_GREENE_NATHANIEL_2026-12-22.jpg"
+  },
+  {
+   "key": "POR_FORD_JAQUARIUS_2026-12-21",
+   "name": "Jaquarius William Ford",
+   "age": "28",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Public Administration- Resisting Law Enforcement",
+   "more": 3,
+   "ts": 1797957261,
+   "photo": "photos/POR_FORD_JAQUARIUS_2026-12-21.jpg"
+  },
+  {
+   "key": "POR_CEBRA_BRIAN_2026-12-21",
+   "name": "Brian Paul Cebra",
+   "age": "53",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Comply",
+   "more": 0,
+   "ts": 1797957260,
+   "photo": "photos/POR_CEBRA_BRIAN_2026-12-21.jpg"
+  },
+  {
+   "key": "POR_RATCLIFF_DAVID_2026-12-21",
+   "name": "David Bradley Ratcliff",
+   "age": "48",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Operating While Intoxicated Endangers a Misd",
+   "more": 2,
+   "ts": 1797957259,
+   "photo": "photos/POR_RATCLIFF_DAVID_2026-12-21.jpg"
+  },
+  {
+   "key": "POR_WOZNIAK_JAMES_2026-12-21",
+   "name": "James Noah Wozniak",
+   "age": "22",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 2,
+   "ts": 1797957258,
+   "photo": "photos/POR_WOZNIAK_JAMES_2026-12-21.jpg"
+  },
+  {
+   "key": "POR_LACKEY_DAWN_2026-12-21",
+   "name": "Dawn Rachael Lackey",
+   "age": "61",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 2,
+   "ts": 1797957257,
+   "photo": "photos/POR_LACKEY_DAWN_2026-12-21.jpg"
+  },
+  {
+   "key": "POR_KOPACK_NATALIE_2026-12-21",
+   "name": "Natalie Lynn Kopack",
+   "age": "45",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1797957255,
+   "photo": "photos/POR_KOPACK_NATALIE_2026-12-21.jpg"
+  },
+  {
+   "key": "ALL_MEDINAORTIZ_PABLO_2026-12-22",
+   "name": "Pablo Medina-Ortiz",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > or = to .15%",
+   "more": 4,
+   "ts": 1797957249,
+   "photo": "photos/ALL_MEDINAORTIZ_PABLO_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_PIPPINS_XAVIER_2026-12-22",
+   "name": "Xavier Pippins",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
+   "more": 1,
+   "ts": 1797957248,
+   "photo": "photos/ALL_PIPPINS_XAVIER_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_FIELDS_CHANCARLO_2026-12-22",
+   "name": "Chancarlo Fields",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797957247,
+   "photo": "photos/ALL_FIELDS_CHANCARLO_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_STEWARD_JESSICA_2026-12-22",
+   "name": "Jessica Steward",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797957246,
+   "photo": "photos/ALL_STEWARD_JESSICA_2026-12-22.jpg"
+  },
   {
    "key": "VAN_SMITH_STEFAN_2026-12-22",
    "name": "Stefan Michael Smith",
@@ -2138,61 +2270,6 @@
    "photo": "photos/ALL_DIAZ_SERGIO_2026-12-19.jpg"
   },
   {
-   "key": "MAD_RYAN_TASHA_2026-12-19",
-   "name": "Tasha Nichole Ryan",
-   "age": "37",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Public Intoxication (Alcohol)",
-   "more": 1,
-   "ts": 1797698066,
-   "photo": "photos/MAD_RYAN_TASHA_2026-12-19.jpg"
-  },
-  {
-   "key": "MAD_MASON_AVION_2026-12-19",
-   "name": "Avion Roy Mason",
-   "age": "22",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating with controlled substance in body",
-   "more": 3,
-   "ts": 1797698063,
-   "photo": "photos/MAD_MASON_AVION_2026-12-19.jpg"
-  },
-  {
-   "key": "MAD_MIKESELL_NATHAN_2026-12-19",
-   "name": "Nathan A Mikesell",
-   "age": "20",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for 10 day Probation Violation - Jail Booking",
-   "more": 3,
-   "ts": 1797698063,
-   "photo": "photos/MAD_MIKESELL_NATHAN_2026-12-19.jpg"
-  },
-  {
-   "key": "POR_STARNES_CHIQUITA_2026-12-18",
-   "name": "Chiquita Louise Starnes",
-   "age": "40",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1797698056,
-   "photo": "photos/POR_STARNES_CHIQUITA_2026-12-18.jpg"
-  },
-  {
-   "key": "POR_SMITH_JAQUON_2026-12-18",
-   "name": "Jaquon Devon Smith",
-   "age": "21",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1797698056,
-   "photo": "photos/POR_SMITH_JAQUON_2026-12-18.jpg"
-  },
-  {
    "key": "POR_LEE_DAVID_2026-12-18",
    "name": "David Phillip Lee",
    "age": "37",
@@ -2204,17 +2281,6 @@
    "photo": "photos/POR_LEE_DAVID_2026-12-18.jpg"
   },
   {
-   "key": "POR_NAVARRO_CRUZ_2026-12-18",
-   "name": "Cruz Navarro",
-   "age": "23",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1797698054,
-   "photo": "photos/POR_NAVARRO_CRUZ_2026-12-18.jpg"
-  },
-  {
    "key": "VAN_BRANDT_ADAM_2026-12-19",
    "name": "Adam Mathias Brandt",
    "age": "43",
@@ -2224,39 +2290,6 @@
    "more": 1,
    "ts": 1797698050,
    "photo": "photos/VAN_BRANDT_ADAM_2026-12-19.jpg"
-  },
-  {
-   "key": "ALL_WOOD_CHARLES_2026-12-19",
-   "name": "Charles Wood",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Recklessness W/ Deadly Weapon",
-   "more": 5,
-   "ts": 1797698049,
-   "photo": "photos/ALL_WOOD_CHARLES_2026-12-19.jpg"
-  },
-  {
-   "key": "ALL_PAIGE_MICHAEL_2026-12-19",
-   "name": "Michael Paige",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Prior Conviction",
-   "more": 2,
-   "ts": 1797698048,
-   "photo": "photos/ALL_PAIGE_MICHAEL_2026-12-19.jpg"
-  },
-  {
-   "key": "ALL_TIM_SHWE_2026-12-19",
-   "name": "Shwe Tim",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement - Fleeing",
-   "more": 1,
-   "ts": 1797698047,
-   "photo": "photos/ALL_TIM_SHWE_2026-12-19.jpg"
   },
   {
    "key": "POR_SCOTT_ROBERT_2026-12-18",
