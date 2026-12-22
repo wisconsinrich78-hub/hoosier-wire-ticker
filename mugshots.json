@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-22T01:34:24+00:00",
+ "updated": "2026-12-22T02:34:24+00:00",
  "items": [
+  {
+   "key": "VAN_CLEVELAND_KALYNN_2026-12-21",
+   "name": "Kalynn Marie Cleveland",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797906846,
+   "photo": "photos/VAN_CLEVELAND_KALYNN_2026-12-21.jpg"
+  },
   {
    "key": "VAN_MURPHY_TODD_2026-12-21",
    "name": "Todd Philip Murphy",
@@ -321,17 +332,6 @@
    "photo": "photos/VAN_MCKINNEY_ZANDER_2026-12-21.jpg"
   },
   {
-   "key": "VAN_CRUMP_NIKO_2026-12-21",
-   "name": "Niko Torrie Crump",
-   "age": "34",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Strangulation",
-   "more": 3,
-   "ts": 1797870850,
-   "photo": "photos/VAN_CRUMP_NIKO_2026-12-21.jpg"
-  },
-  {
    "key": "ALL_WATTLEY_LES_2026-12-21",
    "name": "Les Wattley",
    "age": "",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_CLEVELAND_KALYNN_2026-12-21",
+   "name": "Kalynn Marie Cleveland",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797906846,
+   "photo": "photos/VAN_CLEVELAND_KALYNN_2026-12-21.jpg"
+  },
   {
    "key": "VAN_MURPHY_TODD_2026-12-21",
    "name": "Todd Philip Murphy",
