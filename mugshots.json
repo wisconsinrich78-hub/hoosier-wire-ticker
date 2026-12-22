@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-22T16:34:35+00:00",
+ "updated": "2026-12-22T17:34:27+00:00",
  "items": [
+  {
+   "key": "VAN_ADAMS_JONATHAN_2026-12-22",
+   "name": "Jonathan Montez Adams",
+   "age": "20",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797960848,
+   "photo": "photos/VAN_ADAMS_JONATHAN_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_AUSTIN_TRAVICIA_2026-12-22",
+   "name": "Travicia Austin",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement - Physical",
+   "more": 0,
+   "ts": 1797960847,
+   "photo": "photos/ALL_AUSTIN_TRAVICIA_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_WILKINS_SHANELL_2026-12-22",
+   "name": "Shanell Wilkins",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > .08% and < .15%",
+   "more": 0,
+   "ts": 1797960846,
+   "photo": "photos/ALL_WILKINS_SHANELL_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_HICKS_CLEVON_2026-12-22",
+   "name": "Clevon Hicks",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1797960844,
+   "photo": "photos/ALL_HICKS_CLEVON_2026-12-22.jpg"
+  },
   {
    "key": "MAD_RIVAS_CONNOR_2026-12-22",
    "name": "Connor Gabriel Rivas",
@@ -464,28 +508,6 @@
    "photo": null
   },
   {
-   "key": "ALL_WALLEN_CHAD_2026-12-21",
-   "name": "Chad Wallen",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Residential Entry",
-   "more": 0,
-   "ts": 1797885245,
-   "photo": "photos/ALL_WALLEN_CHAD_2026-12-21.jpg"
-  },
-  {
-   "key": "ALL_PARKER_TYREEK_2026-12-21",
-   "name": "Tyreek Parker",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Fraud",
-   "more": 0,
-   "ts": 1797885244,
-   "photo": null
-  },
-  {
    "key": "VAN_ADAM_BRIAN_2026-12-21",
    "name": "Brian Emaji Adam",
    "age": "25",
@@ -506,31 +528,53 @@
    "more": 1,
    "ts": 1797881650,
    "photo": "photos/VAN_TRAMILL_MARVIN_2026-12-21.jpg"
-  },
+  }
+ ],
+ "all_items": [
   {
-   "key": "VAN_YOUNG_ROBERT_2026-12-21",
-   "name": "Robert Luther Young",
-   "age": "71",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Failure to Appear-Original Charge Misd",
-   "more": 0,
-   "ts": 1797881649,
-   "photo": "photos/VAN_YOUNG_ROBERT_2026-12-21.jpg"
-  },
-  {
-   "key": "VAN_HILL_CHRISTOPHER_2026-12-21",
-   "name": "Christopher Alan Hill",
-   "age": "26",
+   "key": "VAN_ADAMS_JONATHAN_2026-12-22",
+   "name": "Jonathan Montez Adams",
+   "age": "20",
    "county": "Vanderburgh County",
    "region": "south",
    "charge": "Public Administration- Fail to Appear",
    "more": 0,
-   "ts": 1797881648,
-   "photo": "photos/VAN_HILL_CHRISTOPHER_2026-12-21.jpg"
-  }
- ],
- "all_items": [
+   "ts": 1797960848,
+   "photo": "photos/VAN_ADAMS_JONATHAN_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_AUSTIN_TRAVICIA_2026-12-22",
+   "name": "Travicia Austin",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement - Physical",
+   "more": 0,
+   "ts": 1797960847,
+   "photo": "photos/ALL_AUSTIN_TRAVICIA_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_WILKINS_SHANELL_2026-12-22",
+   "name": "Shanell Wilkins",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > .08% and < .15%",
+   "more": 0,
+   "ts": 1797960846,
+   "photo": "photos/ALL_WILKINS_SHANELL_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_HICKS_CLEVON_2026-12-22",
+   "name": "Clevon Hicks",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1797960844,
+   "photo": "photos/ALL_HICKS_CLEVON_2026-12-22.jpg"
+  },
   {
    "key": "MAD_RIVAS_CONNOR_2026-12-22",
    "name": "Connor Gabriel Rivas",
@@ -2257,17 +2301,6 @@
    "more": 1,
    "ts": 1797705245,
    "photo": "photos/ALL_POPE_NICKOLAS_2026-12-19.jpg"
-  },
-  {
-   "key": "ALL_DIAZ_SERGIO_2026-12-19",
-   "name": "Sergio Diaz",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possess Marijuana/Hashish",
-   "more": 0,
-   "ts": 1797701644,
-   "photo": "photos/ALL_DIAZ_SERGIO_2026-12-19.jpg"
   },
   {
    "key": "POR_LEE_DAVID_2026-12-18",
