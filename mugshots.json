@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-22T07:34:21+00:00",
+ "updated": "2026-12-22T08:34:21+00:00",
  "items": [
+  {
+   "key": "VAN_SMITH_STEFAN_2026-12-22",
+   "name": "Stefan Michael Smith",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Child Support - Writ of Attachment",
+   "more": 0,
+   "ts": 1797928449,
+   "photo": "photos/VAN_SMITH_STEFAN_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_WHITE_KAPRI_2026-12-22",
+   "name": "Kapri White",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery - Adult Knowing Presence of Child Less Than 16\u2026",
+   "more": 5,
+   "ts": 1797928448,
+   "photo": "photos/ALL_WHITE_KAPRI_2026-12-22.jpg"
+  },
   {
    "key": "VAN_STALEY_LORETTA_2026-12-21",
    "name": "Loretta Lynn Staley",
@@ -387,17 +409,6 @@
    "photo": "photos/ALL_TSETSE_CHRIST_2026-12-21.jpg"
   },
   {
-   "key": "VAN_SANDEFUR_DONNA_2026-12-21",
-   "name": "Donna Jo Ann Sandefur",
-   "age": "61",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Order- Disorderly Conduct",
-   "more": 3,
-   "ts": 1797878047,
-   "photo": null
-  },
-  {
    "key": "ALL_THOMPSON_GAVIN_2026-12-21",
    "name": "Gavin Thompson",
    "age": "",
@@ -464,17 +475,6 @@
    "photo": "photos/ALL_HALL_TACOY_2026-12-21.jpg"
   },
   {
-   "key": "ALL_FRALEY_CONNOR_2026-12-21",
-   "name": "Connor Fraley",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Public Intoxication",
-   "more": 3,
-   "ts": 1797870845,
-   "photo": "photos/ALL_FRALEY_CONNOR_2026-12-21.jpg"
-  },
-  {
    "key": "POR_NELSON_KAILEE_2026-12-20",
    "name": "Kailee Marjorie Marie Nelson",
    "age": "27",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_SMITH_STEFAN_2026-12-22",
+   "name": "Stefan Michael Smith",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Child Support - Writ of Attachment",
+   "more": 0,
+   "ts": 1797928449,
+   "photo": "photos/VAN_SMITH_STEFAN_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_WHITE_KAPRI_2026-12-22",
+   "name": "Kapri White",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery - Adult Knowing Presence of Child Less Than 16\u2026",
+   "more": 5,
+   "ts": 1797928448,
+   "photo": "photos/ALL_WHITE_KAPRI_2026-12-22.jpg"
+  },
   {
    "key": "VAN_STALEY_LORETTA_2026-12-21",
    "name": "Loretta Lynn Staley",
@@ -2292,17 +2314,6 @@
    "photo": "photos/ALL_YOUNG_JAMIL_2026-12-19.jpg"
   },
   {
-   "key": "MAD_BROOKS_KEGEN_2026-12-19",
-   "name": "Kegen Andrew Lee Brooks",
-   "age": "22",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Domestic battery (A/M) Simple",
-   "more": 2,
-   "ts": 1797669253,
-   "photo": "photos/MAD_BROOKS_KEGEN_2026-12-19.jpg"
-  },
-  {
    "key": "VAN_LYNCH_EMILY_2026-12-19",
    "name": "Emily Suzanne Lynch",
    "age": "30",
@@ -2312,39 +2323,6 @@
    "more": 1,
    "ts": 1797669248,
    "photo": "photos/VAN_LYNCH_EMILY_2026-12-19.jpg"
-  },
-  {
-   "key": "ALL_LEE_ROBERT_2026-12-19",
-   "name": "Robert Lee",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 0,
-   "ts": 1797669247,
-   "photo": "photos/ALL_LEE_ROBERT_2026-12-19.jpg"
-  },
-  {
-   "key": "ALL_ALLEN_DYLON_2026-12-19",
-   "name": "Dylon Allen",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Residential Entry",
-   "more": 0,
-   "ts": 1797669246,
-   "photo": "photos/ALL_ALLEN_DYLON_2026-12-19.jpg"
-  },
-  {
-   "key": "ALL_PACHECORAMIREZ_JOSE_2026-12-19",
-   "name": "Jose Pachecoramirez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 4,
-   "ts": 1797669245,
-   "photo": "photos/ALL_PACHECORAMIREZ_JOSE_2026-12-19.jpg"
   },
   {
    "key": "VAN_GAUER_MICHAEL_2026-12-18",
