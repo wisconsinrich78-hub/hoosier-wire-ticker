@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-22T22:34:17+00:00",
+ "updated": "2026-12-22T23:34:25+00:00",
  "items": [
+  {
+   "key": "VAN_KING_NICHOLAS_2026-12-22",
+   "name": "Nicholas Joseph King",
+   "age": "27",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Criminal Trespass",
+   "more": 4,
+   "ts": 1797982451,
+   "photo": "photos/VAN_KING_NICHOLAS_2026-12-22.jpg"
+  },
+  {
+   "key": "VAN_MITZ_CALEB_2026-12-22",
+   "name": "Caleb Wayne Mitz",
+   "age": "24",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Invasion of Privacy",
+   "more": 0,
+   "ts": 1797982449,
+   "photo": "photos/VAN_MITZ_CALEB_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_WARE_DREVON_2026-12-22",
+   "name": "Drevon Ware",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797982447,
+   "photo": "photos/ALL_WARE_DREVON_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_WHITE_ALIZAE_2026-12-22",
+   "name": "Alizae White",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 2,
+   "ts": 1797982446,
+   "photo": "photos/ALL_WHITE_ALIZAE_2026-12-22.jpg"
+  },
   {
    "key": "VAN_MCKINNEY_MELISSA_2026-12-22",
    "name": "Melissa Marie Mckinney",
@@ -442,17 +486,6 @@
    "photo": "photos/VAN_RAPP_ELIZABETH_2026-12-21.jpg"
   },
   {
-   "key": "ALL_KELLY_KAMYAH_2026-12-21",
-   "name": "Kamyah Kelly",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Public Intoxication",
-   "more": 2,
-   "ts": 1797917646,
-   "photo": "photos/ALL_KELLY_KAMYAH_2026-12-21.jpg"
-  },
-  {
    "key": "MAD_WARREN_TREY_2026-12-21",
    "name": "Trey Thomas Warren",
    "age": "24",
@@ -495,42 +528,53 @@
    "more": 0,
    "ts": 1797910452,
    "photo": null
-  },
-  {
-   "key": "POR_WESTLUND_DALE_2026-12-21",
-   "name": "Dale Alan Westlund",
-   "age": "21",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Theft- Shoplifting - Nibrs",
-   "more": 0,
-   "ts": 1797910452,
-   "photo": "photos/POR_WESTLUND_DALE_2026-12-21.jpg"
-  },
-  {
-   "key": "MAD_ANDERSON_TERRY_2026-12-21",
-   "name": "Terry Lynn Junior Anderson",
-   "age": "39",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797910451,
-   "photo": "photos/MAD_ANDERSON_TERRY_2026-12-21.jpg"
-  },
-  {
-   "key": "VAN_HEIRONIMUS_JEFFREY_2026-12-21",
-   "name": "Jeffrey Steele Heironimus",
-   "age": "70",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797910450,
-   "photo": "photos/VAN_HEIRONIMUS_JEFFREY_2026-12-21.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_KING_NICHOLAS_2026-12-22",
+   "name": "Nicholas Joseph King",
+   "age": "27",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Criminal Trespass",
+   "more": 4,
+   "ts": 1797982451,
+   "photo": "photos/VAN_KING_NICHOLAS_2026-12-22.jpg"
+  },
+  {
+   "key": "VAN_MITZ_CALEB_2026-12-22",
+   "name": "Caleb Wayne Mitz",
+   "age": "24",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Invasion of Privacy",
+   "more": 0,
+   "ts": 1797982449,
+   "photo": "photos/VAN_MITZ_CALEB_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_WARE_DREVON_2026-12-22",
+   "name": "Drevon Ware",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1797982447,
+   "photo": "photos/ALL_WARE_DREVON_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_WHITE_ALIZAE_2026-12-22",
+   "name": "Alizae White",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 2,
+   "ts": 1797982446,
+   "photo": "photos/ALL_WHITE_ALIZAE_2026-12-22.jpg"
+  },
   {
    "key": "VAN_MCKINNEY_MELISSA_2026-12-22",
    "name": "Melissa Marie Mckinney",
@@ -2323,39 +2367,6 @@
    "more": 0,
    "ts": 1797726858,
    "photo": "photos/ALL_SAMARDZIC_ADALET_2026-12-19.jpg"
-  },
-  {
-   "key": "ALL_KIDWELL_GAGE_2026-12-19",
-   "name": "Gage Kidwell",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Leaving the Scene of a Crash - Property Damage",
-   "more": 1,
-   "ts": 1797723257,
-   "photo": "photos/ALL_KIDWELL_GAGE_2026-12-19.jpg"
-  },
-  {
-   "key": "ALL_BUTCHER_HARLEY_2026-12-19",
-   "name": "Harley Butcher",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Conversion",
-   "more": 0,
-   "ts": 1797723254,
-   "photo": null
-  },
-  {
-   "key": "VAN_DEWEESE_SKYLAR_2026-12-19",
-   "name": "Skylar Jay Deweese",
-   "age": "27",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1797723252,
-   "photo": "photos/VAN_DEWEESE_SKYLAR_2026-12-19.jpg"
   },
   {
    "key": "VAN_SAMO_JULIAN_2026-12-19",
