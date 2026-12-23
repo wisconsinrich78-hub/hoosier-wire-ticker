@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-23T20:34:25+00:00",
+ "updated": "2026-12-23T21:34:19+00:00",
  "items": [
+  {
+   "key": "POR_LONEY_DRAKE_2026-12-22",
+   "name": "Drake Michael Loney",
+   "age": "35",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1798061650,
+   "photo": "photos/POR_LONEY_DRAKE_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_FINCHER_MARTHA_2026-12-23",
+   "name": "Martha Fincher",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Conversion Non Shoplifting",
+   "more": 0,
+   "ts": 1798061645,
+   "photo": null
+  },
+  {
+   "key": "ALL_FINCHER_ALEXIS_2026-12-23",
+   "name": "Alexis Fincher",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Unauthorized Entry/Vehicle",
+   "more": 0,
+   "ts": 1798061644,
+   "photo": "photos/ALL_FINCHER_ALEXIS_2026-12-23.jpg"
+  },
   {
    "key": "VAN_TRODGLEN_JOSHUA_2026-12-23",
    "name": "Joshua Levi Trodglen",
@@ -398,17 +431,6 @@
    "photo": "photos/VAN_HALE_ANTHONY_2026-12-22.jpg"
   },
   {
-   "key": "ALL_ARSIT_ARDU_2026-12-22",
-   "name": "Ardu Arsit",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Public Intoxication",
-   "more": 0,
-   "ts": 1798000445,
-   "photo": "photos/ALL_ARSIT_ARDU_2026-12-22.jpg"
-  },
-  {
    "key": "MAD_RINKER_MICHAEL_2026-12-22",
    "name": "Michael Gene Rinker",
    "age": "51",
@@ -464,17 +486,6 @@
    "photo": null
   },
   {
-   "key": "ALL_PRESTON_HOWARD_2026-12-22",
-   "name": "Howard Preston",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Habitual Traffic Violator - Lifetime",
-   "more": 0,
-   "ts": 1797993249,
-   "photo": "photos/ALL_PRESTON_HOWARD_2026-12-22.jpg"
-  },
-  {
    "key": "MAD_RIVERAOSORIO_ALEXIS_2026-12-22",
    "name": "Alexis Rivera-Osorio",
    "age": "29",
@@ -517,20 +528,42 @@
    "more": 3,
    "ts": 1797968058,
    "photo": "photos/MAD_KOOPMAN_RANDY_2026-12-22.jpg"
-  },
-  {
-   "key": "MAD_BURNS_AMANDA_2026-12-22",
-   "name": "Amanda Nicole Burns",
-   "age": "38",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Theft- all other larceny - value of property at least $750 and less\u2026",
-   "more": 1,
-   "ts": 1797968056,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "POR_LONEY_DRAKE_2026-12-22",
+   "name": "Drake Michael Loney",
+   "age": "35",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1798061650,
+   "photo": "photos/POR_LONEY_DRAKE_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_FINCHER_MARTHA_2026-12-23",
+   "name": "Martha Fincher",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Conversion Non Shoplifting",
+   "more": 0,
+   "ts": 1798061645,
+   "photo": null
+  },
+  {
+   "key": "ALL_FINCHER_ALEXIS_2026-12-23",
+   "name": "Alexis Fincher",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Unauthorized Entry/Vehicle",
+   "more": 0,
+   "ts": 1798061644,
+   "photo": "photos/ALL_FINCHER_ALEXIS_2026-12-23.jpg"
+  },
   {
    "key": "VAN_TRODGLEN_JOSHUA_2026-12-23",
    "name": "Joshua Levi Trodglen",
