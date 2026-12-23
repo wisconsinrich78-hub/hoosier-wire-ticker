@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-23T06:34:24+00:00",
+ "updated": "2026-12-23T07:34:20+00:00",
  "items": [
+  {
+   "key": "VAN_TIEKEN_AMY_2026-12-23",
+   "name": "Amy Marie Tieken",
+   "age": "48",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Methamphetamine",
+   "more": 1,
+   "ts": 1798011247,
+   "photo": null
+  },
+  {
+   "key": "ALL_CANNON_DEANDRE_2026-12-23",
+   "name": "Deandre Cannon",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1798011245,
+   "photo": "photos/ALL_CANNON_DEANDRE_2026-12-23.jpg"
+  },
   {
    "key": "VAN_BARNETT_MYLES_2026-12-22",
    "name": "Myles Nichalous Barnett",
@@ -409,28 +431,6 @@
    "photo": null
   },
   {
-   "key": "ALL_JANSON_DUSTIN_2026-12-22",
-   "name": "Dustin Janson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1797968049,
-   "photo": null
-  },
-  {
-   "key": "VAN_MYERS_MACKAYLA_2026-12-22",
-   "name": "Mackayla Irene Myers",
-   "age": "25",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797964445,
-   "photo": "photos/VAN_MYERS_MACKAYLA_2026-12-22.jpg"
-  },
-  {
    "key": "MAD_RIVAS_CONNOR_2026-12-22",
    "name": "Connor Gabriel Rivas",
    "age": "33",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_TIEKEN_AMY_2026-12-23",
+   "name": "Amy Marie Tieken",
+   "age": "48",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possess Methamphetamine",
+   "more": 1,
+   "ts": 1798011247,
+   "photo": null
+  },
+  {
+   "key": "ALL_CANNON_DEANDRE_2026-12-23",
+   "name": "Deandre Cannon",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1798011245,
+   "photo": "photos/ALL_CANNON_DEANDRE_2026-12-23.jpg"
+  },
   {
    "key": "VAN_BARNETT_MYLES_2026-12-22",
    "name": "Myles Nichalous Barnett",
@@ -2301,28 +2323,6 @@
    "more": 0,
    "ts": 1797755661,
    "photo": "photos/ALL_RAMIREZREYES_ROLANDO_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_STRACK_ADAM_2026-12-20",
-   "name": "Adam Strack",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 1,
-   "ts": 1797752054,
-   "photo": "photos/ALL_STRACK_ADAM_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_SANFORD_WESLEY_2026-12-20",
-   "name": "Wesley Sanford",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Mischief",
-   "more": 1,
-   "ts": 1797752053,
-   "photo": "photos/ALL_SANFORD_WESLEY_2026-12-20.jpg"
   },
   {
    "key": "POR_CONN_KIRKLAND_2026-12-19",
