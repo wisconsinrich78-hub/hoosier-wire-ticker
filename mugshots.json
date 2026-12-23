@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-23T01:34:25+00:00",
+ "updated": "2026-12-23T02:34:28+00:00",
  "items": [
+  {
+   "key": "VAN_YOUNG_APRIL_2026-12-22",
+   "name": "April Dawn Young",
+   "age": "40",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797993254,
+   "photo": "photos/VAN_YOUNG_APRIL_2026-12-22.jpg"
+  },
+  {
+   "key": "VAN_BOLTON_TKEYLAND_2026-12-22",
+   "name": "Tkeyland Diyonne Bolton",
+   "age": "35",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Institutional Criminal Mischief - Damage to Property of an a",
+   "more": 0,
+   "ts": 1797993254,
+   "photo": null
+  },
+  {
+   "key": "VAN_HOBBS_DRAKE_2026-12-22",
+   "name": "Drake Douglas Hobbs",
+   "age": "46",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797993253,
+   "photo": null
+  },
+  {
+   "key": "ALL_PRESTON_HOWARD_2026-12-22",
+   "name": "Howard Preston",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Habitual Traffic Violator - Lifetime",
+   "more": 0,
+   "ts": 1797993249,
+   "photo": "photos/ALL_PRESTON_HOWARD_2026-12-22.jpg"
+  },
   {
    "key": "ALL_SWANGIN_JACK_2026-12-22",
    "name": "Jack Swangin",
@@ -420,17 +464,6 @@
    "photo": "photos/ALL_MEDINAORTIZ_PABLO_2026-12-22.jpg"
   },
   {
-   "key": "ALL_PIPPINS_XAVIER_2026-12-22",
-   "name": "Xavier Pippins",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
-   "more": 1,
-   "ts": 1797957248,
-   "photo": "photos/ALL_PIPPINS_XAVIER_2026-12-22.jpg"
-  },
-  {
    "key": "VAN_SMITH_STEFAN_2026-12-22",
    "name": "Stefan Michael Smith",
    "age": "33",
@@ -475,17 +508,6 @@
    "photo": null
   },
   {
-   "key": "VAN_SAVOYARD_KAYLIE_2026-12-21",
-   "name": "Kaylie Erin Savoyard",
-   "age": "36",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Parole Violation",
-   "more": 0,
-   "ts": 1797921250,
-   "photo": null
-  },
-  {
    "key": "POR_CROM_SAMANTHA_2026-12-21",
    "name": "Samantha Christine Crom",
    "age": "26",
@@ -497,17 +519,6 @@
    "photo": "photos/POR_CROM_SAMANTHA_2026-12-21.jpg"
   },
   {
-   "key": "VAN_RAPP_ELIZABETH_2026-12-21",
-   "name": "Elizabeth Ann Rapp",
-   "age": "48",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1797917648,
-   "photo": "photos/VAN_RAPP_ELIZABETH_2026-12-21.jpg"
-  },
-  {
    "key": "MAD_WARREN_TREY_2026-12-21",
    "name": "Trey Thomas Warren",
    "age": "24",
@@ -517,20 +528,53 @@
    "more": 0,
    "ts": 1797910457,
    "photo": null
-  },
-  {
-   "key": "POR_KIRSCHBAUM_JEREMY_2026-12-21",
-   "name": "Jeremy Robert Kirschbaum",
-   "age": "38",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Child Molesting",
-   "more": 0,
-   "ts": 1797910454,
-   "photo": "photos/POR_KIRSCHBAUM_JEREMY_2026-12-21.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_YOUNG_APRIL_2026-12-22",
+   "name": "April Dawn Young",
+   "age": "40",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1797993254,
+   "photo": "photos/VAN_YOUNG_APRIL_2026-12-22.jpg"
+  },
+  {
+   "key": "VAN_BOLTON_TKEYLAND_2026-12-22",
+   "name": "Tkeyland Diyonne Bolton",
+   "age": "35",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Institutional Criminal Mischief - Damage to Property of an a",
+   "more": 0,
+   "ts": 1797993254,
+   "photo": null
+  },
+  {
+   "key": "VAN_HOBBS_DRAKE_2026-12-22",
+   "name": "Drake Douglas Hobbs",
+   "age": "46",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1797993253,
+   "photo": null
+  },
+  {
+   "key": "ALL_PRESTON_HOWARD_2026-12-22",
+   "name": "Howard Preston",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Habitual Traffic Violator - Lifetime",
+   "more": 0,
+   "ts": 1797993249,
+   "photo": "photos/ALL_PRESTON_HOWARD_2026-12-22.jpg"
+  },
   {
    "key": "ALL_SWANGIN_JACK_2026-12-22",
    "name": "Jack Swangin",
