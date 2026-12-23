@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-23T07:34:20+00:00",
+ "updated": "2026-12-23T08:34:20+00:00",
  "items": [
+  {
+   "key": "ALL_CAMPBELL_RICKY_2026-12-23",
+   "name": "Ricky Campbell",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 4,
+   "ts": 1798014846,
+   "photo": "photos/ALL_CAMPBELL_RICKY_2026-12-23.jpg"
+  },
+  {
+   "key": "ALL_RAINES_TYLER_2026-12-23",
+   "name": "Tyler Raines",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Prior Conviction",
+   "more": 2,
+   "ts": 1798014845,
+   "photo": "photos/ALL_RAINES_TYLER_2026-12-23.jpg"
+  },
+  {
+   "key": "ALL_SMOKER_NATHAN_2026-12-23",
+   "name": "Nathan Smoker",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1798014844,
+   "photo": "photos/ALL_SMOKER_NATHAN_2026-12-23.jpg"
+  },
   {
    "key": "VAN_TIEKEN_AMY_2026-12-23",
    "name": "Amy Marie Tieken",
@@ -332,28 +365,6 @@
    "photo": null
   },
   {
-   "key": "ALL_LEE_TAYEWON_2026-12-22",
-   "name": "Tayewon Lee",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1797975246,
-   "photo": null
-  },
-  {
-   "key": "ALL_LOPEZSMITH_KAMILAH_2026-12-22",
-   "name": "Kamilah Lopez-Smith",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery - Adult Knowing Presence of Child Less Than 16\u2026",
-   "more": 1,
-   "ts": 1797975245,
-   "photo": null
-  },
-  {
    "key": "POR_REDMON_MARK_2026-12-21",
    "name": "Mark Anthony Redmon",
    "age": "52",
@@ -374,17 +385,6 @@
    "more": 2,
    "ts": 1797971651,
    "photo": "photos/VAN_GADOUA_SHAINA_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_EDMOND_TAVARES_2026-12-22",
-   "name": "Tavares Edmond",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797971650,
-   "photo": "photos/ALL_EDMOND_TAVARES_2026-12-22.jpg"
   },
   {
    "key": "VAN_EADES_ANGELA_2026-12-22",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_CAMPBELL_RICKY_2026-12-23",
+   "name": "Ricky Campbell",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 4,
+   "ts": 1798014846,
+   "photo": "photos/ALL_CAMPBELL_RICKY_2026-12-23.jpg"
+  },
+  {
+   "key": "ALL_RAINES_TYLER_2026-12-23",
+   "name": "Tyler Raines",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Prior Conviction",
+   "more": 2,
+   "ts": 1798014845,
+   "photo": "photos/ALL_RAINES_TYLER_2026-12-23.jpg"
+  },
+  {
+   "key": "ALL_SMOKER_NATHAN_2026-12-23",
+   "name": "Nathan Smoker",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1798014844,
+   "photo": "photos/ALL_SMOKER_NATHAN_2026-12-23.jpg"
+  },
   {
    "key": "VAN_TIEKEN_AMY_2026-12-23",
    "name": "Amy Marie Tieken",
