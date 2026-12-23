@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-23T05:34:28+00:00",
+ "updated": "2026-12-23T06:34:24+00:00",
  "items": [
+  {
+   "key": "VAN_BARNETT_MYLES_2026-12-22",
+   "name": "Myles Nichalous Barnett",
+   "age": "34",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 5,
+   "ts": 1798007650,
+   "photo": "photos/VAN_BARNETT_MYLES_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_HUFFMAN_TIFFANEY_2026-12-23",
+   "name": "Tiffaney Huffman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Conversion",
+   "more": 8,
+   "ts": 1798007649,
+   "photo": "photos/ALL_HUFFMAN_TIFFANEY_2026-12-23.jpg"
+  },
   {
    "key": "VAN_FINGERS_JAMES_2026-12-22",
    "name": "James William Fingers",
@@ -409,28 +431,6 @@
    "photo": "photos/VAN_MYERS_MACKAYLA_2026-12-22.jpg"
   },
   {
-   "key": "VAN_ADAMS_JONATHAN_2026-12-22",
-   "name": "Jonathan Montez Adams",
-   "age": "20",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1797960848,
-   "photo": "photos/VAN_ADAMS_JONATHAN_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_AUSTIN_TRAVICIA_2026-12-22",
-   "name": "Travicia Austin",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement - Physical",
-   "more": 0,
-   "ts": 1797960847,
-   "photo": "photos/ALL_AUSTIN_TRAVICIA_2026-12-22.jpg"
-  },
-  {
    "key": "MAD_RIVAS_CONNOR_2026-12-22",
    "name": "Connor Gabriel Rivas",
    "age": "33",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_BARNETT_MYLES_2026-12-22",
+   "name": "Myles Nichalous Barnett",
+   "age": "34",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 5,
+   "ts": 1798007650,
+   "photo": "photos/VAN_BARNETT_MYLES_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_HUFFMAN_TIFFANEY_2026-12-23",
+   "name": "Tiffaney Huffman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Conversion",
+   "more": 8,
+   "ts": 1798007649,
+   "photo": "photos/ALL_HUFFMAN_TIFFANEY_2026-12-23.jpg"
+  },
   {
    "key": "VAN_FINGERS_JAMES_2026-12-22",
    "name": "James William Fingers",
@@ -2301,61 +2323,6 @@
    "more": 1,
    "ts": 1797752053,
    "photo": "photos/ALL_SANFORD_WESLEY_2026-12-20.jpg"
-  },
-  {
-   "key": "MAD_GUSTIN_JEFFREY_2026-12-20",
-   "name": "Jeffrey Forest Gustin",
-   "age": "59",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797748459,
-   "photo": "photos/MAD_GUSTIN_JEFFREY_2026-12-20.jpg"
-  },
-  {
-   "key": "MAD_CLARK_RITA_2026-12-20",
-   "name": "Rita Clark",
-   "age": "27",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for Other Jurisdiction - Jail Booking",
-   "more": 0,
-   "ts": 1797748458,
-   "photo": "photos/MAD_CLARK_RITA_2026-12-20.jpg"
-  },
-  {
-   "key": "VAN_ADAMS_JERRYON_2026-12-19",
-   "name": "Jerryon Antonio Adams",
-   "age": "24",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1797748450,
-   "photo": "photos/VAN_ADAMS_JERRYON_2026-12-19.jpg"
-  },
-  {
-   "key": "ALL_PHILLIPS_MONICA_2026-12-20",
-   "name": "Monica Phillips",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 1,
-   "ts": 1797748448,
-   "photo": "photos/ALL_PHILLIPS_MONICA_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_LA_ADUL_2026-12-20",
-   "name": "Adul La",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 0,
-   "ts": 1797748447,
-   "photo": "photos/ALL_LA_ADUL_2026-12-20.jpg"
   },
   {
    "key": "POR_CONN_KIRKLAND_2026-12-19",
