@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-23T16:34:15+00:00",
+ "updated": "2026-12-23T17:34:21+00:00",
  "items": [
+  {
+   "key": "ALL_MILLER_JOSEPH_2026-12-23",
+   "name": "Joseph Miller",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Conversion",
+   "more": 2,
+   "ts": 1798047245,
+   "photo": "photos/ALL_MILLER_JOSEPH_2026-12-23.jpg"
+  },
+  {
+   "key": "ALL_LEYO_MONICA_2026-12-23",
+   "name": "Monica Leyo",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Methamphetamine - at Least 10 but Less Than 28 Grams",
+   "more": 1,
+   "ts": 1798047244,
+   "photo": "photos/ALL_LEYO_MONICA_2026-12-23.jpg"
+  },
   {
    "key": "POR_SANCHEZ_MILTON_2026-12-22",
    "name": "Milton Sanchez",
@@ -398,17 +420,6 @@
    "photo": "photos/ALL_SWANGIN_JACK_2026-12-22.jpg"
   },
   {
-   "key": "ALL_PARKER_TEERIKA_2026-12-22",
-   "name": "Te-Erika Parker",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Vehicle Theft",
-   "more": 1,
-   "ts": 1797989649,
-   "photo": "photos/ALL_PARKER_TEERIKA_2026-12-22.jpg"
-  },
-  {
    "key": "MAD_RIVERAOSORIO_ALEXIS_2026-12-22",
    "name": "Alexis Rivera-Osorio",
    "age": "29",
@@ -429,17 +440,6 @@
    "more": 0,
    "ts": 1797986052,
    "photo": "photos/VAN_MAYES_JEREMY_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_STARKS_JAYLYN_2026-12-22",
-   "name": "Jaylyn Starks",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
-   "more": 1,
-   "ts": 1797986049,
-   "photo": "photos/ALL_STARKS_JAYLYN_2026-12-22.jpg"
   },
   {
    "key": "VAN_KING_NICHOLAS_2026-12-22",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_MILLER_JOSEPH_2026-12-23",
+   "name": "Joseph Miller",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Conversion",
+   "more": 2,
+   "ts": 1798047245,
+   "photo": "photos/ALL_MILLER_JOSEPH_2026-12-23.jpg"
+  },
+  {
+   "key": "ALL_LEYO_MONICA_2026-12-23",
+   "name": "Monica Leyo",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Methamphetamine - at Least 10 but Less Than 28 Grams",
+   "more": 1,
+   "ts": 1798047244,
+   "photo": "photos/ALL_LEYO_MONICA_2026-12-23.jpg"
+  },
   {
    "key": "POR_SANCHEZ_MILTON_2026-12-22",
    "name": "Milton Sanchez",
@@ -2290,61 +2312,6 @@
    "more": 0,
    "ts": 1797791650,
    "photo": null
-  },
-  {
-   "key": "ALL_TOWNSEND_DASHA_2026-12-20",
-   "name": "Dasha Townsend",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 1,
-   "ts": 1797788048,
-   "photo": "photos/ALL_TOWNSEND_DASHA_2026-12-20.jpg"
-  },
-  {
-   "key": "MAD_WEAVER_JORDAN_2026-12-20",
-   "name": "Jordan Isaac Weaver",
-   "age": "53",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession paraphernalia",
-   "more": 2,
-   "ts": 1797784471,
-   "photo": "photos/MAD_WEAVER_JORDAN_2026-12-20.jpg"
-  },
-  {
-   "key": "MAD_SHAW_CYLER_2026-12-20",
-   "name": "Cyler David Shaw",
-   "age": "24",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Possession paraphernalia",
-   "more": 2,
-   "ts": 1797784470,
-   "photo": "photos/MAD_SHAW_CYLER_2026-12-20.jpg"
-  },
-  {
-   "key": "MAD_STEVENS_KENNETH_2026-12-20",
-   "name": "Kenneth Michael Stevens",
-   "age": "44",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for Other Jurisdiction - Jail Booking",
-   "more": 0,
-   "ts": 1797784470,
-   "photo": "photos/MAD_STEVENS_KENNETH_2026-12-20.jpg"
-  },
-  {
-   "key": "MAD_PULLEY_PHILLIP_2026-12-20",
-   "name": "Phillip Thomas Junior Pulley",
-   "age": "51",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle while intoxicated",
-   "more": 1,
-   "ts": 1797784467,
-   "photo": "photos/MAD_PULLEY_PHILLIP_2026-12-20.jpg"
   },
   {
    "key": "POR_PARISI_MICHAEL_2026-12-19",
