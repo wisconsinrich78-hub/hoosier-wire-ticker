@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T08:34:20+00:00",
+ "updated": "2026-12-23T09:34:25+00:00",
  "items": [
+  {
+   "key": "VAN_HARDY_ETHAN_2026-12-23",
+   "name": "Ethan Anthony Hardy",
+   "age": "24",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endang",
+   "more": 1,
+   "ts": 1798018450,
+   "photo": "photos/VAN_HARDY_ETHAN_2026-12-23.jpg"
+  },
   {
    "key": "ALL_CAMPBELL_RICKY_2026-12-23",
    "name": "Ricky Campbell",
@@ -387,17 +398,6 @@
    "photo": "photos/VAN_GADOUA_SHAINA_2026-12-22.jpg"
   },
   {
-   "key": "VAN_EADES_ANGELA_2026-12-22",
-   "name": "Angela Louise Eades",
-   "age": "41",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft : a : M",
-   "more": 3,
-   "ts": 1797971649,
-   "photo": "photos/VAN_EADES_ANGELA_2026-12-22.jpg"
-  },
-  {
    "key": "MAD_SOSBE_ROBERT_2026-12-22",
    "name": "Robert Lee Sosbe",
    "age": "54",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_HARDY_ETHAN_2026-12-23",
+   "name": "Ethan Anthony Hardy",
+   "age": "24",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endang",
+   "more": 1,
+   "ts": 1798018450,
+   "photo": "photos/VAN_HARDY_ETHAN_2026-12-23.jpg"
+  },
   {
    "key": "ALL_CAMPBELL_RICKY_2026-12-23",
    "name": "Ricky Campbell",
@@ -2292,17 +2303,6 @@
    "photo": "photos/ALL_CUELLARMARTINEZ_CRISTIAN_2026-12-20.jpg"
   },
   {
-   "key": "MAD_PACE_LISA_2026-12-20",
-   "name": "Lisa M Pace",
-   "age": "31",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating a vehicle while intoxicated",
-   "more": 1,
-   "ts": 1797759256,
-   "photo": "photos/MAD_PACE_LISA_2026-12-20.jpg"
-  },
-  {
    "key": "VAN_NEESE_BLADEN_2026-12-20",
    "name": "Bladen Michael Lee Neese",
    "age": "18",
@@ -2312,17 +2312,6 @@
    "more": 1,
    "ts": 1797759247,
    "photo": "photos/VAN_NEESE_BLADEN_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_KIRBY_DOMINIQUE_2026-12-20",
-   "name": "Dominique Kirby",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery - Moderate Bodily Injury",
-   "more": 12,
-   "ts": 1797759246,
-   "photo": "photos/ALL_KIRBY_DOMINIQUE_2026-12-20.jpg"
   },
   {
    "key": "VAN_HELFERT_BRAYDEN_2026-12-20",
@@ -2345,17 +2334,6 @@
    "more": 1,
    "ts": 1797755662,
    "photo": "photos/VAN_WALL_HOLLY_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_RAMIREZREYES_ROLANDO_2026-12-20",
-   "name": "Rolando Ramirezreyes",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Reckless Driving / Unreasonable High or Low Speed",
-   "more": 0,
-   "ts": 1797755661,
-   "photo": "photos/ALL_RAMIREZREYES_ROLANDO_2026-12-20.jpg"
   },
   {
    "key": "POR_CONN_KIRKLAND_2026-12-19",
