@@ -1,6 +1,171 @@
 {
- "updated": "2026-12-23T09:34:25+00:00",
+ "updated": "2026-12-23T16:34:15+00:00",
  "items": [
+  {
+   "key": "POR_SANCHEZ_MILTON_2026-12-22",
+   "name": "Milton Sanchez",
+   "age": "56",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1798043651,
+   "photo": "photos/POR_SANCHEZ_MILTON_2026-12-22.jpg"
+  },
+  {
+   "key": "POR_WHITLOCK_MARSHAYLA_2026-12-22",
+   "name": "Marshayla Keyala Whitlock",
+   "age": "27",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Forgery",
+   "more": 2,
+   "ts": 1798043650,
+   "photo": "photos/POR_WHITLOCK_MARSHAYLA_2026-12-22.jpg"
+  },
+  {
+   "key": "POR_PERKINS_ZAHID_2026-12-22",
+   "name": "Zahid Izaza Perkins",
+   "age": "21",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1798043649,
+   "photo": "photos/POR_PERKINS_ZAHID_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_WELCH_TONY_2026-12-23",
+   "name": "Tony Welch",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Child Molesting - Statutory Rape, Perp at Least 21 Years",
+   "more": 1,
+   "ts": 1798043649,
+   "photo": "photos/ALL_WELCH_TONY_2026-12-23.jpg"
+  },
+  {
+   "key": "POR_NOONAN_HUNTER_2026-12-22",
+   "name": "Hunter Christian Noonan",
+   "age": "22",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Invasion of Privacy",
+   "more": 0,
+   "ts": 1798043649,
+   "photo": "photos/POR_NOONAN_HUNTER_2026-12-22.jpg"
+  },
+  {
+   "key": "POR_RAMIREZ_DAVID_2026-12-22",
+   "name": "David Uriah Ramirez",
+   "age": "45",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1798043648,
+   "photo": "photos/POR_RAMIREZ_DAVID_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_BURNETT_HORACE_2026-12-23",
+   "name": "Horace Burnett",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1798043648,
+   "photo": "photos/ALL_BURNETT_HORACE_2026-12-23.jpg"
+  },
+  {
+   "key": "POR_CAMPOS_JENNIFER_2026-12-22",
+   "name": "Jennifer Marie Campos",
+   "age": "52",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1798043647,
+   "photo": "photos/POR_CAMPOS_JENNIFER_2026-12-22.jpg"
+  },
+  {
+   "key": "VAN_ROBEY_OLIVIA_2026-12-23",
+   "name": "Olivia Laine Robey",
+   "age": "28",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1798043647,
+   "photo": "photos/VAN_ROBEY_OLIVIA_2026-12-23.jpg"
+  },
+  {
+   "key": "ALL_JOHNSON_DERRICK_2026-12-23",
+   "name": "Derrick Johnson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Dealing in Cocaine or Narcotic Drug",
+   "more": 1,
+   "ts": 1798043647,
+   "photo": "photos/ALL_JOHNSON_DERRICK_2026-12-23.jpg"
+  },
+  {
+   "key": "VAN_PARRISH_CRYSTAL_2026-12-23",
+   "name": "Crystal Marie Parrish",
+   "age": "31",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Battery-Committed with a Deadly Weapon-Felony",
+   "more": 3,
+   "ts": 1798043647,
+   "photo": "photos/VAN_PARRISH_CRYSTAL_2026-12-23.jpg"
+  },
+  {
+   "key": "ALL_YOUMANS_DYLAN_2026-12-23",
+   "name": "Dylan Youmans",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 2,
+   "ts": 1798043646,
+   "photo": null
+  },
+  {
+   "key": "MAD_BALDWIN_JACOB_2026-12-23",
+   "name": "Jacob Luke Baldwin",
+   "age": "33",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Contempt of Court - Jail Booking",
+   "more": 0,
+   "ts": 1798043646,
+   "photo": "photos/MAD_BALDWIN_JACOB_2026-12-23.jpg"
+  },
+  {
+   "key": "VAN_JOHNS_MICHAEL_2026-12-23",
+   "name": "Michael Ashley Johns",
+   "age": "38",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Treatment Court Filed Ptr",
+   "more": 0,
+   "ts": 1798043646,
+   "photo": "photos/VAN_JOHNS_MICHAEL_2026-12-23.jpg"
+  },
+  {
+   "key": "VAN_BAXTER_KATELYN_2026-12-23",
+   "name": "Katelyn Brice Baxter",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Treatment Court Filed Ptr",
+   "more": 0,
+   "ts": 1798043645,
+   "photo": "photos/VAN_BAXTER_KATELYN_2026-12-23.jpg"
+  },
   {
    "key": "VAN_HARDY_ETHAN_2026-12-23",
    "name": "Ethan Anthony Hardy",
@@ -277,17 +442,6 @@
    "photo": "photos/ALL_STARKS_JAYLYN_2026-12-22.jpg"
   },
   {
-   "key": "ALL_THOMAS_DRAKE_2026-12-22",
-   "name": "Drake Thomas",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 0,
-   "ts": 1797986048,
-   "photo": "photos/ALL_THOMAS_DRAKE_2026-12-22.jpg"
-  },
-  {
    "key": "VAN_KING_NICHOLAS_2026-12-22",
    "name": "Nicholas Joseph King",
    "age": "27",
@@ -310,72 +464,6 @@
    "photo": "photos/VAN_MITZ_CALEB_2026-12-22.jpg"
   },
   {
-   "key": "ALL_WARE_DREVON_2026-12-22",
-   "name": "Drevon Ware",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797982447,
-   "photo": "photos/ALL_WARE_DREVON_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_WHITE_ALIZAE_2026-12-22",
-   "name": "Alizae White",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 2,
-   "ts": 1797982446,
-   "photo": "photos/ALL_WHITE_ALIZAE_2026-12-22.jpg"
-  },
-  {
-   "key": "VAN_MCKINNEY_MELISSA_2026-12-22",
-   "name": "Melissa Marie Mckinney",
-   "age": "35",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797978848,
-   "photo": "photos/VAN_MCKINNEY_MELISSA_2026-12-22.jpg"
-  },
-  {
-   "key": "VAN_GORDON_WESLEY_2026-12-22",
-   "name": "Wesley Stocker Gordon",
-   "age": "28",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Resisting Law Enforcement-Operates Vehicle L6",
-   "more": 3,
-   "ts": 1797978848,
-   "photo": "photos/VAN_GORDON_WESLEY_2026-12-22.jpg"
-  },
-  {
-   "key": "VAN_VAILES_HEATHER_2026-12-22",
-   "name": "Heather Marie Vailes",
-   "age": "37",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1797978846,
-   "photo": "photos/VAN_VAILES_HEATHER_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_DELGADO_ROBERT_2026-12-22",
-   "name": "Robert Delgado",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Intimidation with a Deadly Weapon",
-   "more": 0,
-   "ts": 1797978846,
-   "photo": null
-  },
-  {
    "key": "POR_REDMON_MARK_2026-12-21",
    "name": "Mark Anthony Redmon",
    "age": "52",
@@ -385,17 +473,6 @@
    "more": 0,
    "ts": 1797971652,
    "photo": "photos/POR_REDMON_MARK_2026-12-21.jpg"
-  },
-  {
-   "key": "VAN_GADOUA_SHAINA_2026-12-22",
-   "name": "Shaina Grace Gadoua",
-   "age": "34",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Writ of Attachment",
-   "more": 2,
-   "ts": 1797971651,
-   "photo": "photos/VAN_GADOUA_SHAINA_2026-12-22.jpg"
   },
   {
    "key": "MAD_SOSBE_ROBERT_2026-12-22",
@@ -451,86 +528,174 @@
    "more": 0,
    "ts": 1797957264,
    "photo": "photos/MAD_GREENE_NATHANIEL_2026-12-22.jpg"
-  },
+  }
+ ],
+ "all_items": [
   {
-   "key": "POR_FORD_JAQUARIUS_2026-12-21",
-   "name": "Jaquarius William Ford",
-   "age": "28",
+   "key": "POR_SANCHEZ_MILTON_2026-12-22",
+   "name": "Milton Sanchez",
+   "age": "56",
    "county": "Porter County",
    "region": "northwest",
-   "charge": "Public Administration- Resisting Law Enforcement",
-   "more": 3,
-   "ts": 1797957261,
-   "photo": "photos/POR_FORD_JAQUARIUS_2026-12-21.jpg"
-  },
-  {
-   "key": "POR_CEBRA_BRIAN_2026-12-21",
-   "name": "Brian Paul Cebra",
-   "age": "53",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Comply",
+   "charge": "Failure to Appear",
    "more": 0,
-   "ts": 1797957260,
-   "photo": "photos/POR_CEBRA_BRIAN_2026-12-21.jpg"
+   "ts": 1798043651,
+   "photo": "photos/POR_SANCHEZ_MILTON_2026-12-22.jpg"
   },
   {
-   "key": "POR_RATCLIFF_DAVID_2026-12-21",
-   "name": "David Bradley Ratcliff",
-   "age": "48",
+   "key": "POR_WHITLOCK_MARSHAYLA_2026-12-22",
+   "name": "Marshayla Keyala Whitlock",
+   "age": "27",
    "county": "Porter County",
    "region": "northwest",
-   "charge": "Operating While Intoxicated Endangers a Misd",
+   "charge": "Forgery",
    "more": 2,
-   "ts": 1797957259,
-   "photo": "photos/POR_RATCLIFF_DAVID_2026-12-21.jpg"
+   "ts": 1798043650,
+   "photo": "photos/POR_WHITLOCK_MARSHAYLA_2026-12-22.jpg"
   },
   {
-   "key": "POR_WOZNIAK_JAMES_2026-12-21",
-   "name": "James Noah Wozniak",
+   "key": "POR_PERKINS_ZAHID_2026-12-22",
+   "name": "Zahid Izaza Perkins",
+   "age": "21",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1798043649,
+   "photo": "photos/POR_PERKINS_ZAHID_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_WELCH_TONY_2026-12-23",
+   "name": "Tony Welch",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Child Molesting - Statutory Rape, Perp at Least 21 Years",
+   "more": 1,
+   "ts": 1798043649,
+   "photo": "photos/ALL_WELCH_TONY_2026-12-23.jpg"
+  },
+  {
+   "key": "POR_NOONAN_HUNTER_2026-12-22",
+   "name": "Hunter Christian Noonan",
    "age": "22",
    "county": "Porter County",
    "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 2,
-   "ts": 1797957258,
-   "photo": "photos/POR_WOZNIAK_JAMES_2026-12-21.jpg"
+   "charge": "Invasion of Privacy",
+   "more": 0,
+   "ts": 1798043649,
+   "photo": "photos/POR_NOONAN_HUNTER_2026-12-22.jpg"
   },
   {
-   "key": "POR_LACKEY_DAWN_2026-12-21",
-   "name": "Dawn Rachael Lackey",
-   "age": "61",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 2,
-   "ts": 1797957257,
-   "photo": "photos/POR_LACKEY_DAWN_2026-12-21.jpg"
-  },
-  {
-   "key": "POR_KOPACK_NATALIE_2026-12-21",
-   "name": "Natalie Lynn Kopack",
+   "key": "POR_RAMIREZ_DAVID_2026-12-22",
+   "name": "David Uriah Ramirez",
    "age": "45",
    "county": "Porter County",
    "region": "northwest",
    "charge": "Failure to Appear",
    "more": 0,
-   "ts": 1797957255,
-   "photo": "photos/POR_KOPACK_NATALIE_2026-12-21.jpg"
+   "ts": 1798043648,
+   "photo": "photos/POR_RAMIREZ_DAVID_2026-12-22.jpg"
   },
   {
-   "key": "MAD_MALONE_CHRISTIAN_2026-12-22",
-   "name": "Christian Ryan Malone",
-   "age": "27",
+   "key": "ALL_BURNETT_HORACE_2026-12-23",
+   "name": "Horace Burnett",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1798043648,
+   "photo": "photos/ALL_BURNETT_HORACE_2026-12-23.jpg"
+  },
+  {
+   "key": "POR_CAMPOS_JENNIFER_2026-12-22",
+   "name": "Jennifer Marie Campos",
+   "age": "52",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1798043647,
+   "photo": "photos/POR_CAMPOS_JENNIFER_2026-12-22.jpg"
+  },
+  {
+   "key": "VAN_ROBEY_OLIVIA_2026-12-23",
+   "name": "Olivia Laine Robey",
+   "age": "28",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1798043647,
+   "photo": "photos/VAN_ROBEY_OLIVIA_2026-12-23.jpg"
+  },
+  {
+   "key": "ALL_JOHNSON_DERRICK_2026-12-23",
+   "name": "Derrick Johnson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Dealing in Cocaine or Narcotic Drug",
+   "more": 1,
+   "ts": 1798043647,
+   "photo": "photos/ALL_JOHNSON_DERRICK_2026-12-23.jpg"
+  },
+  {
+   "key": "VAN_PARRISH_CRYSTAL_2026-12-23",
+   "name": "Crystal Marie Parrish",
+   "age": "31",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Battery-Committed with a Deadly Weapon-Felony",
+   "more": 3,
+   "ts": 1798043647,
+   "photo": "photos/VAN_PARRISH_CRYSTAL_2026-12-23.jpg"
+  },
+  {
+   "key": "ALL_YOUMANS_DYLAN_2026-12-23",
+   "name": "Dylan Youmans",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 2,
+   "ts": 1798043646,
+   "photo": null
+  },
+  {
+   "key": "MAD_BALDWIN_JACOB_2026-12-23",
+   "name": "Jacob Luke Baldwin",
+   "age": "33",
    "county": "Madison County",
    "region": "central",
-   "charge": "",
+   "charge": "Contempt of Court - Jail Booking",
    "more": 0,
-   "ts": 1797921256,
-   "photo": null
-  }
- ],
- "all_items": [
+   "ts": 1798043646,
+   "photo": "photos/MAD_BALDWIN_JACOB_2026-12-23.jpg"
+  },
+  {
+   "key": "VAN_JOHNS_MICHAEL_2026-12-23",
+   "name": "Michael Ashley Johns",
+   "age": "38",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Treatment Court Filed Ptr",
+   "more": 0,
+   "ts": 1798043646,
+   "photo": "photos/VAN_JOHNS_MICHAEL_2026-12-23.jpg"
+  },
+  {
+   "key": "VAN_BAXTER_KATELYN_2026-12-23",
+   "name": "Katelyn Brice Baxter",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Treatment Court Filed Ptr",
+   "more": 0,
+   "ts": 1798043645,
+   "photo": "photos/VAN_BAXTER_KATELYN_2026-12-23.jpg"
+  },
   {
    "key": "VAN_HARDY_ETHAN_2026-12-23",
    "name": "Ethan Anthony Hardy",
@@ -2204,17 +2369,6 @@
    "photo": "photos/POR_PORTER_SEAMUS_2026-12-19.jpg"
   },
   {
-   "key": "VAN_CLEMENTS_NANCY_2026-12-20",
-   "name": "Nancy Suzanne Clements",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
-   "more": 0,
-   "ts": 1797784453,
-   "photo": "photos/VAN_CLEMENTS_NANCY_2026-12-20.jpg"
-  },
-  {
    "key": "VAN_IDLEMAN_SKYLER_2026-12-20",
    "name": "Skyler Nicholas Idleman",
    "age": "23",
@@ -2224,17 +2378,6 @@
    "more": 1,
    "ts": 1797784453,
    "photo": "photos/VAN_IDLEMAN_SKYLER_2026-12-20.jpg"
-  },
-  {
-   "key": "VAN_GORDON_MADISON_2026-12-20",
-   "name": "Madison Taylor Gordon",
-   "age": "21",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
-   "more": 2,
-   "ts": 1797784452,
-   "photo": "photos/VAN_GORDON_MADISON_2026-12-20.jpg"
   },
   {
    "key": "VAN_ARVIN_HAIDYN_2026-12-20",
@@ -2248,59 +2391,15 @@
    "photo": "photos/VAN_ARVIN_HAIDYN_2026-12-20.jpg"
   },
   {
-   "key": "VAN_HUFF_CRYSTAL_2026-12-20",
-   "name": "Crystal Lee Huff",
-   "age": "50",
+   "key": "VAN_GORDON_MADISON_2026-12-20",
+   "name": "Madison Taylor Gordon",
+   "age": "21",
    "county": "Vanderburgh County",
    "region": "south",
-   "charge": "Battery-Committed with a Deadly Weapon-Felony",
-   "more": 0,
-   "ts": 1797784451,
-   "photo": null
-  },
-  {
-   "key": "ALL_WIESEMANN_JOSHUA_2026-12-20",
-   "name": "Joshua Wiesemann",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery - Moderate Bodily Injury",
-   "more": 1,
-   "ts": 1797784450,
-   "photo": "photos/ALL_WIESEMANN_JOSHUA_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_RODRIGUEZVEGA_DARWIN_2026-12-20",
-   "name": "Darwin Rodriguezvega",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated > .08% and < .15%",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated",
    "more": 2,
-   "ts": 1797784449,
-   "photo": null
-  },
-  {
-   "key": "ALL_ELDRIDGE_MATTHEW_2026-12-20",
-   "name": "Matthew Eldridge",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1797784449,
-   "photo": null
-  },
-  {
-   "key": "ALL_CUELLARMARTINEZ_CRISTIAN_2026-12-20",
-   "name": "Cristian Cuellarmartinez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1797784448,
-   "photo": "photos/ALL_CUELLARMARTINEZ_CRISTIAN_2026-12-20.jpg"
+   "ts": 1797784452,
+   "photo": "photos/VAN_GORDON_MADISON_2026-12-20.jpg"
   },
   {
    "key": "VAN_NEESE_BLADEN_2026-12-20",
