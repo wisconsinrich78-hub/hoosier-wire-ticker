@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-24T05:34:18+00:00",
+ "updated": "2026-12-24T06:34:18+00:00",
  "items": [
+  {
+   "key": "VAN_SCHAEFFER_RANDAL_2026-12-23",
+   "name": "Randal Dale Schaeffer",
+   "age": "61",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
+   "more": 0,
+   "ts": 1798094046,
+   "photo": null
+  },
   {
    "key": "ALL_BLAKLEY_KENNETH_2026-12-23",
    "name": "Kenneth Blakley",
@@ -497,17 +508,6 @@
    "photo": "photos/VAN_BARNETT_MYLES_2026-12-22.jpg"
   },
   {
-   "key": "VAN_FINGERS_JAMES_2026-12-22",
-   "name": "James William Fingers",
-   "age": "58",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1798004050,
-   "photo": "photos/VAN_FINGERS_JAMES_2026-12-22.jpg"
-  },
-  {
    "key": "MAD_HILL_REGINALD_2026-12-22",
    "name": "Reginald Lashawn Hill",
    "age": "54",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_SCHAEFFER_RANDAL_2026-12-23",
+   "name": "Randal Dale Schaeffer",
+   "age": "61",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
+   "more": 0,
+   "ts": 1798094046,
+   "photo": null
+  },
   {
    "key": "ALL_BLAKLEY_KENNETH_2026-12-23",
    "name": "Kenneth Blakley",
@@ -2347,17 +2358,6 @@
    "photo": "photos/ALL_HARRIS_CHANE_2026-12-21.jpg"
   },
   {
-   "key": "MAD_ANDERSON_ANDY_2026-12-21",
-   "name": "Andy Lee Anderson",
-   "age": "45",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797834851,
-   "photo": "photos/MAD_ANDERSON_ANDY_2026-12-21.jpg"
-  },
-  {
    "key": "VAN_DART_CURTIS_2026-12-20",
    "name": "Curtis Lavelle Dart",
    "age": "65",
@@ -2367,17 +2367,6 @@
    "more": 1,
    "ts": 1797834846,
    "photo": "photos/VAN_DART_CURTIS_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_RAMIREZ_TARA_2026-12-21",
-   "name": "Tara Ramirez",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Driving While Suspended - Prior",
-   "more": 1,
-   "ts": 1797834845,
-   "photo": "photos/ALL_RAMIREZ_TARA_2026-12-21.jpg"
   },
   {
    "key": "POR_VEGA_ANTHONY_2026-12-20",
