@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-24T01:34:17+00:00",
+ "updated": "2026-12-24T02:34:25+00:00",
  "items": [
+  {
+   "key": "VAN_GARRETT_BRIAN_2026-12-23",
+   "name": "Brian Scott Garrett",
+   "age": "38",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 2,
+   "ts": 1798079652,
+   "photo": "photos/VAN_GARRETT_BRIAN_2026-12-23.jpg"
+  },
+  {
+   "key": "VAN_VASQUEZ_COREY_2026-12-23",
+   "name": "Corey Emil Vasquez",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1798079651,
+   "photo": "photos/VAN_VASQUEZ_COREY_2026-12-23.jpg"
+  },
+  {
+   "key": "ALL_SIMS_JULIANA_2026-12-23",
+   "name": "Juliana Sims",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1798079649,
+   "photo": "photos/ALL_SIMS_JULIANA_2026-12-23.jpg"
+  },
   {
    "key": "VAN_WEST_BRENTENY_2026-12-23",
    "name": "Brenteny Maylen West",
@@ -420,17 +453,6 @@
    "photo": "photos/ALL_RAINES_TYLER_2026-12-23.jpg"
   },
   {
-   "key": "ALL_SMOKER_NATHAN_2026-12-23",
-   "name": "Nathan Smoker",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1798014844,
-   "photo": "photos/ALL_SMOKER_NATHAN_2026-12-23.jpg"
-  },
-  {
    "key": "VAN_TIEKEN_AMY_2026-12-23",
    "name": "Amy Marie Tieken",
    "age": "48",
@@ -497,28 +519,6 @@
    "photo": "photos/MAD_RINKER_MICHAEL_2026-12-22.jpg"
   },
   {
-   "key": "VAN_WOLFE_CHRISTA_2026-12-22",
-   "name": "Christa Dawn Wolfe",
-   "age": "52",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Writ of Attachment",
-   "more": 1,
-   "ts": 1797996846,
-   "photo": "photos/VAN_WOLFE_CHRISTA_2026-12-22.jpg"
-  },
-  {
-   "key": "VAN_YOUNG_APRIL_2026-12-22",
-   "name": "April Dawn Young",
-   "age": "40",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797993254,
-   "photo": "photos/VAN_YOUNG_APRIL_2026-12-22.jpg"
-  },
-  {
    "key": "MAD_RIVERAOSORIO_ALEXIS_2026-12-22",
    "name": "Alexis Rivera-Osorio",
    "age": "29",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_GARRETT_BRIAN_2026-12-23",
+   "name": "Brian Scott Garrett",
+   "age": "38",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 2,
+   "ts": 1798079652,
+   "photo": "photos/VAN_GARRETT_BRIAN_2026-12-23.jpg"
+  },
+  {
+   "key": "VAN_VASQUEZ_COREY_2026-12-23",
+   "name": "Corey Emil Vasquez",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1798079651,
+   "photo": "photos/VAN_VASQUEZ_COREY_2026-12-23.jpg"
+  },
+  {
+   "key": "ALL_SIMS_JULIANA_2026-12-23",
+   "name": "Juliana Sims",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1798079649,
+   "photo": "photos/ALL_SIMS_JULIANA_2026-12-23.jpg"
+  },
   {
    "key": "VAN_WEST_BRENTENY_2026-12-23",
    "name": "Brenteny Maylen West",
