@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-24T06:34:18+00:00",
+ "updated": "2026-12-24T07:34:24+00:00",
  "items": [
+  {
+   "key": "ALL_COLE_KEONNA_2026-12-24",
+   "name": "Keonna Cole",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1798097650,
+   "photo": "photos/ALL_COLE_KEONNA_2026-12-24.jpg"
+  },
+  {
+   "key": "ALL_FITZGERALD_LANDON_2026-12-24",
+   "name": "Landon Fitzgerald",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > .08% and < .15%",
+   "more": 2,
+   "ts": 1798097649,
+   "photo": "photos/ALL_FITZGERALD_LANDON_2026-12-24.jpg"
+  },
   {
    "key": "VAN_SCHAEFFER_RANDAL_2026-12-23",
    "name": "Randal Dale Schaeffer",
@@ -365,17 +387,6 @@
    "photo": "photos/POR_PERKINS_ZAHID_2026-12-22.jpg"
   },
   {
-   "key": "ALL_WELCH_TONY_2026-12-23",
-   "name": "Tony Welch",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Child Molesting - Statutory Rape, Perp at Least 21 Years",
-   "more": 1,
-   "ts": 1798043649,
-   "photo": "photos/ALL_WELCH_TONY_2026-12-23.jpg"
-  },
-  {
    "key": "POR_NOONAN_HUNTER_2026-12-22",
    "name": "Hunter Christian Noonan",
    "age": "22",
@@ -396,17 +407,6 @@
    "more": 0,
    "ts": 1798043648,
    "photo": "photos/POR_RAMIREZ_DAVID_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_BURNETT_HORACE_2026-12-23",
-   "name": "Horace Burnett",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1798043648,
-   "photo": "photos/ALL_BURNETT_HORACE_2026-12-23.jpg"
   },
   {
    "key": "POR_CAMPOS_JENNIFER_2026-12-22",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_COLE_KEONNA_2026-12-24",
+   "name": "Keonna Cole",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 1,
+   "ts": 1798097650,
+   "photo": "photos/ALL_COLE_KEONNA_2026-12-24.jpg"
+  },
+  {
+   "key": "ALL_FITZGERALD_LANDON_2026-12-24",
+   "name": "Landon Fitzgerald",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated > .08% and < .15%",
+   "more": 2,
+   "ts": 1798097649,
+   "photo": "photos/ALL_FITZGERALD_LANDON_2026-12-24.jpg"
+  },
   {
    "key": "VAN_SCHAEFFER_RANDAL_2026-12-23",
    "name": "Randal Dale Schaeffer",
@@ -2323,39 +2345,6 @@
    "more": 1,
    "ts": 1797842050,
    "photo": "photos/VAN_LANKFORD_CLYDE_2026-12-21.jpg"
-  },
-  {
-   "key": "ALL_GOBLE_AMY_2026-12-21",
-   "name": "Amy Goble",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797838450,
-   "photo": "photos/ALL_GOBLE_AMY_2026-12-21.jpg"
-  },
-  {
-   "key": "ALL_ERMAN_JUSTIN_2026-12-21",
-   "name": "Justin Erman",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797838449,
-   "photo": null
-  },
-  {
-   "key": "ALL_HARRIS_CHANE_2026-12-21",
-   "name": "Chane Harris",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797838448,
-   "photo": "photos/ALL_HARRIS_CHANE_2026-12-21.jpg"
   },
   {
    "key": "VAN_DART_CURTIS_2026-12-20",
