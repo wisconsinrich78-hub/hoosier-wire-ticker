@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:34:26+00:00",
+ "updated": "2026-12-24T17:34:12+00:00",
  "items": [
   {
    "key": "MAD_LACHAT_JESSICA_2026-12-24",
@@ -2334,39 +2334,6 @@
    "more": 0,
    "ts": 1797878046,
    "photo": "photos/ALL_THOMPSON_GAVIN_2026-12-21.jpg"
-  },
-  {
-   "key": "VAN_MINTONPOHL_EMMA_2026-12-21",
-   "name": "Emma Lee Elizabeth Minton-Pohl",
-   "age": "32",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1797874448,
-   "photo": "photos/VAN_MINTONPOHL_EMMA_2026-12-21.jpg"
-  },
-  {
-   "key": "ALL_BARNES_AUSTIN_2026-12-21",
-   "name": "Austin Barnes",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797874448,
-   "photo": "photos/ALL_BARNES_AUSTIN_2026-12-21.jpg"
-  },
-  {
-   "key": "VAN_SPIGHT_FRANKLIN_2026-12-21",
-   "name": "Franklin Eugene Spight",
-   "age": "61",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Parole Violation",
-   "more": 0,
-   "ts": 1797874447,
-   "photo": null
   },
   {
    "key": "POR_NELSON_KAILEE_2026-12-20",
