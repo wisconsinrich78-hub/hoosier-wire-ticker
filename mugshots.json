@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-24T03:34:18+00:00",
+ "updated": "2026-12-24T04:34:27+00:00",
  "items": [
+  {
+   "key": "VAN_MULLIN_JEREMY_2026-12-23",
+   "name": "Jeremy Ryan Mullin",
+   "age": "47",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 0,
+   "ts": 1798086854,
+   "photo": null
+  },
+  {
+   "key": "ALL_ACKLIN_JESSIE_2026-12-23",
+   "name": "Jessie Acklin",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Public Intoxication",
+   "more": 0,
+   "ts": 1798086852,
+   "photo": "photos/ALL_ACKLIN_JESSIE_2026-12-23.jpg"
+  },
+  {
+   "key": "ALL_SCOTT_CHAUNELL_2026-12-23",
+   "name": "Chaunell Scott",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1798086851,
+   "photo": "photos/ALL_SCOTT_CHAUNELL_2026-12-23.jpg"
+  },
   {
    "key": "MAD_BLACKBURN_ERIC_2026-12-23",
    "name": "Eric Allen Blackburn",
@@ -442,28 +475,6 @@
    "photo": "photos/VAN_HARDY_ETHAN_2026-12-23.jpg"
   },
   {
-   "key": "ALL_CAMPBELL_RICKY_2026-12-23",
-   "name": "Ricky Campbell",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 4,
-   "ts": 1798014846,
-   "photo": "photos/ALL_CAMPBELL_RICKY_2026-12-23.jpg"
-  },
-  {
-   "key": "ALL_RAINES_TYLER_2026-12-23",
-   "name": "Tyler Raines",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Prior Conviction",
-   "more": 2,
-   "ts": 1798014845,
-   "photo": "photos/ALL_RAINES_TYLER_2026-12-23.jpg"
-  },
-  {
    "key": "VAN_TIEKEN_AMY_2026-12-23",
    "name": "Amy Marie Tieken",
    "age": "48",
@@ -508,17 +519,6 @@
    "photo": "photos/MAD_HILL_REGINALD_2026-12-22.jpg"
   },
   {
-   "key": "VAN_HALE_ANTHONY_2026-12-22",
-   "name": "Anthony Demarco Hale",
-   "age": "42",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-W/Prior Unrelated Conviction (S)",
-   "more": 0,
-   "ts": 1798000447,
-   "photo": "photos/VAN_HALE_ANTHONY_2026-12-22.jpg"
-  },
-  {
    "key": "MAD_RINKER_MICHAEL_2026-12-22",
    "name": "Michael Gene Rinker",
    "age": "51",
@@ -531,6 +531,39 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_MULLIN_JEREMY_2026-12-23",
+   "name": "Jeremy Ryan Mullin",
+   "age": "47",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 0,
+   "ts": 1798086854,
+   "photo": null
+  },
+  {
+   "key": "ALL_ACKLIN_JESSIE_2026-12-23",
+   "name": "Jessie Acklin",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Public Intoxication",
+   "more": 0,
+   "ts": 1798086852,
+   "photo": "photos/ALL_ACKLIN_JESSIE_2026-12-23.jpg"
+  },
+  {
+   "key": "ALL_SCOTT_CHAUNELL_2026-12-23",
+   "name": "Chaunell Scott",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1798086851,
+   "photo": "photos/ALL_SCOTT_CHAUNELL_2026-12-23.jpg"
+  },
   {
    "key": "MAD_BLACKBURN_ERIC_2026-12-23",
    "name": "Eric Allen Blackburn",
