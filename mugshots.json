@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-24T07:34:24+00:00",
+ "updated": "2026-12-24T08:34:22+00:00",
  "items": [
+  {
+   "key": "VAN_HEAD_TREVOR_2026-12-24",
+   "name": "Trevor Russell Head",
+   "age": "24",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endang",
+   "more": 2,
+   "ts": 1798101251,
+   "photo": "photos/VAN_HEAD_TREVOR_2026-12-24.jpg"
+  },
+  {
+   "key": "VAN_THOMAS_KADEIDRA_2026-12-24",
+   "name": "Kadeidra Sheanna Thomas",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Resisting Law Enforcement (A Misd)",
+   "more": 1,
+   "ts": 1798101250,
+   "photo": null
+  },
   {
    "key": "ALL_COLE_KEONNA_2026-12-24",
    "name": "Keonna Cole",
@@ -486,28 +508,6 @@
    "photo": "photos/VAN_HARDY_ETHAN_2026-12-23.jpg"
   },
   {
-   "key": "VAN_TIEKEN_AMY_2026-12-23",
-   "name": "Amy Marie Tieken",
-   "age": "48",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possess Methamphetamine",
-   "more": 1,
-   "ts": 1798011247,
-   "photo": null
-  },
-  {
-   "key": "VAN_BARNETT_MYLES_2026-12-22",
-   "name": "Myles Nichalous Barnett",
-   "age": "34",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 5,
-   "ts": 1798007650,
-   "photo": "photos/VAN_BARNETT_MYLES_2026-12-22.jpg"
-  },
-  {
    "key": "MAD_HILL_REGINALD_2026-12-22",
    "name": "Reginald Lashawn Hill",
    "age": "54",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_HEAD_TREVOR_2026-12-24",
+   "name": "Trevor Russell Head",
+   "age": "24",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endang",
+   "more": 2,
+   "ts": 1798101251,
+   "photo": "photos/VAN_HEAD_TREVOR_2026-12-24.jpg"
+  },
+  {
+   "key": "VAN_THOMAS_KADEIDRA_2026-12-24",
+   "name": "Kadeidra Sheanna Thomas",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Resisting Law Enforcement (A Misd)",
+   "more": 1,
+   "ts": 1798101250,
+   "photo": null
+  },
   {
    "key": "ALL_COLE_KEONNA_2026-12-24",
    "name": "Keonna Cole",
@@ -2314,17 +2336,6 @@
    "photo": "photos/POR_CARDWELL_DENNIS_2026-12-20.jpg"
   },
   {
-   "key": "MAD_LEWIS_MARCUS_2026-12-21",
-   "name": "Marcus Eugene Lewis",
-   "age": "30",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797842058,
-   "photo": "photos/MAD_LEWIS_MARCUS_2026-12-21.jpg"
-  },
-  {
    "key": "VAN_BYERS_ALISHA_2026-12-21",
    "name": "Alisha Marie Byers",
    "age": "34",
@@ -2334,17 +2345,6 @@
    "more": 0,
    "ts": 1797842051,
    "photo": "photos/VAN_BYERS_ALISHA_2026-12-21.jpg"
-  },
-  {
-   "key": "VAN_LANKFORD_CLYDE_2026-12-21",
-   "name": "Clyde Dennis Lankford",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possess Methamphetamine",
-   "more": 1,
-   "ts": 1797842050,
-   "photo": "photos/VAN_LANKFORD_CLYDE_2026-12-21.jpg"
   },
   {
    "key": "VAN_DART_CURTIS_2026-12-20",
