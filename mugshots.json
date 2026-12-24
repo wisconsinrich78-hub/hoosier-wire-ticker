@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-24T00:34:18+00:00",
+ "updated": "2026-12-24T01:34:17+00:00",
  "items": [
+  {
+   "key": "VAN_WEST_BRENTENY_2026-12-23",
+   "name": "Brenteny Maylen West",
+   "age": "31",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Child Support - Writ of Attachment",
+   "more": 0,
+   "ts": 1798076045,
+   "photo": "photos/VAN_WEST_BRENTENY_2026-12-23.jpg"
+  },
   {
    "key": "POR_EBRON_MARQUIS_2026-12-22",
    "name": "Marquis Dwuan Ebron",
@@ -508,17 +519,6 @@
    "photo": "photos/VAN_YOUNG_APRIL_2026-12-22.jpg"
   },
   {
-   "key": "VAN_BOLTON_TKEYLAND_2026-12-22",
-   "name": "Tkeyland Diyonne Bolton",
-   "age": "35",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Institutional Criminal Mischief - Damage to Property of an a",
-   "more": 0,
-   "ts": 1797993254,
-   "photo": null
-  },
-  {
    "key": "MAD_RIVERAOSORIO_ALEXIS_2026-12-22",
    "name": "Alexis Rivera-Osorio",
    "age": "29",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_WEST_BRENTENY_2026-12-23",
+   "name": "Brenteny Maylen West",
+   "age": "31",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Child Support - Writ of Attachment",
+   "more": 0,
+   "ts": 1798076045,
+   "photo": "photos/VAN_WEST_BRENTENY_2026-12-23.jpg"
+  },
   {
    "key": "POR_EBRON_MARQUIS_2026-12-22",
    "name": "Marquis Dwuan Ebron",
