@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-24T08:34:22+00:00",
+ "updated": "2026-12-24T09:34:23+00:00",
  "items": [
+  {
+   "key": "VAN_POPE_LAKESHA_2026-12-24",
+   "name": "Lakesha Nicole Pope",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endang",
+   "more": 1,
+   "ts": 1798104849,
+   "photo": "photos/VAN_POPE_LAKESHA_2026-12-24.jpg"
+  },
   {
    "key": "VAN_HEAD_TREVOR_2026-12-24",
    "name": "Trevor Russell Head",
@@ -497,17 +508,6 @@
    "photo": "photos/VAN_BAXTER_KATELYN_2026-12-23.jpg"
   },
   {
-   "key": "VAN_HARDY_ETHAN_2026-12-23",
-   "name": "Ethan Anthony Hardy",
-   "age": "24",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endang",
-   "more": 1,
-   "ts": 1798018450,
-   "photo": "photos/VAN_HARDY_ETHAN_2026-12-23.jpg"
-  },
-  {
    "key": "MAD_HILL_REGINALD_2026-12-22",
    "name": "Reginald Lashawn Hill",
    "age": "54",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_POPE_LAKESHA_2026-12-24",
+   "name": "Lakesha Nicole Pope",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endang",
+   "more": 1,
+   "ts": 1798104849,
+   "photo": "photos/VAN_POPE_LAKESHA_2026-12-24.jpg"
+  },
   {
    "key": "VAN_HEAD_TREVOR_2026-12-24",
    "name": "Trevor Russell Head",
