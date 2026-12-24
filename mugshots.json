@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-23T23:34:21+00:00",
+ "updated": "2026-12-24T00:34:18+00:00",
  "items": [
+  {
+   "key": "POR_EBRON_MARQUIS_2026-12-22",
+   "name": "Marquis Dwuan Ebron",
+   "age": "44",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Arson - Results in Serious Bodily Injury to Any Person Other Than\u2026",
+   "more": 9,
+   "ts": 1798072452,
+   "photo": "photos/POR_EBRON_MARQUIS_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_TAYLOR_ISREAL_2026-12-23",
+   "name": "Isreal Taylor",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1798072446,
+   "photo": "photos/ALL_TAYLOR_ISREAL_2026-12-23.jpg"
+  },
+  {
+   "key": "ALL_FRY_TRAVIS_2026-12-23",
+   "name": "Travis Fry",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 1,
+   "ts": 1798072445,
+   "photo": "photos/ALL_FRY_TRAVIS_2026-12-23.jpg"
+  },
   {
    "key": "MAD_MCPHEARSON_DUSTIN_2026-12-23",
    "name": "Dustin James Mcphearson",
@@ -398,17 +431,6 @@
    "photo": null
   },
   {
-   "key": "ALL_CANNON_DEANDRE_2026-12-23",
-   "name": "Deandre Cannon",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1798011245,
-   "photo": "photos/ALL_CANNON_DEANDRE_2026-12-23.jpg"
-  },
-  {
    "key": "VAN_BARNETT_MYLES_2026-12-22",
    "name": "Myles Nichalous Barnett",
    "age": "34",
@@ -418,17 +440,6 @@
    "more": 5,
    "ts": 1798007650,
    "photo": "photos/VAN_BARNETT_MYLES_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_HUFFMAN_TIFFANEY_2026-12-23",
-   "name": "Tiffaney Huffman",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Conversion",
-   "more": 8,
-   "ts": 1798007649,
-   "photo": "photos/ALL_HUFFMAN_TIFFANEY_2026-12-23.jpg"
   },
   {
    "key": "VAN_FINGERS_JAMES_2026-12-22",
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1797986063,
    "photo": null
-  },
-  {
-   "key": "POR_REDMON_MARK_2026-12-21",
-   "name": "Mark Anthony Redmon",
-   "age": "52",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Theft with Prior Felony 6",
-   "more": 0,
-   "ts": 1797971652,
-   "photo": "photos/POR_REDMON_MARK_2026-12-21.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_EBRON_MARQUIS_2026-12-22",
+   "name": "Marquis Dwuan Ebron",
+   "age": "44",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Arson - Results in Serious Bodily Injury to Any Person Other Than\u2026",
+   "more": 9,
+   "ts": 1798072452,
+   "photo": "photos/POR_EBRON_MARQUIS_2026-12-22.jpg"
+  },
+  {
+   "key": "ALL_TAYLOR_ISREAL_2026-12-23",
+   "name": "Isreal Taylor",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1798072446,
+   "photo": "photos/ALL_TAYLOR_ISREAL_2026-12-23.jpg"
+  },
+  {
+   "key": "ALL_FRY_TRAVIS_2026-12-23",
+   "name": "Travis Fry",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 1,
+   "ts": 1798072445,
+   "photo": "photos/ALL_FRY_TRAVIS_2026-12-23.jpg"
+  },
   {
    "key": "MAD_MCPHEARSON_DUSTIN_2026-12-23",
    "name": "Dustin James Mcphearson",
@@ -2259,138 +2292,6 @@
    "photo": "photos/VAN_BROWN_TARYN_2026-12-20.jpg"
   },
   {
-   "key": "ALL_FAUROTE_DARIN_2026-12-20",
-   "name": "Darin Faurote",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1797831253,
-   "photo": "photos/ALL_FAUROTE_DARIN_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_AVILA_JONNATHAN_2026-12-20",
-   "name": "Jonnathan Avila",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1797831252,
-   "photo": "photos/ALL_AVILA_JONNATHAN_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_CRUZGARCIA_SONYA_2026-12-20",
-   "name": "Sonya Cruzgarcia",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Speeding/IFC",
-   "more": 1,
-   "ts": 1797831251,
-   "photo": null
-  },
-  {
-   "key": "MAD_STEWART_ERIC_2026-12-20",
-   "name": "Eric Lee Stewart",
-   "age": "55",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operator Never Licensed",
-   "more": 5,
-   "ts": 1797827662,
-   "photo": null
-  },
-  {
-   "key": "VAN_KORESSEL_BROCK_2026-12-20",
-   "name": "Brock Alan Koressel",
-   "age": "36",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Family Offense- Neglect of Dependant/Child Violations",
-   "more": 5,
-   "ts": 1797827650,
-   "photo": "photos/VAN_KORESSEL_BROCK_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_HUGHES_MALIK_2026-12-20",
-   "name": "Malik Hughes",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Conversion",
-   "more": 2,
-   "ts": 1797827648,
-   "photo": "photos/ALL_HUGHES_MALIK_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_HASAN_MARMAS_2026-12-20",
-   "name": "Marmas Hasan",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 3,
-   "ts": 1797827647,
-   "photo": "photos/ALL_HASAN_MARMAS_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_OVERTON_DEMARCUS_2026-12-20",
-   "name": "Demarcus Overton",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 4,
-   "ts": 1797827646,
-   "photo": "photos/ALL_OVERTON_DEMARCUS_2026-12-20.jpg"
-  },
-  {
-   "key": "VAN_DESULME_JAMESLEY_2026-12-20",
-   "name": "Jamesley Nmn Desulme",
-   "age": "24",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Battery- Bodily Injury - Misdemeanor",
-   "more": 2,
-   "ts": 1797824045,
-   "photo": "photos/VAN_DESULME_JAMESLEY_2026-12-20.jpg"
-  },
-  {
-   "key": "MAD_STONEBARGER_DARRELL_2026-12-20",
-   "name": "Darrell Ray Junior Stonebarger",
-   "age": "30",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for Other Jurisdiction - Jail Booking",
-   "more": 0,
-   "ts": 1797820454,
-   "photo": null
-  },
-  {
-   "key": "POR_CRUZ_ALEXIS_2026-12-20",
-   "name": "Alexis Nicole Cruz",
-   "age": "30",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endangerment",
-   "more": 2,
-   "ts": 1797820449,
-   "photo": "photos/POR_CRUZ_ALEXIS_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_FITZPATRICK_MEREDITH_2026-12-20",
-   "name": "Meredith Fitzpatrick",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 0,
-   "ts": 1797820448,
-   "photo": "photos/ALL_FITZPATRICK_MEREDITH_2026-12-20.jpg"
-  },
-  {
    "key": "VAN_OWENS_ROBERT_2026-12-20",
    "name": "Robert William Owens",
    "age": "42",
@@ -2400,28 +2301,6 @@
    "more": 0,
    "ts": 1797820447,
    "photo": "photos/VAN_OWENS_ROBERT_2026-12-20.jpg"
-  },
-  {
-   "key": "VAN_HERNANDEZ_CHRISTOPHER_2026-12-20",
-   "name": "Christopher Leo Hernandez",
-   "age": "61",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Murder- Attempted",
-   "more": 1,
-   "ts": 1797816849,
-   "photo": "photos/VAN_HERNANDEZ_CHRISTOPHER_2026-12-20.jpg"
-  },
-  {
-   "key": "ALL_NEAL_DAMIEN_2026-12-20",
-   "name": "Damien Neal",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Parole Revocation",
-   "more": 0,
-   "ts": 1797816847,
-   "photo": "photos/ALL_NEAL_DAMIEN_2026-12-20.jpg"
   },
   {
    "key": "POR_RICHARDSONWILLIS_BRENDAN_2026-12-19",
