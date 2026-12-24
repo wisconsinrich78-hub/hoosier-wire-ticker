@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-24T17:34:12+00:00",
+ "updated": "2026-12-24T18:34:21+00:00",
  "items": [
+  {
+   "key": "VAN_FELTNER_STYLES_2026-12-24",
+   "name": "Styles James Feltner",
+   "age": "22",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Invasion of Privacy",
+   "more": 0,
+   "ts": 1798137247,
+   "photo": "photos/VAN_FELTNER_STYLES_2026-12-24.jpg"
+  },
+  {
+   "key": "VAN_LEGG_KIMBERLY_2026-12-24",
+   "name": "Kimberly Gayle Legg",
+   "age": "63",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1798137245,
+   "photo": null
+  },
   {
    "key": "MAD_LACHAT_JESSICA_2026-12-24",
    "name": "Jessica L Lachat",
@@ -453,28 +475,6 @@
    "photo": "photos/ALL_FINCHER_ALEXIS_2026-12-23.jpg"
   },
   {
-   "key": "VAN_TRODGLEN_JOSHUA_2026-12-23",
-   "name": "Joshua Levi Trodglen",
-   "age": "31",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Vccc Filed Ptr",
-   "more": 0,
-   "ts": 1798058050,
-   "photo": null
-  },
-  {
-   "key": "VAN_CAUDILL_CHRISTOPHER_2026-12-23",
-   "name": "Christopher Patton Caudill",
-   "age": "43",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft- Value of Property at Least $50,000",
-   "more": 1,
-   "ts": 1798054449,
-   "photo": "photos/VAN_CAUDILL_CHRISTOPHER_2026-12-23.jpg"
-  },
-  {
    "key": "ALL_DAVIS_BRANDON_2026-12-23",
    "name": "Brandon Davis",
    "age": "",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_FELTNER_STYLES_2026-12-24",
+   "name": "Styles James Feltner",
+   "age": "22",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Invasion of Privacy",
+   "more": 0,
+   "ts": 1798137247,
+   "photo": "photos/VAN_FELTNER_STYLES_2026-12-24.jpg"
+  },
+  {
+   "key": "VAN_LEGG_KIMBERLY_2026-12-24",
+   "name": "Kimberly Gayle Legg",
+   "age": "63",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1798137245,
+   "photo": null
+  },
   {
    "key": "MAD_LACHAT_JESSICA_2026-12-24",
    "name": "Jessica L Lachat",
@@ -2312,28 +2334,6 @@
    "more": 0,
    "ts": 1797881647,
    "photo": "photos/ALL_TSETSE_CHRIST_2026-12-21.jpg"
-  },
-  {
-   "key": "VAN_SANDEFUR_DONNA_2026-12-21",
-   "name": "Donna Jo Ann Sandefur",
-   "age": "61",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Order- Disorderly Conduct",
-   "more": 3,
-   "ts": 1797878047,
-   "photo": null
-  },
-  {
-   "key": "ALL_THOMPSON_GAVIN_2026-12-21",
-   "name": "Gavin Thompson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1797878046,
-   "photo": "photos/ALL_THOMPSON_GAVIN_2026-12-21.jpg"
   },
   {
    "key": "POR_NELSON_KAILEE_2026-12-20",
