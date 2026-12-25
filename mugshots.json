@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T07:34:23+00:00",
+ "updated": "2026-12-25T08:34:20+00:00",
  "items": [
+  {
+   "key": "ALL_ZEPEDA_JESUS_2026-12-25",
+   "name": "Jesus Zepeda",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Residential Entry",
+   "more": 2,
+   "ts": 1798187646,
+   "photo": "photos/ALL_ZEPEDA_JESUS_2026-12-25.jpg"
+  },
   {
    "key": "ALL_GORDON_WILLIAM_2026-12-25",
    "name": "William Gordon",
@@ -517,20 +528,20 @@
    "more": 0,
    "ts": 1798083248,
    "photo": null
-  },
-  {
-   "key": "ALL_SIMS_JULIANA_2026-12-23",
-   "name": "Juliana Sims",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1798079649,
-   "photo": "photos/ALL_SIMS_JULIANA_2026-12-23.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_ZEPEDA_JESUS_2026-12-25",
+   "name": "Jesus Zepeda",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Residential Entry",
+   "more": 2,
+   "ts": 1798187646,
+   "photo": "photos/ALL_ZEPEDA_JESUS_2026-12-25.jpg"
+  },
   {
    "key": "ALL_GORDON_WILLIAM_2026-12-25",
    "name": "William Gordon",
@@ -2147,28 +2158,6 @@
    "more": 0,
    "ts": 1797957246,
    "photo": "photos/ALL_STEWARD_JESSICA_2026-12-22.jpg"
-  },
-  {
-   "key": "VAN_SMITH_STEFAN_2026-12-22",
-   "name": "Stefan Michael Smith",
-   "age": "33",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Child Support - Writ of Attachment",
-   "more": 0,
-   "ts": 1797928449,
-   "photo": "photos/VAN_SMITH_STEFAN_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_WHITE_KAPRI_2026-12-22",
-   "name": "Kapri White",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery - Adult Knowing Presence of Child Less Than 16\u2026",
-   "more": 5,
-   "ts": 1797928448,
-   "photo": "photos/ALL_WHITE_KAPRI_2026-12-22.jpg"
   },
   {
    "key": "VAN_JACKSON_SAMACIA_2026-12-21",
