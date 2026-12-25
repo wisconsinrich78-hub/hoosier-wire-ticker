@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-25T04:34:17+00:00",
+ "updated": "2026-12-25T05:34:27+00:00",
  "items": [
+  {
+   "key": "VAN_WEBB_RONALD_2026-12-24",
+   "name": "Ronald Devon Webb",
+   "age": "38",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
+   "more": 0,
+   "ts": 1798176851,
+   "photo": "photos/VAN_WEBB_RONALD_2026-12-24.jpg"
+  },
+  {
+   "key": "ALL_MILTON_LAMARCUS_2026-12-24",
+   "name": "Lamarcus Milton",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Burglary - Armed W/ Deadly Weapon or Resulting in Serious Bodily\u2026",
+   "more": 4,
+   "ts": 1798176847,
+   "photo": "photos/ALL_MILTON_LAMARCUS_2026-12-24.jpg"
+  },
   {
    "key": "ALL_DOUGLAS_RICARDO_2026-12-24",
    "name": "Ricardo Douglas",
@@ -431,17 +453,6 @@
    "photo": "photos/ALL_ALEXANDER_JESSTON_2026-12-23.jpg"
   },
   {
-   "key": "VAN_MULLIN_JEREMY_2026-12-23",
-   "name": "Jeremy Ryan Mullin",
-   "age": "47",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
-   "more": 0,
-   "ts": 1798086854,
-   "photo": null
-  },
-  {
    "key": "ALL_ACKLIN_JESSIE_2026-12-23",
    "name": "Jessie Acklin",
    "age": "",
@@ -517,20 +528,31 @@
    "more": 1,
    "ts": 1798072445,
    "photo": "photos/ALL_FRY_TRAVIS_2026-12-23.jpg"
-  },
-  {
-   "key": "MAD_MCPHEARSON_DUSTIN_2026-12-23",
-   "name": "Dustin James Mcphearson",
-   "age": "41",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Failure To Appear - Jail Booking",
-   "more": 0,
-   "ts": 1798068856,
-   "photo": "photos/MAD_MCPHEARSON_DUSTIN_2026-12-23.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_WEBB_RONALD_2026-12-24",
+   "name": "Ronald Devon Webb",
+   "age": "38",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Adult Know Presence of Child Less Than 16",
+   "more": 0,
+   "ts": 1798176851,
+   "photo": "photos/VAN_WEBB_RONALD_2026-12-24.jpg"
+  },
+  {
+   "key": "ALL_MILTON_LAMARCUS_2026-12-24",
+   "name": "Lamarcus Milton",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Burglary - Armed W/ Deadly Weapon or Resulting in Serious Bodily\u2026",
+   "more": 4,
+   "ts": 1798176847,
+   "photo": "photos/ALL_MILTON_LAMARCUS_2026-12-24.jpg"
+  },
   {
    "key": "ALL_DOUGLAS_RICARDO_2026-12-24",
    "name": "Ricardo Douglas",
