@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T19:34:17+00:00",
+ "updated": "2026-12-25T20:34:16+00:00",
  "items": [
+  {
+   "key": "MAD_GIBSON_CURTIS_2026-12-25",
+   "name": "Curtis Gibson",
+   "age": "43",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798230849,
+   "photo": null
+  },
   {
    "key": "MAD_WILLIAMS_ARIEL_2026-12-25",
    "name": "Ariel Suzzane Williams",
@@ -517,20 +528,20 @@
    "more": 1,
    "ts": 1798104849,
    "photo": "photos/VAN_POPE_LAKESHA_2026-12-24.jpg"
-  },
-  {
-   "key": "VAN_HEAD_TREVOR_2026-12-24",
-   "name": "Trevor Russell Head",
-   "age": "24",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endang",
-   "more": 2,
-   "ts": 1798101251,
-   "photo": "photos/VAN_HEAD_TREVOR_2026-12-24.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_GIBSON_CURTIS_2026-12-25",
+   "name": "Curtis Gibson",
+   "age": "43",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798230849,
+   "photo": null
+  },
   {
    "key": "MAD_WILLIAMS_ARIEL_2026-12-25",
    "name": "Ariel Suzzane Williams",
@@ -1982,72 +1993,6 @@
    "more": 1,
    "ts": 1797975245,
    "photo": null
-  },
-  {
-   "key": "POR_REDMON_MARK_2026-12-21",
-   "name": "Mark Anthony Redmon",
-   "age": "52",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Theft with Prior Felony 6",
-   "more": 0,
-   "ts": 1797971652,
-   "photo": "photos/POR_REDMON_MARK_2026-12-21.jpg"
-  },
-  {
-   "key": "VAN_GADOUA_SHAINA_2026-12-22",
-   "name": "Shaina Grace Gadoua",
-   "age": "34",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Writ of Attachment",
-   "more": 2,
-   "ts": 1797971651,
-   "photo": "photos/VAN_GADOUA_SHAINA_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_EDMOND_TAVARES_2026-12-22",
-   "name": "Tavares Edmond",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1797971650,
-   "photo": "photos/ALL_EDMOND_TAVARES_2026-12-22.jpg"
-  },
-  {
-   "key": "VAN_EADES_ANGELA_2026-12-22",
-   "name": "Angela Louise Eades",
-   "age": "41",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft : a : M",
-   "more": 3,
-   "ts": 1797971649,
-   "photo": "photos/VAN_EADES_ANGELA_2026-12-22.jpg"
-  },
-  {
-   "key": "MAD_SOSBE_ROBERT_2026-12-22",
-   "name": "Robert Lee Sosbe",
-   "age": "54",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation of COS",
-   "more": 0,
-   "ts": 1797968063,
-   "photo": "photos/MAD_SOSBE_ROBERT_2026-12-22.jpg"
-  },
-  {
-   "key": "MAD_KOOPMAN_RANDY_2026-12-22",
-   "name": "Randy Joe Koopman",
-   "age": "63",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Rle",
-   "more": 3,
-   "ts": 1797968058,
-   "photo": "photos/MAD_KOOPMAN_RANDY_2026-12-22.jpg"
   },
   {
    "key": "VAN_JACKSON_SAMACIA_2026-12-21",
