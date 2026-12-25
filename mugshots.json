@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-24T23:34:17+00:00",
+ "updated": "2026-12-25T00:34:23+00:00",
  "items": [
+  {
+   "key": "MAD_JOHNSON_CLINTON_2026-12-24",
+   "name": "Clinton Wesley Johnson",
+   "age": "47",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798158857,
+   "photo": "photos/MAD_JOHNSON_CLINTON_2026-12-24.jpg"
+  },
+  {
+   "key": "MAD_ARNOLD_DAMON_2026-12-24",
+   "name": "Damon Michael Arnold",
+   "age": "31",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Invasion of privacy (A/M)",
+   "more": 0,
+   "ts": 1798158855,
+   "photo": "photos/MAD_ARNOLD_DAMON_2026-12-24.jpg"
+  },
+  {
+   "key": "POR_LUGO_PATRICIA_2026-12-23",
+   "name": "Patricia Anna Marie Lugo",
+   "age": "53",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798158852,
+   "photo": "photos/POR_LUGO_PATRICIA_2026-12-23.jpg"
+  },
+  {
+   "key": "VAN_MALCOLM_BRANDON_2026-12-24",
+   "name": "Brandon Lee Malcolm",
+   "age": "47",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Invasion of Privacy",
+   "more": 1,
+   "ts": 1798158848,
+   "photo": "photos/VAN_MALCOLM_BRANDON_2026-12-24.jpg"
+  },
+  {
+   "key": "VAN_WHITAKER_SAMUEL_2026-12-24",
+   "name": "Samuel Lee Whitaker",
+   "age": "29",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1798158847,
+   "photo": "photos/VAN_WHITAKER_SAMUEL_2026-12-24.jpg"
+  },
   {
    "key": "VAN_LITTRELL_TARA_2026-12-24",
    "name": "Tara Lynn Littrell",
@@ -387,17 +442,6 @@
    "photo": "photos/VAN_GARRETT_BRIAN_2026-12-23.jpg"
   },
   {
-   "key": "VAN_VASQUEZ_COREY_2026-12-23",
-   "name": "Corey Emil Vasquez",
-   "age": "36",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-Simple Assault",
-   "more": 0,
-   "ts": 1798079651,
-   "photo": "photos/VAN_VASQUEZ_COREY_2026-12-23.jpg"
-  },
-  {
    "key": "ALL_SIMS_JULIANA_2026-12-23",
    "name": "Juliana Sims",
    "age": "",
@@ -407,17 +451,6 @@
    "more": 0,
    "ts": 1798079649,
    "photo": "photos/ALL_SIMS_JULIANA_2026-12-23.jpg"
-  },
-  {
-   "key": "VAN_WEST_BRENTENY_2026-12-23",
-   "name": "Brenteny Maylen West",
-   "age": "31",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Child Support - Writ of Attachment",
-   "more": 0,
-   "ts": 1798076045,
-   "photo": "photos/VAN_WEST_BRENTENY_2026-12-23.jpg"
   },
   {
    "key": "POR_EBRON_MARQUIS_2026-12-22",
@@ -495,42 +528,64 @@
    "more": 0,
    "ts": 1798065246,
    "photo": "photos/ALL_MOORE_BRANIESHA_2026-12-23.jpg"
-  },
-  {
-   "key": "POR_LONEY_DRAKE_2026-12-22",
-   "name": "Drake Michael Loney",
-   "age": "35",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Domestic Battery-Simple Assault",
-   "more": 0,
-   "ts": 1798061650,
-   "photo": "photos/POR_LONEY_DRAKE_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_FINCHER_MARTHA_2026-12-23",
-   "name": "Martha Fincher",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Conversion Non Shoplifting",
-   "more": 0,
-   "ts": 1798061645,
-   "photo": null
-  },
-  {
-   "key": "ALL_FINCHER_ALEXIS_2026-12-23",
-   "name": "Alexis Fincher",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Unauthorized Entry/Vehicle",
-   "more": 0,
-   "ts": 1798061644,
-   "photo": "photos/ALL_FINCHER_ALEXIS_2026-12-23.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_JOHNSON_CLINTON_2026-12-24",
+   "name": "Clinton Wesley Johnson",
+   "age": "47",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798158857,
+   "photo": "photos/MAD_JOHNSON_CLINTON_2026-12-24.jpg"
+  },
+  {
+   "key": "MAD_ARNOLD_DAMON_2026-12-24",
+   "name": "Damon Michael Arnold",
+   "age": "31",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Invasion of privacy (A/M)",
+   "more": 0,
+   "ts": 1798158855,
+   "photo": "photos/MAD_ARNOLD_DAMON_2026-12-24.jpg"
+  },
+  {
+   "key": "POR_LUGO_PATRICIA_2026-12-23",
+   "name": "Patricia Anna Marie Lugo",
+   "age": "53",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Probation Violation",
+   "more": 0,
+   "ts": 1798158852,
+   "photo": "photos/POR_LUGO_PATRICIA_2026-12-23.jpg"
+  },
+  {
+   "key": "VAN_MALCOLM_BRANDON_2026-12-24",
+   "name": "Brandon Lee Malcolm",
+   "age": "47",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Invasion of Privacy",
+   "more": 1,
+   "ts": 1798158848,
+   "photo": "photos/VAN_MALCOLM_BRANDON_2026-12-24.jpg"
+  },
+  {
+   "key": "VAN_WHITAKER_SAMUEL_2026-12-24",
+   "name": "Samuel Lee Whitaker",
+   "age": "29",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1798158847,
+   "photo": "photos/VAN_WHITAKER_SAMUEL_2026-12-24.jpg"
+  },
   {
    "key": "VAN_LITTRELL_TARA_2026-12-24",
    "name": "Tara Lynn Littrell",
@@ -2083,39 +2138,6 @@
    "photo": "photos/POR_CROM_SAMANTHA_2026-12-21.jpg"
   },
   {
-   "key": "VAN_RAPP_ELIZABETH_2026-12-21",
-   "name": "Elizabeth Ann Rapp",
-   "age": "48",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1797917648,
-   "photo": "photos/VAN_RAPP_ELIZABETH_2026-12-21.jpg"
-  },
-  {
-   "key": "ALL_KELLY_KAMYAH_2026-12-21",
-   "name": "Kamyah Kelly",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Public Intoxication",
-   "more": 2,
-   "ts": 1797917646,
-   "photo": "photos/ALL_KELLY_KAMYAH_2026-12-21.jpg"
-  },
-  {
-   "key": "MAD_WARREN_TREY_2026-12-21",
-   "name": "Trey Thomas Warren",
-   "age": "24",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797910457,
-   "photo": null
-  },
-  {
    "key": "POR_KIRSCHBAUM_JEREMY_2026-12-21",
    "name": "Jeremy Robert Kirschbaum",
    "age": "38",
@@ -2138,61 +2160,6 @@
    "photo": "photos/POR_CROM_CHRISTOPHER_2026-12-21.jpg"
   },
   {
-   "key": "MAD_BUFALA_GIAVANNA_2026-12-21",
-   "name": "Giavanna Maria Bufala",
-   "age": "20",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797910452,
-   "photo": null
-  },
-  {
-   "key": "POR_WESTLUND_DALE_2026-12-21",
-   "name": "Dale Alan Westlund",
-   "age": "21",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Theft- Shoplifting - Nibrs",
-   "more": 0,
-   "ts": 1797910452,
-   "photo": "photos/POR_WESTLUND_DALE_2026-12-21.jpg"
-  },
-  {
-   "key": "MAD_ANDERSON_TERRY_2026-12-21",
-   "name": "Terry Lynn Junior Anderson",
-   "age": "39",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797910451,
-   "photo": "photos/MAD_ANDERSON_TERRY_2026-12-21.jpg"
-  },
-  {
-   "key": "VAN_HEIRONIMUS_JEFFREY_2026-12-21",
-   "name": "Jeffrey Steele Heironimus",
-   "age": "70",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797910450,
-   "photo": "photos/VAN_HEIRONIMUS_JEFFREY_2026-12-21.jpg"
-  },
-  {
-   "key": "VAN_CLEVELAND_KALYNN_2026-12-21",
-   "name": "Kalynn Marie Cleveland",
-   "age": "30",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1797906846,
-   "photo": "photos/VAN_CLEVELAND_KALYNN_2026-12-21.jpg"
-  },
-  {
    "key": "VAN_MURPHY_TODD_2026-12-21",
    "name": "Todd Philip Murphy",
    "age": "56",
@@ -2213,17 +2180,6 @@
    "more": 2,
    "ts": 1797899647,
    "photo": "photos/VAN_HERRERAALCARAZ_ELMER_2026-12-21.jpg"
-  },
-  {
-   "key": "ALL_LAWRENCE_KATIA_2026-12-21",
-   "name": "Katia Lawrence",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Battery",
-   "more": 0,
-   "ts": 1797899646,
-   "photo": null
   },
   {
    "key": "POR_NELSON_KAILEE_2026-12-20",
