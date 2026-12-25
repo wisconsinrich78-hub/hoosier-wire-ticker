@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T00:34:23+00:00",
+ "updated": "2026-12-25T01:34:17+00:00",
  "items": [
+  {
+   "key": "MAD_BOYD_DEREK_2026-12-24",
+   "name": "Derek Lee Boyd",
+   "age": "44",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798162450,
+   "photo": "photos/MAD_BOYD_DEREK_2026-12-24.jpg"
+  },
   {
    "key": "MAD_JOHNSON_CLINTON_2026-12-24",
    "name": "Clinton Wesley Johnson",
@@ -517,20 +528,20 @@
    "more": 3,
    "ts": 1798065247,
    "photo": "photos/ALL_BENNETT_DEVIN_2026-12-23.jpg"
-  },
-  {
-   "key": "ALL_MOORE_BRANIESHA_2026-12-23",
-   "name": "Braniesha Moore",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798065246,
-   "photo": "photos/ALL_MOORE_BRANIESHA_2026-12-23.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_BOYD_DEREK_2026-12-24",
+   "name": "Derek Lee Boyd",
+   "age": "44",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798162450,
+   "photo": "photos/MAD_BOYD_DEREK_2026-12-24.jpg"
+  },
   {
    "key": "MAD_JOHNSON_CLINTON_2026-12-24",
    "name": "Clinton Wesley Johnson",
