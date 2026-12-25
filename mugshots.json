@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T22:34:17+00:00",
+ "updated": "2026-12-25T23:34:23+00:00",
  "items": [
+  {
+   "key": "VAN_DAVIS_JARVIS_2026-12-25",
+   "name": "Jarvis Johnnard Davis",
+   "age": "56",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft-Othr [Df]",
+   "more": 1,
+   "ts": 1798241647,
+   "photo": "photos/VAN_DAVIS_JARVIS_2026-12-25.jpg"
+  },
   {
    "key": "ALL_MAMON_JAYLEN_2026-12-25",
    "name": "Jaylen Mamon",
@@ -517,20 +528,20 @@
    "more": 0,
    "ts": 1798130047,
    "photo": null
-  },
-  {
-   "key": "ALL_DANIELS_PHILLIP_2026-12-24",
-   "name": "Phillip Daniels",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Home Detention Placement Violation",
-   "more": 0,
-   "ts": 1798130046,
-   "photo": "photos/ALL_DANIELS_PHILLIP_2026-12-24.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_DAVIS_JARVIS_2026-12-25",
+   "name": "Jarvis Johnnard Davis",
+   "age": "56",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft-Othr [Df]",
+   "more": 1,
+   "ts": 1798241647,
+   "photo": "photos/VAN_DAVIS_JARVIS_2026-12-25.jpg"
+  },
   {
    "key": "ALL_MAMON_JAYLEN_2026-12-25",
    "name": "Jaylen Mamon",
@@ -1905,50 +1916,6 @@
    "more": 0,
    "ts": 1797986048,
    "photo": "photos/ALL_THOMAS_DRAKE_2026-12-22.jpg"
-  },
-  {
-   "key": "VAN_KING_NICHOLAS_2026-12-22",
-   "name": "Nicholas Joseph King",
-   "age": "27",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Criminal Trespass",
-   "more": 4,
-   "ts": 1797982451,
-   "photo": "photos/VAN_KING_NICHOLAS_2026-12-22.jpg"
-  },
-  {
-   "key": "VAN_MITZ_CALEB_2026-12-22",
-   "name": "Caleb Wayne Mitz",
-   "age": "24",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Family Offense- Invasion of Privacy",
-   "more": 0,
-   "ts": 1797982449,
-   "photo": "photos/VAN_MITZ_CALEB_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_WARE_DREVON_2026-12-22",
-   "name": "Drevon Ware",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797982447,
-   "photo": "photos/ALL_WARE_DREVON_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_WHITE_ALIZAE_2026-12-22",
-   "name": "Alizae White",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 2,
-   "ts": 1797982446,
-   "photo": "photos/ALL_WHITE_ALIZAE_2026-12-22.jpg"
   },
   {
    "key": "VAN_JACKSON_SAMACIA_2026-12-21",
