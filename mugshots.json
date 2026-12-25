@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-25T08:34:20+00:00",
+ "updated": "2026-12-25T16:34:22+00:00",
  "items": [
+  {
+   "key": "MAD_OSORNIO_JAMIE_2026-12-25",
+   "name": "Jamie Osornio",
+   "age": "46",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for ICE - Jail Booking",
+   "more": 1,
+   "ts": 1798216457,
+   "photo": null
+  },
+  {
+   "key": "VAN_BRUCE_ALLYSON_2026-12-25",
+   "name": "Allyson Michelle Bruce",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Prior",
+   "more": 1,
+   "ts": 1798216449,
+   "photo": "photos/VAN_BRUCE_ALLYSON_2026-12-25.jpg"
+  },
+  {
+   "key": "ALL_NEMEROFF_JEREMY_2026-12-25",
+   "name": "Jeremy Nemeroff",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Burglary - Armed W/ Deadly Weapon or Resulting in Serious Bodily\u2026",
+   "more": 1,
+   "ts": 1798216448,
+   "photo": "photos/ALL_NEMEROFF_JEREMY_2026-12-25.jpg"
+  },
+  {
+   "key": "ALL_AVILA_ORION_2026-12-25",
+   "name": "Orion Avila",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 1,
+   "ts": 1798216447,
+   "photo": "photos/ALL_AVILA_ORION_2026-12-25.jpg"
+  },
+  {
+   "key": "ALL_VERAPAREDES_VLADIMIR_2026-12-25",
+   "name": "Vladimir Veraparedes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1798216446,
+   "photo": "photos/ALL_VERAPAREDES_VLADIMIR_2026-12-25.jpg"
+  },
   {
    "key": "ALL_ZEPEDA_JESUS_2026-12-25",
    "name": "Jesus Zepeda",
@@ -464,17 +519,6 @@
    "photo": "photos/ALL_FITZGERALD_LANDON_2026-12-24.jpg"
   },
   {
-   "key": "VAN_SCHAEFFER_RANDAL_2026-12-23",
-   "name": "Randal Dale Schaeffer",
-   "age": "61",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
-   "more": 0,
-   "ts": 1798094046,
-   "photo": null
-  },
-  {
    "key": "ALL_BLAKLEY_KENNETH_2026-12-23",
    "name": "Kenneth Blakley",
    "age": "",
@@ -484,53 +528,64 @@
    "more": 1,
    "ts": 1798090450,
    "photo": "photos/ALL_BLAKLEY_KENNETH_2026-12-23.jpg"
+  }
+ ],
+ "all_items": [
+  {
+   "key": "MAD_OSORNIO_JAMIE_2026-12-25",
+   "name": "Jamie Osornio",
+   "age": "46",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for ICE - Jail Booking",
+   "more": 1,
+   "ts": 1798216457,
+   "photo": null
   },
   {
-   "key": "ALL_ALEXANDER_JESSTON_2026-12-23",
-   "name": "Jesston Alexander",
+   "key": "VAN_BRUCE_ALLYSON_2026-12-25",
+   "name": "Allyson Michelle Bruce",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Prior",
+   "more": 1,
+   "ts": 1798216449,
+   "photo": "photos/VAN_BRUCE_ALLYSON_2026-12-25.jpg"
+  },
+  {
+   "key": "ALL_NEMEROFF_JEREMY_2026-12-25",
+   "name": "Jeremy Nemeroff",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Burglary - Armed W/ Deadly Weapon or Resulting in Serious Bodily\u2026",
+   "more": 1,
+   "ts": 1798216448,
+   "photo": "photos/ALL_NEMEROFF_JEREMY_2026-12-25.jpg"
+  },
+  {
+   "key": "ALL_AVILA_ORION_2026-12-25",
+   "name": "Orion Avila",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 1,
+   "ts": 1798216447,
+   "photo": "photos/ALL_AVILA_ORION_2026-12-25.jpg"
+  },
+  {
+   "key": "ALL_VERAPAREDES_VLADIMIR_2026-12-25",
+   "name": "Vladimir Veraparedes",
    "age": "",
    "county": "Allen County",
    "region": "northeast",
    "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1798090449,
-   "photo": "photos/ALL_ALEXANDER_JESSTON_2026-12-23.jpg"
+   "more": 1,
+   "ts": 1798216446,
+   "photo": "photos/ALL_VERAPAREDES_VLADIMIR_2026-12-25.jpg"
   },
-  {
-   "key": "ALL_ACKLIN_JESSIE_2026-12-23",
-   "name": "Jessie Acklin",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Public Intoxication",
-   "more": 0,
-   "ts": 1798086852,
-   "photo": "photos/ALL_ACKLIN_JESSIE_2026-12-23.jpg"
-  },
-  {
-   "key": "ALL_SCOTT_CHAUNELL_2026-12-23",
-   "name": "Chaunell Scott",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1798086851,
-   "photo": "photos/ALL_SCOTT_CHAUNELL_2026-12-23.jpg"
-  },
-  {
-   "key": "MAD_BLACKBURN_ERIC_2026-12-23",
-   "name": "Eric Allen Blackburn",
-   "age": "48",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Theft- all other larceny - value of property at least $750 and less\u2026",
-   "more": 0,
-   "ts": 1798083248,
-   "photo": null
-  }
- ],
- "all_items": [
   {
    "key": "ALL_ZEPEDA_JESUS_2026-12-25",
    "name": "Jesus Zepeda",
@@ -2048,116 +2103,6 @@
    "more": 0,
    "ts": 1797957264,
    "photo": "photos/MAD_GREENE_NATHANIEL_2026-12-22.jpg"
-  },
-  {
-   "key": "POR_FORD_JAQUARIUS_2026-12-21",
-   "name": "Jaquarius William Ford",
-   "age": "28",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Public Administration- Resisting Law Enforcement",
-   "more": 3,
-   "ts": 1797957261,
-   "photo": "photos/POR_FORD_JAQUARIUS_2026-12-21.jpg"
-  },
-  {
-   "key": "POR_CEBRA_BRIAN_2026-12-21",
-   "name": "Brian Paul Cebra",
-   "age": "53",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Comply",
-   "more": 0,
-   "ts": 1797957260,
-   "photo": "photos/POR_CEBRA_BRIAN_2026-12-21.jpg"
-  },
-  {
-   "key": "POR_RATCLIFF_DAVID_2026-12-21",
-   "name": "David Bradley Ratcliff",
-   "age": "48",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Operating While Intoxicated Endangers a Misd",
-   "more": 2,
-   "ts": 1797957259,
-   "photo": "photos/POR_RATCLIFF_DAVID_2026-12-21.jpg"
-  },
-  {
-   "key": "POR_WOZNIAK_JAMES_2026-12-21",
-   "name": "James Noah Wozniak",
-   "age": "22",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 2,
-   "ts": 1797957258,
-   "photo": "photos/POR_WOZNIAK_JAMES_2026-12-21.jpg"
-  },
-  {
-   "key": "POR_LACKEY_DAWN_2026-12-21",
-   "name": "Dawn Rachael Lackey",
-   "age": "61",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 2,
-   "ts": 1797957257,
-   "photo": "photos/POR_LACKEY_DAWN_2026-12-21.jpg"
-  },
-  {
-   "key": "POR_KOPACK_NATALIE_2026-12-21",
-   "name": "Natalie Lynn Kopack",
-   "age": "45",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1797957255,
-   "photo": "photos/POR_KOPACK_NATALIE_2026-12-21.jpg"
-  },
-  {
-   "key": "ALL_MEDINAORTIZ_PABLO_2026-12-22",
-   "name": "Pablo Medina-Ortiz",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated > or = to .15%",
-   "more": 4,
-   "ts": 1797957249,
-   "photo": "photos/ALL_MEDINAORTIZ_PABLO_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_PIPPINS_XAVIER_2026-12-22",
-   "name": "Xavier Pippins",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
-   "more": 1,
-   "ts": 1797957248,
-   "photo": "photos/ALL_PIPPINS_XAVIER_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_FIELDS_CHANCARLO_2026-12-22",
-   "name": "Chancarlo Fields",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797957247,
-   "photo": "photos/ALL_FIELDS_CHANCARLO_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_STEWARD_JESSICA_2026-12-22",
-   "name": "Jessica Steward",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1797957246,
-   "photo": "photos/ALL_STEWARD_JESSICA_2026-12-22.jpg"
   },
   {
    "key": "VAN_JACKSON_SAMACIA_2026-12-21",
