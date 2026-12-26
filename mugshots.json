@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-26T16:34:20+00:00",
+ "updated": "2026-12-26T17:34:23+00:00",
  "items": [
+  {
+   "key": "POR_SLOVAKBRANHAM_EMANUEL_2026-12-25",
+   "name": "Emanuel Slovak-Branham",
+   "age": "23",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia",
+   "more": 1,
+   "ts": 1798306452,
+   "photo": null
+  },
+  {
+   "key": "ALL_TSCHANTZ_AUSTIN_2026-12-26",
+   "name": "Austin Tschantz",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1798306451,
+   "photo": "photos/ALL_TSCHANTZ_AUSTIN_2026-12-26.jpg"
+  },
   {
    "key": "VAN_MORRIS_KINZE_2026-12-26",
    "name": "Kinze Kentrell Morris",
@@ -486,17 +508,6 @@
    "photo": "photos/VAN_WEBB_RONALD_2026-12-24.jpg"
   },
   {
-   "key": "ALL_MILTON_LAMARCUS_2026-12-24",
-   "name": "Lamarcus Milton",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Burglary - Armed W/ Deadly Weapon or Resulting in Serious Bodily\u2026",
-   "more": 4,
-   "ts": 1798176847,
-   "photo": "photos/ALL_MILTON_LAMARCUS_2026-12-24.jpg"
-  },
-  {
    "key": "VAN_GRENCH_THE_2026-12-24",
    "name": "The Grench",
    "age": "64",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1798166054,
    "photo": null
-  },
-  {
-   "key": "MAD_BOYD_DEREK_2026-12-24",
-   "name": "Derek Lee Boyd",
-   "age": "44",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798162450,
-   "photo": "photos/MAD_BOYD_DEREK_2026-12-24.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_SLOVAKBRANHAM_EMANUEL_2026-12-25",
+   "name": "Emanuel Slovak-Branham",
+   "age": "23",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia",
+   "more": 1,
+   "ts": 1798306452,
+   "photo": null
+  },
+  {
+   "key": "ALL_TSCHANTZ_AUSTIN_2026-12-26",
+   "name": "Austin Tschantz",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1798306451,
+   "photo": "photos/ALL_TSCHANTZ_AUSTIN_2026-12-26.jpg"
+  },
   {
    "key": "VAN_MORRIS_KINZE_2026-12-26",
    "name": "Kinze Kentrell Morris",
@@ -1729,28 +1751,6 @@
    "more": 0,
    "ts": 1798050847,
    "photo": "photos/VAN_DELGADO_ALAZAY_2026-12-23.jpg"
-  },
-  {
-   "key": "ALL_MILLER_JOSEPH_2026-12-23",
-   "name": "Joseph Miller",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Conversion",
-   "more": 2,
-   "ts": 1798047245,
-   "photo": "photos/ALL_MILLER_JOSEPH_2026-12-23.jpg"
-  },
-  {
-   "key": "ALL_LEYO_MONICA_2026-12-23",
-   "name": "Monica Leyo",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Methamphetamine - at Least 10 but Less Than 28 Grams",
-   "more": 1,
-   "ts": 1798047244,
-   "photo": "photos/ALL_LEYO_MONICA_2026-12-23.jpg"
   },
   {
    "key": "POR_WHITLOCK_MARSHAYLA_2026-12-22",
