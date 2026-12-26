@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-26T03:34:20+00:00",
+ "updated": "2026-12-26T04:34:17+00:00",
  "items": [
+  {
+   "key": "VAN_LAWSON_TERENCE_2026-12-25",
+   "name": "Terence Andrew Lawson",
+   "age": "34",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1798259646,
+   "photo": "photos/VAN_LAWSON_TERENCE_2026-12-25.jpg"
+  },
+  {
+   "key": "ALL_WATKINS_TYESHA_2026-12-25",
+   "name": "Tyesha Watkins",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Unlicense Driver",
+   "more": 2,
+   "ts": 1798259644,
+   "photo": "photos/ALL_WATKINS_TYESHA_2026-12-25.jpg"
+  },
   {
    "key": "MAD_DOGGETT_GRAISON_2026-12-25",
    "name": "Graison Michael Doggett",
@@ -506,31 +528,31 @@
    "more": 0,
    "ts": 1798130057,
    "photo": "photos/POR_RAMIREZ_GASPER_2026-12-23.jpg"
-  },
-  {
-   "key": "POR_GURLEY_JOHN_2026-12-23",
-   "name": "John Terrell Gurley",
-   "age": "61",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Theft- Value of Property at Least $750 and Less That $50,000",
-   "more": 0,
-   "ts": 1798130056,
-   "photo": "photos/POR_GURLEY_JOHN_2026-12-23.jpg"
-  },
-  {
-   "key": "POR_REDMON_MARK_2026-12-23",
-   "name": "Mark Anthony Redmon",
-   "age": "52",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Theft with Prior Felony 6",
-   "more": 0,
-   "ts": 1798130055,
-   "photo": "photos/POR_REDMON_MARK_2026-12-23.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_LAWSON_TERENCE_2026-12-25",
+   "name": "Terence Andrew Lawson",
+   "age": "34",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1798259646,
+   "photo": "photos/VAN_LAWSON_TERENCE_2026-12-25.jpg"
+  },
+  {
+   "key": "ALL_WATKINS_TYESHA_2026-12-25",
+   "name": "Tyesha Watkins",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Unlicense Driver",
+   "more": 2,
+   "ts": 1798259644,
+   "photo": "photos/ALL_WATKINS_TYESHA_2026-12-25.jpg"
+  },
   {
    "key": "MAD_DOGGETT_GRAISON_2026-12-25",
    "name": "Graison Michael Doggett",
