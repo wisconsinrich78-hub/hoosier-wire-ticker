@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T20:34:20+00:00",
+ "updated": "2026-12-26T21:34:18+00:00",
  "items": [
+  {
+   "key": "ALL_THOMAS_JONATHON_2026-12-26",
+   "name": "Jonathon Thomas",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Public Intoxication",
+   "more": 1,
+   "ts": 1798320846,
+   "photo": "photos/ALL_THOMAS_JONATHON_2026-12-26.jpg"
+  },
   {
    "key": "MAD_PLESKAC_SHANNON_2026-12-26",
    "name": "Shannon Pleskac",
@@ -475,17 +486,6 @@
    "photo": "photos/ALL_ZEPEDA_JESUS_2026-12-25.jpg"
   },
   {
-   "key": "ALL_GORDON_WILLIAM_2026-12-25",
-   "name": "William Gordon",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1798184050,
-   "photo": "photos/ALL_GORDON_WILLIAM_2026-12-25.jpg"
-  },
-  {
    "key": "MAD_PERRY_JEREK_2026-12-25",
    "name": "Jerek Terrell Perry",
    "age": "31",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_THOMAS_JONATHON_2026-12-26",
+   "name": "Jonathon Thomas",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Public Intoxication",
+   "more": 1,
+   "ts": 1798320846,
+   "photo": "photos/ALL_THOMAS_JONATHON_2026-12-26.jpg"
+  },
   {
    "key": "MAD_PLESKAC_SHANNON_2026-12-26",
    "name": "Shannon Pleskac",
@@ -1674,28 +1685,6 @@
    "more": 0,
    "ts": 1798061650,
    "photo": "photos/POR_LONEY_DRAKE_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_FINCHER_MARTHA_2026-12-23",
-   "name": "Martha Fincher",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Conversion Non Shoplifting",
-   "more": 0,
-   "ts": 1798061645,
-   "photo": null
-  },
-  {
-   "key": "ALL_FINCHER_ALEXIS_2026-12-23",
-   "name": "Alexis Fincher",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Unauthorized Entry/Vehicle",
-   "more": 0,
-   "ts": 1798061644,
-   "photo": "photos/ALL_FINCHER_ALEXIS_2026-12-23.jpg"
   },
   {
    "key": "VAN_CAUDILL_CHRISTOPHER_2026-12-23",
