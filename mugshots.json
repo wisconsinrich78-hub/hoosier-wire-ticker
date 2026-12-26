@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25T23:34:23+00:00",
+ "updated": "2026-12-26T00:34:18+00:00",
  "items": [
+  {
+   "key": "ALL_BOOTHBY_CECILLIA_2026-12-25",
+   "name": "Cecillia Boothby",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1798245246,
+   "photo": null
+  },
   {
    "key": "VAN_DAVIS_JARVIS_2026-12-25",
    "name": "Jarvis Johnnard Davis",
@@ -517,20 +528,20 @@
    "more": 1,
    "ts": 1798130048,
    "photo": "photos/VAN_OWENS_ROBERT_2026-12-24.jpg"
-  },
-  {
-   "key": "VAN_RANDOLPH_ALEXIS_2026-12-24",
-   "name": "Alexis Tineill Randolph",
-   "age": "34",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Child Support - Writ of Attachment",
-   "more": 0,
-   "ts": 1798130047,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_BOOTHBY_CECILLIA_2026-12-25",
+   "name": "Cecillia Boothby",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1798245246,
+   "photo": null
+  },
   {
    "key": "VAN_DAVIS_JARVIS_2026-12-25",
    "name": "Jarvis Johnnard Davis",
@@ -1718,204 +1729,6 @@
    "more": 8,
    "ts": 1798007649,
    "photo": "photos/ALL_HUFFMAN_TIFFANEY_2026-12-23.jpg"
-  },
-  {
-   "key": "VAN_FINGERS_JAMES_2026-12-22",
-   "name": "James William Fingers",
-   "age": "58",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1798004050,
-   "photo": "photos/VAN_FINGERS_JAMES_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_THOMPSON_PAIGE_2026-12-22",
-   "name": "Paige Thompson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1798004048,
-   "photo": "photos/ALL_THOMPSON_PAIGE_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_NAY_CREE_2026-12-22",
-   "name": "Cree Nay",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 0,
-   "ts": 1798004047,
-   "photo": "photos/ALL_NAY_CREE_2026-12-22.jpg"
-  },
-  {
-   "key": "MAD_HILL_REGINALD_2026-12-22",
-   "name": "Reginald Lashawn Hill",
-   "age": "54",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798000454,
-   "photo": "photos/MAD_HILL_REGINALD_2026-12-22.jpg"
-  },
-  {
-   "key": "VAN_HALE_ANTHONY_2026-12-22",
-   "name": "Anthony Demarco Hale",
-   "age": "42",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-W/Prior Unrelated Conviction (S)",
-   "more": 0,
-   "ts": 1798000447,
-   "photo": "photos/VAN_HALE_ANTHONY_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_ARSIT_ARDU_2026-12-22",
-   "name": "Ardu Arsit",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Public Intoxication",
-   "more": 0,
-   "ts": 1798000445,
-   "photo": "photos/ALL_ARSIT_ARDU_2026-12-22.jpg"
-  },
-  {
-   "key": "MAD_RINKER_MICHAEL_2026-12-22",
-   "name": "Michael Gene Rinker",
-   "age": "51",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797996854,
-   "photo": "photos/MAD_RINKER_MICHAEL_2026-12-22.jpg"
-  },
-  {
-   "key": "VAN_WOLFE_CHRISTA_2026-12-22",
-   "name": "Christa Dawn Wolfe",
-   "age": "52",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Writ of Attachment",
-   "more": 1,
-   "ts": 1797996846,
-   "photo": "photos/VAN_WOLFE_CHRISTA_2026-12-22.jpg"
-  },
-  {
-   "key": "VAN_YOUNG_APRIL_2026-12-22",
-   "name": "April Dawn Young",
-   "age": "40",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1797993254,
-   "photo": "photos/VAN_YOUNG_APRIL_2026-12-22.jpg"
-  },
-  {
-   "key": "VAN_BOLTON_TKEYLAND_2026-12-22",
-   "name": "Tkeyland Diyonne Bolton",
-   "age": "35",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Institutional Criminal Mischief - Damage to Property of an a",
-   "more": 0,
-   "ts": 1797993254,
-   "photo": null
-  },
-  {
-   "key": "VAN_HOBBS_DRAKE_2026-12-22",
-   "name": "Drake Douglas Hobbs",
-   "age": "46",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1797993253,
-   "photo": null
-  },
-  {
-   "key": "ALL_PRESTON_HOWARD_2026-12-22",
-   "name": "Howard Preston",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Habitual Traffic Violator - Lifetime",
-   "more": 0,
-   "ts": 1797993249,
-   "photo": "photos/ALL_PRESTON_HOWARD_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_SWANGIN_JACK_2026-12-22",
-   "name": "Jack Swangin",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Home Detention Placement Violation",
-   "more": 0,
-   "ts": 1797989650,
-   "photo": "photos/ALL_SWANGIN_JACK_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_PARKER_TEERIKA_2026-12-22",
-   "name": "Te-Erika Parker",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Vehicle Theft",
-   "more": 1,
-   "ts": 1797989649,
-   "photo": "photos/ALL_PARKER_TEERIKA_2026-12-22.jpg"
-  },
-  {
-   "key": "MAD_RIVERAOSORIO_ALEXIS_2026-12-22",
-   "name": "Alexis Rivera-Osorio",
-   "age": "29",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1797986063,
-   "photo": null
-  },
-  {
-   "key": "VAN_MAYES_JEREMY_2026-12-22",
-   "name": "Jeremy Allen Mayes",
-   "age": "40",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1797986052,
-   "photo": "photos/VAN_MAYES_JEREMY_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_STARKS_JAYLYN_2026-12-22",
-   "name": "Jaylyn Starks",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
-   "more": 1,
-   "ts": 1797986049,
-   "photo": "photos/ALL_STARKS_JAYLYN_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_THOMAS_DRAKE_2026-12-22",
-   "name": "Drake Thomas",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 0,
-   "ts": 1797986048,
-   "photo": "photos/ALL_THOMAS_DRAKE_2026-12-22.jpg"
   },
   {
    "key": "VAN_JACKSON_SAMACIA_2026-12-21",
