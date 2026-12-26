@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T02:34:20+00:00",
+ "updated": "2026-12-26T03:34:20+00:00",
  "items": [
+  {
+   "key": "MAD_DOGGETT_GRAISON_2026-12-25",
+   "name": "Graison Michael Doggett",
+   "age": "18",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Intimidation w/ Deadly Weapon",
+   "more": 1,
+   "ts": 1798256054,
+   "photo": null
+  },
   {
    "key": "ALL_CLAUSS_NATHAN_2026-12-25",
    "name": "Nathan Clauss",
@@ -517,20 +528,20 @@
    "more": 0,
    "ts": 1798130055,
    "photo": "photos/POR_REDMON_MARK_2026-12-23.jpg"
-  },
-  {
-   "key": "POR_POWELL_SAMANTHA_2026-12-23",
-   "name": "Samantha L Powell",
-   "age": "28",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Domestic Battery-Adult Knowing Presence of Child Less Than 16 Years\u2026",
-   "more": 0,
-   "ts": 1798130054,
-   "photo": "photos/POR_POWELL_SAMANTHA_2026-12-23.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_DOGGETT_GRAISON_2026-12-25",
+   "name": "Graison Michael Doggett",
+   "age": "18",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Intimidation w/ Deadly Weapon",
+   "more": 1,
+   "ts": 1798256054,
+   "photo": null
+  },
   {
    "key": "ALL_CLAUSS_NATHAN_2026-12-25",
    "name": "Nathan Clauss",
