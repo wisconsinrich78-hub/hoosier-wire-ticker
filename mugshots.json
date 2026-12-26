@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T06:34:19+00:00",
+ "updated": "2026-12-26T07:34:25+00:00",
  "items": [
+  {
+   "key": "VAN_SCHRODER_BRION_2026-12-26",
+   "name": "Brion Lee Schroder",
+   "age": "48",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 3,
+   "ts": 1798270450,
+   "photo": "photos/VAN_SCHRODER_BRION_2026-12-26.jpg"
+  },
   {
    "key": "MAD_SOTO_EDWARD_2026-12-26",
    "name": "Edward James Soto",
@@ -517,20 +528,20 @@
    "more": 4,
    "ts": 1798144449,
    "photo": "photos/POR_MCCUAN_HAYLEY_2026-12-23.jpg"
-  },
-  {
-   "key": "POR_MAXBERRY_NICHOLAS_2026-12-23",
-   "name": "Nicholas Steven Maxberry",
-   "age": "47",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol",
-   "more": 0,
-   "ts": 1798140849,
-   "photo": "photos/POR_MAXBERRY_NICHOLAS_2026-12-23.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_SCHRODER_BRION_2026-12-26",
+   "name": "Brion Lee Schroder",
+   "age": "48",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 3,
+   "ts": 1798270450,
+   "photo": "photos/VAN_SCHRODER_BRION_2026-12-26.jpg"
+  },
   {
    "key": "MAD_SOTO_EDWARD_2026-12-26",
    "name": "Edward James Soto",
@@ -1839,28 +1850,6 @@
    "more": 2,
    "ts": 1798014844,
    "photo": "photos/ALL_SMOKER_NATHAN_2026-12-23.jpg"
-  },
-  {
-   "key": "VAN_TIEKEN_AMY_2026-12-23",
-   "name": "Amy Marie Tieken",
-   "age": "48",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possess Methamphetamine",
-   "more": 1,
-   "ts": 1798011247,
-   "photo": null
-  },
-  {
-   "key": "ALL_CANNON_DEANDRE_2026-12-23",
-   "name": "Deandre Cannon",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1798011245,
-   "photo": "photos/ALL_CANNON_DEANDRE_2026-12-23.jpg"
   },
   {
    "key": "VAN_JACKSON_SAMACIA_2026-12-21",
