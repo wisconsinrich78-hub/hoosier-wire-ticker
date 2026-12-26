@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T18:34:49+00:00",
+ "updated": "2026-12-26T19:34:18+00:00",
  "items": [
+  {
+   "key": "MAD_PLESKAC_SHANNON_2026-12-26",
+   "name": "Shannon Pleskac",
+   "age": "49",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798313652,
+   "photo": null
+  },
   {
    "key": "POR_SLOVAKBRANHAM_EMANUEL_2026-12-25",
    "name": "Emanuel Slovak-Branham",
@@ -517,20 +528,20 @@
    "more": 0,
    "ts": 1798169645,
    "photo": "photos/VAN_GRENCH_THE_2026-12-24.jpg"
-  },
+  }
+ ],
+ "all_items": [
   {
-   "key": "MAD_MORALES_SILVERIO_2026-12-24",
-   "name": "Silverio Morales",
-   "age": "42",
+   "key": "MAD_PLESKAC_SHANNON_2026-12-26",
+   "name": "Shannon Pleskac",
+   "age": "49",
    "county": "Madison County",
    "region": "central",
    "charge": "",
    "more": 0,
-   "ts": 1798166054,
+   "ts": 1798313652,
    "photo": null
-  }
- ],
- "all_items": [
+  },
   {
    "key": "POR_SLOVAKBRANHAM_EMANUEL_2026-12-25",
    "name": "Emanuel Slovak-Branham",
@@ -1707,17 +1718,6 @@
    "more": 1,
    "ts": 1798054449,
    "photo": "photos/VAN_CAUDILL_CHRISTOPHER_2026-12-23.jpg"
-  },
-  {
-   "key": "ALL_DAVIS_BRANDON_2026-12-23",
-   "name": "Brandon Davis",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Unauthorized Entry/Vehicle",
-   "more": 0,
-   "ts": 1798054446,
-   "photo": "photos/ALL_DAVIS_BRANDON_2026-12-23.jpg"
   },
   {
    "key": "POR_SKINNER_KENNETH_2026-12-22",
