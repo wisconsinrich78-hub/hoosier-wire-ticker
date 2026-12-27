@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T02:34:24+00:00",
+ "updated": "2026-12-27T03:34:16+00:00",
  "items": [
+  {
+   "key": "MAD_HUTCHENS_SHAWN_2026-12-26",
+   "name": "Shawn Anthony Hutchens",
+   "age": "37",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for Other Jurisdiction - Jail Booking",
+   "more": 2,
+   "ts": 1798342451,
+   "photo": "photos/MAD_HUTCHENS_SHAWN_2026-12-26.jpg"
+  },
   {
    "key": "MAD_DAVIS_MALACHI_2026-12-26",
    "name": "Malachi Brantley Davis",
@@ -517,20 +528,20 @@
    "more": 1,
    "ts": 1798216457,
    "photo": null
-  },
-  {
-   "key": "VAN_BRUCE_ALLYSON_2026-12-25",
-   "name": "Allyson Michelle Bruce",
-   "age": "32",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Prior",
-   "more": 1,
-   "ts": 1798216449,
-   "photo": "photos/VAN_BRUCE_ALLYSON_2026-12-25.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_HUTCHENS_SHAWN_2026-12-26",
+   "name": "Shawn Anthony Hutchens",
+   "age": "37",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for Other Jurisdiction - Jail Booking",
+   "more": 2,
+   "ts": 1798342451,
+   "photo": "photos/MAD_HUTCHENS_SHAWN_2026-12-26.jpg"
+  },
   {
    "key": "MAD_DAVIS_MALACHI_2026-12-26",
    "name": "Malachi Brantley Davis",
