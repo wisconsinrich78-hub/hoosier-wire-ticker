@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-27T07:34:15+00:00",
+ "updated": "2026-12-27T08:34:23+00:00",
  "items": [
+  {
+   "key": "MAD_LOVELESS_SEANTIA_2026-12-27",
+   "name": "Seantia A Loveless",
+   "age": "42",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Failure To Appear - Jail Booking",
+   "more": 0,
+   "ts": 1798360459,
+   "photo": "photos/MAD_LOVELESS_SEANTIA_2026-12-27.jpg"
+  },
+  {
+   "key": "VAN_KUNZE_ALYSSA_2026-12-27",
+   "name": "Alyssa Marian Kunze",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1798360453,
+   "photo": "photos/VAN_KUNZE_ALYSSA_2026-12-27.jpg"
+  },
+  {
+   "key": "ALL_BILLMAN_JOSHUA_2026-12-27",
+   "name": "Joshua Billman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1798360451,
+   "photo": "photos/ALL_BILLMAN_JOSHUA_2026-12-27.jpg"
+  },
+  {
+   "key": "ALL_GREEN_SEMIYA_2026-12-27",
+   "name": "Semiya Green",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1798360450,
+   "photo": "photos/ALL_GREEN_SEMIYA_2026-12-27.jpg"
+  },
   {
    "key": "ALL_KO_HTET_2026-12-27",
    "name": "Htet Ko",
@@ -365,17 +409,6 @@
    "photo": "photos/VAN_HEIFNER_RANDALL_2026-12-25.jpg"
   },
   {
-   "key": "ALL_SARAF_AR_2026-12-26",
-   "name": "Ar Saraf",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "False Informing",
-   "more": 1,
-   "ts": 1798266846,
-   "photo": "photos/ALL_SARAF_AR_2026-12-26.jpg"
-  },
-  {
    "key": "MAD_ODIARI_CHIMA_2026-12-25",
    "name": "Chima Kimeon Odiari",
    "age": "27",
@@ -385,17 +418,6 @@
    "more": 1,
    "ts": 1798263254,
    "photo": "photos/MAD_ODIARI_CHIMA_2026-12-25.jpg"
-  },
-  {
-   "key": "ALL_DRUMMOND_CODY_2026-12-25",
-   "name": "Cody Drummond",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Battery",
-   "more": 0,
-   "ts": 1798263246,
-   "photo": "photos/ALL_DRUMMOND_CODY_2026-12-25.jpg"
   },
   {
    "key": "VAN_LAWSON_TERENCE_2026-12-25",
@@ -506,31 +528,53 @@
    "more": 0,
    "ts": 1798227251,
    "photo": "photos/MAD_GOODNIGHT_BILLIE_2026-12-25.jpg"
-  },
-  {
-   "key": "MAD_WEBER_JEREMIAH_2026-12-25",
-   "name": "Jeremiah Jacob Weber",
-   "age": "36",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798220052,
-   "photo": "photos/MAD_WEBER_JEREMIAH_2026-12-25.jpg"
-  },
-  {
-   "key": "MAD_JONES_LARRY_2026-12-25",
-   "name": "Larry Darnell Jones",
-   "age": "66",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798220050,
-   "photo": "photos/MAD_JONES_LARRY_2026-12-25.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_LOVELESS_SEANTIA_2026-12-27",
+   "name": "Seantia A Loveless",
+   "age": "42",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Failure To Appear - Jail Booking",
+   "more": 0,
+   "ts": 1798360459,
+   "photo": "photos/MAD_LOVELESS_SEANTIA_2026-12-27.jpg"
+  },
+  {
+   "key": "VAN_KUNZE_ALYSSA_2026-12-27",
+   "name": "Alyssa Marian Kunze",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1798360453,
+   "photo": "photos/VAN_KUNZE_ALYSSA_2026-12-27.jpg"
+  },
+  {
+   "key": "ALL_BILLMAN_JOSHUA_2026-12-27",
+   "name": "Joshua Billman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1798360451,
+   "photo": "photos/ALL_BILLMAN_JOSHUA_2026-12-27.jpg"
+  },
+  {
+   "key": "ALL_GREEN_SEMIYA_2026-12-27",
+   "name": "Semiya Green",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1798360450,
+   "photo": "photos/ALL_GREEN_SEMIYA_2026-12-27.jpg"
+  },
   {
    "key": "ALL_KO_HTET_2026-12-27",
    "name": "Htet Ko",
@@ -1597,17 +1641,6 @@
    "more": 2,
    "ts": 1798101251,
    "photo": "photos/VAN_HEAD_TREVOR_2026-12-24.jpg"
-  },
-  {
-   "key": "VAN_THOMAS_KADEIDRA_2026-12-24",
-   "name": "Kadeidra Sheanna Thomas",
-   "age": "32",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Resisting Law Enforcement (A Misd)",
-   "more": 1,
-   "ts": 1798101250,
-   "photo": null
   },
   {
    "key": "VAN_GARRETT_BRIAN_2026-12-23",
