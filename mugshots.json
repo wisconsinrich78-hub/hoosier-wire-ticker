@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:34:22+00:00",
+ "updated": "2026-12-27T00:23:18+00:00",
  "items": [
   {
    "key": "VAN_ADAMS_KESHIRA_2026-12-26",
@@ -1522,72 +1522,6 @@
    "photo": null
   },
   {
-   "key": "ALL_BLAKLEY_KENNETH_2026-12-23",
-   "name": "Kenneth Blakley",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated W/ Sched I or II Cont Substance",
-   "more": 1,
-   "ts": 1798090450,
-   "photo": "photos/ALL_BLAKLEY_KENNETH_2026-12-23.jpg"
-  },
-  {
-   "key": "ALL_ALEXANDER_JESSTON_2026-12-23",
-   "name": "Jesston Alexander",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1798090449,
-   "photo": "photos/ALL_ALEXANDER_JESSTON_2026-12-23.jpg"
-  },
-  {
-   "key": "VAN_MULLIN_JEREMY_2026-12-23",
-   "name": "Jeremy Ryan Mullin",
-   "age": "47",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
-   "more": 0,
-   "ts": 1798086854,
-   "photo": null
-  },
-  {
-   "key": "ALL_ACKLIN_JESSIE_2026-12-23",
-   "name": "Jessie Acklin",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Public Intoxication",
-   "more": 0,
-   "ts": 1798086852,
-   "photo": "photos/ALL_ACKLIN_JESSIE_2026-12-23.jpg"
-  },
-  {
-   "key": "ALL_SCOTT_CHAUNELL_2026-12-23",
-   "name": "Chaunell Scott",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1798086851,
-   "photo": "photos/ALL_SCOTT_CHAUNELL_2026-12-23.jpg"
-  },
-  {
-   "key": "MAD_BLACKBURN_ERIC_2026-12-23",
-   "name": "Eric Allen Blackburn",
-   "age": "48",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Theft- all other larceny - value of property at least $750 and less\u2026",
-   "more": 0,
-   "ts": 1798083248,
-   "photo": null
-  },
-  {
    "key": "VAN_GARRETT_BRIAN_2026-12-23",
    "name": "Brian Scott Garrett",
    "age": "38",
@@ -1610,28 +1544,6 @@
    "photo": "photos/VAN_VASQUEZ_COREY_2026-12-23.jpg"
   },
   {
-   "key": "ALL_SIMS_JULIANA_2026-12-23",
-   "name": "Juliana Sims",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1798079649,
-   "photo": "photos/ALL_SIMS_JULIANA_2026-12-23.jpg"
-  },
-  {
-   "key": "VAN_WEST_BRENTENY_2026-12-23",
-   "name": "Brenteny Maylen West",
-   "age": "31",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Child Support - Writ of Attachment",
-   "more": 0,
-   "ts": 1798076045,
-   "photo": "photos/VAN_WEST_BRENTENY_2026-12-23.jpg"
-  },
-  {
    "key": "POR_EBRON_MARQUIS_2026-12-22",
    "name": "Marquis Dwuan Ebron",
    "age": "44",
@@ -1641,28 +1553,6 @@
    "more": 9,
    "ts": 1798072452,
    "photo": "photos/POR_EBRON_MARQUIS_2026-12-22.jpg"
-  },
-  {
-   "key": "ALL_TAYLOR_ISREAL_2026-12-23",
-   "name": "Isreal Taylor",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Home Detention Placement Violation",
-   "more": 0,
-   "ts": 1798072446,
-   "photo": "photos/ALL_TAYLOR_ISREAL_2026-12-23.jpg"
-  },
-  {
-   "key": "ALL_FRY_TRAVIS_2026-12-23",
-   "name": "Travis Fry",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Endangerment",
-   "more": 1,
-   "ts": 1798072445,
-   "photo": "photos/ALL_FRY_TRAVIS_2026-12-23.jpg"
   },
   {
    "key": "POR_LABERGE_PAUL_2026-12-22",
