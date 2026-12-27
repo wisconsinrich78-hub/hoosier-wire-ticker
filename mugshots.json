@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-27T20:34:25+00:00",
+ "updated": "2026-12-27T21:34:25+00:00",
  "items": [
+  {
+   "key": "MAD_URESTI_JESUS_2026-12-27",
+   "name": "Jesus Uresti",
+   "age": "37",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Confinement",
+   "more": 1,
+   "ts": 1798407261,
+   "photo": null
+  },
+  {
+   "key": "MAD_KEEL_JUSTIN_2026-12-27",
+   "name": "Justin Brant Keel",
+   "age": "43",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798407259,
+   "photo": "photos/MAD_KEEL_JUSTIN_2026-12-27.jpg"
+  },
+  {
+   "key": "MAD_BALDOCK_HEATHER_2026-12-27",
+   "name": "Heather Marie Baldock",
+   "age": "43",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery (A/M) Simple",
+   "more": 0,
+   "ts": 1798407256,
+   "photo": "photos/MAD_BALDOCK_HEATHER_2026-12-27.jpg"
+  },
+  {
+   "key": "POR_HARRIS_ELLEON_2026-12-26",
+   "name": "Elleon Noel Harris",
+   "age": "21",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Public Administration- Resisting Law Enforcement",
+   "more": 1,
+   "ts": 1798407253,
+   "photo": "photos/POR_HARRIS_ELLEON_2026-12-26.jpg"
+  },
+  {
+   "key": "ALL_SMYSER_MARVIN_2026-12-27",
+   "name": "Marvin Smyser",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798407248,
+   "photo": "photos/ALL_SMYSER_MARVIN_2026-12-27.jpg"
+  },
   {
    "key": "POR_KOLLER_MICHAEL_2026-12-26",
    "name": "Michael James Koller",
@@ -365,17 +420,6 @@
    "photo": "photos/POR_SMITH_LOUIE_2026-12-25.jpg"
   },
   {
-   "key": "ALL_WATTLEY_MICHAEL_2026-12-26",
-   "name": "Michael Wattley",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798324447,
-   "photo": "photos/ALL_WATTLEY_MICHAEL_2026-12-26.jpg"
-  },
-  {
    "key": "MAD_PLESKAC_SHANNON_2026-12-26",
    "name": "Shannon Pleskac",
    "age": "49",
@@ -484,53 +528,64 @@
    "more": 3,
    "ts": 1798270450,
    "photo": "photos/VAN_SCHRODER_BRION_2026-12-26.jpg"
-  },
-  {
-   "key": "MAD_SOTO_EDWARD_2026-12-26",
-   "name": "Edward James Soto",
-   "age": "30",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798266856,
-   "photo": null
-  },
-  {
-   "key": "MAD_GRAHAM_ORLANDO_2026-12-26",
-   "name": "Orlando I Graham",
-   "age": "28",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798266853,
-   "photo": "photos/MAD_GRAHAM_ORLANDO_2026-12-26.jpg"
-  },
-  {
-   "key": "VAN_HEIFNER_RANDALL_2026-12-25",
-   "name": "Randall Scott Heifner",
-   "age": "34",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
-   "more": 0,
-   "ts": 1798266847,
-   "photo": "photos/VAN_HEIFNER_RANDALL_2026-12-25.jpg"
-  },
-  {
-   "key": "MAD_ODIARI_CHIMA_2026-12-25",
-   "name": "Chima Kimeon Odiari",
-   "age": "27",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Invasion of Privacy- PRIOR conviction (F6)",
-   "more": 1,
-   "ts": 1798263254,
-   "photo": "photos/MAD_ODIARI_CHIMA_2026-12-25.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_URESTI_JESUS_2026-12-27",
+   "name": "Jesus Uresti",
+   "age": "37",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Confinement",
+   "more": 1,
+   "ts": 1798407261,
+   "photo": null
+  },
+  {
+   "key": "MAD_KEEL_JUSTIN_2026-12-27",
+   "name": "Justin Brant Keel",
+   "age": "43",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798407259,
+   "photo": "photos/MAD_KEEL_JUSTIN_2026-12-27.jpg"
+  },
+  {
+   "key": "MAD_BALDOCK_HEATHER_2026-12-27",
+   "name": "Heather Marie Baldock",
+   "age": "43",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery (A/M) Simple",
+   "more": 0,
+   "ts": 1798407256,
+   "photo": "photos/MAD_BALDOCK_HEATHER_2026-12-27.jpg"
+  },
+  {
+   "key": "POR_HARRIS_ELLEON_2026-12-26",
+   "name": "Elleon Noel Harris",
+   "age": "21",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Public Administration- Resisting Law Enforcement",
+   "more": 1,
+   "ts": 1798407253,
+   "photo": "photos/POR_HARRIS_ELLEON_2026-12-26.jpg"
+  },
+  {
+   "key": "ALL_SMYSER_MARVIN_2026-12-27",
+   "name": "Marvin Smyser",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798407248,
+   "photo": "photos/ALL_SMYSER_MARVIN_2026-12-27.jpg"
+  },
   {
    "key": "POR_KOLLER_MICHAEL_2026-12-26",
    "name": "Michael James Koller",
@@ -1575,17 +1630,6 @@
    "more": 2,
    "ts": 1798151645,
    "photo": null
-  },
-  {
-   "key": "MAD_HAGMAIER_AUSTIN_2026-12-24",
-   "name": "Austin Douglas Hagmaier",
-   "age": "33",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798148052,
-   "photo": "photos/MAD_HAGMAIER_AUSTIN_2026-12-24.jpg"
   },
   {
    "key": "POR_MCCUAN_HAYLEY_2026-12-23",
