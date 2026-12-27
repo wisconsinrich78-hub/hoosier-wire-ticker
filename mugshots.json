@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T01:34:27+00:00",
+ "updated": "2026-12-27T02:34:24+00:00",
  "items": [
+  {
+   "key": "MAD_DAVIS_MALACHI_2026-12-26",
+   "name": "Malachi Brantley Davis",
+   "age": "27",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798338852,
+   "photo": null
+  },
   {
    "key": "VAN_WILSON_KATIE_2026-12-26",
    "name": "Katie Gayle Wilson",
@@ -517,20 +528,20 @@
    "more": 1,
    "ts": 1798216449,
    "photo": "photos/VAN_BRUCE_ALLYSON_2026-12-25.jpg"
-  },
-  {
-   "key": "MAD_PERRY_JEREK_2026-12-25",
-   "name": "Jerek Terrell Perry",
-   "age": "31",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Strangulation (simple)- no/minor Injury (L/6)",
-   "more": 1,
-   "ts": 1798180456,
-   "photo": "photos/MAD_PERRY_JEREK_2026-12-25.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_DAVIS_MALACHI_2026-12-26",
+   "name": "Malachi Brantley Davis",
+   "age": "27",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798338852,
+   "photo": null
+  },
   {
    "key": "VAN_WILSON_KATIE_2026-12-26",
    "name": "Katie Gayle Wilson",
