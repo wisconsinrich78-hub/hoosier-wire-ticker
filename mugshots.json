@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T04:34:22+00:00",
+ "updated": "2026-12-27T05:34:25+00:00",
  "items": [
+  {
+   "key": "ALL_CASTANEDA_MATTHEW_2026-12-26",
+   "name": "Matthew Castaneda",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Prior Conviction",
+   "more": 2,
+   "ts": 1798349648,
+   "photo": "photos/ALL_CASTANEDA_MATTHEW_2026-12-26.jpg"
+  },
   {
    "key": "VAN_CLEGG_ERIC_2026-12-26",
    "name": "Eric William Clegg",
@@ -409,17 +420,6 @@
    "photo": null
   },
   {
-   "key": "ALL_CLAUSS_NATHAN_2026-12-25",
-   "name": "Nathan Clauss",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement - Physical",
-   "more": 1,
-   "ts": 1798252446,
-   "photo": "photos/ALL_CLAUSS_NATHAN_2026-12-25.jpg"
-  },
-  {
    "key": "POR_LABOSKI_KRSTE_2026-12-25",
    "name": "Krste Krstofer Laboski",
    "age": "33",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_CASTANEDA_MATTHEW_2026-12-26",
+   "name": "Matthew Castaneda",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Prior Conviction",
+   "more": 2,
+   "ts": 1798349648,
+   "photo": "photos/ALL_CASTANEDA_MATTHEW_2026-12-26.jpg"
+  },
   {
    "key": "VAN_CLEGG_ERIC_2026-12-26",
    "name": "Eric William Clegg",
