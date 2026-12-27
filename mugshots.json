@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-27T03:34:16+00:00",
+ "updated": "2026-12-27T04:34:22+00:00",
  "items": [
+  {
+   "key": "VAN_CLEGG_ERIC_2026-12-26",
+   "name": "Eric William Clegg",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Order- Disorderly Conduct",
+   "more": 1,
+   "ts": 1798346049,
+   "photo": null
+  },
+  {
+   "key": "ALL_STICKAN_ISAIAH_2026-12-26",
+   "name": "Isaiah Stickan",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Parole Revocation",
+   "more": 0,
+   "ts": 1798346047,
+   "photo": "photos/ALL_STICKAN_ISAIAH_2026-12-26.jpg"
+  },
+  {
+   "key": "ALL_HEGERFELD_AUSTIN_2026-12-26",
+   "name": "Austin Hegerfeld",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1798346047,
+   "photo": "photos/ALL_HEGERFELD_AUSTIN_2026-12-26.jpg"
+  },
   {
    "key": "MAD_HUTCHENS_SHAWN_2026-12-26",
    "name": "Shawn Anthony Hutchens",
@@ -420,28 +453,6 @@
    "photo": "photos/VAN_GARDNER_BRIAN_2026-12-25.jpg"
   },
   {
-   "key": "ALL_CLAUSS_WARREN_2026-12-25",
-   "name": "Warren Clauss",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1798248845,
-   "photo": null
-  },
-  {
-   "key": "ALL_BOOTHBY_CECILLIA_2026-12-25",
-   "name": "Cecillia Boothby",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1798245246,
-   "photo": null
-  },
-  {
    "key": "VAN_DAVIS_JARVIS_2026-12-25",
    "name": "Jarvis Johnnard Davis",
    "age": "56",
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1798220050,
    "photo": "photos/MAD_JONES_LARRY_2026-12-25.jpg"
-  },
-  {
-   "key": "MAD_OSORNIO_JAMIE_2026-12-25",
-   "name": "Jamie Osornio",
-   "age": "46",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for ICE - Jail Booking",
-   "more": 1,
-   "ts": 1798216457,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_CLEGG_ERIC_2026-12-26",
+   "name": "Eric William Clegg",
+   "age": "33",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Order- Disorderly Conduct",
+   "more": 1,
+   "ts": 1798346049,
+   "photo": null
+  },
+  {
+   "key": "ALL_STICKAN_ISAIAH_2026-12-26",
+   "name": "Isaiah Stickan",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Parole Revocation",
+   "more": 0,
+   "ts": 1798346047,
+   "photo": "photos/ALL_STICKAN_ISAIAH_2026-12-26.jpg"
+  },
+  {
+   "key": "ALL_HEGERFELD_AUSTIN_2026-12-26",
+   "name": "Austin Hegerfeld",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated",
+   "more": 2,
+   "ts": 1798346047,
+   "photo": "photos/ALL_HEGERFELD_AUSTIN_2026-12-26.jpg"
+  },
   {
    "key": "MAD_HUTCHENS_SHAWN_2026-12-26",
    "name": "Shawn Anthony Hutchens",
