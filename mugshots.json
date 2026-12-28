@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-28T03:34:20+00:00",
+ "updated": "2026-12-28T04:34:51+00:00",
  "items": [
+  {
+   "key": "VAN_CLARK_NOAH_2026-12-27",
+   "name": "Noah Nmn Clark",
+   "age": "28",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Battery - Against Public Safety Official Engaged in Official",
+   "more": 1,
+   "ts": 1798432460,
+   "photo": "photos/VAN_CLARK_NOAH_2026-12-27.jpg"
+  },
+  {
+   "key": "VAN_RETTINGER_JOHN_2026-12-27",
+   "name": "John Nicholas Rettinger",
+   "age": "44",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Habitual Traffic Violator",
+   "more": 0,
+   "ts": 1798432456,
+   "photo": "photos/VAN_RETTINGER_JOHN_2026-12-27.jpg"
+  },
+  {
+   "key": "ALL_BUELOW_JOHN_2026-12-27",
+   "name": "John Buelow",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Methamphetamine",
+   "more": 2,
+   "ts": 1798432453,
+   "photo": "photos/ALL_BUELOW_JOHN_2026-12-27.jpg"
+  },
   {
    "key": "POR_MORGAN_DEIRDRE_2026-12-27",
    "name": "Deirdre Katherine Morgan",
@@ -442,17 +475,6 @@
    "photo": "photos/ALL_STICKAN_ISAIAH_2026-12-26.jpg"
   },
   {
-   "key": "ALL_HEGERFELD_AUSTIN_2026-12-26",
-   "name": "Austin Hegerfeld",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1798346047,
-   "photo": "photos/ALL_HEGERFELD_AUSTIN_2026-12-26.jpg"
-  },
-  {
    "key": "MAD_HUTCHENS_SHAWN_2026-12-26",
    "name": "Shawn Anthony Hutchens",
    "age": "37",
@@ -506,31 +528,42 @@
    "more": 1,
    "ts": 1798324452,
    "photo": "photos/POR_SMITH_LOUIE_2026-12-25.jpg"
-  },
-  {
-   "key": "MAD_PLESKAC_SHANNON_2026-12-26",
-   "name": "Shannon Pleskac",
-   "age": "49",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798313652,
-   "photo": null
-  },
-  {
-   "key": "POR_SLOVAKBRANHAM_EMANUEL_2026-12-25",
-   "name": "Emanuel Slovak-Branham",
-   "age": "23",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Controlled Substance- Possession Marijuana/Hash Oil/Hashish/Salvia",
-   "more": 1,
-   "ts": 1798306452,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_CLARK_NOAH_2026-12-27",
+   "name": "Noah Nmn Clark",
+   "age": "28",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Battery - Against Public Safety Official Engaged in Official",
+   "more": 1,
+   "ts": 1798432460,
+   "photo": "photos/VAN_CLARK_NOAH_2026-12-27.jpg"
+  },
+  {
+   "key": "VAN_RETTINGER_JOHN_2026-12-27",
+   "name": "John Nicholas Rettinger",
+   "age": "44",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Habitual Traffic Violator",
+   "more": 0,
+   "ts": 1798432456,
+   "photo": "photos/VAN_RETTINGER_JOHN_2026-12-27.jpg"
+  },
+  {
+   "key": "ALL_BUELOW_JOHN_2026-12-27",
+   "name": "John Buelow",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Methamphetamine",
+   "more": 2,
+   "ts": 1798432453,
+   "photo": "photos/ALL_BUELOW_JOHN_2026-12-27.jpg"
+  },
   {
    "key": "POR_MORGAN_DEIRDRE_2026-12-27",
    "name": "Deirdre Katherine Morgan",
