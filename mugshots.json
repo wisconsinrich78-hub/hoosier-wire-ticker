@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-28T05:34:23+00:00",
+ "updated": "2026-12-28T06:35:03+00:00",
  "items": [
+  {
+   "key": "VAN_STARKS_TRAVON_2026-12-27",
+   "name": "Travon Donte Starks",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Resisting Law Enforcement-Operates Vehicle L6",
+   "more": 3,
+   "ts": 1798439662,
+   "photo": null
+  },
   {
    "key": "ALL_ROCHA_TIMOTEO_2026-12-27",
    "name": "Timoteo Rocha",
@@ -517,20 +528,20 @@
    "more": 0,
    "ts": 1798328047,
    "photo": "photos/VAN_ADAMS_KESHIRA_2026-12-26.jpg"
-  },
-  {
-   "key": "POR_SMITH_LOUIE_2026-12-25",
-   "name": "Louie Harry Smith",
-   "age": "42",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Domestic Battery-W/Prior Unrelated Conviction (S)",
-   "more": 1,
-   "ts": 1798324452,
-   "photo": "photos/POR_SMITH_LOUIE_2026-12-25.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_STARKS_TRAVON_2026-12-27",
+   "name": "Travon Donte Starks",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Resisting Law Enforcement-Operates Vehicle L6",
+   "more": 3,
+   "ts": 1798439662,
+   "photo": null
+  },
   {
    "key": "ALL_ROCHA_TIMOTEO_2026-12-27",
    "name": "Timoteo Rocha",
@@ -1641,17 +1652,6 @@
    "more": 2,
    "ts": 1798184050,
    "photo": "photos/ALL_GORDON_WILLIAM_2026-12-25.jpg"
-  },
-  {
-   "key": "MAD_PERRY_JEREK_2026-12-25",
-   "name": "Jerek Terrell Perry",
-   "age": "31",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Strangulation (simple)- no/minor Injury (L/6)",
-   "more": 1,
-   "ts": 1798180456,
-   "photo": "photos/MAD_PERRY_JEREK_2026-12-25.jpg"
   },
   {
    "key": "POR_HENDERSON_ISAIAH_2026-12-24",
