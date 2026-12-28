@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-28T04:34:51+00:00",
+ "updated": "2026-12-28T05:34:23+00:00",
  "items": [
+  {
+   "key": "ALL_ROCHA_TIMOTEO_2026-12-27",
+   "name": "Timoteo Rocha",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1798436049,
+   "photo": "photos/ALL_ROCHA_TIMOTEO_2026-12-27.jpg"
+  },
+  {
+   "key": "ALL_COMBS_JOE_2026-12-28",
+   "name": "Joe Combs",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Methamphetamine",
+   "more": 0,
+   "ts": 1798436048,
+   "photo": "photos/ALL_COMBS_JOE_2026-12-28.jpg"
+  },
   {
    "key": "VAN_CLARK_NOAH_2026-12-27",
    "name": "Noah Nmn Clark",
@@ -442,17 +464,6 @@
    "photo": "photos/ALL_KO_HTET_2026-12-27.jpg"
   },
   {
-   "key": "ALL_CASTANEDA_MATTHEW_2026-12-26",
-   "name": "Matthew Castaneda",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Prior Conviction",
-   "more": 2,
-   "ts": 1798349648,
-   "photo": "photos/ALL_CASTANEDA_MATTHEW_2026-12-26.jpg"
-  },
-  {
    "key": "VAN_CLEGG_ERIC_2026-12-26",
    "name": "Eric William Clegg",
    "age": "33",
@@ -462,17 +473,6 @@
    "more": 1,
    "ts": 1798346049,
    "photo": null
-  },
-  {
-   "key": "ALL_STICKAN_ISAIAH_2026-12-26",
-   "name": "Isaiah Stickan",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Parole Revocation",
-   "more": 0,
-   "ts": 1798346047,
-   "photo": "photos/ALL_STICKAN_ISAIAH_2026-12-26.jpg"
   },
   {
    "key": "MAD_HUTCHENS_SHAWN_2026-12-26",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_ROCHA_TIMOTEO_2026-12-27",
+   "name": "Timoteo Rocha",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 0,
+   "ts": 1798436049,
+   "photo": "photos/ALL_ROCHA_TIMOTEO_2026-12-27.jpg"
+  },
+  {
+   "key": "ALL_COMBS_JOE_2026-12-28",
+   "name": "Joe Combs",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Methamphetamine",
+   "more": 0,
+   "ts": 1798436048,
+   "photo": "photos/ALL_COMBS_JOE_2026-12-28.jpg"
+  },
   {
    "key": "VAN_CLARK_NOAH_2026-12-27",
    "name": "Noah Nmn Clark",
