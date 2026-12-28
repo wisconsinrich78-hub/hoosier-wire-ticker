@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-28T18:34:22+00:00",
+ "updated": "2026-12-28T19:34:26+00:00",
  "items": [
+  {
+   "key": "MAD_SMITH_SCOTT_2026-12-28",
+   "name": "Scott Lewis Smith",
+   "age": "32",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798486459,
+   "photo": "photos/MAD_SMITH_SCOTT_2026-12-28.jpg"
+  },
+  {
+   "key": "VAN_GROVER_CHLOE_2026-12-28",
+   "name": "Chloe Faith Grover",
+   "age": "18",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Communication- Intimidation",
+   "more": 1,
+   "ts": 1798486449,
+   "photo": null
+  },
+  {
+   "key": "VAN_KINGSBURY_JOSHUA_2026-12-28",
+   "name": "Joshua Dale Kingsbury",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 0,
+   "ts": 1798486448,
+   "photo": null
+  },
+  {
+   "key": "ALL_BREWER_MICHAEL_2026-12-28",
+   "name": "Michael Brewer",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Prior Conviction",
+   "more": 0,
+   "ts": 1798486447,
+   "photo": "photos/ALL_BREWER_MICHAEL_2026-12-28.jpg"
+  },
   {
    "key": "MAD_ISBELL_JOSHUA_2026-12-28",
    "name": "Joshua Matthew Trenton Isbell",
@@ -420,17 +464,6 @@
    "photo": "photos/POR_COX_HERBERT_2026-12-26.jpg"
   },
   {
-   "key": "VAN_NORMAN_KAREN_2026-12-27",
-   "name": "Karen Kay Norman",
-   "age": "56",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1798414448,
-   "photo": "photos/VAN_NORMAN_KAREN_2026-12-27.jpg"
-  },
-  {
    "key": "ALL_MUNOZPEREZ_OSCAR_2026-12-27",
    "name": "Oscar Munoz-Perez",
    "age": "",
@@ -495,42 +528,53 @@
    "more": 1,
    "ts": 1798407253,
    "photo": "photos/POR_HARRIS_ELLEON_2026-12-26.jpg"
-  },
-  {
-   "key": "ALL_SMYSER_MARVIN_2026-12-27",
-   "name": "Marvin Smyser",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798407248,
-   "photo": "photos/ALL_SMYSER_MARVIN_2026-12-27.jpg"
-  },
-  {
-   "key": "POR_KOLLER_MICHAEL_2026-12-26",
-   "name": "Michael James Koller",
-   "age": "72",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Communication- Intimidation",
-   "more": 3,
-   "ts": 1798403653,
-   "photo": "photos/POR_KOLLER_MICHAEL_2026-12-26.jpg"
-  },
-  {
-   "key": "POR_VARGAS_ISRAEL_2026-12-26",
-   "name": "Israel Jacob Vargas",
-   "age": "19",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Intimidation",
-   "more": 0,
-   "ts": 1798403652,
-   "photo": "photos/POR_VARGAS_ISRAEL_2026-12-26.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_SMITH_SCOTT_2026-12-28",
+   "name": "Scott Lewis Smith",
+   "age": "32",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798486459,
+   "photo": "photos/MAD_SMITH_SCOTT_2026-12-28.jpg"
+  },
+  {
+   "key": "VAN_GROVER_CHLOE_2026-12-28",
+   "name": "Chloe Faith Grover",
+   "age": "18",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Communication- Intimidation",
+   "more": 1,
+   "ts": 1798486449,
+   "photo": null
+  },
+  {
+   "key": "VAN_KINGSBURY_JOSHUA_2026-12-28",
+   "name": "Joshua Dale Kingsbury",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 0,
+   "ts": 1798486448,
+   "photo": null
+  },
+  {
+   "key": "ALL_BREWER_MICHAEL_2026-12-28",
+   "name": "Michael Brewer",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Prior Conviction",
+   "more": 0,
+   "ts": 1798486447,
+   "photo": "photos/ALL_BREWER_MICHAEL_2026-12-28.jpg"
+  },
   {
    "key": "MAD_ISBELL_JOSHUA_2026-12-28",
    "name": "Joshua Matthew Trenton Isbell",
@@ -1784,28 +1828,6 @@
    "more": 0,
    "ts": 1798230849,
    "photo": null
-  },
-  {
-   "key": "MAD_WILLIAMS_ARIEL_2026-12-25",
-   "name": "Ariel Suzzane Williams",
-   "age": "31",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798227254,
-   "photo": null
-  },
-  {
-   "key": "MAD_GOODNIGHT_BILLIE_2026-12-25",
-   "name": "Billie Jo Goodnight",
-   "age": "48",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798227251,
-   "photo": "photos/MAD_GOODNIGHT_BILLIE_2026-12-25.jpg"
   },
   {
    "key": "VAN_BRUCE_ALLYSON_2026-12-25",
