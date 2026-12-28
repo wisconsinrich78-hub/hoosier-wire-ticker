@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-28T19:34:26+00:00",
+ "updated": "2026-12-28T20:34:23+00:00",
  "items": [
+  {
+   "key": "VAN_BYRD_DEANA_2026-12-28",
+   "name": "Deana Nicole Byrd",
+   "age": "27",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1798490049,
+   "photo": "photos/VAN_BYRD_DEANA_2026-12-28.jpg"
+  },
+  {
+   "key": "VAN_MILLER_BLAKE_2026-12-28",
+   "name": "Blake Anthony Miller",
+   "age": "29",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1798490047,
+   "photo": "photos/VAN_MILLER_BLAKE_2026-12-28.jpg"
+  },
+  {
+   "key": "ALL_DIAZ_ZAVEON_2026-12-28",
+   "name": "Zaveon Diaz",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798490045,
+   "photo": "photos/ALL_DIAZ_ZAVEON_2026-12-28.jpg"
+  },
   {
    "key": "MAD_SMITH_SCOTT_2026-12-28",
    "name": "Scott Lewis Smith",
@@ -398,28 +431,6 @@
    "photo": "photos/MAD_DAVIS_AR_2026-12-27.jpg"
   },
   {
-   "key": "VAN_JACKSON_TAYVION_2026-12-27",
-   "name": "Tayvion Jamall Jackson",
-   "age": "18",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1798421647,
-   "photo": "photos/VAN_JACKSON_TAYVION_2026-12-27.jpg"
-  },
-  {
-   "key": "VAN_SMITH_MARY_2026-12-27",
-   "name": "Mary Elizabeth Smith",
-   "age": "43",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 3,
-   "ts": 1798421646,
-   "photo": "photos/VAN_SMITH_MARY_2026-12-27.jpg"
-  },
-  {
    "key": "ALL_WHEELER_DEREK_2026-12-27",
    "name": "Derek Wheeler",
    "age": "",
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1798407256,
    "photo": "photos/MAD_BALDOCK_HEATHER_2026-12-27.jpg"
-  },
-  {
-   "key": "POR_HARRIS_ELLEON_2026-12-26",
-   "name": "Elleon Noel Harris",
-   "age": "21",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Public Administration- Resisting Law Enforcement",
-   "more": 1,
-   "ts": 1798407253,
-   "photo": "photos/POR_HARRIS_ELLEON_2026-12-26.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_BYRD_DEANA_2026-12-28",
+   "name": "Deana Nicole Byrd",
+   "age": "27",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1798490049,
+   "photo": "photos/VAN_BYRD_DEANA_2026-12-28.jpg"
+  },
+  {
+   "key": "VAN_MILLER_BLAKE_2026-12-28",
+   "name": "Blake Anthony Miller",
+   "age": "29",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1798490047,
+   "photo": "photos/VAN_MILLER_BLAKE_2026-12-28.jpg"
+  },
+  {
+   "key": "ALL_DIAZ_ZAVEON_2026-12-28",
+   "name": "Zaveon Diaz",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "",
+   "more": 0,
+   "ts": 1798490045,
+   "photo": "photos/ALL_DIAZ_ZAVEON_2026-12-28.jpg"
+  },
   {
    "key": "MAD_SMITH_SCOTT_2026-12-28",
    "name": "Scott Lewis Smith",
@@ -1817,17 +1850,6 @@
    "more": 3,
    "ts": 1798234449,
    "photo": "photos/POR_GIVENS_DERRELL_2026-12-24.jpg"
-  },
-  {
-   "key": "MAD_GIBSON_CURTIS_2026-12-25",
-   "name": "Curtis Gibson",
-   "age": "43",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798230849,
-   "photo": null
   },
   {
    "key": "VAN_BRUCE_ALLYSON_2026-12-25",
