@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-29T04:34:21+00:00",
+ "updated": "2026-12-29T05:34:43+00:00",
  "items": [
+  {
+   "key": "ALL_BARKER_RIAKOS_2026-12-28",
+   "name": "Riakos Barker",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Conversion",
+   "more": 2,
+   "ts": 1798522456,
+   "photo": "photos/ALL_BARKER_RIAKOS_2026-12-28.jpg"
+  },
   {
    "key": "MAD_WESTERN_BRUCE_2026-12-28",
    "name": "Bruce Aaron Western",
@@ -442,17 +453,6 @@
    "photo": null
   },
   {
-   "key": "ALL_GHOTRA_SUNDARPAL_2026-12-28",
-   "name": "Sundarpal Ghotra",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Contempt of Court-Civil",
-   "more": 1,
-   "ts": 1798482844,
-   "photo": "photos/ALL_GHOTRA_SUNDARPAL_2026-12-28.jpg"
-  },
-  {
    "key": "MAD_RICE_PAUL_2026-12-28",
    "name": "Paul Leslie Third Rice",
    "age": "44",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_BARKER_RIAKOS_2026-12-28",
+   "name": "Riakos Barker",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Conversion",
+   "more": 2,
+   "ts": 1798522456,
+   "photo": "photos/ALL_BARKER_RIAKOS_2026-12-28.jpg"
+  },
   {
    "key": "MAD_WESTERN_BRUCE_2026-12-28",
    "name": "Bruce Aaron Western",
