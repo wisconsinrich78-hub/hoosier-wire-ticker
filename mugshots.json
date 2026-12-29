@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-29T01:34:29+00:00",
+ "updated": "2026-12-29T02:34:21+00:00",
  "items": [
+  {
+   "key": "VAN_JONES_ADRIAN_2026-12-28",
+   "name": "Adrian Keith Jones",
+   "age": "37",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Vccc Filed Ptr",
+   "more": 1,
+   "ts": 1798511647,
+   "photo": "photos/VAN_JONES_ADRIAN_2026-12-28.jpg"
+  },
+  {
+   "key": "VAN_BENSON_JOSEPH_2026-12-28",
+   "name": "Joseph Nmn Benson",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Leaving the Scene of a Crash- Property Damage",
+   "more": 0,
+   "ts": 1798511645,
+   "photo": null
+  },
   {
    "key": "POR_MIRANDAMORENO_FREDY_2026-12-28",
    "name": "Fredy Miranda-Moreno",
@@ -442,28 +464,6 @@
    "photo": "photos/POR_TUNIS_STEPHANIE_2026-12-27.jpg"
   },
   {
-   "key": "VAN_FINK_COTY_2026-12-28",
-   "name": "Coty Lee Fink",
-   "age": "34",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Battery - Against Public Safety Official Engaged in Official",
-   "more": 3,
-   "ts": 1798475652,
-   "photo": "photos/VAN_FINK_COTY_2026-12-28.jpg"
-  },
-  {
-   "key": "VAN_ALVEY_CAYLA_2026-12-28",
-   "name": "Cayla Jo Alvey",
-   "age": "33",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1798475651,
-   "photo": "photos/VAN_ALVEY_CAYLA_2026-12-28.jpg"
-  },
-  {
    "key": "POR_PEYTON_CHADWICK_2026-12-27",
    "name": "Chadwick Lee Peyton",
    "age": "46",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_JONES_ADRIAN_2026-12-28",
+   "name": "Adrian Keith Jones",
+   "age": "37",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Vccc Filed Ptr",
+   "more": 1,
+   "ts": 1798511647,
+   "photo": "photos/VAN_JONES_ADRIAN_2026-12-28.jpg"
+  },
+  {
+   "key": "VAN_BENSON_JOSEPH_2026-12-28",
+   "name": "Joseph Nmn Benson",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Leaving the Scene of a Crash- Property Damage",
+   "more": 0,
+   "ts": 1798511645,
+   "photo": null
+  },
   {
    "key": "POR_MIRANDAMORENO_FREDY_2026-12-28",
    "name": "Fredy Miranda-Moreno",
