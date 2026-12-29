@@ -1,6 +1,149 @@
 {
- "updated": "2026-12-29T09:34:21+00:00",
+ "updated": "2026-12-29T16:34:29+00:00",
  "items": [
+  {
+   "key": "MAD_STEPHENSON_CARRIE_2026-12-29",
+   "name": "Carrie A Stephenson",
+   "age": "55",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Rle",
+   "more": 1,
+   "ts": 1798562067,
+   "photo": "photos/MAD_STEPHENSON_CARRIE_2026-12-29.jpg"
+  },
+  {
+   "key": "MAD_JANES_TERRY_2026-12-29",
+   "name": "Terry Russell Janes",
+   "age": "70",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Failure To Appear - Jail Booking",
+   "more": 0,
+   "ts": 1798562063,
+   "photo": "photos/MAD_JANES_TERRY_2026-12-29.jpg"
+  },
+  {
+   "key": "POR_CLEPPER_GREGORY_2026-12-28",
+   "name": "Gregory Nathaniel Clepper",
+   "age": "36",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1798562059,
+   "photo": "photos/POR_CLEPPER_GREGORY_2026-12-28.jpg"
+  },
+  {
+   "key": "POR_WILLIAMS_ANDRE_2026-12-28",
+   "name": "Andre Delnar Williams",
+   "age": "48",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Adult Knowing Presence of Child Less Than 16 Years\u2026",
+   "more": 2,
+   "ts": 1798562058,
+   "photo": "photos/POR_WILLIAMS_ANDRE_2026-12-28.jpg"
+  },
+  {
+   "key": "POR_BOOKER_BRITT_2026-12-28",
+   "name": "Britt Lee Booker",
+   "age": "36",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1798562057,
+   "photo": "photos/POR_BOOKER_BRITT_2026-12-28.jpg"
+  },
+  {
+   "key": "POR_SNELLING_DUANE_2026-12-28",
+   "name": "Duane Snelling",
+   "age": "59",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Theft",
+   "more": 0,
+   "ts": 1798562056,
+   "photo": "photos/POR_SNELLING_DUANE_2026-12-28.jpg"
+  },
+  {
+   "key": "POR_DRIVER_GREGORY_2026-12-28",
+   "name": "Gregory Bruce Driver",
+   "age": "62",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1798562055,
+   "photo": "photos/POR_DRIVER_GREGORY_2026-12-28.jpg"
+  },
+  {
+   "key": "POR_HOMANS_AMBER_2026-12-28",
+   "name": "Amber L Homans",
+   "age": "28",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol/Drugs",
+   "more": 3,
+   "ts": 1798562054,
+   "photo": null
+  },
+  {
+   "key": "POR_BURT_CLESTER_2026-12-28",
+   "name": "Clester Burt",
+   "age": "47",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1798562053,
+   "photo": "photos/POR_BURT_CLESTER_2026-12-28.jpg"
+  },
+  {
+   "key": "POR_RAYONEC_RYAN_2026-12-28",
+   "name": "Ryan Frank Rayonec",
+   "age": "45",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Family Offense- Invasion of Privacy",
+   "more": 0,
+   "ts": 1798562052,
+   "photo": "photos/POR_RAYONEC_RYAN_2026-12-28.jpg"
+  },
+  {
+   "key": "VAN_DANIEL_SHAMAL_2026-12-29",
+   "name": "Shamal Cortez Daniel",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1798562047,
+   "photo": "photos/VAN_DANIEL_SHAMAL_2026-12-29.jpg"
+  },
+  {
+   "key": "ALL_EDWARDS_JUSTIN_2026-12-29",
+   "name": "Justin Edwards",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement - Physical",
+   "more": 2,
+   "ts": 1798562046,
+   "photo": "photos/ALL_EDWARDS_JUSTIN_2026-12-29.jpg"
+  },
+  {
+   "key": "ALL_MCCOLLUM_DENVER_2026-12-29",
+   "name": "Denver Mccollum",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Sexual Misconduct with a Minor/Intercourse",
+   "more": 0,
+   "ts": 1798562045,
+   "photo": null
+  },
   {
    "key": "VAN_GARRETT_PATRICK_2026-12-28",
    "name": "Patrick Marshall Garrett",
@@ -376,17 +519,6 @@
    "photo": "photos/ALL_ERBYJOHNSON_BREALE_2026-12-28.jpg"
   },
   {
-   "key": "ALL_MCMILLAN_ROBERT_2026-12-28",
-   "name": "Robert Mcmillan",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Child Molesting - Fondling/Touching",
-   "more": 0,
-   "ts": 1798497244,
-   "photo": "photos/ALL_MCMILLAN_ROBERT_2026-12-28.jpg"
-  },
-  {
    "key": "VAN_BRUMBACK_DAVID_2026-12-28",
    "name": "David Allen Brumback",
    "age": "37",
@@ -396,141 +528,152 @@
    "more": 0,
    "ts": 1798493648,
    "photo": "photos/VAN_BRUMBACK_DAVID_2026-12-28.jpg"
-  },
+  }
+ ],
+ "all_items": [
   {
-   "key": "VAN_ELLISON_SABRINA_2026-12-28",
-   "name": "Sabrina Dawn Ellison",
-   "age": "47",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Controlled Substance- Possess Methamphetamine",
-   "more": 2,
-   "ts": 1798493647,
-   "photo": "photos/VAN_ELLISON_SABRINA_2026-12-28.jpg"
-  },
-  {
-   "key": "ALL_MAY_ELIJAH_2026-12-28",
-   "name": "Elijah May",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Unauthorized Entry/Vehicle",
+   "key": "MAD_STEPHENSON_CARRIE_2026-12-29",
+   "name": "Carrie A Stephenson",
+   "age": "55",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Rle",
    "more": 1,
-   "ts": 1798493645,
-   "photo": "photos/ALL_MAY_ELIJAH_2026-12-28.jpg"
+   "ts": 1798562067,
+   "photo": "photos/MAD_STEPHENSON_CARRIE_2026-12-29.jpg"
   },
   {
-   "key": "VAN_BYRD_DEANA_2026-12-28",
-   "name": "Deana Nicole Byrd",
-   "age": "27",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1798490049,
-   "photo": "photos/VAN_BYRD_DEANA_2026-12-28.jpg"
-  },
-  {
-   "key": "VAN_MILLER_BLAKE_2026-12-28",
-   "name": "Blake Anthony Miller",
-   "age": "29",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1798490047,
-   "photo": "photos/VAN_MILLER_BLAKE_2026-12-28.jpg"
-  },
-  {
-   "key": "MAD_SMITH_SCOTT_2026-12-28",
-   "name": "Scott Lewis Smith",
-   "age": "32",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798486459,
-   "photo": "photos/MAD_SMITH_SCOTT_2026-12-28.jpg"
-  },
-  {
-   "key": "VAN_GROVER_CHLOE_2026-12-28",
-   "name": "Chloe Faith Grover",
-   "age": "18",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Communication- Intimidation",
-   "more": 1,
-   "ts": 1798486449,
-   "photo": null
-  },
-  {
-   "key": "VAN_KINGSBURY_JOSHUA_2026-12-28",
-   "name": "Joshua Dale Kingsbury",
-   "age": "36",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
-   "more": 0,
-   "ts": 1798486448,
-   "photo": null
-  },
-  {
-   "key": "MAD_ISBELL_JOSHUA_2026-12-28",
-   "name": "Joshua Matthew Trenton Isbell",
-   "age": "37",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Criminal Vandalism (B/M)",
-   "more": 0,
-   "ts": 1798482856,
-   "photo": "photos/MAD_ISBELL_JOSHUA_2026-12-28.jpg"
-  },
-  {
-   "key": "MAD_RICE_PAUL_2026-12-28",
-   "name": "Paul Leslie Third Rice",
-   "age": "44",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Violation of Suspended Sentence - Jail Booking",
-   "more": 0,
-   "ts": 1798475666,
-   "photo": "photos/MAD_RICE_PAUL_2026-12-28.jpg"
-  },
-  {
-   "key": "MAD_PETERS_DUSTIN_2026-12-28",
-   "name": "Dustin Norval Alden Peters",
-   "age": "29",
+   "key": "MAD_JANES_TERRY_2026-12-29",
+   "name": "Terry Russell Janes",
+   "age": "70",
    "county": "Madison County",
    "region": "central",
    "charge": "Failure To Appear - Jail Booking",
    "more": 0,
-   "ts": 1798475665,
-   "photo": "photos/MAD_PETERS_DUSTIN_2026-12-28.jpg"
+   "ts": 1798562063,
+   "photo": "photos/MAD_JANES_TERRY_2026-12-29.jpg"
   },
   {
-   "key": "MAD_CARPENTER_DALTON_2026-12-28",
-   "name": "Dalton James Carpenter",
-   "age": "35",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
+   "key": "POR_CLEPPER_GREGORY_2026-12-28",
+   "name": "Gregory Nathaniel Clepper",
+   "age": "36",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
    "more": 0,
-   "ts": 1798475660,
-   "photo": "photos/MAD_CARPENTER_DALTON_2026-12-28.jpg"
+   "ts": 1798562059,
+   "photo": "photos/POR_CLEPPER_GREGORY_2026-12-28.jpg"
   },
   {
-   "key": "POR_HAWKINS_ARIEL_2026-12-27",
-   "name": "Ariel Marie Hawkins",
-   "age": "25",
+   "key": "POR_WILLIAMS_ANDRE_2026-12-28",
+   "name": "Andre Delnar Williams",
+   "age": "48",
    "county": "Porter County",
    "region": "northwest",
    "charge": "Domestic Battery-Adult Knowing Presence of Child Less Than 16 Years\u2026",
-   "more": 1,
-   "ts": 1798475657,
-   "photo": "photos/POR_HAWKINS_ARIEL_2026-12-27.jpg"
-  }
- ],
- "all_items": [
+   "more": 2,
+   "ts": 1798562058,
+   "photo": "photos/POR_WILLIAMS_ANDRE_2026-12-28.jpg"
+  },
+  {
+   "key": "POR_BOOKER_BRITT_2026-12-28",
+   "name": "Britt Lee Booker",
+   "age": "36",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1798562057,
+   "photo": "photos/POR_BOOKER_BRITT_2026-12-28.jpg"
+  },
+  {
+   "key": "POR_SNELLING_DUANE_2026-12-28",
+   "name": "Duane Snelling",
+   "age": "59",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Theft",
+   "more": 0,
+   "ts": 1798562056,
+   "photo": "photos/POR_SNELLING_DUANE_2026-12-28.jpg"
+  },
+  {
+   "key": "POR_DRIVER_GREGORY_2026-12-28",
+   "name": "Gregory Bruce Driver",
+   "age": "62",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1798562055,
+   "photo": "photos/POR_DRIVER_GREGORY_2026-12-28.jpg"
+  },
+  {
+   "key": "POR_HOMANS_AMBER_2026-12-28",
+   "name": "Amber L Homans",
+   "age": "28",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol/Drugs",
+   "more": 3,
+   "ts": 1798562054,
+   "photo": null
+  },
+  {
+   "key": "POR_BURT_CLESTER_2026-12-28",
+   "name": "Clester Burt",
+   "age": "47",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1798562053,
+   "photo": "photos/POR_BURT_CLESTER_2026-12-28.jpg"
+  },
+  {
+   "key": "POR_RAYONEC_RYAN_2026-12-28",
+   "name": "Ryan Frank Rayonec",
+   "age": "45",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Family Offense- Invasion of Privacy",
+   "more": 0,
+   "ts": 1798562052,
+   "photo": "photos/POR_RAYONEC_RYAN_2026-12-28.jpg"
+  },
+  {
+   "key": "VAN_DANIEL_SHAMAL_2026-12-29",
+   "name": "Shamal Cortez Daniel",
+   "age": "26",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1798562047,
+   "photo": "photos/VAN_DANIEL_SHAMAL_2026-12-29.jpg"
+  },
+  {
+   "key": "ALL_EDWARDS_JUSTIN_2026-12-29",
+   "name": "Justin Edwards",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement - Physical",
+   "more": 2,
+   "ts": 1798562046,
+   "photo": "photos/ALL_EDWARDS_JUSTIN_2026-12-29.jpg"
+  },
+  {
+   "key": "ALL_MCCOLLUM_DENVER_2026-12-29",
+   "name": "Denver Mccollum",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Sexual Misconduct with a Minor/Intercourse",
+   "more": 0,
+   "ts": 1798562045,
+   "photo": null
+  },
   {
    "key": "VAN_GARRETT_PATRICK_2026-12-28",
    "name": "Patrick Marshall Garrett",
@@ -1951,17 +2094,6 @@
    "photo": "photos/ALL_TSCHANTZ_AUSTIN_2026-12-26.jpg"
   },
   {
-   "key": "VAN_MORRIS_KINZE_2026-12-26",
-   "name": "Kinze Kentrell Morris",
-   "age": "48",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1798302848,
-   "photo": "photos/VAN_MORRIS_KINZE_2026-12-26.jpg"
-  },
-  {
    "key": "VAN_GONZALEZ_LIBERIO_2026-12-26",
    "name": "Liberio Tapia Gonzalez",
    "age": "30",
@@ -2004,17 +2136,6 @@
    "more": 3,
    "ts": 1798302845,
    "photo": null
-  },
-  {
-   "key": "ALL_USHER_PATRICE_2026-12-26",
-   "name": "Patrice Usher",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1798302844,
-   "photo": "photos/ALL_USHER_PATRICE_2026-12-26.jpg"
   },
   {
    "key": "VAN_DUBUQUE_KERRY_2026-12-26",
