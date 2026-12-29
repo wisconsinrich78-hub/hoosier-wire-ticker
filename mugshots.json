@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-29T02:34:21+00:00",
+ "updated": "2026-12-29T03:34:18+00:00",
  "items": [
+  {
+   "key": "POR_STEWART_GREGORY_2026-12-28",
+   "name": "Gregory Allen Stewart",
+   "age": "61",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endangerment",
+   "more": 1,
+   "ts": 1798515249,
+   "photo": "photos/POR_STEWART_GREGORY_2026-12-28.jpg"
+  },
+  {
+   "key": "VAN_HIGDON_TODD_2026-12-28",
+   "name": "Todd Jeffrey Higdon",
+   "age": "56",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 1,
+   "ts": 1798515246,
+   "photo": "photos/VAN_HIGDON_TODD_2026-12-28.jpg"
+  },
+  {
+   "key": "VAN_BAILEY_TAKIA_2026-12-28",
+   "name": "Takia Monya Bailey",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Criminal Trespass",
+   "more": 1,
+   "ts": 1798515245,
+   "photo": null
+  },
   {
    "key": "VAN_JONES_ADRIAN_2026-12-28",
    "name": "Adrian Keith Jones",
@@ -376,17 +409,6 @@
    "photo": null
   },
   {
-   "key": "VAN_FINDLEY_CAMERON_2026-12-28",
-   "name": "Cameron Scott Findley",
-   "age": "43",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 7,
-   "ts": 1798482847,
-   "photo": "photos/VAN_FINDLEY_CAMERON_2026-12-28.jpg"
-  },
-  {
    "key": "ALL_GHOTRA_SUNDARPAL_2026-12-28",
    "name": "Sundarpal Ghotra",
    "age": "",
@@ -396,17 +418,6 @@
    "more": 1,
    "ts": 1798482844,
    "photo": "photos/ALL_GHOTRA_SUNDARPAL_2026-12-28.jpg"
-  },
-  {
-   "key": "VAN_GLOVER_DESTINY_2026-12-28",
-   "name": "Destiny May Glover",
-   "age": "31",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Battery Resulting in Moderate Bodily Injury",
-   "more": 9,
-   "ts": 1798479248,
-   "photo": "photos/VAN_GLOVER_DESTINY_2026-12-28.jpg"
   },
   {
    "key": "MAD_RICE_PAUL_2026-12-28",
@@ -517,20 +528,42 @@
    "more": 1,
    "ts": 1798414453,
    "photo": "photos/POR_COX_HERBERT_2026-12-26.jpg"
-  },
-  {
-   "key": "POR_PAMA_JOSHUA_2026-12-26",
-   "name": "Joshua Andre Pama",
-   "age": "27",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Domestic Battery-Adult Knowing Presence of Child Less Than 16 Years\u2026",
-   "more": 0,
-   "ts": 1798410848,
-   "photo": "photos/POR_PAMA_JOSHUA_2026-12-26.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_STEWART_GREGORY_2026-12-28",
+   "name": "Gregory Allen Stewart",
+   "age": "61",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endangerment",
+   "more": 1,
+   "ts": 1798515249,
+   "photo": "photos/POR_STEWART_GREGORY_2026-12-28.jpg"
+  },
+  {
+   "key": "VAN_HIGDON_TODD_2026-12-28",
+   "name": "Todd Jeffrey Higdon",
+   "age": "56",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 1,
+   "ts": 1798515246,
+   "photo": "photos/VAN_HIGDON_TODD_2026-12-28.jpg"
+  },
+  {
+   "key": "VAN_BAILEY_TAKIA_2026-12-28",
+   "name": "Takia Monya Bailey",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Criminal Trespass",
+   "more": 1,
+   "ts": 1798515245,
+   "photo": null
+  },
   {
    "key": "VAN_JONES_ADRIAN_2026-12-28",
    "name": "Adrian Keith Jones",
