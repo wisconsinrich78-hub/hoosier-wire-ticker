@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-29T21:34:20+00:00",
+ "updated": "2026-12-29T22:34:16+00:00",
  "items": [
+  {
+   "key": "ALL_MARTINEZGARCIA_JUAN_2026-12-29",
+   "name": "Juan Martinez-Garcia",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug",
+   "more": 2,
+   "ts": 1798583644,
+   "photo": "photos/ALL_MARTINEZGARCIA_JUAN_2026-12-29.jpg"
+  },
   {
    "key": "VAN_MCKINNEY_KAYDEN_2026-12-29",
    "name": "Kayden Deshawn Mckinney",
@@ -517,20 +528,20 @@
    "more": 1,
    "ts": 1798504446,
    "photo": "photos/ALL_EBY_KORADON_2026-12-28.jpg"
-  },
-  {
-   "key": "ALL_HIRSHEY_SAMANTHA_2026-12-28",
-   "name": "Samantha Hirshey",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1798504445,
-   "photo": "photos/ALL_HIRSHEY_SAMANTHA_2026-12-28.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_MARTINEZGARCIA_JUAN_2026-12-29",
+   "name": "Juan Martinez-Garcia",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug",
+   "more": 2,
+   "ts": 1798583644,
+   "photo": "photos/ALL_MARTINEZGARCIA_JUAN_2026-12-29.jpg"
+  },
   {
    "key": "VAN_MCKINNEY_KAYDEN_2026-12-29",
    "name": "Kayden Deshawn Mckinney",
@@ -2158,17 +2169,6 @@
    "more": 1,
    "ts": 1798324452,
    "photo": "photos/POR_SMITH_LOUIE_2026-12-25.jpg"
-  },
-  {
-   "key": "ALL_WATTLEY_MICHAEL_2026-12-26",
-   "name": "Michael Wattley",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798324447,
-   "photo": "photos/ALL_WATTLEY_MICHAEL_2026-12-26.jpg"
   },
   {
    "key": "POR_SLOVAKBRANHAM_EMANUEL_2026-12-25",
