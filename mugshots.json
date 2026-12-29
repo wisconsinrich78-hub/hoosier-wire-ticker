@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-28T23:34:22+00:00",
+ "updated": "2026-12-29T00:34:20+00:00",
  "items": [
+  {
+   "key": "VAN_HOCKENBERRY_CHRISTOPHER_2026-12-28",
+   "name": "Christopher Lee Hockenberry",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Shoplifting - Prior Unrelated Conviction for Theft or",
+   "more": 0,
+   "ts": 1798504447,
+   "photo": null
+  },
+  {
+   "key": "ALL_EBY_KORADON_2026-12-28",
+   "name": "Koradon Eby",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 1,
+   "ts": 1798504446,
+   "photo": "photos/ALL_EBY_KORADON_2026-12-28.jpg"
+  },
+  {
+   "key": "ALL_HIRSHEY_SAMANTHA_2026-12-28",
+   "name": "Samantha Hirshey",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1798504445,
+   "photo": "photos/ALL_HIRSHEY_SAMANTHA_2026-12-28.jpg"
+  },
+  {
+   "key": "ALL_JOHNSON_DEONDRE_2026-12-28",
+   "name": "Deondre Johnson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1798504444,
+   "photo": "photos/ALL_JOHNSON_DEONDRE_2026-12-28.jpg"
+  },
   {
    "key": "ALL_MCFARLAND_MAKAYLAH_2026-12-28",
    "name": "Makaylah Mcfarland",
@@ -398,17 +442,6 @@
    "photo": "photos/ALL_NSHOGOZA_AIME_2026-12-28.jpg"
   },
   {
-   "key": "ALL_MENGUIADIAZ_FELIX_2026-12-28",
-   "name": "Felix Menguiadiaz",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Leaving the Scene of a Crash - Property Damage",
-   "more": 1,
-   "ts": 1798475646,
-   "photo": null
-  },
-  {
    "key": "VAN_ROBINSON_JALIANA_2026-12-28",
    "name": "Jaliana Richell Denise Robinson",
    "age": "18",
@@ -420,28 +453,6 @@
    "photo": "photos/VAN_ROBINSON_JALIANA_2026-12-28.jpg"
   },
   {
-   "key": "ALL_DEBUS_KRISTA_2026-12-28",
-   "name": "Krista Debus",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Methamphetamine",
-   "more": 2,
-   "ts": 1798450448,
-   "photo": "photos/ALL_DEBUS_KRISTA_2026-12-28.jpg"
-  },
-  {
-   "key": "ALL_COLE_AMBER_2026-12-28",
-   "name": "Amber Cole",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated > .08% and < .15%",
-   "more": 1,
-   "ts": 1798450447,
-   "photo": "photos/ALL_COLE_AMBER_2026-12-28.jpg"
-  },
-  {
    "key": "POR_PEYTON_CHADWICK_2026-12-27",
    "name": "Chadwick Lee Peyton",
    "age": "46",
@@ -451,17 +462,6 @@
    "more": 0,
    "ts": 1798446852,
    "photo": "photos/POR_PEYTON_CHADWICK_2026-12-27.jpg"
-  },
-  {
-   "key": "VAN_MOSBY_CHRISTOPHER_2026-12-28",
-   "name": "Christopher Eugene Mosby",
-   "age": "52",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1798446848,
-   "photo": "photos/VAN_MOSBY_CHRISTOPHER_2026-12-28.jpg"
   },
   {
    "key": "POR_MORGAN_DEIRDRE_2026-12-27",
@@ -531,6 +531,50 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_HOCKENBERRY_CHRISTOPHER_2026-12-28",
+   "name": "Christopher Lee Hockenberry",
+   "age": "43",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Shoplifting - Prior Unrelated Conviction for Theft or",
+   "more": 0,
+   "ts": 1798504447,
+   "photo": null
+  },
+  {
+   "key": "ALL_EBY_KORADON_2026-12-28",
+   "name": "Koradon Eby",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Probation Viol-Adult",
+   "more": 1,
+   "ts": 1798504446,
+   "photo": "photos/ALL_EBY_KORADON_2026-12-28.jpg"
+  },
+  {
+   "key": "ALL_HIRSHEY_SAMANTHA_2026-12-28",
+   "name": "Samantha Hirshey",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Hold for Other Jurisdiction",
+   "more": 0,
+   "ts": 1798504445,
+   "photo": "photos/ALL_HIRSHEY_SAMANTHA_2026-12-28.jpg"
+  },
+  {
+   "key": "ALL_JOHNSON_DEONDRE_2026-12-28",
+   "name": "Deondre Johnson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1798504444,
+   "photo": "photos/ALL_JOHNSON_DEONDRE_2026-12-28.jpg"
+  },
   {
    "key": "ALL_MCFARLAND_MAKAYLAH_2026-12-28",
    "name": "Makaylah Mcfarland",
@@ -1841,28 +1885,6 @@
    "photo": "photos/ALL_SARAF_AR_2026-12-26.jpg"
   },
   {
-   "key": "MAD_ODIARI_CHIMA_2026-12-25",
-   "name": "Chima Kimeon Odiari",
-   "age": "27",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Invasion of Privacy- PRIOR conviction (F6)",
-   "more": 1,
-   "ts": 1798263254,
-   "photo": "photos/MAD_ODIARI_CHIMA_2026-12-25.jpg"
-  },
-  {
-   "key": "ALL_DRUMMOND_CODY_2026-12-25",
-   "name": "Cody Drummond",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Battery",
-   "more": 0,
-   "ts": 1798263246,
-   "photo": "photos/ALL_DRUMMOND_CODY_2026-12-25.jpg"
-  },
-  {
    "key": "VAN_LAWSON_TERENCE_2026-12-25",
    "name": "Terence Andrew Lawson",
    "age": "34",
@@ -1872,39 +1894,6 @@
    "more": 0,
    "ts": 1798259646,
    "photo": "photos/VAN_LAWSON_TERENCE_2026-12-25.jpg"
-  },
-  {
-   "key": "ALL_WATKINS_TYESHA_2026-12-25",
-   "name": "Tyesha Watkins",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Unlicense Driver",
-   "more": 2,
-   "ts": 1798259644,
-   "photo": "photos/ALL_WATKINS_TYESHA_2026-12-25.jpg"
-  },
-  {
-   "key": "MAD_DOGGETT_GRAISON_2026-12-25",
-   "name": "Graison Michael Doggett",
-   "age": "18",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Intimidation w/ Deadly Weapon",
-   "more": 1,
-   "ts": 1798256054,
-   "photo": null
-  },
-  {
-   "key": "ALL_CLAUSS_NATHAN_2026-12-25",
-   "name": "Nathan Clauss",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement - Physical",
-   "more": 1,
-   "ts": 1798252446,
-   "photo": "photos/ALL_CLAUSS_NATHAN_2026-12-25.jpg"
   },
   {
    "key": "POR_LABOSKI_KRSTE_2026-12-25",
@@ -1938,28 +1927,6 @@
    "more": 1,
    "ts": 1798248846,
    "photo": "photos/VAN_GARDNER_BRIAN_2026-12-25.jpg"
-  },
-  {
-   "key": "ALL_CLAUSS_WARREN_2026-12-25",
-   "name": "Warren Clauss",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1798248845,
-   "photo": null
-  },
-  {
-   "key": "ALL_BOOTHBY_CECILLIA_2026-12-25",
-   "name": "Cecillia Boothby",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1798245246,
-   "photo": null
   },
   {
    "key": "VAN_DAVIS_JARVIS_2026-12-25",
