@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-29T06:34:20+00:00",
+ "updated": "2026-12-29T07:34:20+00:00",
  "items": [
+  {
+   "key": "VAN_GARRETT_PATRICK_2026-12-28",
+   "name": "Patrick Marshall Garrett",
+   "age": "37",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 4,
+   "ts": 1798529646,
+   "photo": "photos/VAN_GARRETT_PATRICK_2026-12-28.jpg"
+  },
   {
    "key": "MAD_MALDONADO_BENJAMIN_2026-12-29",
    "name": "Benjamin Lee Maldonado",
@@ -475,17 +486,6 @@
    "photo": "photos/MAD_ISBELL_JOSHUA_2026-12-28.jpg"
   },
   {
-   "key": "VAN_MANN_MARICO_2026-12-28",
-   "name": "Marico Dewayne Mann",
-   "age": "22",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 2,
-   "ts": 1798482849,
-   "photo": "photos/VAN_MANN_MARICO_2026-12-28.jpg"
-  },
-  {
    "key": "MAD_RICE_PAUL_2026-12-28",
    "name": "Paul Leslie Third Rice",
    "age": "44",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_GARRETT_PATRICK_2026-12-28",
+   "name": "Patrick Marshall Garrett",
+   "age": "37",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 4,
+   "ts": 1798529646,
+   "photo": "photos/VAN_GARRETT_PATRICK_2026-12-28.jpg"
+  },
   {
    "key": "MAD_MALDONADO_BENJAMIN_2026-12-29",
    "name": "Benjamin Lee Maldonado",
