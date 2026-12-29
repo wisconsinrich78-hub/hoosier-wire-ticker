@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-29T05:34:43+00:00",
+ "updated": "2026-12-29T06:34:20+00:00",
  "items": [
+  {
+   "key": "MAD_MALDONADO_BENJAMIN_2026-12-29",
+   "name": "Benjamin Lee Maldonado",
+   "age": "34",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operating a vehicle while intoxicated",
+   "more": 0,
+   "ts": 1798526057,
+   "photo": "photos/MAD_MALDONADO_BENJAMIN_2026-12-29.jpg"
+  },
+  {
+   "key": "MAD_COURTNEY_ERIC_2026-12-29",
+   "name": "Eric Brandon Courtney",
+   "age": "45",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798526055,
+   "photo": "photos/MAD_COURTNEY_ERIC_2026-12-29.jpg"
+  },
+  {
+   "key": "MAD_BERRY_AARON_2026-12-29",
+   "name": "Aaron James Berry",
+   "age": "36",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery (A/M) Simple",
+   "more": 2,
+   "ts": 1798526054,
+   "photo": "photos/MAD_BERRY_AARON_2026-12-29.jpg"
+  },
+  {
+   "key": "VAN_BOGARD_BRANDON_2026-12-28",
+   "name": "Brandon Lee Bogard",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 2,
+   "ts": 1798526048,
+   "photo": "photos/VAN_BOGARD_BRANDON_2026-12-28.jpg"
+  },
+  {
+   "key": "ALL_JOHNSON_JOSEPH_2026-12-29",
+   "name": "Joseph Johnson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug - < 5 Grams W/ Enhancement",
+   "more": 1,
+   "ts": 1798526047,
+   "photo": "photos/ALL_JOHNSON_JOSEPH_2026-12-29.jpg"
+  },
+  {
+   "key": "ALL_MILLS_ELISE_2026-12-29",
+   "name": "Elise Mills",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Fraud",
+   "more": 3,
+   "ts": 1798526046,
+   "photo": "photos/ALL_MILLS_ELISE_2026-12-29.jpg"
+  },
   {
    "key": "ALL_BARKER_RIAKOS_2026-12-28",
    "name": "Riakos Barker",
@@ -365,17 +431,6 @@
    "photo": "photos/VAN_MILLER_BLAKE_2026-12-28.jpg"
   },
   {
-   "key": "ALL_DIAZ_ZAVEON_2026-12-28",
-   "name": "Zaveon Diaz",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798490045,
-   "photo": "photos/ALL_DIAZ_ZAVEON_2026-12-28.jpg"
-  },
-  {
    "key": "MAD_SMITH_SCOTT_2026-12-28",
    "name": "Scott Lewis Smith",
    "age": "32",
@@ -409,17 +464,6 @@
    "photo": null
   },
   {
-   "key": "ALL_BREWER_MICHAEL_2026-12-28",
-   "name": "Michael Brewer",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Prior Conviction",
-   "more": 0,
-   "ts": 1798486447,
-   "photo": "photos/ALL_BREWER_MICHAEL_2026-12-28.jpg"
-  },
-  {
    "key": "MAD_ISBELL_JOSHUA_2026-12-28",
    "name": "Joshua Matthew Trenton Isbell",
    "age": "37",
@@ -440,17 +484,6 @@
    "more": 2,
    "ts": 1798482849,
    "photo": "photos/VAN_MANN_MARICO_2026-12-28.jpg"
-  },
-  {
-   "key": "VAN_RHODES_DALYN_2026-12-28",
-   "name": "Dalyn Rhodes",
-   "age": "37",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 1,
-   "ts": 1798482848,
-   "photo": null
   },
   {
    "key": "MAD_RICE_PAUL_2026-12-28",
@@ -495,42 +528,75 @@
    "more": 1,
    "ts": 1798475657,
    "photo": "photos/POR_HAWKINS_ARIEL_2026-12-27.jpg"
-  },
-  {
-   "key": "POR_TUNIS_STEPHANIE_2026-12-27",
-   "name": "Stephanie Amber Tunis",
-   "age": "40",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Domestic Battery-Simple Assault",
-   "more": 0,
-   "ts": 1798475656,
-   "photo": "photos/POR_TUNIS_STEPHANIE_2026-12-27.jpg"
-  },
-  {
-   "key": "POR_PEYTON_CHADWICK_2026-12-27",
-   "name": "Chadwick Lee Peyton",
-   "age": "46",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Domestic Battery-Simple Assault",
-   "more": 0,
-   "ts": 1798446852,
-   "photo": "photos/POR_PEYTON_CHADWICK_2026-12-27.jpg"
-  },
-  {
-   "key": "POR_MORGAN_DEIRDRE_2026-12-27",
-   "name": "Deirdre Katherine Morgan",
-   "age": "50",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Controlled Substance- Possess Cocaine or Narcotic Drug",
-   "more": 4,
-   "ts": 1798428848,
-   "photo": "photos/POR_MORGAN_DEIRDRE_2026-12-27.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_MALDONADO_BENJAMIN_2026-12-29",
+   "name": "Benjamin Lee Maldonado",
+   "age": "34",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Operating a vehicle while intoxicated",
+   "more": 0,
+   "ts": 1798526057,
+   "photo": "photos/MAD_MALDONADO_BENJAMIN_2026-12-29.jpg"
+  },
+  {
+   "key": "MAD_COURTNEY_ERIC_2026-12-29",
+   "name": "Eric Brandon Courtney",
+   "age": "45",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798526055,
+   "photo": "photos/MAD_COURTNEY_ERIC_2026-12-29.jpg"
+  },
+  {
+   "key": "MAD_BERRY_AARON_2026-12-29",
+   "name": "Aaron James Berry",
+   "age": "36",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery (A/M) Simple",
+   "more": 2,
+   "ts": 1798526054,
+   "photo": "photos/MAD_BERRY_AARON_2026-12-29.jpg"
+  },
+  {
+   "key": "VAN_BOGARD_BRANDON_2026-12-28",
+   "name": "Brandon Lee Bogard",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 2,
+   "ts": 1798526048,
+   "photo": "photos/VAN_BOGARD_BRANDON_2026-12-28.jpg"
+  },
+  {
+   "key": "ALL_JOHNSON_JOSEPH_2026-12-29",
+   "name": "Joseph Johnson",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Possession of Cocaine or Narcotic Drug - < 5 Grams W/ Enhancement",
+   "more": 1,
+   "ts": 1798526047,
+   "photo": "photos/ALL_JOHNSON_JOSEPH_2026-12-29.jpg"
+  },
+  {
+   "key": "ALL_MILLS_ELISE_2026-12-29",
+   "name": "Elise Mills",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Fraud",
+   "more": 3,
+   "ts": 1798526046,
+   "photo": "photos/ALL_MILLS_ELISE_2026-12-29.jpg"
+  },
   {
    "key": "ALL_BARKER_RIAKOS_2026-12-28",
    "name": "Riakos Barker",
@@ -1993,50 +2059,6 @@
    "more": 3,
    "ts": 1798270450,
    "photo": "photos/VAN_SCHRODER_BRION_2026-12-26.jpg"
-  },
-  {
-   "key": "MAD_SOTO_EDWARD_2026-12-26",
-   "name": "Edward James Soto",
-   "age": "30",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798266856,
-   "photo": null
-  },
-  {
-   "key": "MAD_GRAHAM_ORLANDO_2026-12-26",
-   "name": "Orlando I Graham",
-   "age": "28",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798266853,
-   "photo": "photos/MAD_GRAHAM_ORLANDO_2026-12-26.jpg"
-  },
-  {
-   "key": "VAN_HEIFNER_RANDALL_2026-12-25",
-   "name": "Randall Scott Heifner",
-   "age": "34",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
-   "more": 0,
-   "ts": 1798266847,
-   "photo": "photos/VAN_HEIFNER_RANDALL_2026-12-25.jpg"
-  },
-  {
-   "key": "ALL_SARAF_AR_2026-12-26",
-   "name": "Ar Saraf",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "False Informing",
-   "more": 1,
-   "ts": 1798266846,
-   "photo": "photos/ALL_SARAF_AR_2026-12-26.jpg"
   },
   {
    "key": "VAN_LAWSON_TERENCE_2026-12-25",
