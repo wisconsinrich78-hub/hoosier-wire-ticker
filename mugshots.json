@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-29T23:34:27+00:00",
+ "updated": "2026-12-30T00:34:24+00:00",
  "items": [
+  {
+   "key": "VAN_WEDDLE_LLOYD_2026-12-29",
+   "name": "Lloyd David Weddle",
+   "age": "59",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Habitual Traffic Violator- Lifetime",
+   "more": 0,
+   "ts": 1798590848,
+   "photo": "photos/VAN_WEDDLE_LLOYD_2026-12-29.jpg"
+  },
+  {
+   "key": "VAN_ADAMS_DALTON_2026-12-29",
+   "name": "Dalton Elias Adams",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 1,
+   "ts": 1798590848,
+   "photo": "photos/VAN_ADAMS_DALTON_2026-12-29.jpg"
+  },
+  {
+   "key": "VAN_WOODHOUSE_JOHN_2026-12-29",
+   "name": "John Heartland Woodhouse",
+   "age": "19",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Value of Property at Least $750 and Less That $50,000",
+   "more": 0,
+   "ts": 1798590847,
+   "photo": "photos/VAN_WOODHOUSE_JOHN_2026-12-29.jpg"
+  },
+  {
+   "key": "ALL_ORTIZRAMIREZ_ARTURO_2026-12-29",
+   "name": "Arturo Ortiz-Ramirez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Unlicense Driver",
+   "more": 0,
+   "ts": 1798590845,
+   "photo": "photos/ALL_ORTIZRAMIREZ_ARTURO_2026-12-29.jpg"
+  },
   {
    "key": "MAD_MANIS_ERICA_2026-12-29",
    "name": "Erica Elizabeth Manis",
@@ -484,53 +528,53 @@
    "more": 2,
    "ts": 1798508055,
    "photo": "photos/POR_MIRANDAMORENO_FREDY_2026-12-28.jpg"
-  },
-  {
-   "key": "VAN_SMITH_STEPHANI_2026-12-28",
-   "name": "Stephani Denise Smith",
-   "age": "41",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Criminal Trespass",
-   "more": 2,
-   "ts": 1798508050,
-   "photo": null
-  },
-  {
-   "key": "ALL_VERSCHURE_STRATTON_2026-12-28",
-   "name": "Stratton Verschure",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Burglary",
-   "more": 2,
-   "ts": 1798508048,
-   "photo": "photos/ALL_VERSCHURE_STRATTON_2026-12-28.jpg"
-  },
-  {
-   "key": "ALL_HENDERSON_ASIA_2026-12-28",
-   "name": "Asia Henderson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 1,
-   "ts": 1798508047,
-   "photo": null
-  },
-  {
-   "key": "ALL_WILLIAMS_DOMINIQUE_2026-12-28",
-   "name": "Dominique Williams",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1798508046,
-   "photo": "photos/ALL_WILLIAMS_DOMINIQUE_2026-12-28.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_WEDDLE_LLOYD_2026-12-29",
+   "name": "Lloyd David Weddle",
+   "age": "59",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Motor Vehicle- Habitual Traffic Violator- Lifetime",
+   "more": 0,
+   "ts": 1798590848,
+   "photo": "photos/VAN_WEDDLE_LLOYD_2026-12-29.jpg"
+  },
+  {
+   "key": "VAN_ADAMS_DALTON_2026-12-29",
+   "name": "Dalton Elias Adams",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 1,
+   "ts": 1798590848,
+   "photo": "photos/VAN_ADAMS_DALTON_2026-12-29.jpg"
+  },
+  {
+   "key": "VAN_WOODHOUSE_JOHN_2026-12-29",
+   "name": "John Heartland Woodhouse",
+   "age": "19",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Value of Property at Least $750 and Less That $50,000",
+   "more": 0,
+   "ts": 1798590847,
+   "photo": "photos/VAN_WOODHOUSE_JOHN_2026-12-29.jpg"
+  },
+  {
+   "key": "ALL_ORTIZRAMIREZ_ARTURO_2026-12-29",
+   "name": "Arturo Ortiz-Ramirez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Unlicense Driver",
+   "more": 0,
+   "ts": 1798590845,
+   "photo": "photos/ALL_ORTIZRAMIREZ_ARTURO_2026-12-29.jpg"
+  },
   {
    "key": "MAD_MANIS_ERICA_2026-12-29",
    "name": "Erica Elizabeth Manis",
@@ -2050,17 +2094,6 @@
    "photo": "photos/ALL_KO_HTET_2026-12-27.jpg"
   },
   {
-   "key": "ALL_CASTANEDA_MATTHEW_2026-12-26",
-   "name": "Matthew Castaneda",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated - Prior Conviction",
-   "more": 2,
-   "ts": 1798349648,
-   "photo": "photos/ALL_CASTANEDA_MATTHEW_2026-12-26.jpg"
-  },
-  {
    "key": "VAN_CLEGG_ERIC_2026-12-26",
    "name": "Eric William Clegg",
    "age": "33",
@@ -2070,94 +2103,6 @@
    "more": 1,
    "ts": 1798346049,
    "photo": null
-  },
-  {
-   "key": "ALL_STICKAN_ISAIAH_2026-12-26",
-   "name": "Isaiah Stickan",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Parole Revocation",
-   "more": 0,
-   "ts": 1798346047,
-   "photo": "photos/ALL_STICKAN_ISAIAH_2026-12-26.jpg"
-  },
-  {
-   "key": "ALL_HEGERFELD_AUSTIN_2026-12-26",
-   "name": "Austin Hegerfeld",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1798346047,
-   "photo": "photos/ALL_HEGERFELD_AUSTIN_2026-12-26.jpg"
-  },
-  {
-   "key": "MAD_HUTCHENS_SHAWN_2026-12-26",
-   "name": "Shawn Anthony Hutchens",
-   "age": "37",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Hold for Other Jurisdiction - Jail Booking",
-   "more": 2,
-   "ts": 1798342451,
-   "photo": "photos/MAD_HUTCHENS_SHAWN_2026-12-26.jpg"
-  },
-  {
-   "key": "MAD_DAVIS_MALACHI_2026-12-26",
-   "name": "Malachi Brantley Davis",
-   "age": "27",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798338852,
-   "photo": null
-  },
-  {
-   "key": "VAN_WILSON_KATIE_2026-12-26",
-   "name": "Katie Gayle Wilson",
-   "age": "27",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1798335251,
-   "photo": "photos/VAN_WILSON_KATIE_2026-12-26.jpg"
-  },
-  {
-   "key": "ALL_DOUGHTY_KIERRA_2026-12-26",
-   "name": "Kierra Doughty",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Driving While Suspended - Prior",
-   "more": 2,
-   "ts": 1798335249,
-   "photo": "photos/ALL_DOUGHTY_KIERRA_2026-12-26.jpg"
-  },
-  {
-   "key": "ALL_TURNER_TYRONE_2026-12-26",
-   "name": "Tyrone Turner",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1798335249,
-   "photo": "photos/ALL_TURNER_TYRONE_2026-12-26.jpg"
-  },
-  {
-   "key": "ALL_JONES_KYRIS_2026-12-26",
-   "name": "Kyris Jones",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1798331645,
-   "photo": "photos/ALL_JONES_KYRIS_2026-12-26.jpg"
   },
   {
    "key": "POR_SMITH_LOUIE_2026-12-25",
