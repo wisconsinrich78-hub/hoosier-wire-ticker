@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-30T16:34:34+00:00",
+ "updated": "2026-12-30T17:34:13+00:00",
  "items": [
+  {
+   "key": "MAD_STUTZMAN_TAMMY_2026-12-30",
+   "name": "Tammy Marie Stutzman",
+   "age": "32",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798652049,
+   "photo": "photos/MAD_STUTZMAN_TAMMY_2026-12-30.jpg"
+  },
+  {
+   "key": "ALL_MOODY_DANIEL_2026-12-30",
+   "name": "Daniel Moody",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Fraud",
+   "more": 0,
+   "ts": 1798652045,
+   "photo": "photos/ALL_MOODY_DANIEL_2026-12-30.jpg"
+  },
   {
    "key": "MAD_WOODEN_SHANNON_2026-12-30",
    "name": "Shannon Duane Junior Wooden",
@@ -506,31 +528,31 @@
    "more": 0,
    "ts": 1798562063,
    "photo": "photos/MAD_JANES_TERRY_2026-12-29.jpg"
-  },
-  {
-   "key": "POR_CLEPPER_GREGORY_2026-12-28",
-   "name": "Gregory Nathaniel Clepper",
-   "age": "36",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1798562059,
-   "photo": "photos/POR_CLEPPER_GREGORY_2026-12-28.jpg"
-  },
-  {
-   "key": "POR_WILLIAMS_ANDRE_2026-12-28",
-   "name": "Andre Delnar Williams",
-   "age": "48",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Domestic Battery-Adult Knowing Presence of Child Less Than 16 Years\u2026",
-   "more": 2,
-   "ts": 1798562058,
-   "photo": "photos/POR_WILLIAMS_ANDRE_2026-12-28.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_STUTZMAN_TAMMY_2026-12-30",
+   "name": "Tammy Marie Stutzman",
+   "age": "32",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798652049,
+   "photo": "photos/MAD_STUTZMAN_TAMMY_2026-12-30.jpg"
+  },
+  {
+   "key": "ALL_MOODY_DANIEL_2026-12-30",
+   "name": "Daniel Moody",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Fraud",
+   "more": 0,
+   "ts": 1798652045,
+   "photo": "photos/ALL_MOODY_DANIEL_2026-12-30.jpg"
+  },
   {
    "key": "MAD_WOODEN_SHANNON_2026-12-30",
    "name": "Shannon Duane Junior Wooden",
@@ -2246,17 +2268,6 @@
    "more": 0,
    "ts": 1798403647,
    "photo": "photos/VAN_SKINNER_TAKYRA_2026-12-27.jpg"
-  },
-  {
-   "key": "ALL_SIMANTON_JAMES_2026-12-27",
-   "name": "James Simanton",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1798392849,
-   "photo": null
   },
   {
    "key": "VAN_HAYDEN_THOMAS_2026-12-27",
