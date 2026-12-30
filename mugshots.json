@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-30T20:34:20+00:00",
+ "updated": "2026-12-30T21:34:19+00:00",
  "items": [
+  {
+   "key": "VAN_MCBRIDE_CHRISTY_2026-12-30",
+   "name": "Christy Lee Mcbride",
+   "age": "51",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1798666446,
+   "photo": "photos/VAN_MCBRIDE_CHRISTY_2026-12-30.jpg"
+  },
+  {
+   "key": "ALL_MURRAY_ARTHUR_2026-12-30",
+   "name": "Arthur Murray",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 0,
+   "ts": 1798666445,
+   "photo": "photos/ALL_MURRAY_ARTHUR_2026-12-30.jpg"
+  },
   {
    "key": "MAD_YEAGY_JAMES_2026-12-30",
    "name": "James Robert Yeagy",
@@ -442,17 +464,6 @@
    "photo": "photos/VAN_TOONE_KIRSTEN_2026-12-29.jpg"
   },
   {
-   "key": "VAN_RISSE_DENISE_2026-12-29",
-   "name": "Denise Michelle Risse",
-   "age": "57",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1798598047,
-   "photo": "photos/VAN_RISSE_DENISE_2026-12-29.jpg"
-  },
-  {
    "key": "ALL_HAYES_MICHAEL_2026-12-29",
    "name": "Michael Hayes",
    "age": "",
@@ -517,20 +528,31 @@
    "more": 0,
    "ts": 1798587247,
    "photo": "photos/ALL_WILSON_CALVIN_2026-12-29.jpg"
-  },
-  {
-   "key": "ALL_MARTINEZGARCIA_JUAN_2026-12-29",
-   "name": "Juan Martinez-Garcia",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Cocaine or Narcotic Drug",
-   "more": 2,
-   "ts": 1798583644,
-   "photo": "photos/ALL_MARTINEZGARCIA_JUAN_2026-12-29.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_MCBRIDE_CHRISTY_2026-12-30",
+   "name": "Christy Lee Mcbride",
+   "age": "51",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1798666446,
+   "photo": "photos/VAN_MCBRIDE_CHRISTY_2026-12-30.jpg"
+  },
+  {
+   "key": "ALL_MURRAY_ARTHUR_2026-12-30",
+   "name": "Arthur Murray",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 0,
+   "ts": 1798666445,
+   "photo": "photos/ALL_MURRAY_ARTHUR_2026-12-30.jpg"
+  },
   {
    "key": "MAD_YEAGY_JAMES_2026-12-30",
    "name": "James Robert Yeagy",
@@ -2336,28 +2358,6 @@
    "photo": null
   },
   {
-   "key": "MAD_KEEL_JUSTIN_2026-12-27",
-   "name": "Justin Brant Keel",
-   "age": "43",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798407259,
-   "photo": "photos/MAD_KEEL_JUSTIN_2026-12-27.jpg"
-  },
-  {
-   "key": "MAD_BALDOCK_HEATHER_2026-12-27",
-   "name": "Heather Marie Baldock",
-   "age": "43",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Domestic battery (A/M) Simple",
-   "more": 0,
-   "ts": 1798407256,
-   "photo": "photos/MAD_BALDOCK_HEATHER_2026-12-27.jpg"
-  },
-  {
    "key": "POR_HARRIS_ELLEON_2026-12-26",
    "name": "Elleon Noel Harris",
    "age": "21",
@@ -2367,17 +2367,6 @@
    "more": 1,
    "ts": 1798407253,
    "photo": "photos/POR_HARRIS_ELLEON_2026-12-26.jpg"
-  },
-  {
-   "key": "ALL_SMYSER_MARVIN_2026-12-27",
-   "name": "Marvin Smyser",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798407248,
-   "photo": "photos/ALL_SMYSER_MARVIN_2026-12-27.jpg"
   },
   {
    "key": "POR_KOLLER_MICHAEL_2026-12-26",
