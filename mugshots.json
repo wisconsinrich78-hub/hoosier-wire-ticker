@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T04:34:22+00:00",
+ "updated": "2026-12-30T05:34:24+00:00",
  "items": [
+  {
+   "key": "ALL_NARD_TUARIKUS_2026-12-29",
+   "name": "Tuarikus Nard",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation",
+   "more": 0,
+   "ts": 1798608847,
+   "photo": "photos/ALL_NARD_TUARIKUS_2026-12-29.jpg"
+  },
   {
    "key": "MAD_MASON_GARY_2026-12-29",
    "name": "Gary Duane Mason",
@@ -517,20 +528,20 @@
    "more": 0,
    "ts": 1798526055,
    "photo": "photos/MAD_COURTNEY_ERIC_2026-12-29.jpg"
-  },
-  {
-   "key": "MAD_BERRY_AARON_2026-12-29",
-   "name": "Aaron James Berry",
-   "age": "36",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Domestic battery (A/M) Simple",
-   "more": 2,
-   "ts": 1798526054,
-   "photo": "photos/MAD_BERRY_AARON_2026-12-29.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_NARD_TUARIKUS_2026-12-29",
+   "name": "Tuarikus Nard",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Intimidation",
+   "more": 0,
+   "ts": 1798608847,
+   "photo": "photos/ALL_NARD_TUARIKUS_2026-12-29.jpg"
+  },
   {
    "key": "MAD_MASON_GARY_2026-12-29",
    "name": "Gary Duane Mason",
