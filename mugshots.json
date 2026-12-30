@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-30T07:34:20+00:00",
+ "updated": "2026-12-30T08:34:24+00:00",
  "items": [
+  {
+   "key": "VAN_SMITH_MILEYAH_2026-12-30",
+   "name": "Mileyah Zhane Smith",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Neglect of Dependant/Child Violations",
+   "more": 2,
+   "ts": 1798619649,
+   "photo": "photos/VAN_SMITH_MILEYAH_2026-12-30.jpg"
+  },
+  {
+   "key": "VAN_RAIDER_AUSTIN_2026-12-30",
+   "name": "Austin Adam Raider",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Battery-Committed with a Deadly Weapon-Felony",
+   "more": 0,
+   "ts": 1798619648,
+   "photo": "photos/VAN_RAIDER_AUSTIN_2026-12-30.jpg"
+  },
   {
    "key": "VAN_FULKERSON_GLY_2026-12-29",
    "name": "Gly Shane Fulkerson",
@@ -475,17 +497,6 @@
    "photo": "photos/POR_RAYONEC_RYAN_2026-12-28.jpg"
   },
   {
-   "key": "VAN_DANIEL_SHAMAL_2026-12-29",
-   "name": "Shamal Cortez Daniel",
-   "age": "26",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1798562047,
-   "photo": "photos/VAN_DANIEL_SHAMAL_2026-12-29.jpg"
-  },
-  {
    "key": "ALL_EDWARDS_JUSTIN_2026-12-29",
    "name": "Justin Edwards",
    "age": "",
@@ -508,17 +519,6 @@
    "photo": null
   },
   {
-   "key": "VAN_GARRETT_PATRICK_2026-12-28",
-   "name": "Patrick Marshall Garrett",
-   "age": "37",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 4,
-   "ts": 1798529646,
-   "photo": "photos/VAN_GARRETT_PATRICK_2026-12-28.jpg"
-  },
-  {
    "key": "MAD_MALDONADO_BENJAMIN_2026-12-29",
    "name": "Benjamin Lee Maldonado",
    "age": "34",
@@ -531,6 +531,28 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_SMITH_MILEYAH_2026-12-30",
+   "name": "Mileyah Zhane Smith",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Family Offense- Neglect of Dependant/Child Violations",
+   "more": 2,
+   "ts": 1798619649,
+   "photo": "photos/VAN_SMITH_MILEYAH_2026-12-30.jpg"
+  },
+  {
+   "key": "VAN_RAIDER_AUSTIN_2026-12-30",
+   "name": "Austin Adam Raider",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Battery-Committed with a Deadly Weapon-Felony",
+   "more": 0,
+   "ts": 1798619648,
+   "photo": "photos/VAN_RAIDER_AUSTIN_2026-12-30.jpg"
+  },
   {
    "key": "VAN_FULKERSON_GLY_2026-12-29",
    "name": "Gly Shane Fulkerson",
@@ -2204,17 +2226,6 @@
    "photo": null
   },
   {
-   "key": "MAD_LOVELESS_SEANTIA_2026-12-27",
-   "name": "Seantia A Loveless",
-   "age": "42",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Failure To Appear - Jail Booking",
-   "more": 0,
-   "ts": 1798360459,
-   "photo": "photos/MAD_LOVELESS_SEANTIA_2026-12-27.jpg"
-  },
-  {
    "key": "VAN_KUNZE_ALYSSA_2026-12-27",
    "name": "Alyssa Marian Kunze",
    "age": "26",
@@ -2224,28 +2235,6 @@
    "more": 0,
    "ts": 1798360453,
    "photo": "photos/VAN_KUNZE_ALYSSA_2026-12-27.jpg"
-  },
-  {
-   "key": "ALL_BILLMAN_JOSHUA_2026-12-27",
-   "name": "Joshua Billman",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1798360451,
-   "photo": "photos/ALL_BILLMAN_JOSHUA_2026-12-27.jpg"
-  },
-  {
-   "key": "ALL_GREEN_SEMIYA_2026-12-27",
-   "name": "Semiya Green",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1798360450,
-   "photo": "photos/ALL_GREEN_SEMIYA_2026-12-27.jpg"
   },
   {
    "key": "VAN_CLEGG_ERIC_2026-12-26",
