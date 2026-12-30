@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T06:34:14+00:00",
+ "updated": "2026-12-30T07:34:20+00:00",
  "items": [
+  {
+   "key": "VAN_FULKERSON_GLY_2026-12-29",
+   "name": "Gly Shane Fulkerson",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
+   "more": 0,
+   "ts": 1798616047,
+   "photo": null
+  },
   {
    "key": "ALL_NARD_TUARIKUS_2026-12-29",
    "name": "Tuarikus Nard",
@@ -517,20 +528,20 @@
    "more": 0,
    "ts": 1798526057,
    "photo": "photos/MAD_MALDONADO_BENJAMIN_2026-12-29.jpg"
-  },
-  {
-   "key": "MAD_COURTNEY_ERIC_2026-12-29",
-   "name": "Eric Brandon Courtney",
-   "age": "45",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798526055,
-   "photo": "photos/MAD_COURTNEY_ERIC_2026-12-29.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_FULKERSON_GLY_2026-12-29",
+   "name": "Gly Shane Fulkerson",
+   "age": "45",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
+   "more": 0,
+   "ts": 1798616047,
+   "photo": null
+  },
   {
    "key": "ALL_NARD_TUARIKUS_2026-12-29",
    "name": "Tuarikus Nard",
