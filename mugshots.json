@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-30T03:34:20+00:00",
+ "updated": "2026-12-30T04:34:22+00:00",
  "items": [
+  {
+   "key": "MAD_MASON_GARY_2026-12-29",
+   "name": "Gary Duane Mason",
+   "age": "57",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798605257,
+   "photo": "photos/MAD_MASON_GARY_2026-12-29.jpg"
+  },
+  {
+   "key": "POR_CALDWELL_JOHN_2026-12-29",
+   "name": "John Derrick Caldwell",
+   "age": "53",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1798605252,
+   "photo": "photos/POR_CALDWELL_JOHN_2026-12-29.jpg"
+  },
+  {
+   "key": "VAN_GREENLEE_JEREMY_2026-12-29",
+   "name": "Jeremy Ray Greenlee",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1798605247,
+   "photo": "photos/VAN_GREENLEE_JEREMY_2026-12-29.jpg"
+  },
+  {
+   "key": "ALL_CHAVEZ_MARISSA_2026-12-29",
+   "name": "Marissa Chavez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1798605245,
+   "photo": "photos/ALL_CHAVEZ_MARISSA_2026-12-29.jpg"
+  },
   {
    "key": "MAD_DRUMMER_CAROL_2026-12-29",
    "name": "Carol Lorraine Drummer",
@@ -484,53 +528,53 @@
    "more": 2,
    "ts": 1798526054,
    "photo": "photos/MAD_BERRY_AARON_2026-12-29.jpg"
-  },
-  {
-   "key": "VAN_BOGARD_BRANDON_2026-12-28",
-   "name": "Brandon Lee Bogard",
-   "age": "39",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 2,
-   "ts": 1798526048,
-   "photo": "photos/VAN_BOGARD_BRANDON_2026-12-28.jpg"
-  },
-  {
-   "key": "ALL_JOHNSON_JOSEPH_2026-12-29",
-   "name": "Joseph Johnson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Possession of Cocaine or Narcotic Drug - < 5 Grams W/ Enhancement",
-   "more": 1,
-   "ts": 1798526047,
-   "photo": "photos/ALL_JOHNSON_JOSEPH_2026-12-29.jpg"
-  },
-  {
-   "key": "ALL_MILLS_ELISE_2026-12-29",
-   "name": "Elise Mills",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Fraud",
-   "more": 3,
-   "ts": 1798526046,
-   "photo": "photos/ALL_MILLS_ELISE_2026-12-29.jpg"
-  },
-  {
-   "key": "ALL_BARKER_RIAKOS_2026-12-28",
-   "name": "Riakos Barker",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Conversion",
-   "more": 2,
-   "ts": 1798522456,
-   "photo": "photos/ALL_BARKER_RIAKOS_2026-12-28.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_MASON_GARY_2026-12-29",
+   "name": "Gary Duane Mason",
+   "age": "57",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798605257,
+   "photo": "photos/MAD_MASON_GARY_2026-12-29.jpg"
+  },
+  {
+   "key": "POR_CALDWELL_JOHN_2026-12-29",
+   "name": "John Derrick Caldwell",
+   "age": "53",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Failure to Appear",
+   "more": 0,
+   "ts": 1798605252,
+   "photo": "photos/POR_CALDWELL_JOHN_2026-12-29.jpg"
+  },
+  {
+   "key": "VAN_GREENLEE_JEREMY_2026-12-29",
+   "name": "Jeremy Ray Greenlee",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Public Administration- Fail to Appear",
+   "more": 0,
+   "ts": 1798605247,
+   "photo": "photos/VAN_GREENLEE_JEREMY_2026-12-29.jpg"
+  },
+  {
+   "key": "ALL_CHAVEZ_MARISSA_2026-12-29",
+   "name": "Marissa Chavez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1798605245,
+   "photo": "photos/ALL_CHAVEZ_MARISSA_2026-12-29.jpg"
+  },
   {
    "key": "MAD_DRUMMER_CAROL_2026-12-29",
    "name": "Carol Lorraine Drummer",
