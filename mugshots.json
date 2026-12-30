@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-30T01:34:24+00:00",
+ "updated": "2026-12-30T02:34:27+00:00",
  "items": [
+  {
+   "key": "VAN_RISSE_DENISE_2026-12-29",
+   "name": "Denise Michelle Risse",
+   "age": "57",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1798598047,
+   "photo": "photos/VAN_RISSE_DENISE_2026-12-29.jpg"
+  },
+  {
+   "key": "ALL_HAYES_MICHAEL_2026-12-29",
+   "name": "Michael Hayes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 2,
+   "ts": 1798598044,
+   "photo": "photos/ALL_HAYES_MICHAEL_2026-12-29.jpg"
+  },
+  {
+   "key": "ALL_COMPTON_JAYDEN_2026-12-29",
+   "name": "Jayden Compton",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1798598043,
+   "photo": "photos/ALL_COMPTON_JAYDEN_2026-12-29.jpg"
+  },
   {
    "key": "VAN_COMBS_JONATHAN_2026-12-29",
    "name": "Jonathan Jackson Combs",
@@ -495,42 +528,42 @@
    "more": 0,
    "ts": 1798518850,
    "photo": "photos/POR_JONES_ASHLEY_2026-12-28.jpg"
-  },
-  {
-   "key": "POR_STEWART_GREGORY_2026-12-28",
-   "name": "Gregory Allen Stewart",
-   "age": "61",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endangerment",
-   "more": 1,
-   "ts": 1798515249,
-   "photo": "photos/POR_STEWART_GREGORY_2026-12-28.jpg"
-  },
-  {
-   "key": "VAN_HIGDON_TODD_2026-12-28",
-   "name": "Todd Jeffrey Higdon",
-   "age": "56",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1798515246,
-   "photo": "photos/VAN_HIGDON_TODD_2026-12-28.jpg"
-  },
-  {
-   "key": "VAN_BAILEY_TAKIA_2026-12-28",
-   "name": "Takia Monya Bailey",
-   "age": "30",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Criminal Trespass",
-   "more": 1,
-   "ts": 1798515245,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_RISSE_DENISE_2026-12-29",
+   "name": "Denise Michelle Risse",
+   "age": "57",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1798598047,
+   "photo": "photos/VAN_RISSE_DENISE_2026-12-29.jpg"
+  },
+  {
+   "key": "ALL_HAYES_MICHAEL_2026-12-29",
+   "name": "Michael Hayes",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Operating While Intoxicated - Endangerment",
+   "more": 2,
+   "ts": 1798598044,
+   "photo": "photos/ALL_HAYES_MICHAEL_2026-12-29.jpg"
+  },
+  {
+   "key": "ALL_COMPTON_JAYDEN_2026-12-29",
+   "name": "Jayden Compton",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 1,
+   "ts": 1798598043,
+   "photo": "photos/ALL_COMPTON_JAYDEN_2026-12-29.jpg"
+  },
   {
    "key": "VAN_COMBS_JONATHAN_2026-12-29",
    "name": "Jonathan Jackson Combs",
