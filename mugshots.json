@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-31T19:34:22+00:00",
+ "updated": "2026-12-31T20:34:27+00:00",
  "items": [
+  {
+   "key": "MAD_CALDWELL_CHRISTOPHER_2026-12-31",
+   "name": "Christopher Wayne Caldwell",
+   "age": "58",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for Other Jurisdiction - Jail Booking",
+   "more": 0,
+   "ts": 1798749257,
+   "photo": "photos/MAD_CALDWELL_CHRISTOPHER_2026-12-31.jpg"
+  },
+  {
+   "key": "POR_PEREZ_LUIS_2026-12-30",
+   "name": "Luis Argenis Perez",
+   "age": "31",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Theft- Shoplifting - Nibrs",
+   "more": 0,
+   "ts": 1798749254,
+   "photo": "photos/POR_PEREZ_LUIS_2026-12-30.jpg"
+  },
+  {
+   "key": "POR_FERNANDEZPIRELA_DAYANA_2026-12-30",
+   "name": "Dayana Carolina Fernandez Pirela",
+   "age": "38",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Theft- Shoplifting - Nibrs",
+   "more": 0,
+   "ts": 1798749252,
+   "photo": "photos/POR_FERNANDEZPIRELA_DAYANA_2026-12-30.jpg"
+  },
+  {
+   "key": "ALL_BEARD_KYLYN_2026-12-31",
+   "name": "Kylyn Beard",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1798749247,
+   "photo": "photos/ALL_BEARD_KYLYN_2026-12-31.jpg"
+  },
   {
    "key": "MAD_OWEN_DESIRAY_2026-12-31",
    "name": "Desiray Niccole Owen",
@@ -484,53 +528,53 @@
    "more": 3,
    "ts": 1798670057,
    "photo": "photos/POR_DAUMER_RODNEY_2026-12-29.jpg"
-  },
-  {
-   "key": "VAN_KERNEY_KEELA_2026-12-30",
-   "name": "Keela Ann Kerney",
-   "age": "32",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 1,
-   "ts": 1798670053,
-   "photo": "photos/VAN_KERNEY_KEELA_2026-12-30.jpg"
-  },
-  {
-   "key": "VAN_FRIDY_MARCUS_2026-12-30",
-   "name": "Marcus James Fridy",
-   "age": "30",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 0,
-   "ts": 1798670052,
-   "photo": "photos/VAN_FRIDY_MARCUS_2026-12-30.jpg"
-  },
-  {
-   "key": "ALL_LANGSTON_MARK_2026-12-30",
-   "name": "Mark Langston",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798670050,
-   "photo": "photos/ALL_LANGSTON_MARK_2026-12-30.jpg"
-  },
-  {
-   "key": "ALL_SHELTON_KRISTAL_2026-12-30",
-   "name": "Kristal Shelton",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1798670049,
-   "photo": "photos/ALL_SHELTON_KRISTAL_2026-12-30.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_CALDWELL_CHRISTOPHER_2026-12-31",
+   "name": "Christopher Wayne Caldwell",
+   "age": "58",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for Other Jurisdiction - Jail Booking",
+   "more": 0,
+   "ts": 1798749257,
+   "photo": "photos/MAD_CALDWELL_CHRISTOPHER_2026-12-31.jpg"
+  },
+  {
+   "key": "POR_PEREZ_LUIS_2026-12-30",
+   "name": "Luis Argenis Perez",
+   "age": "31",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Theft- Shoplifting - Nibrs",
+   "more": 0,
+   "ts": 1798749254,
+   "photo": "photos/POR_PEREZ_LUIS_2026-12-30.jpg"
+  },
+  {
+   "key": "POR_FERNANDEZPIRELA_DAYANA_2026-12-30",
+   "name": "Dayana Carolina Fernandez Pirela",
+   "age": "38",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Theft- Shoplifting - Nibrs",
+   "more": 0,
+   "ts": 1798749252,
+   "photo": "photos/POR_FERNANDEZPIRELA_DAYANA_2026-12-30.jpg"
+  },
+  {
+   "key": "ALL_BEARD_KYLYN_2026-12-31",
+   "name": "Kylyn Beard",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1798749247,
+   "photo": "photos/ALL_BEARD_KYLYN_2026-12-31.jpg"
+  },
   {
    "key": "MAD_OWEN_DESIRAY_2026-12-31",
    "name": "Desiray Niccole Owen",
@@ -2356,39 +2400,6 @@
    "more": 1,
    "ts": 1798493645,
    "photo": "photos/ALL_MAY_ELIJAH_2026-12-28.jpg"
-  },
-  {
-   "key": "VAN_BYRD_DEANA_2026-12-28",
-   "name": "Deana Nicole Byrd",
-   "age": "27",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1798490049,
-   "photo": "photos/VAN_BYRD_DEANA_2026-12-28.jpg"
-  },
-  {
-   "key": "VAN_MILLER_BLAKE_2026-12-28",
-   "name": "Blake Anthony Miller",
-   "age": "29",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1798490047,
-   "photo": "photos/VAN_MILLER_BLAKE_2026-12-28.jpg"
-  },
-  {
-   "key": "ALL_DIAZ_ZAVEON_2026-12-28",
-   "name": "Zaveon Diaz",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "",
-   "more": 0,
-   "ts": 1798490045,
-   "photo": "photos/ALL_DIAZ_ZAVEON_2026-12-28.jpg"
   },
   {
    "key": "VAN_STARKS_TRAVON_2026-12-27",
