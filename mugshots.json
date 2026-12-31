@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-31T03:34:21+00:00",
+ "updated": "2026-12-31T04:34:22+00:00",
  "items": [
+  {
+   "key": "VAN_FOSTER_AMANDA_2026-12-30",
+   "name": "Amanda Dawn Foster",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 0,
+   "ts": 1798691650,
+   "photo": "photos/VAN_FOSTER_AMANDA_2026-12-30.jpg"
+  },
+  {
+   "key": "VAN_DILLWORTH_JAMIE_2026-12-30",
+   "name": "Jamie Lynn Dillworth",
+   "age": "42",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 1,
+   "ts": 1798691649,
+   "photo": "photos/VAN_DILLWORTH_JAMIE_2026-12-30.jpg"
+  },
+  {
+   "key": "ALL_DALMAN_CHRIS_2026-12-30",
+   "name": "Chris Dalman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1798691648,
+   "photo": "photos/ALL_DALMAN_CHRIS_2026-12-30.jpg"
+  },
+  {
+   "key": "ALL_WILLIAMS_JAMARCUS_2026-12-30",
+   "name": "Jamarcus Williams",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement - Physical",
+   "more": 0,
+   "ts": 1798691647,
+   "photo": "photos/ALL_WILLIAMS_JAMARCUS_2026-12-30.jpg"
+  },
   {
    "key": "MAD_MORGAN_MATTHEW_2026-12-30",
    "name": "Matthew John Morgan",
@@ -442,28 +486,6 @@
    "photo": "photos/POR_HARTLINE_SARAH_2026-12-29.jpg"
   },
   {
-   "key": "VAN_THOMPSON_TEISHA_2026-12-30",
-   "name": "Teisha Nicole Thompson",
-   "age": "46",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Habitual Traffic Violator",
-   "more": 1,
-   "ts": 1798648453,
-   "photo": "photos/VAN_THOMPSON_TEISHA_2026-12-30.jpg"
-  },
-  {
-   "key": "VAN_CAYCE_SAVANNAH_2026-12-30",
-   "name": "Savannah Alyson Cayce",
-   "age": "28",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Resisting Law Enforcement (A Misd)",
-   "more": 2,
-   "ts": 1798648452,
-   "photo": "photos/VAN_CAYCE_SAVANNAH_2026-12-30.jpg"
-  },
-  {
    "key": "ALL_ANGUS_ALIXX_2026-12-30",
    "name": "Alixx Angus",
    "age": "",
@@ -506,31 +528,53 @@
    "more": 0,
    "ts": 1798608847,
    "photo": "photos/ALL_NARD_TUARIKUS_2026-12-29.jpg"
-  },
-  {
-   "key": "MAD_MASON_GARY_2026-12-29",
-   "name": "Gary Duane Mason",
-   "age": "57",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798605257,
-   "photo": "photos/MAD_MASON_GARY_2026-12-29.jpg"
-  },
-  {
-   "key": "POR_CALDWELL_JOHN_2026-12-29",
-   "name": "John Derrick Caldwell",
-   "age": "53",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Failure to Appear",
-   "more": 0,
-   "ts": 1798605252,
-   "photo": "photos/POR_CALDWELL_JOHN_2026-12-29.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_FOSTER_AMANDA_2026-12-30",
+   "name": "Amanda Dawn Foster",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Other Agencies Charges",
+   "more": 0,
+   "ts": 1798691650,
+   "photo": "photos/VAN_FOSTER_AMANDA_2026-12-30.jpg"
+  },
+  {
+   "key": "VAN_DILLWORTH_JAMIE_2026-12-30",
+   "name": "Jamie Lynn Dillworth",
+   "age": "42",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 1,
+   "ts": 1798691649,
+   "photo": "photos/VAN_DILLWORTH_JAMIE_2026-12-30.jpg"
+  },
+  {
+   "key": "ALL_DALMAN_CHRIS_2026-12-30",
+   "name": "Chris Dalman",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 0,
+   "ts": 1798691648,
+   "photo": "photos/ALL_DALMAN_CHRIS_2026-12-30.jpg"
+  },
+  {
+   "key": "ALL_WILLIAMS_JAMARCUS_2026-12-30",
+   "name": "Jamarcus Williams",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement - Physical",
+   "more": 0,
+   "ts": 1798691647,
+   "photo": "photos/ALL_WILLIAMS_JAMARCUS_2026-12-30.jpg"
+  },
   {
    "key": "MAD_MORGAN_MATTHEW_2026-12-30",
    "name": "Matthew John Morgan",
