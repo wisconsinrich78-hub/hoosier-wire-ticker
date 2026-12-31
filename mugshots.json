@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-31T04:34:22+00:00",
+ "updated": "2026-12-31T05:34:19+00:00",
  "items": [
+  {
+   "key": "MAD_DAWSON_MEGALE_2026-12-30",
+   "name": "Megale Dawson",
+   "age": "36",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Rle",
+   "more": 0,
+   "ts": 1798695251,
+   "photo": null
+  },
+  {
+   "key": "VAN_BYERS_ALISHA_2026-12-30",
+   "name": "Alisha Marie Byers",
+   "age": "34",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1798695246,
+   "photo": "photos/VAN_BYERS_ALISHA_2026-12-30.jpg"
+  },
+  {
+   "key": "VAN_KIPPENBROCK_JACOB_2026-12-30",
+   "name": "Jacob Andrew Kippenbrock",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
+   "more": 1,
+   "ts": 1798695245,
+   "photo": null
+  },
   {
    "key": "VAN_FOSTER_AMANDA_2026-12-30",
    "name": "Amanda Dawn Foster",
@@ -365,28 +398,6 @@
    "photo": "photos/POR_LAUDERBACK_AMY_2026-12-29.jpg"
   },
   {
-   "key": "VAN_BENSON_AMANDA_2026-12-30",
-   "name": "Amanda Jean Benson",
-   "age": "38",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1798655646,
-   "photo": "photos/VAN_BENSON_AMANDA_2026-12-30.jpg"
-  },
-  {
-   "key": "VAN_ESSARY_JAMES_2026-12-30",
-   "name": "James Zachary Essary",
-   "age": "36",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Court Ordered Confinement",
-   "more": 1,
-   "ts": 1798655646,
-   "photo": "photos/VAN_ESSARY_JAMES_2026-12-30.jpg"
-  },
-  {
    "key": "ALL_BURTON_NATHANIEL_2026-12-30",
    "name": "Nathaniel Burton",
    "age": "",
@@ -517,20 +528,42 @@
    "more": 0,
    "ts": 1798623251,
    "photo": "photos/POR_STEELE_MATTHEW_2026-12-29.jpg"
-  },
-  {
-   "key": "ALL_NARD_TUARIKUS_2026-12-29",
-   "name": "Tuarikus Nard",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Intimidation",
-   "more": 0,
-   "ts": 1798608847,
-   "photo": "photos/ALL_NARD_TUARIKUS_2026-12-29.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_DAWSON_MEGALE_2026-12-30",
+   "name": "Megale Dawson",
+   "age": "36",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Rle",
+   "more": 0,
+   "ts": 1798695251,
+   "photo": null
+  },
+  {
+   "key": "VAN_BYERS_ALISHA_2026-12-30",
+   "name": "Alisha Marie Byers",
+   "age": "34",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Petition to Revoke Probation",
+   "more": 0,
+   "ts": 1798695246,
+   "photo": "photos/VAN_BYERS_ALISHA_2026-12-30.jpg"
+  },
+  {
+   "key": "VAN_KIPPENBROCK_JACOB_2026-12-30",
+   "name": "Jacob Andrew Kippenbrock",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
+   "more": 1,
+   "ts": 1798695245,
+   "photo": null
+  },
   {
    "key": "VAN_FOSTER_AMANDA_2026-12-30",
    "name": "Amanda Dawn Foster",
