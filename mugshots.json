@@ -1,6 +1,50 @@
 {
- "updated": "2027-01-01T03:34:21+00:00",
+ "updated": "2027-01-01T04:34:29+00:00",
  "items": [
+  {
+   "key": "VAN_DILLARD_DELEZON_2026-12-31",
+   "name": "Delezon M Dillard",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Stalking Violations",
+   "more": 0,
+   "ts": 1798778050,
+   "photo": "photos/VAN_DILLARD_DELEZON_2026-12-31.jpg"
+  },
+  {
+   "key": "ALL_ESPINOZA_CYNTHIA_2026-12-31",
+   "name": "Cynthia Espinoza",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 1,
+   "ts": 1798778049,
+   "photo": "photos/ALL_ESPINOZA_CYNTHIA_2026-12-31.jpg"
+  },
+  {
+   "key": "ALL_ATAYDE_ANGEL_2026-12-31",
+   "name": "Angel Atayde",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1798778048,
+   "photo": "photos/ALL_ATAYDE_ANGEL_2026-12-31.jpg"
+  },
+  {
+   "key": "ALL_EVANS_AALIYAH_2026-12-31",
+   "name": "Aaliyah Evans",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1798778047,
+   "photo": "photos/ALL_EVANS_AALIYAH_2026-12-31.jpg"
+  },
   {
    "key": "VAN_VAUGHT_DANNY_2026-12-31",
    "name": "Danny Lee Vaught",
@@ -484,53 +528,53 @@
    "more": 0,
    "ts": 1798698852,
    "photo": "photos/ALL_BANKS_DONSHAUN_2026-12-31.jpg"
-  },
-  {
-   "key": "ALL_WHITE_QUINDALE_2026-12-31",
-   "name": "Quindale White",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Recklessness W/ Deadly Weapon",
-   "more": 0,
-   "ts": 1798698851,
-   "photo": "photos/ALL_WHITE_QUINDALE_2026-12-31.jpg"
-  },
-  {
-   "key": "MAD_DAWSON_MEGALE_2026-12-30",
-   "name": "Megale Dawson",
-   "age": "36",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Rle",
-   "more": 0,
-   "ts": 1798695251,
-   "photo": null
-  },
-  {
-   "key": "VAN_BYERS_ALISHA_2026-12-30",
-   "name": "Alisha Marie Byers",
-   "age": "34",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1798695246,
-   "photo": "photos/VAN_BYERS_ALISHA_2026-12-30.jpg"
-  },
-  {
-   "key": "VAN_KIPPENBROCK_JACOB_2026-12-30",
-   "name": "Jacob Andrew Kippenbrock",
-   "age": "30",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
-   "more": 1,
-   "ts": 1798695245,
-   "photo": null
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_DILLARD_DELEZON_2026-12-31",
+   "name": "Delezon M Dillard",
+   "age": "32",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Stalking Violations",
+   "more": 0,
+   "ts": 1798778050,
+   "photo": "photos/VAN_DILLARD_DELEZON_2026-12-31.jpg"
+  },
+  {
+   "key": "ALL_ESPINOZA_CYNTHIA_2026-12-31",
+   "name": "Cynthia Espinoza",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Driving While Suspended - Prior",
+   "more": 1,
+   "ts": 1798778049,
+   "photo": "photos/ALL_ESPINOZA_CYNTHIA_2026-12-31.jpg"
+  },
+  {
+   "key": "ALL_ATAYDE_ANGEL_2026-12-31",
+   "name": "Angel Atayde",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1798778048,
+   "photo": "photos/ALL_ATAYDE_ANGEL_2026-12-31.jpg"
+  },
+  {
+   "key": "ALL_EVANS_AALIYAH_2026-12-31",
+   "name": "Aaliyah Evans",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery",
+   "more": 0,
+   "ts": 1798778047,
+   "photo": "photos/ALL_EVANS_AALIYAH_2026-12-31.jpg"
+  },
   {
    "key": "VAN_VAUGHT_DANNY_2026-12-31",
    "name": "Danny Lee Vaught",
