@@ -1,6 +1,28 @@
 {
- "updated": "2027-01-01T01:34:24+00:00",
+ "updated": "2027-01-01T02:34:22+00:00",
  "items": [
+  {
+   "key": "ALL_SMITH_SHAWN_2026-12-31",
+   "name": "Shawn Smith",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1798770846,
+   "photo": "photos/ALL_SMITH_SHAWN_2026-12-31.jpg"
+  },
+  {
+   "key": "ALL_HUNT_JERRY_2026-12-31",
+   "name": "Jerry Hunt",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1798770845,
+   "photo": "photos/ALL_HUNT_JERRY_2026-12-31.jpg"
+  },
   {
    "key": "MAD_SMITH_KAIL_2026-12-31",
    "name": "Kail W Smith",
@@ -506,31 +528,31 @@
    "more": 0,
    "ts": 1798691650,
    "photo": "photos/VAN_FOSTER_AMANDA_2026-12-30.jpg"
-  },
-  {
-   "key": "VAN_DILLWORTH_JAMIE_2026-12-30",
-   "name": "Jamie Lynn Dillworth",
-   "age": "42",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 1,
-   "ts": 1798691649,
-   "photo": "photos/VAN_DILLWORTH_JAMIE_2026-12-30.jpg"
-  },
-  {
-   "key": "ALL_DALMAN_CHRIS_2026-12-30",
-   "name": "Chris Dalman",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Trespass",
-   "more": 0,
-   "ts": 1798691648,
-   "photo": "photos/ALL_DALMAN_CHRIS_2026-12-30.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "ALL_SMITH_SHAWN_2026-12-31",
+   "name": "Shawn Smith",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1798770846,
+   "photo": "photos/ALL_SMITH_SHAWN_2026-12-31.jpg"
+  },
+  {
+   "key": "ALL_HUNT_JERRY_2026-12-31",
+   "name": "Jerry Hunt",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Home Detention Placement Violation",
+   "more": 0,
+   "ts": 1798770845,
+   "photo": "photos/ALL_HUNT_JERRY_2026-12-31.jpg"
+  },
   {
    "key": "MAD_SMITH_KAIL_2026-12-31",
    "name": "Kail W Smith",
