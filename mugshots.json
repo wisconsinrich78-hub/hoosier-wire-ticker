@@ -1,6 +1,39 @@
 {
- "updated": "2027-01-01T00:34:25+00:00",
+ "updated": "2027-01-01T01:34:24+00:00",
  "items": [
+  {
+   "key": "MAD_SMITH_KAIL_2026-12-31",
+   "name": "Kail W Smith",
+   "age": "41",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "",
+   "more": 0,
+   "ts": 1798767259,
+   "photo": null
+  },
+  {
+   "key": "VAN_HUNTER_CORY_2026-12-31",
+   "name": "Cory Deron Hunter",
+   "age": "35",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Communication- Intimidation",
+   "more": 3,
+   "ts": 1798767249,
+   "photo": "photos/VAN_HUNTER_CORY_2026-12-31.jpg"
+  },
+  {
+   "key": "VAN_GOODWIN_TIMOTHY_2026-12-31",
+   "name": "Timothy Lee Goodwin",
+   "age": "40",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possession Schedule I, II, III, IV, V",
+   "more": 0,
+   "ts": 1798767247,
+   "photo": null
+  },
   {
    "key": "POR_FLORES_AUTUMN_2026-12-30",
    "name": "Autumn Rahne Flores",
@@ -495,42 +528,42 @@
    "more": 0,
    "ts": 1798691648,
    "photo": "photos/ALL_DALMAN_CHRIS_2026-12-30.jpg"
-  },
+  }
+ ],
+ "all_items": [
   {
-   "key": "ALL_WILLIAMS_JAMARCUS_2026-12-30",
-   "name": "Jamarcus Williams",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Resisting Law Enforcement - Physical",
-   "more": 0,
-   "ts": 1798691647,
-   "photo": "photos/ALL_WILLIAMS_JAMARCUS_2026-12-30.jpg"
-  },
-  {
-   "key": "MAD_MORGAN_MATTHEW_2026-12-30",
-   "name": "Matthew John Morgan",
-   "age": "54",
+   "key": "MAD_SMITH_KAIL_2026-12-31",
+   "name": "Kail W Smith",
+   "age": "41",
    "county": "Madison County",
    "region": "central",
    "charge": "",
    "more": 0,
-   "ts": 1798688056,
+   "ts": 1798767259,
    "photo": null
   },
   {
-   "key": "MAD_MATT_JONATHAN_2026-12-30",
-   "name": "Jonathan A Matt",
-   "age": "47",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Operating Without Financial Responsibility- (Prior)",
-   "more": 2,
-   "ts": 1798688055,
-   "photo": "photos/MAD_MATT_JONATHAN_2026-12-30.jpg"
-  }
- ],
- "all_items": [
+   "key": "VAN_HUNTER_CORY_2026-12-31",
+   "name": "Cory Deron Hunter",
+   "age": "35",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Communication- Intimidation",
+   "more": 3,
+   "ts": 1798767249,
+   "photo": "photos/VAN_HUNTER_CORY_2026-12-31.jpg"
+  },
+  {
+   "key": "VAN_GOODWIN_TIMOTHY_2026-12-31",
+   "name": "Timothy Lee Goodwin",
+   "age": "40",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Controlled Substance- Possession Schedule I, II, III, IV, V",
+   "more": 0,
+   "ts": 1798767247,
+   "photo": null
+  },
   {
    "key": "POR_FLORES_AUTUMN_2026-12-30",
    "name": "Autumn Rahne Flores",
