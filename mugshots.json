@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T02:34:22+00:00",
+ "updated": "2027-01-01T03:34:21+00:00",
  "items": [
+  {
+   "key": "VAN_VAUGHT_DANNY_2026-12-31",
+   "name": "Danny Lee Vaught",
+   "age": "71",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1798774447,
+   "photo": "photos/VAN_VAUGHT_DANNY_2026-12-31.jpg"
+  },
   {
    "key": "ALL_SMITH_SHAWN_2026-12-31",
    "name": "Shawn Smith",
@@ -517,20 +528,20 @@
    "more": 1,
    "ts": 1798695245,
    "photo": null
-  },
-  {
-   "key": "VAN_FOSTER_AMANDA_2026-12-30",
-   "name": "Amanda Dawn Foster",
-   "age": "36",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Other Agencies Charges",
-   "more": 0,
-   "ts": 1798691650,
-   "photo": "photos/VAN_FOSTER_AMANDA_2026-12-30.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_VAUGHT_DANNY_2026-12-31",
+   "name": "Danny Lee Vaught",
+   "age": "71",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1798774447,
+   "photo": "photos/VAN_VAUGHT_DANNY_2026-12-31.jpg"
+  },
   {
    "key": "ALL_SMITH_SHAWN_2026-12-31",
    "name": "Shawn Smith",
