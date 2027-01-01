@@ -1,6 +1,39 @@
 {
- "updated": "2027-01-01T04:34:29+00:00",
+ "updated": "2027-01-01T05:34:21+00:00",
  "items": [
+  {
+   "key": "VAN_BENTLE_MATTHEW_2026-12-31",
+   "name": "Matthew Erik Bentle",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Prior Unrelated Conviction for Theft or Conversion",
+   "more": 0,
+   "ts": 1798781649,
+   "photo": "photos/VAN_BENTLE_MATTHEW_2026-12-31.jpg"
+  },
+  {
+   "key": "VAN_TRAUTVETTER_KAYLA_2026-12-31",
+   "name": "Kayla Marie Trautvetter",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Prior Unrelated Conviction for Theft or Conversion",
+   "more": 0,
+   "ts": 1798781647,
+   "photo": "photos/VAN_TRAUTVETTER_KAYLA_2026-12-31.jpg"
+  },
+  {
+   "key": "ALL_SHENFELD_PAULA_2026-12-31",
+   "name": "Paula Shenfeld",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery - Person Having Care Against Family or Member with\u2026",
+   "more": 0,
+   "ts": 1798781646,
+   "photo": "photos/ALL_SHENFELD_PAULA_2026-12-31.jpg"
+  },
   {
    "key": "VAN_DILLARD_DELEZON_2026-12-31",
    "name": "Delezon M Dillard",
@@ -495,42 +528,42 @@
    "more": 1,
    "ts": 1798709647,
    "photo": "photos/ALL_BEASLEY_VALENCIA_2026-12-31.jpg"
-  },
-  {
-   "key": "MAD_JONES_ETHAN_2026-12-31",
-   "name": "Ethan Cornelius Jones",
-   "age": "31",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798706068,
-   "photo": null
-  },
-  {
-   "key": "ALL_JACKSON_JALEN_2026-12-31",
-   "name": "Jalen Jackson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Recklessness W/ Deadly Weapon",
-   "more": 1,
-   "ts": 1798702446,
-   "photo": "photos/ALL_JACKSON_JALEN_2026-12-31.jpg"
-  },
-  {
-   "key": "ALL_BANKS_DONSHAUN_2026-12-31",
-   "name": "Donshaun Banks",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Contempt of Court-Civil",
-   "more": 0,
-   "ts": 1798698852,
-   "photo": "photos/ALL_BANKS_DONSHAUN_2026-12-31.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_BENTLE_MATTHEW_2026-12-31",
+   "name": "Matthew Erik Bentle",
+   "age": "39",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Prior Unrelated Conviction for Theft or Conversion",
+   "more": 0,
+   "ts": 1798781649,
+   "photo": "photos/VAN_BENTLE_MATTHEW_2026-12-31.jpg"
+  },
+  {
+   "key": "VAN_TRAUTVETTER_KAYLA_2026-12-31",
+   "name": "Kayla Marie Trautvetter",
+   "age": "36",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Theft- Prior Unrelated Conviction for Theft or Conversion",
+   "more": 0,
+   "ts": 1798781647,
+   "photo": "photos/VAN_TRAUTVETTER_KAYLA_2026-12-31.jpg"
+  },
+  {
+   "key": "ALL_SHENFELD_PAULA_2026-12-31",
+   "name": "Paula Shenfeld",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Domestic Battery - Person Having Care Against Family or Member with\u2026",
+   "more": 0,
+   "ts": 1798781646,
+   "photo": "photos/ALL_SHENFELD_PAULA_2026-12-31.jpg"
+  },
   {
    "key": "VAN_DILLARD_DELEZON_2026-12-31",
    "name": "Delezon M Dillard",
