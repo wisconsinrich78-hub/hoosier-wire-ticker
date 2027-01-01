@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T22:34:22+00:00",
+ "updated": "2027-01-01T23:34:18+00:00",
  "items": [
+  {
+   "key": "VAN_HUSSEY_XAVIER_2027-01-01",
+   "name": "Xavier Allen Hussey",
+   "age": "18",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Adult Against Family or Member Less Than 14",
+   "more": 1,
+   "ts": 1798846445,
+   "photo": null
+  },
   {
    "key": "MAD_REEDER_KIRSTEN_2027-01-01",
    "name": "Kirsten Sue Reeder",
@@ -497,17 +508,6 @@
    "photo": "photos/VAN_TRAUTVETTER_KAYLA_2026-12-31.jpg"
   },
   {
-   "key": "VAN_DILLARD_DELEZON_2026-12-31",
-   "name": "Delezon M Dillard",
-   "age": "32",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Stalking Violations",
-   "more": 0,
-   "ts": 1798778050,
-   "photo": "photos/VAN_DILLARD_DELEZON_2026-12-31.jpg"
-  },
-  {
    "key": "MAD_SMITH_KAIL_2026-12-31",
    "name": "Kail W Smith",
    "age": "41",
@@ -531,6 +531,17 @@
   }
  ],
  "all_items": [
+  {
+   "key": "VAN_HUSSEY_XAVIER_2027-01-01",
+   "name": "Xavier Allen Hussey",
+   "age": "18",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Adult Against Family or Member Less Than 14",
+   "more": 1,
+   "ts": 1798846445,
+   "photo": null
+  },
   {
    "key": "MAD_REEDER_KIRSTEN_2027-01-01",
    "name": "Kirsten Sue Reeder",
@@ -2444,17 +2455,6 @@
    "more": 0,
    "ts": 1798587261,
    "photo": null
-  },
-  {
-   "key": "ALL_WILSON_CALVIN_2026-12-29",
-   "name": "Calvin Wilson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Driving While Suspended - Prior",
-   "more": 0,
-   "ts": 1798587247,
-   "photo": "photos/ALL_WILSON_CALVIN_2026-12-29.jpg"
   },
   {
    "key": "POR_WALKER_BRIAN_2026-12-28",
