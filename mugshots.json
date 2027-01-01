@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-31T23:34:24+00:00",
+ "updated": "2027-01-01T00:34:25+00:00",
  "items": [
+  {
+   "key": "POR_FLORES_AUTUMN_2026-12-30",
+   "name": "Autumn Rahne Flores",
+   "age": "30",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Adult Knowing Presence of Child Less Than 16 Years\u2026",
+   "more": 0,
+   "ts": 1798763652,
+   "photo": "photos/POR_FLORES_AUTUMN_2026-12-30.jpg"
+  },
+  {
+   "key": "POR_RIPPE_CORBIN_2026-12-30",
+   "name": "Corbin Layne Rippe",
+   "age": "27",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Adult Knowing Presence of Child Less Than 16 Years\u2026",
+   "more": 1,
+   "ts": 1798763651,
+   "photo": "photos/POR_RIPPE_CORBIN_2026-12-30.jpg"
+  },
+  {
+   "key": "VAN_SUGG_DAVID_2026-12-31",
+   "name": "David Patrick Sugg",
+   "age": "41",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Intimidation with a Deadly Weapon",
+   "more": 1,
+   "ts": 1798763646,
+   "photo": "photos/VAN_SUGG_DAVID_2026-12-31.jpg"
+  },
+  {
+   "key": "ALL_WHITE_WESLEY_2026-12-31",
+   "name": "Wesley White",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Parole Revocation",
+   "more": 0,
+   "ts": 1798763645,
+   "photo": "photos/ALL_WHITE_WESLEY_2026-12-31.jpg"
+  },
   {
    "key": "MAD_HENDERSON_STEVEN_2026-12-31",
    "name": "Steven Tyler Henderson",
@@ -484,53 +528,53 @@
    "more": 2,
    "ts": 1798688055,
    "photo": "photos/MAD_MATT_JONATHAN_2026-12-30.jpg"
-  },
-  {
-   "key": "POR_KAWANNA_DANIEL_2026-12-30",
-   "name": "Daniel Ross Kawanna",
-   "age": "39",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endangerment",
-   "more": 3,
-   "ts": 1798688051,
-   "photo": "photos/POR_KAWANNA_DANIEL_2026-12-30.jpg"
-  },
-  {
-   "key": "VAN_BROWN_RICHARD_2026-12-30",
-   "name": "Richard Eugene Brown",
-   "age": "32",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 0,
-   "ts": 1798688047,
-   "photo": "photos/VAN_BROWN_RICHARD_2026-12-30.jpg"
-  },
-  {
-   "key": "VAN_HAMMONDS_JASON_2026-12-30",
-   "name": "Jason Aaron Hammonds",
-   "age": "41",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 1,
-   "ts": 1798688047,
-   "photo": "photos/VAN_HAMMONDS_JASON_2026-12-30.jpg"
-  },
-  {
-   "key": "VAN_STEELE_JUSTIN_2026-12-30",
-   "name": "Justin Steven Steele",
-   "age": "40",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Petition to Revoke Probation",
-   "more": 2,
-   "ts": 1798688046,
-   "photo": "photos/VAN_STEELE_JUSTIN_2026-12-30.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "POR_FLORES_AUTUMN_2026-12-30",
+   "name": "Autumn Rahne Flores",
+   "age": "30",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Adult Knowing Presence of Child Less Than 16 Years\u2026",
+   "more": 0,
+   "ts": 1798763652,
+   "photo": "photos/POR_FLORES_AUTUMN_2026-12-30.jpg"
+  },
+  {
+   "key": "POR_RIPPE_CORBIN_2026-12-30",
+   "name": "Corbin Layne Rippe",
+   "age": "27",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Adult Knowing Presence of Child Less Than 16 Years\u2026",
+   "more": 1,
+   "ts": 1798763651,
+   "photo": "photos/POR_RIPPE_CORBIN_2026-12-30.jpg"
+  },
+  {
+   "key": "VAN_SUGG_DAVID_2026-12-31",
+   "name": "David Patrick Sugg",
+   "age": "41",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Intimidation with a Deadly Weapon",
+   "more": 1,
+   "ts": 1798763646,
+   "photo": "photos/VAN_SUGG_DAVID_2026-12-31.jpg"
+  },
+  {
+   "key": "ALL_WHITE_WESLEY_2026-12-31",
+   "name": "Wesley White",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Parole Revocation",
+   "more": 0,
+   "ts": 1798763645,
+   "photo": "photos/ALL_WHITE_WESLEY_2026-12-31.jpg"
+  },
   {
    "key": "MAD_HENDERSON_STEVEN_2026-12-31",
    "name": "Steven Tyler Henderson",
@@ -2116,39 +2160,6 @@
    "photo": "photos/ALL_MILLS_ELISE_2026-12-29.jpg"
   },
   {
-   "key": "ALL_BARKER_RIAKOS_2026-12-28",
-   "name": "Riakos Barker",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Criminal Conversion",
-   "more": 2,
-   "ts": 1798522456,
-   "photo": "photos/ALL_BARKER_RIAKOS_2026-12-28.jpg"
-  },
-  {
-   "key": "MAD_WESTERN_BRUCE_2026-12-28",
-   "name": "Bruce Aaron Western",
-   "age": "36",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798518858,
-   "photo": "photos/MAD_WESTERN_BRUCE_2026-12-28.jpg"
-  },
-  {
-   "key": "MAD_RAINES_HANNA_2026-12-28",
-   "name": "Hanna Marie Raines",
-   "age": "24",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "",
-   "more": 0,
-   "ts": 1798518856,
-   "photo": null
-  },
-  {
    "key": "POR_JONES_ASHLEY_2026-12-28",
    "name": "Ashley Marie Jones",
    "age": "31",
@@ -2158,160 +2169,6 @@
    "more": 0,
    "ts": 1798518850,
    "photo": "photos/POR_JONES_ASHLEY_2026-12-28.jpg"
-  },
-  {
-   "key": "POR_STEWART_GREGORY_2026-12-28",
-   "name": "Gregory Allen Stewart",
-   "age": "61",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endangerment",
-   "more": 1,
-   "ts": 1798515249,
-   "photo": "photos/POR_STEWART_GREGORY_2026-12-28.jpg"
-  },
-  {
-   "key": "VAN_HIGDON_TODD_2026-12-28",
-   "name": "Todd Jeffrey Higdon",
-   "age": "56",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Public Administration- Fail to Appear",
-   "more": 1,
-   "ts": 1798515246,
-   "photo": "photos/VAN_HIGDON_TODD_2026-12-28.jpg"
-  },
-  {
-   "key": "VAN_BAILEY_TAKIA_2026-12-28",
-   "name": "Takia Monya Bailey",
-   "age": "30",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Criminal Trespass",
-   "more": 1,
-   "ts": 1798515245,
-   "photo": null
-  },
-  {
-   "key": "VAN_JONES_ADRIAN_2026-12-28",
-   "name": "Adrian Keith Jones",
-   "age": "37",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Vccc Filed Ptr",
-   "more": 1,
-   "ts": 1798511647,
-   "photo": "photos/VAN_JONES_ADRIAN_2026-12-28.jpg"
-  },
-  {
-   "key": "VAN_BENSON_JOSEPH_2026-12-28",
-   "name": "Joseph Nmn Benson",
-   "age": "36",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Motor Vehicle- Leaving the Scene of a Crash- Property Damage",
-   "more": 0,
-   "ts": 1798511645,
-   "photo": null
-  },
-  {
-   "key": "POR_MIRANDAMORENO_FREDY_2026-12-28",
-   "name": "Fredy Miranda-Moreno",
-   "age": "24",
-   "county": "Porter County",
-   "region": "northwest",
-   "charge": "Motor Vehicle- Operating a Vehicle While Intoxicated- Endangerment",
-   "more": 2,
-   "ts": 1798508055,
-   "photo": "photos/POR_MIRANDAMORENO_FREDY_2026-12-28.jpg"
-  },
-  {
-   "key": "VAN_SMITH_STEPHANI_2026-12-28",
-   "name": "Stephani Denise Smith",
-   "age": "41",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Criminal Trespass",
-   "more": 2,
-   "ts": 1798508050,
-   "photo": null
-  },
-  {
-   "key": "ALL_VERSCHURE_STRATTON_2026-12-28",
-   "name": "Stratton Verschure",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Burglary",
-   "more": 2,
-   "ts": 1798508048,
-   "photo": "photos/ALL_VERSCHURE_STRATTON_2026-12-28.jpg"
-  },
-  {
-   "key": "ALL_HENDERSON_ASIA_2026-12-28",
-   "name": "Asia Henderson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 1,
-   "ts": 1798508047,
-   "photo": null
-  },
-  {
-   "key": "ALL_WILLIAMS_DOMINIQUE_2026-12-28",
-   "name": "Dominique Williams",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 0,
-   "ts": 1798508046,
-   "photo": "photos/ALL_WILLIAMS_DOMINIQUE_2026-12-28.jpg"
-  },
-  {
-   "key": "VAN_HOCKENBERRY_CHRISTOPHER_2026-12-28",
-   "name": "Christopher Lee Hockenberry",
-   "age": "43",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Theft- Shoplifting - Prior Unrelated Conviction for Theft or",
-   "more": 0,
-   "ts": 1798504447,
-   "photo": null
-  },
-  {
-   "key": "ALL_EBY_KORADON_2026-12-28",
-   "name": "Koradon Eby",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 1,
-   "ts": 1798504446,
-   "photo": "photos/ALL_EBY_KORADON_2026-12-28.jpg"
-  },
-  {
-   "key": "ALL_HIRSHEY_SAMANTHA_2026-12-28",
-   "name": "Samantha Hirshey",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Hold for Other Jurisdiction",
-   "more": 0,
-   "ts": 1798504445,
-   "photo": "photos/ALL_HIRSHEY_SAMANTHA_2026-12-28.jpg"
-  },
-  {
-   "key": "ALL_JOHNSON_DEONDRE_2026-12-28",
-   "name": "Deondre Johnson",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Domestic Battery",
-   "more": 1,
-   "ts": 1798504444,
-   "photo": "photos/ALL_JOHNSON_DEONDRE_2026-12-28.jpg"
   },
   {
    "key": "VAN_ELLISON_SABRINA_2026-12-28",
