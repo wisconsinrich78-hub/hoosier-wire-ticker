@@ -1,6 +1,72 @@
 {
- "updated": "2027-01-02T04:34:21+00:00",
+ "updated": "2027-01-02T05:34:21+00:00",
  "items": [
+  {
+   "key": "MAD_WEAVER_PAUL_2027-01-01",
+   "name": "Paul Douglas Weaver",
+   "age": "48",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery-adult knowing presence of child less than 16 years\u2026",
+   "more": 0,
+   "ts": 1798868056,
+   "photo": null
+  },
+  {
+   "key": "MAD_GLOVER_ROSS_2027-01-01",
+   "name": "Ross Lee Glover",
+   "age": "36",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for 10 day Probation Violation - Jail Booking",
+   "more": 4,
+   "ts": 1798868052,
+   "photo": "photos/MAD_GLOVER_ROSS_2027-01-01.jpg"
+  },
+  {
+   "key": "POR_VENEGAS_ANTONIO_2027-01-01",
+   "name": "Antonio Joel Venegas",
+   "age": "19",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Minor Consume an Alcoholic Beverage",
+   "more": 1,
+   "ts": 1798868049,
+   "photo": "photos/POR_VENEGAS_ANTONIO_2027-01-01.jpg"
+  },
+  {
+   "key": "VAN_LOWE_CONOR_2027-01-01",
+   "name": "Conor Urquhart Lowe",
+   "age": "22",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1798868046,
+   "photo": "photos/VAN_LOWE_CONOR_2027-01-01.jpg"
+  },
+  {
+   "key": "ALL_NGEMA_BAYANDA_2027-01-01",
+   "name": "Bayanda Ngema",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 2,
+   "ts": 1798868045,
+   "photo": "photos/ALL_NGEMA_BAYANDA_2027-01-01.jpg"
+  },
+  {
+   "key": "ALL_CHANDLER_LONNELL_2027-01-02",
+   "name": "Lonnell Chandler",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
+   "more": 2,
+   "ts": 1798868044,
+   "photo": "photos/ALL_CHANDLER_LONNELL_2027-01-02.jpg"
+  },
   {
    "key": "MAD_MCGILL_RICHARD_2027-01-01",
    "name": "Richard Allan Junior Mcgill",
@@ -462,75 +528,75 @@
    "more": 0,
    "ts": 1798821246,
    "photo": "photos/ALL_ATKINSON_DARRIUS_2027-01-01.jpg"
-  },
-  {
-   "key": "ALL_REXROTH_LOGAN_2027-01-01",
-   "name": "Logan Rexroth",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 2,
-   "ts": 1798821246,
-   "photo": "photos/ALL_REXROTH_LOGAN_2027-01-01.jpg"
-  },
-  {
-   "key": "ALL_SMITH_LONDYN_2027-01-01",
-   "name": "Londyn Smith",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated > .08% and < .15%",
-   "more": 1,
-   "ts": 1798821245,
-   "photo": null
-  },
-  {
-   "key": "ALL_TERRY_AMIA_2027-01-01",
-   "name": "Amia Terry",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated",
-   "more": 1,
-   "ts": 1798821244,
-   "photo": "photos/ALL_TERRY_AMIA_2027-01-01.jpg"
-  },
-  {
-   "key": "MAD_DALEURE_SPERO_2027-01-01",
-   "name": "Spero William Daleure",
-   "age": "58",
-   "county": "Madison County",
-   "region": "central",
-   "charge": "Leaving the scene of a crash- property damage",
-   "more": 2,
-   "ts": 1798796058,
-   "photo": "photos/MAD_DALEURE_SPERO_2027-01-01.jpg"
-  },
-  {
-   "key": "VAN_WORKMAN_ISABELLA_2027-01-01",
-   "name": "Isabella Marie Workman",
-   "age": "20",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Alcoholic Beverage- Minor Provide False Statement of Age",
-   "more": 0,
-   "ts": 1798796053,
-   "photo": "photos/VAN_WORKMAN_ISABELLA_2027-01-01.jpg"
-  },
-  {
-   "key": "VAN_MOSS_DEANDRE_2027-01-01",
-   "name": "Deandre Franklin Moss",
-   "age": "24",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-Moderate Bodily Injury",
-   "more": 0,
-   "ts": 1798796052,
-   "photo": "photos/VAN_MOSS_DEANDRE_2027-01-01.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_WEAVER_PAUL_2027-01-01",
+   "name": "Paul Douglas Weaver",
+   "age": "48",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Domestic battery-adult knowing presence of child less than 16 years\u2026",
+   "more": 0,
+   "ts": 1798868056,
+   "photo": null
+  },
+  {
+   "key": "MAD_GLOVER_ROSS_2027-01-01",
+   "name": "Ross Lee Glover",
+   "age": "36",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Hold for 10 day Probation Violation - Jail Booking",
+   "more": 4,
+   "ts": 1798868052,
+   "photo": "photos/MAD_GLOVER_ROSS_2027-01-01.jpg"
+  },
+  {
+   "key": "POR_VENEGAS_ANTONIO_2027-01-01",
+   "name": "Antonio Joel Venegas",
+   "age": "19",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Minor Consume an Alcoholic Beverage",
+   "more": 1,
+   "ts": 1798868049,
+   "photo": "photos/POR_VENEGAS_ANTONIO_2027-01-01.jpg"
+  },
+  {
+   "key": "VAN_LOWE_CONOR_2027-01-01",
+   "name": "Conor Urquhart Lowe",
+   "age": "22",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Simple Assault",
+   "more": 0,
+   "ts": 1798868046,
+   "photo": "photos/VAN_LOWE_CONOR_2027-01-01.jpg"
+  },
+  {
+   "key": "ALL_NGEMA_BAYANDA_2027-01-01",
+   "name": "Bayanda Ngema",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Criminal Trespass",
+   "more": 2,
+   "ts": 1798868045,
+   "photo": "photos/ALL_NGEMA_BAYANDA_2027-01-01.jpg"
+  },
+  {
+   "key": "ALL_CHANDLER_LONNELL_2027-01-02",
+   "name": "Lonnell Chandler",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Resisting Law Enforcement / Fleeing Vehicle",
+   "more": 2,
+   "ts": 1798868044,
+   "photo": "photos/ALL_CHANDLER_LONNELL_2027-01-02.jpg"
+  },
   {
    "key": "MAD_MCGILL_RICHARD_2027-01-01",
    "name": "Richard Allan Junior Mcgill",
