@@ -1,6 +1,61 @@
 {
- "updated": "2027-01-02T06:34:13+00:00",
+ "updated": "2027-01-02T07:34:20+00:00",
  "items": [
+  {
+   "key": "MAD_COLLINS_WILLIAM_2027-01-02",
+   "name": "William Garbriel Collins",
+   "age": "27",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Robbery",
+   "more": 0,
+   "ts": 1798875252,
+   "photo": null
+  },
+  {
+   "key": "POR_COX_MIYA_2027-01-01",
+   "name": "Miya Marie Cox",
+   "age": "23",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Adult Knowing Presence of Child Less Than 16 Years\u2026",
+   "more": 1,
+   "ts": 1798875250,
+   "photo": "photos/POR_COX_MIYA_2027-01-01.jpg"
+  },
+  {
+   "key": "VAN_RUNYON_KYLIN_2027-01-01",
+   "name": "Kylin Russell Runyon",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Civil Bench Warrant",
+   "more": 0,
+   "ts": 1798875248,
+   "photo": "photos/VAN_RUNYON_KYLIN_2027-01-01.jpg"
+  },
+  {
+   "key": "VAN_SCHILLY_CLARISSA_2027-01-02",
+   "name": "Clarissa Radale Schilly",
+   "age": "50",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Moderate Bodily Injury",
+   "more": 1,
+   "ts": 1798875246,
+   "photo": "photos/VAN_SCHILLY_CLARISSA_2027-01-02.jpg"
+  },
+  {
+   "key": "ALL_GUTIERREZ_DANIEL_2027-01-02",
+   "name": "Daniel Gutierrez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1798875245,
+   "photo": "photos/ALL_GUTIERREZ_DANIEL_2027-01-02.jpg"
+  },
   {
    "key": "MAD_MOORE_JAVION_2027-01-02",
    "name": "Javion Tre Moore",
@@ -473,64 +528,64 @@
    "more": 1,
    "ts": 1798821252,
    "photo": "photos/VAN_SAPP_CAROLYN_2027-01-01.jpg"
-  },
-  {
-   "key": "VAN_NISWONGER_KYLE_2027-01-01",
-   "name": "Kyle Jeffrey Niswonger",
-   "age": "27",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Domestic Battery-W/Prior Unrelated Conviction (S)",
-   "more": 3,
-   "ts": 1798821251,
-   "photo": null
-  },
-  {
-   "key": "VAN_ASHLEY_HEATH_2027-01-01",
-   "name": "Heath Edward Ashley",
-   "age": "54",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Communication- Intimidation",
-   "more": 0,
-   "ts": 1798821250,
-   "photo": "photos/VAN_ASHLEY_HEATH_2027-01-01.jpg"
-  },
-  {
-   "key": "ALL_LOCKETT_MARQUES_2027-01-01",
-   "name": "Marques Lockett",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Probation Viol-Adult",
-   "more": 0,
-   "ts": 1798821249,
-   "photo": "photos/ALL_LOCKETT_MARQUES_2027-01-01.jpg"
-  },
-  {
-   "key": "ALL_SMITH_JAMARCUS_2027-01-01",
-   "name": "Jamarcus Smith",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Operating While Intoxicated > .08% and < .15%",
-   "more": 0,
-   "ts": 1798821248,
-   "photo": "photos/ALL_SMITH_JAMARCUS_2027-01-01.jpg"
-  },
-  {
-   "key": "ALL_VACHON_KELEE_2027-01-01",
-   "name": "Kelee Vachon",
-   "age": "",
-   "county": "Allen County",
-   "region": "northeast",
-   "charge": "Invasion of Privacy",
-   "more": 0,
-   "ts": 1798821248,
-   "photo": "photos/ALL_VACHON_KELEE_2027-01-01.jpg"
   }
  ],
  "all_items": [
+  {
+   "key": "MAD_COLLINS_WILLIAM_2027-01-02",
+   "name": "William Garbriel Collins",
+   "age": "27",
+   "county": "Madison County",
+   "region": "central",
+   "charge": "Robbery",
+   "more": 0,
+   "ts": 1798875252,
+   "photo": null
+  },
+  {
+   "key": "POR_COX_MIYA_2027-01-01",
+   "name": "Miya Marie Cox",
+   "age": "23",
+   "county": "Porter County",
+   "region": "northwest",
+   "charge": "Domestic Battery-Adult Knowing Presence of Child Less Than 16 Years\u2026",
+   "more": 1,
+   "ts": 1798875250,
+   "photo": "photos/POR_COX_MIYA_2027-01-01.jpg"
+  },
+  {
+   "key": "VAN_RUNYON_KYLIN_2027-01-01",
+   "name": "Kylin Russell Runyon",
+   "age": "30",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Civil Bench Warrant",
+   "more": 0,
+   "ts": 1798875248,
+   "photo": "photos/VAN_RUNYON_KYLIN_2027-01-01.jpg"
+  },
+  {
+   "key": "VAN_SCHILLY_CLARISSA_2027-01-02",
+   "name": "Clarissa Radale Schilly",
+   "age": "50",
+   "county": "Vanderburgh County",
+   "region": "south",
+   "charge": "Domestic Battery-Moderate Bodily Injury",
+   "more": 1,
+   "ts": 1798875246,
+   "photo": "photos/VAN_SCHILLY_CLARISSA_2027-01-02.jpg"
+  },
+  {
+   "key": "ALL_GUTIERREZ_DANIEL_2027-01-02",
+   "name": "Daniel Gutierrez",
+   "age": "",
+   "county": "Allen County",
+   "region": "northeast",
+   "charge": "Disorderly Conduct",
+   "more": 0,
+   "ts": 1798875245,
+   "photo": "photos/ALL_GUTIERREZ_DANIEL_2027-01-02.jpg"
+  },
   {
    "key": "MAD_MOORE_JAVION_2027-01-02",
    "name": "Javion Tre Moore",
@@ -2466,17 +2521,6 @@
    "more": 0,
    "ts": 1798619648,
    "photo": "photos/VAN_RAIDER_AUSTIN_2026-12-30.jpg"
-  },
-  {
-   "key": "VAN_FULKERSON_GLY_2026-12-29",
-   "name": "Gly Shane Fulkerson",
-   "age": "45",
-   "county": "Vanderburgh County",
-   "region": "south",
-   "charge": "Alcoholic Beverage- Public Intoxication by Alcohol [Bm]",
-   "more": 0,
-   "ts": 1798616047,
-   "photo": null
   },
   {
    "key": "POR_WALKER_BRIAN_2026-12-28",
